@@ -14,7 +14,7 @@ Updated 2026-12-10 (step 9).
 | 7 Agents and skills | Done: 27 agents, 37 skills, guard hook, validator; three independent reviews applied | `.claude/`, `CLAUDE.md`, ADR-0011 |
 | 8 Knowledge folders | Done: 27 folders + shared glossary, 59 examples (31 runnable, all reproduce), audited intervention grades, cross-review applied | `knowledge/`, `knowledge/COVERAGE.md`, `docs/research/audits/` |
 | 9 Brains and personalities | Done: model IDs verified; 7 Opus (high), 20 Sonnet (10 high, 10 medium); personalities written for independence | `docs/agent-brains.md`, `docs/agent-personalities.md`, `docs/model-selection-policy.md` |
-| 10 Interviews | Next: start a NEW session so the agents load, then rounds A, B, C and the red team | |
+| 10 Interviews | Next: in a NEW session (agents load at session start), rounds A, B, C and the red team | `docs/BUILD-PLAN.md` |
 
 ## Step 6 review record
 
