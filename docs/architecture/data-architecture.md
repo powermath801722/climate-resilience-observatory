@@ -21,6 +21,8 @@ documents live in Storage or static release bundles, never in Postgres (see [pla
 > (ADR-0015 item 3); RPC EXECUTE grants per ADR-0017 item 6.
 > Step-10 follow-up (2026-12-10): `review_status` gains `ready`, `superseded`, `withdrawn` (§2a); public states are set
 > only by the publication RPCs and enforced by a trigger and pgTAP tests (ADR-0020, proposed; gate: step-11 migrations).
+> Vera's review (2026-12-10, `docs/security/step10-followup-review-2026-12-10.md`): approve with conditions C1-C10, now in
+> ADR-0020 and §2a below; `user_roles` cannot gain a `super_admin` row from the secret key (C1, §3).
 
 ## 1. Principles
 
@@ -33,7 +35,9 @@ documents live in Storage or static release bundles, never in Postgres (see [pla
 5. **Region is data.** `regions` and `geographies` make the pilot counties one configuration among many.
 6. **Agents write drafts, humans publish.** Agent-created rows enter with `review_status = 'draft'`; agents may advance them to
    `ready` at most. Only a human `super_admin` (or a publishing role a later ADR grants, owner decision P3) can set `published`,
-   and only through the publication RPCs; a trigger rejects every other path, including the secret key (ADR-0020).
+   and only through the publication RPCs; a trigger rejects every other **code path**, including server code holding the
+   secret key (ADR-0020). Outside it (Vera F1): a person deliberately holding the secret key, and the owner's SQL editor,
+   which runs as the database owner (*unverified*) and is an owner root of trust.
 
 ## 2. Provenance fields (shared column set)
 
@@ -48,9 +52,9 @@ Applied to `sources`, `datasets`, `dataset_versions`, `claims`, `tract_metrics` 
 | `retrieved_at` | timestamptz | when the external content was fetched |
 | `retrieval_method` | text | `openalex`, `crossref`, `europepmc`, `pubmed`, `url_fetch`, `pipeline`, `manual` |
 | `verification` | text | `crossref` / `openalex` / `url` / `unverified` (same vocabulary as the research brief) |
-| `content_sha256` | text | hash of the fetched bytes (documents) or file (datasets) |
+| `content_sha256` | text | hash of the fetched bytes (documents) or file (datasets); for `sources`/`claims`, the value the publisher must pass back to publish (ADR-0020 C6) |
 | `review_status` | text | `draft` / `in_review` / `ready` / `published` / `superseded` / `retracted` / `withdrawn` (§2a) |
-| `reviewed_by`, `reviewed_at` | uuid, timestamptz | human who made the last public-state change (set by the RPC, ADR-0020) |
+| `reviewed_by`, `reviewed_at` | uuid, timestamptz | human who made the last public-state change; writable only by the publication RPCs (`publication_owner` context; ADR-0020 F7) |
 | `supersedes` | uuid | previous version of the same logical record |
 
 ### 2a. `review_status` states and transitions
@@ -62,17 +66,38 @@ report template's front-matter `status` and its "Status labels the user sees" ta
 | State | Meaning | Set by | Allowed next | Who can read (RLS, §5) |
 |---|---|---|---|---|
 | `draft` | Written, not reviewed | server, agents, author | `in_review` | `super_admin` (author access waits for a role ADR, ADR-0017 item 2) |
-| `in_review` | Checks running; reviewers named | server, agents | `draft` (returned: "Revise"), `ready` | `super_admin` (reviewer access: same) |
-| `ready` | Audit passed, marked ready; waiting for a human | server (the research director's ready mark) | `published`, `draft` | `super_admin` (publisher role: P3) |
-| `published` | Published by a human; immutable | `publish_records` RPC only | `superseded`, `retracted`, `withdrawn` | everyone |
-| `superseded` | Replaced by a newer published version (`supersedes` on the new row) | `publish_records`, in the same transaction that publishes the successor | `withdrawn` | everyone, with banner |
-| `retracted` | Withdrawn with a public reason; text stays readable | `retract_record` RPC only | `withdrawn` | everyone, with banner |
-| `withdrawn` | Urgent withdrawal for possible disclosure of restricted data; content redacted | `withdraw_record` RPC only | none (re-issue is a new row) | everyone sees id, version, status and the generic reason only |
+| `in_review` | Checks running; reviewers named | server, agents; the trigger, when a `ready` row's content changes (C6) | `draft` (returned: "Revise"), `ready` | `super_admin` (reviewer access: same) |
+| `ready` | Audit passed, marked ready; waiting for a human | server (the research director's ready mark) | `published`, `draft`, `in_review` (automatic on any content or `content_sha256` change, C6) | `super_admin` (publisher role: P3) |
+| `published` | Published by a human; immutable | `publish_*` RPC only, with the reviewer's `content_sha256` per id (C6) | `superseded`, `retracted`, `withdrawn` | everyone |
+| `superseded` | Replaced by a newer published version (`supersedes` on the new row) | `publish_*`, in the same transaction that publishes the successor; target must be the same table and logical record (F6) | `withdrawn` | everyone, with banner |
+| `retracted` | Withdrawn with a public reason; text stays readable | `retract_*` RPC only | `withdrawn` | everyone, with banner |
+| `withdrawn` | Urgent withdrawal for possible disclosure of restricted data; content redacted | `withdraw_*` RPC only | none (re-issue is a new row) | everyone sees id, version, status and the generic reason only |
 
 Not states: "Revise" is a return to `draft` with a review record; "Contested" is an attribute of the content (answer type,
 `claim_links`), and a published report can be contested; "Researcher note" is a separate record kind (owner decision P7).
 Public states (`published`, `superseded`, `retracted`, `withdrawn`) are terminal for content: corrections are new rows.
 How `withdrawn` overrides the immutable-snapshot rule is owner decision P11; the redaction mechanism waits for it.
+
+**Enforcement conditions (Vera, 2026-12-10; ADR-0020; gate: step-11 migrations; nothing built, no test run).** RPC names
+above are per table (`publish_sources`, `publish_claims`, ...) or take a closed enum; never a table-name string (C7).
+
+| Id | Rule for these states |
+|---|---|
+| C1 | A trigger on `user_roles` rejects any write to a `super_admin` row except as the migration owner role (§3). |
+| C2 | Publication RPCs require `aal2` and a verified factor at least 7 days old (owner confirms; ADR-0020 decisions). |
+| C3 | Every public-state change writes one `audit_log` row; the owner compares it weekly with the Auth logs; `withdraw_*` contains. |
+| C4 | RPCs are owned by the `NOLOGIN` role `publication_owner`; the trigger requires `current_user = 'publication_owner'` plus the JWT role and `is_super_admin()` checks. No GUC marker. |
+| C5 | Trigger also fires `BEFORE DELETE`: no row in a public state can be deleted. `TRUNCATE` revoked from `anon`, `authenticated`, `service_role`; none of them owns these tables. |
+| C6 | Publication binds the `content_sha256` the reviewer saw; a content change on a `ready` row returns it to `in_review`. |
+| C7 | No dynamic SQL from caller text in the RPCs. |
+| C8 | Only the browser calls the publication RPCs; functions never forward a user JWT to PostgREST. |
+| C9 | Recent sign-in from the `amr` timestamp plus a live `auth.sessions` row; fails closed (claim names *unverified*, Sol confirms). |
+| C10 | The report's "Enforcement" line changes only after the pgTAP suite has run in CI and Vera re-checked it, and it names what is not covered: "a person holding the server key or the database owner account". |
+| F7 | `reviewed_by` and `reviewed_at` change only in the `publication_owner` context. |
+| F8 | pgTAP finds every table with a `review_status` column and asserts the trigger is on it. |
+
+`db-sync` loads repository-sourced `sources` and `claims` as `draft` or `ready` only; a row whose hash matches is skipped
+even if it is now `published`, and a trigger rejection fails the run (Vera U2).
 
 ## 3. Tables
 
@@ -133,7 +158,8 @@ How `withdrawn` overrides the immutable-snapshot rule is owner decision P11; the
   inserts only through a `security definer` function.
 - **app_settings** — singleton-ish key/value: `agents_enabled bool`, `proposals_enabled bool`, `max_concurrent_jobs`,
   `daily_token_budget`, `current_data_release`. Read by every function on every request (kill switch).
-- **user_roles** — `(user_id, role in ('super_admin','editor','viewer'))`; writable only via migration or secret-key admin path.
+- **user_roles** — `(user_id, role in ('super_admin','editor','viewer'))`; writable only via migration or secret-key admin path,
+  except that a `super_admin` row can be inserted, changed or deleted only by the migration owner role (trigger, ADR-0020 C1).
 - **rate_limit_counters** — `(user_id, bucket, window_start, count)` for per-user limits beyond Netlify's per-IP rules.
 
 ## 4. agent_jobs (queue) columns
@@ -152,14 +178,16 @@ created_at, updated_at, finished_at`. Claiming uses an RPC with `FOR UPDATE SKIP
 | regions, geographies, datasets, dataset_versions(status=current), tract_metrics, sources/claims (`published`, `superseded`, `retracted`) | select | select | all | all |
 | sources/claims (`withdrawn`) | id, version, status, generic reason only (view) | same | select | select |
 | sources/claims (`draft`, `in_review`, `ready`) | - | - | select/update | all |
-
-**Public states are not covered by "all" above.** For `super_admin` and the server (secret key) alike, moving a row into
-or out of a public state, or editing a row in one, is rejected by the ADR-0020 trigger unless it comes through a
-publication RPC called by a human `super_admin`. RLS cannot do this alone, because the secret key bypasses RLS.
 | projects | - | own rows | all | all |
 | agents, agent_* , fetched_documents, change_proposals | - | - | select (+ update status via RPC) | all |
 | audit_log | - | - | select | insert via function only |
 | app_settings, user_roles | - | - | select (update via RPC that also writes audit_log) | all |
+
+**Public states are not covered by "all" above.** For `super_admin` and the server (secret key) alike, moving a row into
+or out of a public state, editing or deleting a row in one, or truncating the table, is rejected (ADR-0020 trigger and
+C5 privileges) unless it comes through a publication RPC called by a human `super_admin`. RLS cannot do this alone,
+because the secret key bypasses RLS. `super_admin` rows in `user_roles` are writable only by the migration owner (C1).
+The owner's SQL editor (database owner) is outside these controls (F1).
 
 Role check helper: `is_super_admin()` SQL function reading `user_roles` for `auth.uid()`; index `user_roles(user_id)`. RLS policies are
 tested with pgTAP in CI (Supabase recommends pgTAP for policy tests).

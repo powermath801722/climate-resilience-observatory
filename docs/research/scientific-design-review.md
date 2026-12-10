@@ -12,7 +12,7 @@
 | Independence | I wrote one of the six answers (the AC grade). I cannot review or accept my own recommendation, so decision D1 goes to you. Ingrid set the AC grade in the first place, so she cannot accept it either. |
 | Grades | Taken only from `docs/research/audits/intervention-grades-2026-12-10.md`. Framework: "GRADE-style, project rule". |
 | Reproducibility | Kai reran both saved scripts on 2026-12-10. Both exited 0 and gave byte-identical output. This shows only that the outputs reproduce from cached files. It does not show that the methods or claims are right. Nobody has rerun the environmental-justice demonstration. |
-| Revision state | **No author has revised.** Every "author position" below is the answer as written. Every "condition" is the auditor's correction, which the author has not yet accepted or disputed. The revision round for the six answers is owner decision D20. |
+| Revision state | **Updated 2026-12-10 (D20 done).** All six Round A answers were revised once by their authors, and Ingrid accepted all six on re-check with residuals; no answer remains blocked and no item became contested (`docs/research/audits/round-a-answers-recheck-2026-12-10.md`, "Verdicts" and "Residuals"). The "author position" cells below still quote the answers as first written; the revised answer files are authoritative where they differ. Residuals carry forward and none blocks this review. |
 
 **Short names used below**
 
@@ -31,7 +31,7 @@ A finding id such as "CL-B1" means blocking finding B1 in the challenge to the C
 
 | Answer | Auditor's verdict | Blocking | Non-blocking | Status of each blocking finding in this review |
 |---|---|---|---|---|
-| CL | Revise | 1 | 7 major, 5 minor | **CL-B1** (model "local days" check): resolution accepted by the auditor in Wave 3 (audit §2). The answer file still contains the check until the author revises (D20). |
+| CL | Revise | 1 | 7 major, 5 minor | **CL-B1** (model "local days" check): resolution accepted by the auditor in Wave 3 (audit §2). Removed from the answer file in the D20 revision; resolved on re-check. |
 | RS | Revise | 0 | 8 major, 8 minor | No blocking findings |
 | EJ | Revise | 0 | 8 major, 6 minor | No blocking findings |
 | EP | Revise | 1 | 8 major, 6 minor | **EP-B1** (label for the "603 deaths" figure): resolution accepted by the auditor in Wave 3, on condition that D4(b) states it bypasses the statistician check (done, D4). The design review carries no display rule for the figure, so it stays off screen. |
@@ -57,7 +57,8 @@ A finding id such as "CL-B1" means blocking finding B1 in the challenge to the C
 - **Two kinds of question stay open.**
   - **Value choices only you can make:** index weights, whether race is an index input, what "population-weighted" means, which comparator says whether a year is unusual, and the AC grade.
   - **Evidence nobody on the team has read yet:** the methods of Uejio et al. 2024 (both its time-series estimate and its area-level comparison of severe heat-related illness with LST), the full text of the AC meta-analysis, and the documentation of the Open-Meteo Climate API.
-- **The "Agreed" rows of section 1 are not final.** The authors have not yet answered the auditor's corrections. Until the one-revision round for the six answers (D20), any "Agreed, conditional on X" row can still become contested.
+- **Status update, 2026-12-10: the one-revision round (D20) is done.** Each of the six authors revised once; Ingrid re-checked all six and gave each "Accept with residuals". All five blocking findings in the answer files are resolved there (ST-B2's interval question stays with you under D5). No dispute survived the revision, so no item became contested. The residuals (for example RS-r1, EP-r1, ST-r1, RD-r1 to RD-r3) carry forward and none blocks this review (`docs/research/audits/round-a-answers-recheck-2026-12-10.md`).
+- **The "Agreed" rows of section 1 have now passed the author revision round.** They are still not frozen: residuals and the owner decisions in section 6 remain open.
 
 ## 1. Agreed methods
 
@@ -169,7 +170,7 @@ A finding id such as "CL-B1" means blocking finding B1 in the challenge to the C
 
 **What "Who decides" means**
 
-- **"Author revision; owner if still disputed":** the author answers the finding. If the author and the auditor still disagree after one revision, the finding is contested and goes to you. No revision round for the answers has been scheduled yet (D20).
+- **"Author revision; owner if still disputed":** the author answers the finding. If the author and the auditor still disagree after one revision, the finding is contested and goes to you. The revision round (D20) ran on 2026-12-10; no finding was still disputed afterwards (`docs/research/audits/round-a-answers-recheck-2026-12-10.md`).
 - **"Evidence V#":** a validation item in section 4 settles it.
 
 Rows marked "(mine)" are disagreements I found across answers. The auditor did not see them in Wave 1, because each challenge was written without reading the other answers. She checked them in Wave 3: DG-15 and DG-33 are fair (DG-15 had one small omission, m5); DG-16, DG-20 and DG-39 needed correction (m6, M4, M5). All four are corrected in this revision.
@@ -197,7 +198,7 @@ Rows marked "(mine)" are disagreements I found across answers. The auditor did n
 | DG-12 | Does the canopy-LST contrast overstate cooling in the air? | Yes [alonzo2025-trees-cooling-review] (RS §4) | The record says only that "conflicting conclusions arise from LST vs air temperature metrics" (RS-M7) | The attribution goes beyond the record. The same text sits in `remote-sensing-gis.md` line 146. | Author revision; evidence librarian |
 | DG-13 | When is a pixel valid? | At least 3 clear observations **per season**, stated in data-quality §5 as "proposed N ≥ 3 per season" | At least 3 pooled across summers, because one summer cannot reach 3 over the urban corridor (RS §2, §5) | The project rule predates the scene search. | Owner (D15d) |
 | DG-14 | Overpass time in the project rules | "About 15:40 UTC ≈ 10:40-11:40 local" (data-quality §4) | 11:43-11:55 EDT in the 2024 sample (RS §1). The RS challenge called the rule "wrong for EDT". | **My reading:** 15:40 UTC is 11:40 EDT, so the rule's range ends just before the observed times. It is imprecise for summer rather than wrong. The auditor accepted this reading in Wave 3 (audit, "Noted, not a finding"). Either way, labels use observed times (AM-R5). | Owner (D15d) |
-| DG-15 (mine) | CRS for zonal statistics | Native UTM 17N, EPSG:32617, for the zonal statistics only; areas are already computed in the equal-area EPSG:5070 (RS §1) | Equal-area CRS (data-quality §6; EJ §2 indicator table) | data-quality §3 allows UTM for pilot-only raster work, while §6 says equal-area. The distortion is not quantified (RS-m6). | Owner (D15d) |
+| DG-15 (mine) | CRS for zonal statistics | Native UTM 17N, EPSG:32617, for the zonal statistics only; areas are already computed in the equal-area EPSG:5070 (RS §1) | Equal-area CRS (data-quality §6; EJ §2 indicator table) | data-quality §3 allows UTM for pilot-only raster work, while §6 says equal-area. The distortion is not quantified (RS-m6). | **Settled (method choice; not an owner decision).** Priya, who owns the method, decided it in Round B: tract vectors to the raster's native EPSG:32617; the LST raster is not resampled for any published tract statistic; areas, ALAND/AWATER checks and area-weighted reporting in EPSG:5070 (`docs/plans/design-review/reviews/remote-sensing-specialist.md`, "Decision on reconciliation point 4", item 1). Recorded in ADR-0014 item 8. Flagged by the re-check as RS-r2. Only a wording fix to data-quality §6 remains, routed under D19. |
 
 ### 2.3 Unequal heat and equity
 
@@ -321,7 +322,7 @@ Each assumption is stated, not hidden. "Test" names the role responsible; the va
 - **"Resolved; the auditor accepted this resolution in Wave 3":** this document does not carry the blocked content, it applies the auditor's own fix, and Ingrid accepted the resolution in her Wave 3 audit (§2). Acceptance covers the **design** only.
 - **"Open: owner decision":** the fix needs a choice that only you can make.
 
-The answer files themselves are unchanged; each answer still contains its blocked content until its author revises (D20). Ingrid accepted all four proposed resolutions and the routing of ST-B2 to D5. She attached two conditions: AM-S2 must carry D5, and D4(b) must state that it bypasses the statistician check. Both are applied in this revision.
+Update 2026-12-10: the authors have since revised (D20), and the auditor's re-check found every blocking finding resolved in the answer files (`docs/research/audits/round-a-answers-recheck-2026-12-10.md`). The "Author's position" column below still quotes the answers as first written. Ingrid accepted all four proposed resolutions and the routing of ST-B2 to D5. She attached two conditions: AM-S2 must carry D5, and D4(b) must state that it bypasses the statistician check. Both are applied in this revision.
 
 | ID | What it blocks | Auditor's position | Author's position (as written; not revised) | Status |
 |---|---|---|---|---|
@@ -566,8 +567,8 @@ All six items belong in your monthly sample of auditor decisions (governance §5
 - **(d) Changes to `data-quality-and-provenance.md`** (owner-only):
   - replace "N ≥ 3 per season" with a pooled-summer rule (DG-13);
   - correct the overpass-time wording (DG-14);
-  - the land denominator (DG-10): AM-R3 already follows the current rule (static mask, NLCD class 11), so this item is live only if you want to change that rule;
-  - reconcile the CRS rule (DG-15).
+  - the land denominator (DG-10): AM-R3 already follows the current rule (static mask, NLCD class 11), so this item is live only if you want to change that rule.
+  - **Removed from this decision: the CRS rule (DG-15).** It is a method choice, and method choices belong to Priya, the remote-sensing specialist. She settled it in Round B (`docs/plans/design-review/reviews/remote-sensing-specialist.md`, "Decision on reconciliation point 4"), and ADR-0014 item 8 records it. The auditor's re-check flagged the conflict (RS-r2, `docs/research/audits/round-a-answers-recheck-2026-12-10.md`). Aligning the data-quality §6 wording with her decision is a text correction routed under D19, not a choice for you.
 
 ### D16. Freeze the statistical plan as a pre-registration?
 
@@ -602,7 +603,7 @@ This change widens web access, so Vera (security engineer) should review it befo
 
 **Approve routing these through Kai to each file's owner:**
 
-- `data-quality-and-provenance.md` §4, §5, §6 (see D15d).
+- `data-quality-and-provenance.md` §4 and §5 (see D15d); §6, to align the CRS wording with Priya's settled method (DG-15; ADR-0014 item 8).
 - `climate-science.md` caveat 6, if forced SSTs are confirmed (DG-6).
 - `remote-sensing-gis.md`:
   - line 87: "may index radiant load", to be labelled a hypothesis;
@@ -616,6 +617,8 @@ This change widens web access, so Vera (security engineer) should review it befo
 **Opposing position:** none recorded on any of these.
 
 ### D20. The one-revision round for the six answers (new, from the Wave 3 audit)
+
+**Done, 2026-12-10.** The round ran under option (a). All six authors revised once, and Ingrid's re-check accepted all six with residuals. No answer remains blocked and no item became contested (`docs/research/audits/round-a-answers-recheck-2026-12-10.md`). The record below is kept as written.
 
 **Question:** schedule the one-revision round that governance §4 gives each author, for all six Round A answers, before section 1 is frozen or used to build anything.
 

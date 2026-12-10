@@ -60,11 +60,12 @@
      required, recent authentication **inside** the function. They are `SECURITY DEFINER` with `SET search_path = ''`.
    - The lookup RPCs (`tracts_containing`, `tracts_in_bbox`, ADR-0018) are the only RPCs granted to `anon`; they are
      read-only.
-   - The publication RPCs (`publish_records`, `retract_record`, `withdraw_record`, ADR-0020) are `super_admin` RPCs under
+   - The publication RPCs (`publish_*`, `retract_*`, `withdraw_*` per table, owned by `publication_owner`, ADR-0020) are `super_admin` RPCs under
      this item, with the extra human-caller checks in ADR-0020 item 3.
    - pgTAP test: every RPC × {anon, every role in `user_roles`, an unknown role, `super_admin`} gives the expected allow or
      deny.
-   - Sol specifies which JWT claim carries "recent sign-in" (*unverified*).
+   - Sol specifies which JWT claim carries "recent sign-in" (*unverified*). Vera (ADR-0020 C9): not `iat`; use the `amr`
+     timestamp plus a live `auth.sessions` row for `session_id`, failing closed; Sol records the verified names here.
    - Both platform facts behind S4 (new PostgreSQL functions are executable by `PUBLIC` by default; Supabase exposes
      functions in exposed schemas through its API) are *unverified* today (Vera, from memory); Sol re-reads the official
      pages at step 11. The rule holds either way.

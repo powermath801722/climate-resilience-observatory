@@ -15,9 +15,14 @@ Last updated: 2026-12-10. Official pages were read on 2026-12-10; URLs are in ea
 6. `docs/03-email-google-and-rate-limits.md`: SMTP, Google OAuth, rate limits.
 7. `examples/`, then `limitations.md` and `open-questions.md`.
 
+Added 2026-12-10 (step 11 prep): `docs/05-step10-decisions-roles-grants-publish.md` (roles, R1-b, S4, C1, C2, ADR-0012,
+ADR-0020; all platform facts UNVERIFIED, supabase.com did not resolve) and `methods/03-step10-test-matrix.md` (pgTAP
+matrix, catalog tests, mutants; not run). Examples 01-03 and methods/01 now use the four roles and the ADR-0012 order; example 03's output file was derived by hand and awaits `validate_knowledge.py --run`.
+
 ## Which file answers which question
 | Question | File |
 |---|---|
+| What must step 11 implement from step 10? | docs/05, methods/03 |
 | Can this key go in the browser? What does `sb_secret_` bypass? | docs/01 |
 | How do I know who is calling a Netlify function? | docs/01, methods/01 |
 | Why not read the role from the JWT or `user_metadata`? | docs/02 (points 4, 9), methods/01 step 4 |

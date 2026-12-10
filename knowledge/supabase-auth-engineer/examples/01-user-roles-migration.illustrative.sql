@@ -15,7 +15,7 @@ grant usage on schema private to authenticated;
 -- 2. Role table. One row per (user, role); roles fixed by a check constraint.
 create table public.user_roles (
   user_id    uuid not null references auth.users (id) on delete cascade,
-  role       text not null check (role in ('super_admin', 'editor', 'viewer')),
+  role       text not null check (role in ('user', 'researcher', 'reviewer', 'super_admin')),  -- exactly the roles that exist (R1-c)
   granted_at timestamptz not null default now(),
   granted_by uuid references auth.users (id),
   primary key (user_id, role)          -- leading column user_id is indexed by the PK

@@ -42,6 +42,16 @@
      - `publish`: `permissions: contents: write, pull-requests: write`; **no secrets**; does not install the pipeline
        package; downloads the artifact, validates schema, sizes and SHA-256 values, runs nothing from the artifact, opens
        the release PR (files plus `CURRENT` bump) and creates the `data-<version>` Release as a **draft** (ADR-0013 item 5).
+     - **Separate-channel hash (Vera U1, 2026-12-10).** `build` computes the SHA-256 of the artifact archive and of
+       `manifest.json` and emits both as **job outputs**. `publish` verifies the downloaded artifact against those outputs
+       before reading anything else, then each file against the manifest. A manifest inside the same artifact detects
+       corruption only, not substitution. Test: one tampered byte in the artifact, then artifact and manifest tampered
+       together; both fail.
+     - **Token scan (Vera U3).** `qa.py` scans **every text file in the artifact** (manifests, sidecars, QA reports, logs,
+       CSV, JSON) for `key=`, `sig=`, SAS parameters (`se=`, `sv=`, `sp=`; names *unverified*), `token`, `Authorization`,
+       `sb_secret_`, `sk-ant-`, `github_pat_`, `ghp_` and JWT `eyJ...`, and compares in-process against the exact and
+       URL-encoded value of `CENSUS_API_KEY`, never printing a match. Test: a fixture with a planted fake key in each form
+       fails.
      - The `main` ruleset chosen under decision D must not list GitHub Actions as a bypass actor. PRs opened by the workflow
        token may not trigger `pull_request` CI (*unverified*); with a ruleset the release PR then cannot merge (fail-closed),
        without one it merges unchecked. This couples to decision D, option (c).
@@ -57,6 +67,14 @@
        reviewed (also S12).
      - Treat every file as untrusted input: schema-validate every row; parameterised inserts only; write only to
        `dataset_versions`, `tract_metrics` and the evidence mirror tables.
+     - **Idempotent, never overwriting (Vera U2, 2026-12-10).** Insert with `ON CONFLICT DO NOTHING` keyed on
+       `(dataset_version_id, ...)`, then compare stored hashes; any mismatch fails the run loudly. Never update rows of a
+       `current` or `deprecated` version. The `candidate` to `current` flip and the demotion of the previous `current` run
+       in one transaction guarded by `WHERE status = 'candidate'`. `sources` and `claims` load as `draft` or `ready` only
+       (ADR-0020 item 6); a row whose hash matches is skipped even if now `published`; a trigger rejection is a failure,
+       never retried. Never trust a hash read only from a Release asset; anchor on `CURRENT.manifest_sha256` on `main`.
+       Tests (local Supabase): a double run gives identical counts and hashes; a changed hash fails; a re-run over a
+       published row writes nothing and does not error.
      - Install dependencies from a hash-pinned lockfile **before** the secret enters the environment; expose the secret only
        on the load step.
      - Prefer a dedicated least-privilege Postgres role with grants on the mirror tables only, instead of `sb_secret_`.

@@ -73,7 +73,7 @@ If a step outgrows a single 6 h job, split by tile/county with a matrix (<=256 j
 3. **Extraction** (high volume, cheap model): structured outputs into a strict JSON schema (`strict: true` tools); suitable for the
    Message Batches API when latency doesn't matter.
 4. **Synthesis** (mid tier): drafts of dossier sections citing only `sources` rows that exist.
-5. **Review**: drafts land as `review_status='draft'`; the `super_admin` publishes. Changes to repo files (dossiers, CSVs, code) only
+5. **Review**: drafts land as `review_status='draft'`; a human `super_admin` publishes, only through the publication RPCs (ADR-0020). Changes to repo files (dossiers, CSVs, code) only
    via `change_proposals` -> PR.
 
 Step budgeting: each background step targets <= 12 minutes wall time, stops early when `elapsed > 11 min` or the token budget is

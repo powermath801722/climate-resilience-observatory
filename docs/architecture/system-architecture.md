@@ -164,7 +164,7 @@ climate-resilience-observatory/
 | [0017](decisions/ADR-0017-role-to-route-deny-by-default.md) | Agent and approval routes `super_admin` only; unknown roles denied; `public` scope; PR-status route; RPC grants (proposed, revised Wave 4) |
 | [0018](decisions/ADR-0018-postgis-lookup-geometry.md) | PostGIS lookup-grade geometry; `near_boundary` on lookups (proposed) |
 | [0019](decisions/ADR-0019-report-citation-precheck.md) | Report citation pre-check in the worker; CI authoritative; no `workflow_dispatch` from the app (proposed) |
-| [0020](decisions/ADR-0020-publish-enforcement.md) | Only a human `super_admin`, through audited RPCs, sets public `review_status` states; trigger rejects the secret key and agent jobs; pgTAP proof; PR-based publishing waits for decision D (proposed) |
+| [0020](decisions/ADR-0020-publish-enforcement.md) | Only a human `super_admin`, through audited per-table RPCs, sets public `review_status` states; trigger rejects secret-key code paths (not a deliberate key holder or the owner's SQL editor); pgTAP proof; PR-based publishing blocked until decision D plus a GitHub App or second code owner (proposed; Vera: approve with conditions C1-C10) |
 
 ## 8. Open decisions for the human
 

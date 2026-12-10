@@ -50,7 +50,8 @@ Token Hook.
   `private.is_super_admin()` reads `public.user_roles` live.
 - data-architecture.md §5 says `user_roles` is selectable by `super_admin` only and writable only via migration or the
   secret-key admin path. That matches "no grant to `authenticated` except through the helper".
-- Our roles: `super_admin`, `editor`, `viewer` (data-architecture.md §3). The RBAC guide's permission table
+- Our roles (step-10 decisions, see docs/05): `user` (default), `researcher`, `reviewer`, `super_admin` (ADR-0007,
+  ADR-0017). data-architecture.md §3 still lists `editor`/`viewer`; that is superseded. The RBAC guide's permission table
   (`role_permissions`) is not needed at our size; add it only if roles multiply.
 
 ## Limitations

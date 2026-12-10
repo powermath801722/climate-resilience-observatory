@@ -439,7 +439,9 @@ GeoJSON coordinate precision are set after tests T3 and T5 (proposals until then
 **Maximum zoom (Sable finding 3).** Rule: every zoom number in the map design and code is a **MapLibre zoom (512-px tiles)**.
 Juno's derivation used 256-px Web Mercator tiles, whose numbers are one higher. Her proposal "z12-z13" sits next to that
 256-px table, so in MapLibre numbers it reads as **`maxZoom` 11-12** (derived from her unverified ground-size constant: about
-34 m and 17 m per screen pixel at 26° N); Juno confirms which scheme she meant, and T5 fixes the value. Past the cap the map
+34 m and 17 m per screen pixel at 26° N); Juno confirms which scheme she meant, and T5 fixes the value. **Juno's answer
+(step-10 follow-up, §12.6 U-4):** her figure was unlabelled; she proposes MapLibre `maxZoom` **12**, fallback 11, set by
+T5 (highest zoom where display-to-analysis Hausdorff distance is at most 1 px). Sable and Wren confirm the cap. Past the cap the map
 does not zoom further, and a short note says "Tract averages are not shown at finer scales." The gesture is not stopped
 silently. The user is offered the table row and an address-free tract lookup (ADR-0018 RPC); how the user finds their own
 tract is Wren's (information architecture). What would change the cap: Juno's T5 showing shapes that look wrong at it.
@@ -644,7 +646,7 @@ measurement plan on real devices replaces numbers), precaching a release above 2
 | 12 | Unreachable docs hosts | All six sections | UNVERIFIED labels carried, none upgraded (section 11) | none | Yes: network access |
 | 13 | Pipeline holding the DB key (found in reconciliation) | ADR-0002, Dev: pipeline upserts candidates | Load only after merge in `db-sync.yml`; Vera accepted it (W3) with S2 and S3 (pipeline split, draft Release) | 0013, 0014 | Dev to confirm |
 | 14 | Role names (found in W4 revision, R-1) | BUILD-PLAN "Step 11 roles": user, researcher, reviewer, super_admin. data-architecture: super_admin, editor, viewer. ADR-0017 W2: researcher and reviewer "not created" | ADR-0017 revised: step 11 may create the owner's roles; none gains agent, approval, admin or RPC rights until an ADR lists it | 0017 | **Yes: owner decides roles** (section 10 item 9) |
-| 15 | Single-season LST and table sorting (found in W4, U-1) | Priya M4: no rank, quantile or "hottest tracts" list from one season. Quinn Q-1: sortable table headers tested. Sable: class breaks hers | Proposal only: see section 12, U-1 | 0014 item 8 | **Yes: Priya, Theo, Quinn, Sable** |
+| 15 | Single-season LST and table sorting (found in W4, U-1) | Priya M4: no rank, quantile or "hottest tracts" list from one season. Quinn Q-1: sortable table headers tested. Sable: class breaks hers | **Resolved** by the auditor's ruling 1 (`docs/research/audits/step10-rulings-2026-12-10.md`): see section 12.6, U-1 | 0014 item 8 | No for the rule (auditor ruled; Wren's dissent recorded); D15c stays an owner decision |
 
 ## 9. Dependencies, failure modes and tests
 
@@ -959,8 +961,27 @@ the named document, not implemented.
 - **U-5, U-6. Files outside my paths:** Priya's method file step 9 and skill text; `docs/research/data-quality-and-provenance.md`
   line 79 overpass wording. For the orchestrator to route.
 - **U-7.** `docs/STATUS.md` still names `GITHUB_TOKEN` (TM-K9); Kai updates it.
-- **Status of U-1, U-3, U-4 after step 10:** *for the main session to fill from Priya, Theo, Quinn, Sable (U-1), Dev
-  (U-3) and Juno (U-4); not updated here.*
+- **Status of U-1, U-3, U-4 after step 10 (recorded 2026-12-10 by Rowan from the sources named):**
+  - **U-1: resolved** by the methodology auditor's ruling 1 (`docs/research/audits/step10-rulings-2026-12-10.md`). A
+    user-initiated sort is a published ordering, which answers my "what would change my mind". Default order is tract id
+    on every layer (1a). No LST sort control unless D15c is adopted, V6 passed and V7 recorded; until D15c is decided,
+    none (1b, fail closed). Never on a `single_season_snapshot` layer (1c). Where sorting is not offered, the header is
+    plain text with an `aria-describedby` note (1d); other columns stay sortable and tested. Where offered: rank bands
+    from the scene-bootstrap rank distribution, never interval overlap; tract id order within a band; no ordinal rank
+    anywhere; a fixed note; downloads carry band, method and note, never a rank column (1e-1i). P07 block 7 follows the
+    same rule (1j). Snapshot map classes are fixed-interval °C breaks, never quantiles (1k; Sable sets values). Quinn's
+    S4 test changes accordingly (1l). Canopy and impervious sorting stays, with bands-never-overlap (1e-1i). Wren's
+    dissent is recorded in the ruling. This matches my proposal and goes further (bands, gate); nothing here overrides it.
+  - **U-3: answered** by Dev (`docs/plans/2026-12-10-step10-followup.md`): agrees with finding #13 (load only after
+    merge by `db-sync`; idempotent re-run), the `build`/`publish` split (S3; `publish` re-checks the artifact hash;
+    `qa.py` token scan), and B1's long-format LST rows (check in `qa.py` and `db-sync`; overpass time and scene count in
+    the sidecar and `dataset_versions`; database size reported after each load). No code ran. Thresholds stay with Theo
+    and Priya. Vera accepted the direction with conditions U1-U3 (§12.8), written into ADR-0014 item 3.
+  - **U-4: answered** by Juno (same file). "z12-z13" was unlabelled. Cap: MapLibre `maxZoom` 12, fallback 11, by the
+    1-px Hausdorff rule at T5, with the mis-assignment rate reported (about 17 m per pixel at z12, from the Web Mercator
+    formula, not docs). Two-stroke boundary and 7 px ring feasible; label chips cannot be the only label carrier
+    (collision hides them; T6), so the table stays the complete fallback. All MapLibre behaviour *unverified*. Open for
+    Sable and Wren (cap, ring, chips) and Quinn (1.4.11 stroke contrast). Recorded in §4.
 
 ### 12.7 Step-10 follow-up (2026-12-10, Rowan)
 
@@ -971,4 +992,38 @@ the named document, not implemented.
 | Auditor B1 (report template S10) | Publication RPCs, trigger rejecting public states from the secret key and agent jobs, pgTAP matrix; decision D as precondition for the PR-based publish path. Gate: step-11 migrations; reports at 12B | ADR-0020 (new, proposed); ADR-0017 item 6 pointer; `security-architecture.md` §8 |
 | Red-team item 1 | Credit exhaustion during a heat event: NWS link-out in every alert state, offline and paused behaviour, credit alarm, heat-event rule, runbook; unverified Netlify behaviour marked | `deployment-architecture.md` §5, §7 |
 
+### 12.8 Security review of the step-10 follow-up (Vera, 2026-12-10)
 
+Source: `docs/security/step10-followup-review-2026-12-10.md`. Verdict: **approve with conditions**. Nothing is built and
+no test ran; "written" means written into the named document. Every Supabase and PostgreSQL behaviour Vera cited is
+*unverified* (from memory); the pgTAP and Playwright tests are the intended proof.
+
+| Id | Condition or finding | Where written |
+|---|---|---|
+| F1 | "Cannot publish" overclaimed: stops secret-key **code paths** only; a deliberate key holder (R-a) and the owner's SQL editor (database owner, root of trust) are outside it | ADR-0020 Context, item 4, Consequences; `data-architecture.md` §1, §5; `security-architecture.md` §1, T15; `deployment-architecture.md` §6; `system-architecture.md` §7 |
+| C1 | `user_roles` trigger: `super_admin` rows only by the migration owner role | ADR-0020 item 4; `data-architecture.md` §2a, §3, §5 |
+| C2 | `aal2` and a factor at least 7 days old for publication (owner confirms) | ADR-0020 item 3; §2a |
+| C3 | `audit_log` per publication; weekly owner check against Auth logs; `withdraw_*` contains | ADR-0020 items 3, 8; §2a |
+| C4 | RPCs owned by `NOLOGIN` `publication_owner`; trigger requires it; GUC marker dropped | ADR-0020 items 3, 4; §2a |
+| C5 / F2 | `BEFORE DELETE`; `TRUNCATE` revoked; ownership, `ALTER TABLE`, `session_replication_role` and definer-dynamic-SQL pgTAP assertions | ADR-0020 items 4, 5; §2a, §5 |
+| C6 / F3 | Reviewer's `content_sha256` bound at publication; content change returns `ready` to `in_review` | ADR-0020 items 3-5; §2, §2a |
+| C7 / F4 | Per-table RPCs or a closed enum; no `EXECUTE` of caller text | ADR-0020 item 3; §2a |
+| C8 / F5 | Only the browser calls publication RPCs; functions never forward user JWTs | ADR-0020 item 3; §2a |
+| C9 | Recent sign-in from `amr` plus a live `auth.sessions` row, fail closed; Sol records claim names in ADR-0017 item 6 | ADR-0020 item 3; §2a |
+| C10 | Enforcement line changes only after the extended suite ran in CI and Vera re-checked; it names what is not covered | ADR-0020 item 7; §2a |
+| F6 | Supersede target: same table and logical key; UI shows it; audited | ADR-0020 items 3, 5; §2a |
+| F7 | `reviewed_by`/`reviewed_at` only in the `publication_owner` context | ADR-0020 items 4, 5; §2, §2a |
+| F8 | pgTAP enumerates `review_status` columns and asserts the trigger | ADR-0020 items 1, 5; §2a |
+| F9 | Item 6 **blocked** until decision D plus a GitHub App or second code owner; published-reports path on the deny-list | ADR-0020 item 6; `security-architecture.md` §5, §6, §8 |
+| Minor | `research-pipeline.md` §"Review" now names the RPCs | `research-pipeline.md` step 5 |
+| D1 | Credit exhaustion as an attack; controls named | `deployment-architecture.md` §7; `security-architecture.md` T8, §8 |
+| D2 | 45-credit reserve; "safety fix" includes security fixes and rotation; rotation at the provider during a pause | §7 items 5, runbook steps 3, 6 |
+| D3 | NWS links fixed per county or zone at build time, never from a user point; `noopener noreferrer`; item 7 zone codes only, one `connect-src` host | §7 items 1, 7 |
+| D4 | Dedicated Netlify account: owner MFA and its own alert address (owner evidence) | §7 item 6 |
+| U1 | `build` emits artifact and manifest hashes as job outputs; `publish` verifies before reading | ADR-0014 item 3 |
+| U2 | `db-sync` insert-only with hash compare, fail loudly, guarded flip; evidence rows `draft`/`ready` only | ADR-0014 item 3; ADR-0020 item 6; §2a |
+| U3 | Token scan over every text file, exact and URL-encoded key value | ADR-0014 item 3 |
+| Item 10 | **Recommendation, not decided** (owner decision; IA decision 2): Option A, no typed text or point leaves the device; browser gazetteer, map tap and opt-in geolocation resolve to a tract locally; no street geocoding; `tracts_containing` optional and, if kept, `POST` only, `STABLE`, no input echo. Typed text never in URLs, storage, logs or requests; only the GEOID in URLs and share links. Function logs hold route, status, duration and request id only. Option B (street geocoder) only after Vera reviews retention terms. Eight tests (Playwright sentinel, URL, storage, service worker, logger, pgTAP, CSP, manual log search), gate 12A, none written. ADR-0018 item 4 is amended only after the owner decides | here only (pending owner decision) |
+
+**Open owner decisions from this review (not decided here):** item 10 Option A or B; F9 GitHub App or second code owner
+(otherwise P2(b) only); C2 MFA required for publication and the window N; D2 credit reserve.

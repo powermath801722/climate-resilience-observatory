@@ -2,7 +2,8 @@
 
 Status: proposed (2026-12-10); §4 updated from the security engineer's kill-switch decision (2026-12-10); §1, §5 and §8
 updated from her review of the reconciled design (`docs/security/design-review-security-review-2026-12-10.md`, S1-S12). Extended by
-`docs/security/threat-model-2026-12-10.md` (TM-* items). Scope: the `/agents` page, its Netlify Functions, the job queue, change proposals and the GitHub
+`docs/security/threat-model-2026-12-10.md` (TM-* items). T8, T15, §1, §5 and §8 updated from her step-10 follow-up review
+(`docs/security/step10-followup-review-2026-12-10.md`, F1, F9, D1). Scope: the `/agents` page, its Netlify Functions, the job queue, change proposals and the GitHub
 integration. Framework: STRIDE per asset, with OWASP LLM01:2025 Prompt Injection
 (https://genai.owasp.org/llmrisk/llm01-prompt-injection/, retrieved 2026-12-10) for model-specific threats. Limits and permissions
 cited are listed with URLs in [platform-limits.md](platform-limits.md).
@@ -18,6 +19,7 @@ cited are listed with URLs in [platform-limits.md](platform-limits.md).
 | `main` branch and production deploy | GitHub, Netlify | defacement, malicious code to users |
 | Evidence integrity (sources, claims) | Postgres | scientific credibility |
 | Audit log | Postgres | loss of accountability |
+| Owner consoles: Supabase dashboard (SQL editor), Netlify, GitHub, Anthropic accounts | providers | **root of trust**, outside every in-app and in-database control: the SQL editor runs as the database owner (*unverified*, Vera F1) and can disable triggers; protected only by owner MFA (TM-K6) |
 
 ## 2. Trust boundaries
 
@@ -38,13 +40,14 @@ cited are listed with URLs in [platform-limits.md](platform-limits.md).
 | T5 | Agent proposes a change outside its remit (CI, deploy config, auth, migrations) | **Server-side path allow-list** (§5) enforced at proposal creation *and again* at approval time; deny-list wins; max files and bytes per proposal; no binary files; no symlinks/submodules (tree modes restricted to `100644`). Token lacks Workflows permission, so GitHub itself refuses changes to workflow files via the Git Data API (refs docs list Contents+Workflows as the permission set needed when workflows change). |
 | T6 | Approved PR merged without checks | Ruleset on `main`: require PR, require status checks (CI, Playwright+axe, allow-list check, secret scan), block force push and deletion, **empty bypass list**. The token identity must not be a bypass actor. |
 | T7 | Malicious code runs in deploy preview with production secrets | On Netlify Free/Personal, env var scoping per deploy context is not available. Until on Pro: disable all PR deploy previews (decided 2026-12-10; Netlify has no per-branch switch), and run CI without secrets. With Pro: scope Anthropic/GitHub/Supabase-secret variables to the production context only. |
-| T8 | Cost exhaustion (runaway loops, abuse) | Anthropic Console monthly spend limit (requests then return 400); per-job `budget_tokens` and `max_steps`; `daily_token_budget` in `app_settings`; `max_concurrent_jobs`; Netlify `config.rateLimit` per IP on chat/job endpoints plus per-user counters in `rate_limit_counters`; Netlify credit alerts at 50/75/100 %. |
+| T8 | Cost exhaustion (runaway loops, abuse) | Anthropic Console monthly spend limit (requests then return 400); per-job `budget_tokens` and `max_steps`; `daily_token_budget` in `app_settings`; `max_concurrent_jobs`; Netlify `config.rateLimit` per IP on chat/job endpoints plus per-user counters in `rate_limit_counters`; Netlify credit alerts at 50/75/100 %. **Deliberate credit exhaustion (Vera D1, TM-J8):** anyone can burn Netlify credits with requests or bandwidth and pause every project on the account, including during a heat wave; `config.rateLimit` on every `public` function, `Cache-Control` on public proxies, no large unauthenticated downloads from Netlify (ADR-0013), a pre-agreed upgrade trigger and a 45-credit security reserve (`deployment-architecture.md` §7). Whether rate-limited requests cost credits is *unverified*. |
 | T9 | Tampering with or deleting the audit trail | `audit_log` insert-only via `security definer` function; no UPDATE/DELETE grants; hash chain (`prev_hash`, `row_hash`); periodic export of the chain head to the repo or Storage. |
 | T10 | Replay / double approval creating two PRs | `change_proposals.status` transition `pending_review -> approved` done in one SQL statement with a `WHERE status='pending_review'` guard; branch name `agent/<proposal-id>` is unique (create-ref returns 422 if it exists); idempotency keys on jobs. |
 | T11 | Stale base / overwriting work | Proposal stores `base_commit_sha`; PR is created from that base with `base_tree`; never `force` ref updates; if `main` moved, GitHub shows the PR as needing update and CI re-runs. |
 | T12 | Model output rendered as HTML (XSS) | Render agent output as Markdown with HTML disabled and a strict CSP; links get `rel="noopener noreferrer"`. |
 | T13 | Leaking private data to the model | Only research content and repo files are sent; no user PII beyond the admin's prompts. Transcripts retained per the retention decision. |
 | T14 | Fabricated citations entering the evidence library | Agents can only cite `sources` rows; DOIs are verified via Crossref/OpenAlex before `verification` is set; unverified rows cannot be published (DB check constraint). |
+| T15 | Publication without a human (EoP/Tampering; auditor B1, red-team item 6) | ADR-0020: per-table publication RPCs owned by `NOLOGIN` `publication_owner`, `aal2` plus factor age and recent sign-in, content-hash binding; trigger on insert, update and delete; `TRUNCATE` revoked; `super_admin` grants only by migration (C1-C10). **Stops secret-key code paths** (agent jobs, worker, `db-sync`, sync functions). **Does not stop** (F1, R-a): a person deliberately holding the secret key, who can mint a `super_admin` identity through the Auth admin API (*unverified*; C1-C3 raise the cost and make it visible); the owner's SQL editor (root of trust, §1); XSS in a `super_admin` session (TM-A3). |
 
 ## 4. Kill switch
 
@@ -85,7 +88,7 @@ Svelte, JSX denied), `data/regions/*.yaml` (schema rejects URL fields, Vera S11)
 must be absent at `base_commit_sha`, checked at insert and approval, Vera S5).
 
 Always denied (wins over allow): `.github/**`, `netlify.toml`, `netlify/**`, `supabase/**`, `pipeline/**` (phase 1),
-`src/agents/prompts/**` (until owner decision 10; if later allowed: text extensions only, loaded as data, flagged "high
+the published-reports path (name set by owner decision P2; Vera F9, ADR-0020 item 6), `src/agents/prompts/**` (until owner decision 10; if later allowed: text extensions only, loaded as data, flagged "high
 risk" in the diff UI, a CI test that every prompt keeps the untrusted-data clause, the adversarial set run on changed
 prompts; TM-P6, Vera S7), `package.json`, lockfiles, `public/sw.js`, `**/*.env*`, `**/.npmrc`, any path containing `..`,
 absolute paths, files > 200 KB, more than 20 files per proposal, binary content, executable modes.
@@ -103,7 +106,8 @@ branch's copy of the list with `python3 -I` or the equivalent isolated runner, `
 | GitHub App installed on one repo | same repository permissions | bot identity; short-lived installation tokens; human can be the required reviewer | more setup (app, private key in env var) |
 
 Recommendation: start with the fine-grained PAT restricted to the single repository with an expiry, move to a GitHub App before
-enabling required reviews (open decision 1 in system-architecture.md).
+enabling required reviews (open decision 1 in system-architecture.md). A PR-based publish path (ADR-0020 item 6) needs the
+GitHub App or a second human code owner first (Vera F9; owner decision).
 
 ## 7. Logging and monitoring
 
@@ -136,4 +140,5 @@ every row is "designed" or has an owner decision recorded before the step-12B se
 | S5 server-computed diff | ADR-0016 item 0 | designed | Sol, Ezra |
 | S2 / S3 workflow split and Environments | ADR-0014 item 3; ADR-0013 item 5 | designed; Environment branch policies are owner evidence | Dev, owner |
 | TM-F1 `main` ruleset | decision D | **open, HIGH** | owner |
-| Publish enforcement (auditor B1; red-team item 6): only a human `super_admin` reaches a public `review_status` | ADR-0020 items 3-5 (RPCs, trigger, pgTAP); item 6 (PR path needs decision D) | designed, not reviewed by Vera; gate: step-11 migrations; residual (Auth admin API impersonation) for Vera | Sol, Rowan, Vera |
+| Publish enforcement (auditor B1; red-team item 6): only a human `super_admin` reaches a public `review_status` | ADR-0020 items 3-8 (RPCs, trigger, pgTAP, detection); T15; item 6 (PR path) | designed; Vera: approve with conditions C1-C10 (2026-12-10), all written into ADR-0020; gate: step-11 migrations; item 6 **blocked** until decision D plus a GitHub App or second code owner (F9); residuals in T15 | Sol, Rowan, Vera; owner (C2, F9) |
+| Credit exhaustion by abuse (D1) and security reserve (D2) | T8; `deployment-architecture.md` §7 | designed; D2 reserve is an owner decision | Nico, owner |

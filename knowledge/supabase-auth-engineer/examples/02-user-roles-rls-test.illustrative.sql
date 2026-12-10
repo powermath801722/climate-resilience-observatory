@@ -9,10 +9,10 @@ select plan(7);
 
 insert into auth.users (id, email) values
   ('11111111-1111-1111-1111-111111111111', 'admin@example.test'),
-  ('22222222-2222-2222-2222-222222222222', 'viewer@example.test');
+  ('22222222-2222-2222-2222-222222222222', 'user@example.test');
 insert into public.user_roles (user_id, role) values
   ('11111111-1111-1111-1111-111111111111', 'super_admin'),
-  ('22222222-2222-2222-2222-222222222222', 'viewer');
+  ('22222222-2222-2222-2222-222222222222', 'user');
 
 -- RLS is actually on.
 select is(
@@ -25,17 +25,17 @@ select is(
 set local role anon;
 select throws_ok($$ select * from public.user_roles $$, '42501', null, 'anon cannot read user_roles');
 
--- viewer: has the select grant, but the policy returns no rows.
+-- user: has the select grant, but the policy returns no rows.
 set local role authenticated;
 set local request.jwt.claim.sub = '22222222-2222-2222-2222-222222222222';
-select is((select count(*)::int from public.user_roles), 0, 'viewer sees no role rows');
-select is((select private.is_super_admin()), false, 'helper says viewer is not super_admin');
+select is((select count(*)::int from public.user_roles), 0, 'user sees no role rows');
+select is((select private.is_super_admin()), false, 'helper says user is not super_admin');
 
--- viewer cannot grant themselves super_admin: no insert grant (42501).
+-- user cannot grant themselves super_admin: no insert grant (42501).
 select throws_ok(
   $$ insert into public.user_roles (user_id, role)
      values ('22222222-2222-2222-2222-222222222222', 'super_admin') $$,
-  '42501', null, 'viewer cannot insert a role'
+  '42501', null, 'user cannot insert a role'
 );
 
 -- super_admin: sees both rows; still cannot write through the client role.

@@ -51,3 +51,19 @@ Files changed: none.
 Needs review by: Sable (cap, ring, chips), Quinn (WCAG 1.4.11 contrast of the strokes).
 
 Decisions for the owner: none from me. Sable and Wren confirm the cap.
+
+## R2 review outcomes recorded by the architect (2026-12-10, Rowan)
+
+- **U-1:** resolved by the methodology auditor's ruling 1 (`docs/research/audits/step10-rulings-2026-12-10.md`): default
+  order tract id; no LST sort control on a snapshot layer or before the D15c/V6/V7 gate; bands, never overlap or ordinal
+  rank, where sorting is offered; fixed-interval °C classes on snapshot layers. Recorded in `docs/architecture/design-review.md`
+  §8 row 15 and §12.6.
+- **U-3:** Dev's answers above recorded in design-review §12.6. Vera accepted the direction with conditions U1
+  (separate-channel artifact hash as job outputs), U2 (insert-only idempotent `db-sync`, fail loudly on hash mismatch,
+  guarded status flip, evidence rows `draft`/`ready` only) and U3 (token scan over every text file, exact and URL-encoded
+  key) (`docs/security/step10-followup-review-2026-12-10.md` §3). Written into ADR-0014 item 3 and design-review §12.8.
+  Each needs a test that fails without the control; none is written.
+- **U-4:** Juno's answer above recorded in design-review §4 and §12.6: MapLibre `maxZoom` 12, fallback 11, by the T5
+  1-px Hausdorff rule. Open for Sable and Wren (cap, ring, chips) and Quinn (stroke contrast).
+- **ADR-0020, deployment §7, item 10:** Vera's conditions C1-C10, F1-F9 and D1-D4, and her item-10 recommendation, are
+  mapped to documents in design-review §12.8. Owner decisions (item 10 option, F9 identity, C2 MFA, D2 reserve) stay open.

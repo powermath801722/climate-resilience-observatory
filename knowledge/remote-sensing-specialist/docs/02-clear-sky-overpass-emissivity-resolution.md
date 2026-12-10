@@ -28,7 +28,7 @@ The JJA 2024 query with `eo:cloud_cover < 20` returned 19 items (11 Landsat 9, 8
   (2024-07-17). Scene cover averages ocean and land; over land it can be several times higher. Scene cover is a search filter
   only; mask per pixel.
 - Clear scenes are drier, sunnier days, so composites are "clear-sky conditional", not seasonal means [muse2024-miami-lst-sat].
-- Fmask residual error (~5%) sits at cloud edges [qiu2019-fmask4]; buffer with `cdist`, and USGS notes ST error near clouds.
+- Fmask residual error (~5%) sits at cloud edges [qiu2019-fmask4]; buffer with `cdist`; the USGS ST page notes a known error relative to clouds and possibly cloud shadows [usgs-landsat-c2-st-page; cook2014-landsat-thermal-calibration]. Whether `qa` is partly built from distance to cloud is unverified (confirm in the Level-2 Science Product Guide), so `cdist` and `qa` are tested alone and together.
 
 ## Overpass time
 

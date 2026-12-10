@@ -34,10 +34,12 @@ USGS notes C2 Level-2 fill values and scale factors differ from Collection 1. Ce
 
 ## What ST_QA is
 
-"The ST_QA band indicates the uncertainty about the temperatures provided within the ST band, in Kelvin, and is generated using
-uncertainty values and distance to cloud values. Higher numbers indicate greater uncertainty" (USGS QA bands page). The page does
-**not** state whether it is a standard deviation or another confidence level (unverified); report it as "ST_QA uncertainty (K)",
-not as a 95% interval.
+The USGS QA bands page (read via Firecrawl 2026-12-10) describes ST_QA as the uncertainty of the ST band, in Kelvin
+[usgs-landsat-c2-qa-bands]. A wording on that page that ST_QA is "generated using uncertainty values and distance to cloud values" was
+read in that session but is **not** contained in the bibliography record of any source, so it is **unverified; to confirm in the Level-2
+Science Product Guide**. Do not state that ST_QA is built partly from distance to cloud, and do not assume `qa` and `cdist` overlap.
+The page does not state whether it is a standard deviation or another confidence level (unverified); report it as
+"ST_QA uncertainty (K)", not as a 95% interval.
 
 ## QA_PIXEL bits (Landsat 8-9, USGS QA bands page)
 

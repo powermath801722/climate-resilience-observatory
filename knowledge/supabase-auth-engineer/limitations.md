@@ -11,6 +11,10 @@ Last updated 2026-12-10.
   Email hook, signing keys, Testing RLS with pgTAP (dedicated page). Anything about those topics in the skills is from the
   architecture docs, not re-verified here.
 
+- 2026-12-10 (step 11 prep): supabase.com did not resolve from this session (`ENOTFOUND`), so docs/05 and methods/03
+  re-read nothing. Default function EXECUTE privileges, `auth.users` triggers, MFA/`aal`/`amr`/`session_id`, `auth.sessions`,
+  `auth.mfa_factors` and Auth admin API reach of the secret key are all UNVERIFIED. No new runnable example was added.
+
 ## Tools and environment
 - No Postgres server was available, so `examples/01-*.sql` and `examples/02-*.sql` were **not run**. They are illustrative.
 - `examples/03-authorize-request.mjs` ran, but entirely against **mocks**; it proves the decision logic only, not Supabase

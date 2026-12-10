@@ -22,5 +22,13 @@ Last updated 2026-12-10. Do not paper over these; each names who can resolve it.
 9. **Redirect allow list** for local development port and any future preview contexts (Deploy Previews are off for all pull requests, ADR-0009 correction).
    Resolve: netlify-engineer with supabase-auth-engineer.
 
+## Added 2026-12-10 (step-10 decisions)
+10. **Question 3 is settled by ADR-0012:** `ENV_OK` first, then authentication. methods/01 is updated; the secure-development
+    skill still needs rewording (agent-builder proposes, owner applies).
+11. Verify the claim names `amr`, `aal`, `session_id` and `auth.sessions`/`auth.mfa_factors` columns (review C2, C9). Resolve: Sol on the local stack.
+12. Verify default EXECUTE privileges and API exposure of functions (S4). Resolve: Sol, official pages, at step 11.
+13. Can the secret key reach the Auth admin API and mint a `super_admin` session (review R-a)? Resolve: Sol, then Vera.
+14. Roles `researcher` and `reviewer`: test-strategy §4.2 says they are not tested; they are created at step 11. Resolve: Quinn.
+
 ## Sources to add (for the evidence librarian)
 None. This role cites official documentation URLs, not literature.

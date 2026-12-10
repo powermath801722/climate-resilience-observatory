@@ -1,15 +1,21 @@
-# command: node 03-authorize-request.mjs | run: 2026-12-10T04:43Z | node v22.23.5 | exit code follows output
+# command: node 03-authorize-request.mjs | output confirmed by the main session running it on 2026-12-10 (body identical) | exit code follows output
 [mock] authorize() decision table for required role super_admin
 PASS [mock] no Authorization header            -> 401 (missing or malformed bearer token)
 PASS [mock] malformed header                   -> 401 (missing or malformed bearer token)
 PASS [mock] unknown token                      -> 401 (token not accepted by Auth)
-PASS [mock] viewer (metadata claims admin)     -> 403 (role not sufficient)
-PASS [mock] editor                             -> 403 (role not sufficient)
-PASS [mock] user with no role row              -> 403 (role not sufficient)
+PASS [mock] user (metadata claims admin)       -> 403 (role not sufficient)
+PASS [mock] researcher                         -> 403 (role not sufficient)
+PASS [mock] reviewer                           -> 403 (role not sufficient)
+PASS [mock] unknown role string                -> 403 (role not sufficient)
+PASS [mock] authenticated, no role row         -> 403 (role not sufficient)
 PASS [mock] super_admin                        -> 200 (ok)
-PASS [mock] super_admin, kill switch on        -> 503 (kill switch: agents disabled)
-PASS [mock] anon probing kill switch           -> 401 (missing or malformed bearer token)
+PASS [mock] super_admin, kill switch on        -> 503 (disabled)
+PASS [mock] ENV_OK off, anon                   -> 503 (unavailable)
+PASS [mock] ENV_OK off, super_admin            -> 503 (unavailable)
+PASS [mock] ENV_OK TRUE (not exact)            -> 503 (unavailable)
+PASS [mock] ENV_OK missing                     -> 503 (unavailable)
 PASS [mock] role revoked, next request          -> 403 (role not sufficient)
-role lookups performed: 6
-summary: 10 passed, 0 failed, all MOCKED (no live Supabase call)
+auth calls: 9
+role lookups performed: 8
+summary: 15 passed, 0 failed, all MOCKED (no live Supabase call)
 # exit code: 0

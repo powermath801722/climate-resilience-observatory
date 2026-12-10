@@ -102,6 +102,10 @@ Legacy `anon`/`service_role` keys must not be used; Supabase is deprecating them
 Order decided by the security engineer (ADR-0012, `docs/security/kill-switch-decision-2026-12-10.md` §5). Every step works
 while the app is down. "Owner" means the project owner signed in to the named console.
 
+The Supabase SQL editor runs as the database owner (*unverified*, Vera F1): it is outside every in-database control,
+including the ADR-0020 publication trigger. It is an owner root of trust, like the Netlify account; owner MFA on both
+(TM-K6) is its only protection.
+
 **Stop**
 
 1. **Turn the database flags off and cancel unfinished work (seconds).** Owner, Supabase SQL editor (or the `/agents`
@@ -142,7 +146,15 @@ while the app is down. "Owner" means the project owner signed in to the named co
 
 Source of the risk: `docs/research/audits/red-team.md` item 1 (second path). Limits are Nico's, from
 [platform-limits.md](platform-limits.md) §1 and `docs/plans/design-review/netlify-engineer.md` §3.4 (read 2026-12-10).
-Status: proposed; nothing is built and no test has run.
+Status: proposed; nothing is built and no test has run. Security review (Vera, 2026-12-10,
+`docs/security/step10-followup-review-2026-12-10.md` §2): **accepted with conditions D1-D4**, written into the items below.
+
+**Two paths to exhaustion (D1).** (a) Our own usage: merges, agent jobs, data releases. (b) **Deliberate abuse:** anyone
+can burn credits with requests or bandwidth and pause every project on the account during a heat wave (threat model
+`security-architecture.md` T8; TM-J8). Controls for (b): `config.rateLimit` on every `public` function; `Cache-Control`
+on public proxies; no large unauthenticated downloads served from Netlify (release assets are on GitHub Releases,
+ADR-0013); and a plan-upgrade trigger agreed in advance (item 5). Whether Netlify counts rate-limited requests against
+credits is *unverified* (Vera S10).
 
 **What is known (PL, verified 2026-12-10 from the Netlify pricing page and docs excerpts).** Free has 300 credits a month,
 a hard limit and no add-on credits. At the limit the site is paused until the next billing cycle, and "if one project
@@ -163,7 +175,9 @@ paused (INFERRED no). None of these can be tested without causing a pause; they 
    alerts now" all carry a plain link to the official NWS alert page for the area. The link is static HTML in the
    precached shell and the offline page; it needs no function, no Supabase call and no live data. The exact URLs and the
    "no alert does not mean safe" line are sourced by the heat-stress scientist from official pages (red-team fix 1);
-   none is chosen here.
+   none is chosen here. **Privacy (D3):** links are fixed per county or zone and written into the shell at build time,
+   never built from a user's point, GPS fix or typed place (a point-forecast URL would send the location, and the
+   `Referer`, to NWS). Every outbound link carries `rel="noopener noreferrer"`.
 2. **Offline and paused behaviour (installed PWA).** The cache-first shell loads (design-review.md §7); the alert proxy
    call fails, so the strip shows "Can't check alerts now. Check weather.gov for current heat alerts" with the link.
    It never shows "No active alerts", and never shows a cached alert as current (alerts are network-only, never stored).
@@ -174,23 +188,34 @@ paused (INFERRED no). None of these can be tested without causing a pause; they 
    Environment branch policies). Nico's weekly ledger (Usage & billing, Credit usage breakdown) goes to Kai for
    `docs/STATUS.md`.
 5. **Heat-event rule.** While an NWS heat product is active for any pilot county, or usage passes 50 % before day 15 of
-   the cycle: no non-urgent merges (each is 15 credits), agent jobs stopped by the **database flag** (runbook §6 step 1,
-   0 credits; never the env var, 15 credits per flip), no data release. At 75 % the owner decides on Personal; that is a
+   the cycle: no merges that are not safety fixes (each is 15 credits), agent jobs stopped by the **database flag**
+   (runbook §6 step 1, 0 credits; never the env var, 15 credits per flip), no data release. **"Safety fix" includes
+   security fixes and key rotation (D2).** Keep a reserve of at least 45 credits (3 production deploys) for them at all
+   times (Vera's condition); adopting the reserve is open owner decision D2. Rotation that matters during a pause is done at the provider
+   (revoke, §6 stop step 5), which needs no deploy. At 75 % the owner decides on Personal; that is a
    spending decision (ADR-0009 decision 5 keeps Free today), so the owner should decide the trigger in advance, not
    during the event.
 6. **Keep the public proxies cheap.** `config.rateLimit` and `Cache-Control` on every `public` function (ADR-0017
    item 4); no polling (`docs/product/page-specs.md` 1.2.1); a dedicated Netlify account so no other project shares the limit (Nico's open
-   question 4).
+   question 4). **D4:** that account gets owner MFA (TM-K6) and its own credit-alert address; both are owner evidence.
 7. **Not adopted: browser calls to `api.weather.gov` when the proxy fails.** It would keep alerts working for an
    installed PWA during a pause, but needs `connect-src` for that host and NWS `User-Agent` and CORS behaviour, all
-   *unverified*. Nico and Pip may propose it after reading the NWS API documentation; Vera reviews the CSP change.
+   *unverified*. Nico and Pip may propose it after reading the NWS API documentation; Vera reviews the CSP change. If
+   proposed (D3), requests use zone or county codes, never a point parameter (NWS parameter names *unverified*), and add
+   exactly one `connect-src` host.
 
 **Runbook: credit alert during a heat event.** Owner, Netlify UI and Supabase SQL editor.
 
 1. On a 50 % or 75 % alert, open Usage & billing, Credit usage breakdown; note the largest line. Confirm: the figure
    is in the next ledger.
 2. Stop agent jobs with the database flag (§6 stop step 1). Do not change `AGENTS_ENABLED`. Confirm: both flags `false`.
-3. Hold every merge to `main` that is not a safety fix. Confirm: no new production deploy in Deploys.
+3. Hold every merge to `main` that is not a safety fix (security fixes and key rotation count as safety fixes; keep the
+   45-credit reserve, D2). Confirm: no production deploy other than a safety fix in Deploys.
 4. If the projection still exceeds 300 credits before the cycle ends, decide the plan upgrade (owner only).
-5. If the site is already paused: post the NWS link on the Observatory's other channels, if any (owner decision; none
+5. If abuse is suspected (a usage line out of proportion to real visitors, D1): check `config.rateLimit` is on every
+   `public` function and the public proxies send `Cache-Control`; record the finding for Vera. Confirm: the line stops
+   growing in the next Credit usage breakdown.
+6. If a key must be rotated while paused: revoke it at the provider (§6 stop step 5); the new value waits for the next
+   deploy. Confirm: the provider shows the old key revoked.
+7. If the site is already paused: post the NWS link on the Observatory's other channels, if any (owner decision; none
    exists today); after an upgrade or the cycle reset, confirm the site loads and the alert strip shows a live state.
