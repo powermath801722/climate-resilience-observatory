@@ -1,0 +1,37 @@
+{
+  "name": "era5_miami_1991_2020",
+  "request_url": "https://archive-api.open-meteo.com/v1/archive?latitude=25.77&longitude=-80.19&timezone=America%2FNew_York&start_date=1991-01-01&end_date=2020-12-31&models=era5&daily=temperature_2m_max,temperature_2m_min,apparent_temperature_max,apparent_temperature_min",
+  "requested_latitude": 25.77,
+  "requested_longitude": -80.19,
+  "timezone_requested": "America/New_York",
+  "retrieved_at_utc": "2026-12-10T06:48:25+00:00",
+  "http_status": 200,
+  "ok": true,
+  "error_verbatim": null,
+  "sha256_body": "951a452a31726051f1a17a3e992d6e9075998d5e82429b8bd5aaa48afd35e416",
+  "size_bytes": 361585,
+  "source_name": "Open-Meteo Historical Weather API (ERA5)",
+  "data_type": "reanalysis",
+  "variable_kind": "reanalysis",
+  "model": "era5",
+  "returned_latitude": 25.75,
+  "returned_longitude": -80.25,
+  "returned_elevation_m": 10.0,
+  "timezone_returned": "America/New_York",
+  "units_returned": {
+    "time": "iso8601",
+    "temperature_2m_max": "\u00b0C",
+    "temperature_2m_min": "\u00b0C",
+    "apparent_temperature_max": "\u00b0C",
+    "apparent_temperature_min": "\u00b0C"
+  },
+  "licence": "Open-Meteo weather data CC BY 4.0 (attribution: 'Weather data by Open-Meteo.com'); free API is non-commercial use. Underlying ERA5: Copernicus Climate Change Service / ECMWF (Copernicus licence). NOT re-verified at fetch time.",
+  "attribution": "Weather data by Open-Meteo.com",
+  "known_limits": "ERA5 reanalysis ~0.25 deg (about 25 km) grid, returned cell centre differs from requested point; Open-Meteo may interpolate/downscale and elevation-adjust; reanalysis is not station observation; apparent temperature is a model-derived index (not air temperature); daily values in the requested timezone; 2025 is the latest full calendar year, recent months may be ERA5T (preliminary).",
+  "user_agent": "climate-observatory-research/0.1 (open research project; generic client)",
+  "response_headers_subset": {
+    "Date": "Thu, 10 Dec 2026 06:48:25 GMT",
+    "Content-Type": "application/json; charset=utf-8"
+  },
+  "generated_by": "pipeline/fetch/open_meteo_miami_step10.py"
+}

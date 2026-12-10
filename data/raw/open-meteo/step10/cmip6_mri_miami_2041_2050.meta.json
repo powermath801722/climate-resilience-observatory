@@ -1,0 +1,35 @@
+{
+  "name": "cmip6_mri_miami_2041_2050",
+  "request_url": "https://climate-api.open-meteo.com/v1/climate?latitude=25.77&longitude=-80.19&timezone=America%2FNew_York&start_date=2041-01-01&end_date=2050-12-31&models=MRI_AGCM3_2_S&daily=temperature_2m_max,temperature_2m_min",
+  "requested_latitude": 25.77,
+  "requested_longitude": -80.19,
+  "timezone_requested": "America/New_York",
+  "retrieved_at_utc": "2026-12-10T06:48:50+00:00",
+  "http_status": 200,
+  "ok": true,
+  "error_verbatim": null,
+  "sha256_body": "271210c370e98c0e21005823f1f7239a4d310bab0c591cd8f81ca07574067466",
+  "size_bytes": 84295,
+  "source_name": "Open-Meteo Climate API (CMIP6 HighResMIP)",
+  "data_type": "climate-model simulation (CMIP6 HighResMIP future, SSP5-8.5 per Open-Meteo docs; unverified here)",
+  "variable_kind": "model_simulation",
+  "model": "MRI_AGCM3_2_S",
+  "returned_latitude": 25.800003,
+  "returned_longitude": -80.2,
+  "returned_elevation_m": 10.0,
+  "timezone_returned": "America/New_York",
+  "units_returned": {
+    "time": "iso8601",
+    "temperature_2m_max": "\u00b0C",
+    "temperature_2m_min": "\u00b0C"
+  },
+  "licence": "Open-Meteo weather data CC BY 4.0 (attribution: 'Weather data by Open-Meteo.com'); free API is non-commercial use. Underlying ERA5: Copernicus Climate Change Service / ECMWF (Copernicus licence). NOT re-verified at fetch time.",
+  "attribution": "Weather data by Open-Meteo.com",
+  "known_limits": "Single CMIP6 HighResMIP model (MRI_AGCM3_2_S, ~20 km); one realisation, no model spread; not bias-corrected by us; a climate simulation, not a forecast: individual years/days are not predictions, use multi-year statistics; API date range documented/observed to end 2050-12-31 (2041-2060 returned 'Invalid date' in an earlier test); the same model's 1991-2020 run is the like-for-like baseline (do not subtract ERA5 from model without noting the model-reanalysis bias).",
+  "user_agent": "climate-observatory-research/0.1 (open research project; generic client)",
+  "response_headers_subset": {
+    "Date": "Thu, 10 Dec 2026 06:48:51 GMT",
+    "Content-Type": "application/json; charset=utf-8"
+  },
+  "generated_by": "pipeline/fetch/open_meteo_miami_step10.py"
+}

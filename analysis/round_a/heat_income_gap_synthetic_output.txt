@@ -1,0 +1,49 @@
+====================================================================================================
+SYNTHETIC DATA ONLY - invented 24 x 24 lattice; not Miami-Dade, Broward, Palm Beach or any real place.
+====================================================================================================
+SEED = 20261210; n units = 576; W = rook contiguity, row-standardised; Moran permutations = 999
+numpy 2.5.3; Python 3.13.18
+
+A. Descriptive estimand on one realisation (population-weighted; 'LST' is a synthetic variable)
+   income quintile Q1 (1 = lowest): units 116, pop-weighted mean LST  42.80
+   income quintile Q2 (1 = lowest): units 115, pop-weighted mean LST  41.83
+   income quintile Q3 (1 = lowest): units 115, pop-weighted mean LST  41.12
+   income quintile Q4 (1 = lowest): units 115, pop-weighted mean LST  40.76
+   income quintile Q5 (1 = lowest): units 115, pop-weighted mean LST  39.45
+   Q1 - Q5 gap, population-weighted (people):  3.35 K;  unweighted (places):  3.44 K
+   WLS slope of LST per doubling of income: -2.208 K (classical SE 0.134)
+
+B. Global Moran's I (rook, row-standardised, 999 permutations; E[I] = -0.0017)
+   LST            I =  0.526  pseudo-p = 0.001  z_sim =  17.56
+   log income     I =  0.430  pseudo-p = 0.001  z_sim =  14.19
+   WLS residuals  I =  0.558  pseudo-p = 0.001  z_sim =  17.47
+   (Residual permutation p is approximate: residuals are not exchangeable.)
+
+C. 95% intervals for the slope on this realisation (normal intervals from SEs; bootstrap B = 999)
+   classical WLS SE                   SE 0.134  CI -2.471 to -1.945  width ratio vs classical 1.00
+   iid tract bootstrap                SE 0.153  CI -2.508 to -1.907  width ratio vs classical 1.14
+   block bootstrap 3x3 (64 blocks)    SE 0.219  CI -2.637 to -1.778  width ratio vs classical 1.63
+   block bootstrap 6x6 (16 blocks)    SE 0.190  CI -2.579 to -1.836  width ratio vs classical 1.41
+
+D. Coverage over 400 replications (bootstrap B = 199 each)
+   superpopulation slope approximated by mean over 4000 replications: -2.5094 K per doubling
+   SD of the slope across replications (the true sampling SD): 0.1970
+   classical        mean SE 0.1263  coverage of nominal 95% CI: 0.765
+   iid bootstrap    mean SE 0.1357  coverage of nominal 95% CI: 0.795
+   block 3x3        mean SE 0.1866  coverage of nominal 95% CI: 0.940
+   block 6x6        mean SE 0.2039  coverage of nominal 95% CI: 0.938
+   Monte Carlo SE of a coverage of 0.95 with 400 replications is about 0.011.
+
+E. Adjusting for canopy and impervious cover (mediators of income -> LST in this DGP)
+   mean total slope        -2.5094 K per doubling of income
+   mean adjusted slope     -0.3752 K per doubling (canopy + impervious in the model)
+   The adjusted slope is not a 'less biased' disparity; it answers a different question (the gap not
+   accounted for by land cover). What remains here is coast_dist, a shared cause, not a direct income effect.
+
+F. ACS-style sampling error in income propagated into the Q1 - Q5 gap (1000 Monte Carlo draws)
+   point gap (published estimates as if exact): 3.35 K
+   MC median 2.67 K; 2.5-97.5 percentile 2.34 to 2.99 K
+   Re-ranking under sampling error misclassifies tracts between quintiles and pulls the gap toward 0;
+   the MC interval shows that sensitivity. It is not a correction for the attenuation.
+
+SYNTHETIC DATA ONLY - none of these numbers describe a real place.

@@ -1,0 +1,86 @@
+SCRIPT hot_nights_step10.py  data=data/raw/open-meteo/step10  python-stdlib-only
+Metric: days per year with daily Tmin (2 m air temperature) >= 80 F = 26.67 C (headline); local calendar days
+
+== 1. Provenance and integrity
+era5_miami_1991_2020           sha256_matches_sidecar=True  http=200  retrieved=2026-12-10T06:48:25+00:00
+   url: https://archive-api.open-meteo.com/v1/archive?latitude=25.77&longitude=-80.19&timezone=America%2FNew_York&start_date=1991-01-01&end_date=2020-12-31&models=era5&daily=temperature_2m_max,temperature_2m_min,apparent_temperature_max,apparent_temperature_min
+   requested=(25.77,-80.19)  served=(25.75,-80.25)  elev=10.0 m  tz=America/New_York  units=°C
+era5_miami_2025                sha256_matches_sidecar=True  http=200  retrieved=2026-12-10T06:48:27+00:00
+   url: https://archive-api.open-meteo.com/v1/archive?latitude=25.77&longitude=-80.19&timezone=America%2FNew_York&start_date=2025-01-01&end_date=2025-12-31&models=era5&daily=temperature_2m_max,temperature_2m_min,apparent_temperature_max,apparent_temperature_min
+   requested=(25.77,-80.19)  served=(25.75,-80.25)  elev=10.0 m  tz=America/New_York  units=°C
+cmip6_mri_miami_1991_2020      sha256_matches_sidecar=True  http=200  retrieved=2026-12-10T06:48:48+00:00
+   url: https://climate-api.open-meteo.com/v1/climate?latitude=25.77&longitude=-80.19&timezone=America%2FNew_York&start_date=1991-01-01&end_date=2020-12-31&models=MRI_AGCM3_2_S&daily=temperature_2m_max,temperature_2m_min
+   requested=(25.77,-80.19)  served=(25.800003,-80.2)  elev=10.0 m  tz=America/New_York  units=°C
+cmip6_mri_miami_2041_2050      sha256_matches_sidecar=True  http=200  retrieved=2026-12-10T06:48:50+00:00
+   url: https://climate-api.open-meteo.com/v1/climate?latitude=25.77&longitude=-80.19&timezone=America%2FNew_York&start_date=2041-01-01&end_date=2050-12-31&models=MRI_AGCM3_2_S&daily=temperature_2m_max,temperature_2m_min
+   requested=(25.77,-80.19)  served=(25.800003,-80.2)  elev=10.0 m  tz=America/New_York  units=°C
+cmip6_mri_miami_2051_2060_attempt http=400 body={"reason":"Invalid date","error":true}
+   url: https://climate-api.open-meteo.com/v1/climate?latitude=25.77&longitude=-80.19&timezone=America%2FNew_York&start_date=2051-01-01&end_date=2060-12-31&models=MRI_AGCM3_2_S&daily=temperature_2m_max,temperature_2m_min
+   => no 2051-2060 data exist in this analysis. Only 2041-2050 is available from this API.
+
+== 2. Completeness (days present in Tmin / days in file)
+era5_miami_1991_2020           days=10958  missing_tmin=0  first=1991-01-01 last=2020-12-31
+era5_miami_2025                days=365  missing_tmin=0  first=2025-01-01 last=2025-12-31
+cmip6_mri_miami_1991_2020      days=10958  missing_tmin=0  first=1991-01-01 last=2020-12-31
+cmip6_mri_miami_2041_2050      days=3652  missing_tmin=0  first=2041-01-01 last=2050-12-31
+ERA5 2025 missing apparent_temperature_min: 0
+
+== 3. Hot nights (Tmin >= 80 F / 26.67 C) per year
+ERA5 1991-2020         1991:8 1992:6 1993:12 1994:7 1995:18 1996:8 1997:17 1998:55 1999:10 2000:10 2001:13 2002:29 2003:14 2004:35 2005:48 2006:24 2007:32 2008:35 2009:43 2010:67 2011:39 2012:23 2013:25 2014:39 2015:52 2016:51 2017:66 2018:34 2019:46 2020:68
+   years below 90% completeness: none
+ERA5 2025              2025:44
+   years below 90% completeness: none
+MRI model 1991-2020    1991:8 1992:1 1993:4 1994:9 1995:28 1996:14 1997:24 1998:61 1999:22 2000:15 2001:20 2002:11 2003:15 2004:27 2005:36 2006:27 2007:19 2008:27 2009:44 2010:44 2011:41 2012:29 2013:25 2014:16 2015:49 2016:25 2017:40 2018:39 2019:46 2020:21
+   years below 90% completeness: none
+MRI model 2041-2050    2041:123 2042:81 2043:108 2044:69 2045:111 2046:129 2047:110 2048:92 2049:104 2050:87
+   years below 90% completeness: none
+
+== 4. Summary (annual counts; years are the sample)
+ERA5 grid cell 1991-2020      : n_years=30 mean=31.1 median=30.5 sd=19.3 min=6 max=68
+   ERA5 1991-2000 mean            : 15.1
+   ERA5 2001-2010 mean            : 34.0
+   ERA5 2011-2020 mean            : 44.3
+ERA5 grid cell 2025           : 44  (rank 9 of 31 incl. 1991-2020; 1991-2020 max = 68; 2011-2020 mean = 44.3)
+   (the 2024 value 83 is from the earlier sample docs/research/samples/climate/miami_era5_cmip6_output.txt, not re-derived here)
+MRI model 1991-2020 (history) : n_years=30 mean=26.2 median=25.0 sd=14.5 min=1 max=61
+   MRI 1991-2000 mean             : 18.6
+   MRI 2001-2010 mean             : 27.0
+   MRI 2011-2020 mean             : 33.1
+MRI model 2041-2050 (future)  : n_years=10 mean=101.4 median=106.0 sd=18.9 min=69 max=129
+
+Within-record OLS trend of annual counts, 1991-2020 (descriptive; naive interval ignores count distribution; statistician to approve method)
+   ERA5               slope=+16.3 days/decade  naive 95% interval +10.6 to +22.0  residual lag-1 autocorr=0.00
+   MRI model history  slope=+8.8 days/decade  naive 95% interval +3.4 to +14.2  residual lag-1 autocorr=0.11
+
+== 5. Like-for-like model comparison (same model, same grid cell, same threshold)
+MRI 2041-2050 mean minus MRI 1991-2020 mean : +75.2 days/yr  (26.2 -> 101.4)
+MRI 2041-2050 mean minus MRI 2011-2020 mean : +68.3 days/yr  (33.1 -> 101.4)
+MRI 2041-2050 lowest year 69 vs MRI 1991-2020 highest year 61
+Model-minus-reanalysis, 1991-2020 mean count : -4.9 days/yr (MRI 26.2 vs ERA5 31.1): model bias at this cell, NOT a climate change signal
+WRONG comparison shown only as a warning: MRI 2041-2050 minus ERA5 1991-2020 = +70.3 days/yr (mixes model bias with change)
+
+== 6. Threshold sensitivity (mean days/year; same cells)
+series                     26.0 C  26.67 C   27.0 C
+ERA5 1991-2020               69.6     31.1     18.7
+ERA5 2025                    88.0     44.0     34.0
+MRI 1991-2020                66.1     26.2     14.6
+MRI 2041-2050               138.5    101.4     80.4
+
+== 7. Other temperature summaries (C; mean over all days / June-Aug)
+ERA5 1991-2020   temperature_2m_max         all-days 26.83 (n=10958)  JJA 29.67 (n=2760)
+ERA5 1991-2020   temperature_2m_min         all-days 22.54 (n=10958)  JJA 26.02 (n=2760)
+ERA5 1991-2020   apparent_temperature_max   all-days 29.52 (n=10958)  JJA 35.15 (n=2760)
+ERA5 1991-2020   apparent_temperature_min   all-days 24.15 (n=10958)  JJA 30.14 (n=2760)
+ERA5 2025        temperature_2m_max         all-days 27.30 (n=365)  JJA 30.20 (n=92)
+ERA5 2025        temperature_2m_min         all-days 22.92 (n=365)  JJA 26.45 (n=92)
+ERA5 2025        apparent_temperature_max   all-days 30.61 (n=365)  JJA 35.97 (n=92)
+ERA5 2025        apparent_temperature_min   all-days 24.97 (n=365)  JJA 30.82 (n=92)
+MRI 1991-2020    temperature_2m_max         all-days 26.99 (n=10958)  JJA 29.49 (n=2760)
+MRI 1991-2020    temperature_2m_min         all-days 22.58 (n=10958)  JJA 25.76 (n=2760)
+MRI 2041-2050    temperature_2m_max         all-days 28.00 (n=3652)  JJA 30.54 (n=920)
+MRI 2041-2050    temperature_2m_min         all-days 23.85 (n=3652)  JJA 26.98 (n=920)
+Open-Meteo apparent_temperature: formula NOT confirmed in this project; it is not the NWS heat index. Not thresholded here.
+
+== 8. ERA5 2025 by month (hot nights; late-2025 may be preliminary ERA5T per sidecar, not verified)
+   01:0 02:0 03:0 04:0 05:4 06:13 07:12 08:15 09:0 10:0 11:0 12:0
+   Oct-Dec 2025 hot nights: 0 of 44
