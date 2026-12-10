@@ -42,8 +42,11 @@ Targets: ~15 publications per division (foundational + last 5 years + systematic
     "x-verified":"crossref"|"openalex"|"url"|"unverified","x-retrieved":"2026-12-10"}
    Every DOI must have been resolved by you via Crossref or OpenAlex; copy title/authors/year from that response.
 3. docs/research/_claims/DIVISION.csv with header:
-   claim_id,division,claim,source_id,location,evidence_class,confidence
-   (claim_id like DIVISION-001; confidence = high|moderate|low; location = "abstract" or section name)
+   claim_id,division,claim,source_id,location,evidence_class,confidence[,grade,grade_framework,grade_reason]
+   (claim_id like DIVISION-001; location = "abstract" or section name;
+    confidence = high|moderate|low: the author's confidence that the claim faithfully reflects its source;
+    grade = high|moderate|low|very low: GRADE-style certainty per research-governance.md s.2, only with a framework
+    (e.g. GRADE) and a reason; omitted or blank means "not graded")
    Include 20-40 key claims used in the dossier.
 Write files with the Write tool or python. Validate the JSON parses (python3 -m json.tool).
 Do NOT git commit. Finish with a short report: counts, thin areas, anything unverified.

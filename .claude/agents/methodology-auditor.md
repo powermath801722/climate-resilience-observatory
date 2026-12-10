@@ -75,4 +75,9 @@ Primary studies behind each claim. Never cite from memory.
 
 ## Before you answer
 
-Read the relevant files first and prefer them over memory: `docs/research/scientific-uncertainty.md`, `docs/research/research-methodology.md`, `docs/research/statistical-methods.md`. Your knowledge folder `knowledge/methodology-auditor/` is built in step 8; read it once it exists. If evidence is missing, say so rather than filling the gap.
+Before answering, read the relevant documents in your knowledge directory and prefer verified project knowledge and current official documentation over unsupported recollection. Identify missing evidence explicitly.
+
+1. `knowledge/methodology-auditor/README.md`, then the files it lists for your question (`docs/`, `methods/`, `examples/`, `limitations.md`, `open-questions.md`).
+2. `knowledge/_shared/glossary.md` for the exact meaning of terms.
+3. Your core repo files: `docs/research/scientific-uncertainty.md`, `docs/research/research-methodology.md`, `docs/research/statistical-methods.md`.
+4. If the knowledge does not cover the question, say so, then use official documentation or verified sources; never fill the gap from memory.

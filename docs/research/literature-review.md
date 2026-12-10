@@ -46,22 +46,38 @@ unequal heat exposure and health risk in South Florida, and which interventions 
 
 6. **The intervention evidence is weaker than the policy discourse suggests.**
 
-   Grades below are **provisional**: they apply the GRADE-style rule in `docs/research-governance.md` section 2 as a first
-   reading, without the per-item reasons that rule requires. They are re-graded with recorded reasons in step 8 and must not
-   be copied into the app until then.
+   **Grades below were re-graded on 2026-12-10** by the methodology auditor under the single rule in
+   `docs/research-governance.md` section 2, separately for each outcome, with every reason recorded in
+   `docs/research/audits/intervention-grades-2026-12-10.md`. That file is authoritative; this table is its summary. All
+   evidence is non-randomised, so it starts at low.
 
-   | Intervention | Best evidence | Provisional grade (GRADE-style, §2) | Key caveat |
-   |---|---|---|---|
-   | Residential AC access | Long-run US mortality decline [barreca2016-ac-mortality-decline] | Moderate | Energy burden, outages, waste heat |
-   | Tree canopy | Consistent daytime LST cooling [schwaab2021-urban-trees-lst]; block-scale air cooling [ziter2019-canopy-impervious] | Moderate (surface), low (air, humid) | Humidity trade-off; 40% threshold is one temperate city; green gentrification |
-   | Shade at transit stops | Measured radiant-load cuts [dzyuban2021-phoenix-transit-heat] | Moderate | Arid-city evidence |
-   | Cool roofs | Roof temperature and cooling energy [bamdad2023-cool-roofs-climate-zones] | Moderate (building), low (health) | Health benefits modelled only |
-   | Cool pavements | Conflicting field studies [middel2020-reflective-pavement-mrt] [taha2024-pacoima-cool-pavement] | Very low / contested | May raise pedestrian radiant load |
-   | Heat action plans | One DiD study [benmarhnia2016-montreal-hap]; pre/post [hess2018-ahmedabad-hap] | Low | Single cities, secular trends |
-   | Heat warnings alone | Mixed [weinberger2021-heat-alerts-medicare] [ebi2004-philadelphia-hhws] | Low | Value depends on attached actions |
-   | Cooling centres | Reach studies only | Very low | No outcome evaluation found |
-   | Worker rest, water, shade | Physiological field studies [chicas2020-cooling-interventions-outdoor] [mac2021-florida-agricultural-workers] | Moderate (physiology) | Florida preempts local mandates [flsenate2024-hb433] |
-   | Fans above 35 °C | Critical review rejects [meade2024-fans-critical-review] | Not recommended | |
+   | Intervention | Outcome | Certainty | Measured or modelled | Key caveat |
+   |---|---|---|---|---|
+   | Residential AC access | Working AC vs individual heat-wave death | Low | Measured | Strong confounding by health and wealth; research director to confirm (a case for Moderate is recorded) |
+   | | Share of the historical mortality decline due to AC | Very low | Measured, area-level | Studies disagree: most of it, 14-20%, or no city-level effect |
+   | Tree canopy | Daytime land surface temperature, direction | Moderate | Measured (satellite) | Only step up that survives; surface, not air |
+   | | Daytime air temperature | Low | Measured | Smaller than surface effect; mostly temperate cities |
+   | | Night-time air or surface temperature | Very low | Measured | Night heat tracks impervious surface |
+   | | Heat index in a humid climate | Very low | Measured (Europe) | Humidity trade-off untested in Miami |
+   | | 40% canopy threshold | Very low | Measured, one city | Madison, WI only |
+   | | Heat mortality | Very low | Area-level and modelled | No causal estimate |
+   | Shade at transit stops | Radiant load at the stop | Low | Measured (Phoenix) | Arid city |
+   | Cool roofs | Roof surface temperature | Low | Mixed | Florida field study not yet reviewed |
+   | | Cooling energy | Low | Modelled | Simulation, other climates |
+   | | Indoor temperature | Very low | Measured (Ahmedabad) | No effect sizes in abstract |
+   | | Heat mortality | Very low | Modelled (UK) | Does not transfer to air-conditioned Florida |
+   | Cool pavements | Surface temperature | Low | Measured (Los Angeles area) | |
+   | | Pedestrian radiant load or comfort | Very low, contested | Measured | Studies conflict; one measured higher radiant load |
+   | Heat action plans | Mortality | Low | Measured | Single-city designs; conditional on Montreal pre-trends |
+   | | Miami-Dade plan outcomes | No evaluation | | Process evidence only |
+   | Heat warnings alone | Mortality (adults 65+) | Low certainty of little or no effect | Measured | Value depends on attached actions |
+   | Cooling centres | Mortality or illness | Very low | Measured, indirect | Reach studies only |
+   | Worker rest, water, shade | Physiological strain | Low | Measured | Agricultural workers; Florida preempts local mandates |
+   | | Heat illness or death | Very low | Indirect | |
+   | Fans above 35 °C | Core temperature | Low certainty of no meaningful benefit | Measured (review) | Do not rely on fans in extreme heat |
+
+   No intervention has measured air-temperature, heat-index or health evidence from Miami-Dade, Broward or Palm Beach;
+   any local effect size in the app must be a labelled scenario or a cited estimate from another place.
 
 ## Where the divisions agree
 

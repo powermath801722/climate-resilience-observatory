@@ -548,12 +548,12 @@ Claude Code limits *which tools* an agent may use, not *which paths* it may edit
 | Ruth | 4: research-director, environmental-justice-researcher, policy-programme-researcher, infrastructure-resilience-engineer |
 | Project owner | 4: orchestrator, agent-builder, methodology-auditor, security-engineer |
 | Leila | 3: climatologist, environmental-epidemiologist, infrastructure-resilience-engineer |
-| Priya | 2: urban-climatologist, data-pipeline-engineer |
 | Tomas | 2: heat-stress-scientist, urban-ecologist |
-| Amara | 1: environmental-economist |
-| Kai | 1: software-architect |
-| Rowan | 1: netlify-engineer |
-| Sable | 1: geospatial-viz-engineer |
-| Miriam | 1: orchestrator |
+| Priya | 2: urban-climatologist, data-pipeline-engineer |
 | Cyrus | 1: remote-sensing-specialist |
+| Amara | 1: environmental-economist |
+| Sable | 1: geospatial-viz-engineer |
+| Rowan | 1: netlify-engineer |
+| Miriam | 1: orchestrator |
+| Kai | 1: software-architect |
 | Wren | 1: ui-designer-apple-liquid-glass |

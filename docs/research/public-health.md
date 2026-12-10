@@ -1,5 +1,10 @@
 # Division dossier: public-health (environmental epidemiology of heat)
 
+> **Grading notice (2026-12-10).** Some certainty grades in this dossier were set before the single project rule was
+> applied and are higher than it allows. The authoritative grades are in
+> `docs/research/audits/intervention-grades-2026-12-10.md`; do not copy grades from this file into the app.
+
+
 Retrieved 2026-12-10. All DOIs resolved via Crossref and OpenAlex; findings are taken from abstracts (or the CDC dataset metadata) only unless stated. Sources marked `x-verified: unverified` in `_sources/public-health.json` could not be fetched from this environment and their content was not reviewed.
 
 ## Scope

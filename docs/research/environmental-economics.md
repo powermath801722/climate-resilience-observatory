@@ -1,5 +1,10 @@
 # Environmental economics of urban heat
 
+> **Grading notice (2026-12-10).** Some certainty grades in this dossier were set before the single project rule was
+> applied and are higher than it allows. The authoritative grades are in
+> `docs/research/audits/intervention-grades-2026-12-10.md`; do not copy grades from this file into the app.
+
+
 Division slug: `environmental-economics`. Retrieved 2026-12-10. Every DOI below was resolved through Crossref (metadata) and OpenAlex or Europe PMC (abstracts). Findings are taken only from abstracts I read. Where only a title was seen, the source says "findings not reviewed". Sources: `_sources/environmental-economics.json`. Claims: `_claims/environmental-economics.csv`.
 
 ## Scope

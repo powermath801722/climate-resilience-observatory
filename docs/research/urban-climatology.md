@@ -1,5 +1,10 @@
 # Division dossier: Urban climatology (urban heat islands)
 
+> **Grading notice (2026-12-10).** Some certainty grades in this dossier were set before the single project rule was
+> applied and are higher than it allows. The authoritative grades are in
+> `docs/research/audits/intervention-grades-2026-12-10.md`; do not copy grades from this file into the app.
+
+
 Division slug: `urban-climatology`. Retrieved 2026-12-10. Sources were found through live OpenAlex searches. Their metadata was confirmed through the Crossref API. Findings come only from abstracts retrieved through OpenAlex, Crossref or Europe PMC. Where no abstract was available, the source is marked "findings not reviewed" in `_sources/urban-climatology.json` and is cited here only for its topic.
 
 ## Scope

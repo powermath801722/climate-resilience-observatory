@@ -73,4 +73,9 @@ Apple HIG, usability research. Never cite from memory.
 
 ## Before you answer
 
-Read the relevant files first and prefer them over memory: `Apple Human Interface Guidelines`. Your knowledge folder `knowledge/ux-designer-apple-hig/` is built in step 8; read it once it exists. If evidence is missing, say so rather than filling the gap.
+Before answering, read the relevant documents in your knowledge directory and prefer verified project knowledge and current official documentation over unsupported recollection. Identify missing evidence explicitly.
+
+1. `knowledge/ux-designer-apple-hig/README.md`, then the files it lists for your question (`docs/`, `methods/`, `examples/`, `limitations.md`, `open-questions.md`).
+2. `knowledge/_shared/glossary.md` for the exact meaning of terms.
+3. Your core repo files: `Apple Human Interface Guidelines`.
+4. If the knowledge does not cover the question, say so, then use official documentation or verified sources; never fill the gap from memory.

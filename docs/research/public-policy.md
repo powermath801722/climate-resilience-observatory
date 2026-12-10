@@ -1,5 +1,10 @@
 # Heat governance and public policy
 
+> **Grading notice (2026-12-10).** Some certainty grades in this dossier were set before the single project rule was
+> applied and are higher than it allows. The authoritative grades are in
+> `docs/research/audits/intervention-grades-2026-12-10.md`; do not copy grades from this file into the app.
+
+
 Division slug: `public-policy` · Retrieved/verified: 2026-12-10 · Sources: `_sources/public-policy.json` · Claims: `_claims/public-policy.csv`
 
 ## Scope

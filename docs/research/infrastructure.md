@@ -1,5 +1,10 @@
 # Infrastructure: building science, energy systems and heat
 
+> **Grading notice (2026-12-10).** Some certainty grades in this dossier were set before the single project rule was
+> applied and are higher than it allows. The authoritative grades are in
+> `docs/research/audits/intervention-grades-2026-12-10.md`; do not copy grades from this file into the app.
+
+
 Division slug: `infrastructure`. Retrieved 2026-12-10. All DOIs were resolved via Crossref. Findings come only from abstracts read via OpenAlex or Europe PMC. Sources whose abstract was unavailable say "findings not reviewed". Sources: `_sources/infrastructure.json`. Claims: `_claims/infrastructure.csv`.
 
 **Convention used throughout:** each effect is tagged **[MEASURED]** (field or lab observation), **[MODELLED]** (simulation or projection), or **[REVIEW]** (synthesis, which may mix both). The two are not interchangeable.

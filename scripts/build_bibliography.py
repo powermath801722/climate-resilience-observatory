@@ -69,13 +69,24 @@ def main():
         json.dump(merged, f, indent=1, ensure_ascii=False)
 
     rows = []
-    fields = ["claim_id", "division", "claim", "source_id", "location", "evidence_class", "confidence"]
+    # confidence = author's confidence the claim faithfully reflects its source (high|moderate|low).
+    # grade = GRADE-style certainty (high|moderate|low|very low) with framework and reason (research-governance.md s.2);
+    # "not graded" until a reviewer records a reason.
+    fields = ["claim_id", "division", "claim", "source_id", "location", "evidence_class", "confidence",
+              "grade", "grade_framework", "grade_reason"]
     for path in sorted(glob.glob(os.path.join(RES, "_claims", "*.csv"))):
         with open(path, newline="", encoding="utf-8") as f:
             for r in csv.DictReader(f):
                 ids = [remap.get(s.strip(), s.strip()) for s in (r.get("source_id") or "").replace(";", ",").split(",") if s.strip()]
                 r["source_id"] = ";".join(ids)
-                rows.append({k: r.get(k, "") for k in fields})
+                row = {k: (r.get(k) or "") for k in fields}
+                if not row["grade"]:
+                    row["grade"] = "not graded"
+                if row["grade"] not in ("high", "moderate", "low", "very low", "not graded"):
+                    sys.exit(f"{path}: claim {row['claim_id']} has invalid grade {row['grade']!r}")
+                if row["grade"] != "not graded" and not (row["grade_framework"] and row["grade_reason"]):
+                    sys.exit(f"{path}: claim {row['claim_id']} is graded without a framework and reason")
+                rows.append(row)
     with open(os.path.join(RES, "evidence-register.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=fields)
         w.writeheader()
