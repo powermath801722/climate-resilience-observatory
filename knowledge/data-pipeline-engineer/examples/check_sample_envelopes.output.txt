@@ -1,0 +1,26 @@
+file                                       status  sha256[:16]       problems
+cdc-places-tract-2025.json                    200  d5e346281ad2ac75  ok
+census-acs5-2024-variable-metadata.json       200  a686b60a99af5808  ok
+census-acs5-nokey.json                        302  3be8d61b85a2984a  ok
+crossref-works.json                           200  9029fea729bd1b62  ok
+europepmc-search.json                         200  d80ea1bd2d4eab1a  ok
+fema-nri-legacy-host.json                     301  19f59c0fc6f65c19  ok
+nasa-power-daily.json                         200  76e5598e5d3ad289  ok
+ncei-ads-daily-summaries.json                 200  51a2121b06560a0c  ok
+ncei-cdo-v2-no-token.json                     400  60c752b99e0a061c  ok
+nws-alerts-fl.json                            200  e3b799d9314bcb7e  ok
+nws-alerts-pilot-zones.json                   200  49158ab7a298e882  ok
+nws-hourly-forecast.json                      200  8f56d7c665dd07d2  ok
+nws-no-user-agent.json                        403  86fc37fbe048cafa  ok
+nws-points.json                               200  0ad918ff52b4c812  ok
+open-meteo-climate-cmip6.json                 429  d9c90ea3f31f612c  ok
+open-meteo-forecast.json                      200  3cc7ff560cd8666e  ok
+open-meteo-historical-era5.json               200  38a18e0f4921fd64  ok
+openalex-works.json                           200  943a11ce5777def6  ok
+planetary-computer-landsat-c2-l2.json         200  3651975635828d44  ok
+pubmed-esearch.json                           200  7855338cdfc9a71f  ok
+
+files: 20; problems: 0
+http_status counts: {200: 15, 301: 1, 302: 1, 400: 1, 403: 1, 429: 1}
+note: non-200 samples (301, 302, 400, 403, 429) are deliberate records of failure behaviour, not defects.
+note: 'retrieved' holds a date only in these samples; pipeline fetches must store a UTC instant.

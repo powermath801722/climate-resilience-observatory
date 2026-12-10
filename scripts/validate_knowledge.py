@@ -8,6 +8,8 @@ in a knowledge file must resolve in docs/research/bibliography.json (ids or x-al
 (*.py, *.js, *.mjs in examples/) must have its saved output beside it as NAME.output.txt.
 
 --run   also re-runs every example (no network expected) and fails if its output differs from the saved output.
+        An example whose source contains the marker LIVE-STATE reads current repository files by design (for example
+        the citation audit or the roster); it must exit 0, but its output is not compared.
 Writes nothing. Exit 1 on any failure.
 """
 import glob
@@ -100,6 +102,8 @@ for a in R["agents"]:
                 continue
             if r.returncode != 0:
                 errors.append(f"{rel}: exited {r.returncode}: {r.stderr.strip()[-200:]}")
+            elif "LIVE-STATE" in open(ex, encoding="utf-8").read():
+                pass  # reads current repo files by design: must run cleanly, output not compared
             elif strip_meta(r.stdout) != strip_meta(open(out, encoding="utf-8").read()):
                 errors.append(f"{rel}: output differs from {os.path.basename(out)}")
             ran += 1

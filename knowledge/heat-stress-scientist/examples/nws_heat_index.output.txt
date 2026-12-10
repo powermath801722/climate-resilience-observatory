@@ -1,0 +1,30 @@
+NWS heat index (Rothfusz + adjustments), source: wpc.ncep.noaa.gov/html/heatindex_equation.shtml
+  T_F  RH%    HI_F   HI_C  branch / flags
+   70   50    69.0   20.6  simple
+   80   40    79.6   26.4  simple
+   85   90   101.8   38.8  rothfusz+high-RH (added)
+   90   70   105.9   41.1  rothfusz
+   95    5    88.2   31.2  rothfusz+low-RH (subtracted)
+   79   80    80.4   26.9  simple
+   92   75   116.4   46.9  rothfusz
+  100   40   109.3   42.9  rothfusz
+   96   85   145.0   62.8  rothfusz  [beyond Steadman range at high RH (lu2022): use extended heat index]
+arithmetic checks: simple branch 69.05 F, high-RH adj +0.20 F, low-RH adj -2.00 F: OK
+
+Reading A vs B of the branch rule (cases where they disagree, T 76-84 F, RH 0-100 step 5):
+  11 disagreeing (T,RH) pairs; largest |A-B| = 2.15 F
+  T=78 RH=100: A=80.2 F, B=80.6 F
+  T=79 RH=75: A=80.1 F, B=81.8 F
+  T=79 RH=80: A=80.4 F, B=82.2 F
+  T=79 RH=85: A=80.6 F, B=82.6 F
+  T=79 RH=90: A=80.8 F, B=83.0 F
+
+NWS Miami criteria context (weather.gov/mfl/HeatCriteriaChangeBroward2024, read 2026-12-10):
+  Miami-Dade (since 2023) and Broward (from 1 Jul 2024): advisory HI >= 105 F for >= 2 h, warning >= 110 F
+  Palm Beach and other WFO Miami zones: 108 F / 113 F. Experimental; post-2024 status unverified.
+  T=90 F RH=60% -> HI 99.7 F (<105; one time step only, criteria need >= 2 h)
+  T=92 F RH=60% -> HI 104.7 F (<105; one time step only, criteria need >= 2 h)
+  T=94 F RH=55% -> HI 106.3 F (>=105; one time step only, criteria need >= 2 h)
+  T=93 F RH=65% -> HI 111.3 F (>=110; one time step only, criteria need >= 2 h)
+
+RESULT: ALL BRANCH TESTS PASSED

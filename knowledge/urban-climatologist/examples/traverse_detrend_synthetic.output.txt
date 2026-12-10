@@ -1,0 +1,22 @@
+SYNTHETIC traverse - PROPOSED METHOD, STATISTICIAN TO APPROVE
+
+Background change over traverse (synthetic): -1.60 C in 60 min
+True anomaly range: -0.8 to +1.2 C; sensor noise sd 0.15 C
+
+  0 raw (no detrending)                  RMSE vs true anomaly  0.47 C   correlation  0.85
+  1 fixed-reference detrending           RMSE vs true anomaly  0.13 C   correlation  0.98
+  2 loop-closure linear detrending       RMSE vs true anomaly  0.18 C   correlation  0.96
+
+Segment means (C, anomaly relative to route mean):
+  segment         truth    raw  fixed   loop
+  dense (5-14)     1.04   1.60   1.05   0.95
+  park (20-29)    -0.96  -0.92  -0.96  -1.09
+  lots (38-47)     0.44   0.11   0.46   0.50
+
+Reading the result:
+  - Raw readings mix the evening cooling into the map; the fixed-reference method removes it best here
+    because the synthetic background is non-linear and the reference sees it minute by minute.
+  - Loop closure assumes linear change; its error grows when cooling is non-linear (as simulated).
+  - Both assume the reference/background is spatially uniform; a sea-breeze front crossing the route
+    mid-traverse would violate that (not simulated). Reference siting must be named and justified.
+  - Result describes ONE synthetic evening; real campaigns sample few, clear, calm days.

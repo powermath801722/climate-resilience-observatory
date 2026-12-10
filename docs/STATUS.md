@@ -1,6 +1,6 @@
 # Status
 
-Updated 2026-12-10 (step 6).
+Updated 2026-12-10 (step 8).
 
 | Guide step | State | Where |
 |---|---|---|
@@ -12,7 +12,8 @@ Updated 2026-12-10 (step 6).
 | 5C Citation verification | Done: 369 verified, 0 invalid, 0 retracted | `docs/research/citation-audit.md` |
 | 6 Expert roster | Done: 27 agents, 37 skills, two independent critiques applied | `docs/expert-roster.md`, `docs/roster/roster.json` |
 | 7 Agents and skills | Done: 27 agents, 37 skills, guard hook, validator; three independent reviews applied | `.claude/`, `CLAUDE.md`, ADR-0011 |
-| 8 Knowledge folders | Next | |
+| 8 Knowledge folders | Done: 27 folders + shared glossary, 59 examples (31 runnable, all reproduce), audited intervention grades, cross-review applied | `knowledge/`, `knowledge/COVERAGE.md`, `docs/research/audits/` |
+| 9 Brains and personalities | Next | |
 
 ## Step 6 review record
 
@@ -43,7 +44,29 @@ Updated 2026-12-10 (step 6).
   South Florida, expanded 29 short citations to verified ids, marked intervention grades provisional until step 8.
 - Waiting on the owner: guard for the main session, stricter deny rules, CLAUDE.md wording, GitHub ruleset (below).
 
+## Step 8 review record
+
+- Six knowledge writers built 27 folders; `scripts/validate_knowledge.py --run` re-runs every example in CI.
+- Methodology-auditor re-grade of the 10 interventions by outcome (`docs/research/audits/intervention-grades-2026-12-10.md`):
+  most provisional grades fell; no intervention has local air-temperature, heat-index or health evidence.
+- Three cross-reviews (roster roles, no reciprocal pairs) found about 60 issues, mostly grades written before the audit; all
+  applied (`docs/research/audits/knowledge-cross-review-2026-12-10.md`). Root-cause fixes in owner-only docs: Landsat
+  overpass time, LST accuracy (RMSE 2.2-2.3 K, not "1-2 K"), OSHA citation year, CV cut-offs as project convention.
+- Checker and guard hardened (check_error, Retry-After, exact accepted problems; two shell gaps closed).
+
 ## Decisions waiting for the project owner
+
+**From step 8**
+
+- E. Netlify Deploy Previews: per-branch control does not exist; recommended all previews off (ADR-0009 correction).
+- F. Claude refusals: retry on another model (Anthropic's recommendation) or never retry (current skill), against the $10 cap.
+- G. Contact address for Crossref's polite pool in the citation checker (no personal email added without approval).
+
+**For agents (step 10 interviews)**
+
+- Research director: AC certainty Low (auditor) or Moderate (case recorded in the audit).
+- Security engineer: check the kill switch before or after authentication.
+
 
 **From step 7 (security review)**
 

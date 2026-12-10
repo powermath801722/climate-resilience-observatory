@@ -1,0 +1,31 @@
+agent                              skills  preload-lines  description-chars
+environmental-justice-researcher        9            601                290
+statistician                            9            594                342
+urban-climatologist                     8            565                266
+urban-ecologist                         8            551                464
+remote-sensing-specialist               7            481                195
+infrastructure-resilience-engineer      7            475                276
+data-pipeline-engineer                  7            469                291
+environmental-epidemiologist            7            469                345
+methodology-auditor                     6            397                377
+research-director                       6            383                242
+heat-stress-scientist                   5            359                208
+climatologist                           5            343                217
+agent-console-engineer                  5            336                214
+policy-programme-researcher             5            336                378
+environmental-economist                 5            332                211
+security-engineer                       5            330                319
+software-architect                      4            268                325
+evidence-librarian                      4            265                354
+supabase-auth-engineer                  4            262                199
+geospatial-viz-engineer                 4            258                178
+netlify-engineer                        3            197                187
+agent-builder                           3            189                273
+pwa-mobile-engineer                     3            189                185
+qa-accessibility-engineer               3            188                192
+orchestrator                            3            187                243
+ui-designer-apple-liquid-glass          2            128                164
+ux-designer-apple-hig                   2            123                184
+agents: 27; skills: 37; longest skill description: 274 chars; longest SKILL.md: 83 lines
+combined agent description characters: 7119 (warning threshold is 15,000 tokens; not counted here)
+problems: none

@@ -1,0 +1,26 @@
+# ILLUSTRATIVE ONLY. Not the project's netlify.toml; not deployed; not validated by `netlify build`.
+# Shows the shape Nico would review. Keys follow the Netlify pages read 2026-12-10
+# (file-based configuration, headers, functions configuration); anything else is marked UNVERIFIED.
+
+[build]
+  command = "npm run build"          # UNVERIFIED: real build command decided with the PWA engineer
+  publish = "dist"                   # UNVERIFIED: real publish directory; _headers must end up inside it
+  functions = "netlify/functions"    # proposed layout (deployment-architecture.md §4)
+
+# NO secrets here. Variables in netlify.toml are not available to functions, override UI values of the same name,
+# and this repository is public (docs/03-env-vars-and-deploy-previews.md).
+[build.environment]
+  NODE_VERSION = "22"
+
+# Headers can live here or in public/_headers (Nico owns both). Pick ONE place; the checker reads _headers.
+# [[headers]]
+#   for = "/*"
+#   [headers.values]
+#     X-Frame-Options = "DENY"
+
+# Scheduled dispatcher: cron may be declared in code (config.schedule) or here. 30 s limit; published deploys only.
+# [functions."job-dispatcher"]
+#   schedule = "*/5 * * * *"        # syntax as described in platform-limits.md §1; re-check the scheduled-functions page
+
+# Deploy Previews: there is no documented netlify.toml switch to disable them for agent/* only. They are turned off for
+# all new PRs in the UI (Project configuration > Developer settings > Continuous deployment > Branches and deploy contexts).

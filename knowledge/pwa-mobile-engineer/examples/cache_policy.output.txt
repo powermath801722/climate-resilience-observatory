@@ -1,0 +1,21 @@
+PASS  GET  /map                                             -> cache-first   store=true  (precached app shell)
+PASS  GET  /data/releases/2026.12.1/tracts.geojson          -> cache-first   store=true  (immutable release file)
+PASS  GET  /data/releases/2026.12.1/manifest.json           -> cache-first   store=true  (immutable release file)
+PASS  GET  /data/releases/CURRENT                           -> network-first store=true  (pointer to current release)
+PASS  GET  /api/alerts?zone=FLZ173                          -> network-only  store=false (/api/* may carry agent output or live alerts)
+PASS  GET  /api/agents/jobs/42                              -> network-only  store=false (Authorization header present)
+PASS  GET  /agents                                          -> network-only  store=false (authenticated route)
+PASS  POST https://project-ref.supabase.co/auth/v1/token    -> network-only  store=false (non-GET (MDN: POST never cached))
+PASS  GET  https://project-ref.supabase.co/rest/v1/projects?select=* -> network-only  store=false (Supabase Auth/REST: never cache)
+PASS  GET  /map                                             -> network-only  store=false (cookie present (possible session))
+PASS  GET  /data/releases/2026.12.1/tracts.pmtiles          -> network-only  store=false (Range request (PMTiles): partial responses not cached until researched)
+PASS  POST /api/proposals                                   -> network-only  store=false (non-GET (MDN: POST never cached))
+PASS  GET  https://unpkg.com/x.js                           -> passthrough   store=false (third-party origin: not handled)
+
+INVARIANT credentialed requests never stored: PASS (2 cases)
+13/13 routing cases passed
+
+--- offline labels (illustrative dates) ---
+Offline. Showing saved data release 2026.12.1, built 2026-12-01 (9 days ago). Newer data may exist.
+Offline. NWS heat alerts needs a connection and is not shown. Last checked 2026-12-10 09:58 local.
+null

@@ -30,7 +30,7 @@ to state it in words and on screen.
    - regression and epidemiology: 95% CI on the effect size;
    - projections: range across models and scenarios; a single CMIP6 run is not "the forecast" (climate-science.md;
      [hawkins2009-uncertainty], [deser2010-internal-variability]); if a model lacks a variable, report the reduced ensemble size;
-   - LST: per-pixel ST uncertainty band and ~1-2 K accuracy at best (remote-sensing-gis.md), clear-sky conditional;
+   - LST: per-pixel ST uncertainty band and an RMSE of about 2.2-2.3 K at non-urban land sites, urban error not quantified [malakar2018-landsat-lst], clear-sky conditional;
    - costs and present values: discount-rate and VSL sensitivity (economic-evaluation skill);
    - otherwise write "not quantified". Never leave it blank.
 3. Propagate, do not drop: ACS MOEs via Census approximation formulas for derived ratios; Monte Carlo for multi-input

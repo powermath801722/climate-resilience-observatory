@@ -1,0 +1,20 @@
+--- proposed Observatory manifest (illustrative)
+WARNING A5 HTTPS must be checked on the served origin, not in the manifest
+RESULT  PASS (0 errors, 1 warnings)
+
+--- deliberately broken manifest
+ERROR   R2 icon 512x512 missing
+ERROR   R3 icons[0] missing type
+ERROR   R6 prefer_related_applications must be false or absent
+ERROR   R7 start_url /agents outside scope /map/
+ERROR   PROJECT start_url /agents is an authenticated route
+WARNING A1 no id: app identity will depend on start_url/manifest location
+WARNING A2 minimal-ui: iOS/iPadOS falls back to a browser shortcut
+WARNING A3 no maskable icon
+WARNING A4 no description/screenshots (Android richer install UI only)
+WARNING A5 HTTPS must be checked on the served origin, not in the manifest
+RESULT  FAIL (5 errors, 5 warnings)
+
+summary: proposed passes=true; broken rejected=true
+not checked here: icon files exist with the stated pixel sizes; HTTPS; <link rel="manifest"> on every page;
+                  <link rel="apple-touch-icon"> in HTML for iOS (web.dev recommends it).

@@ -1,0 +1,39 @@
+SYNTHETIC PROGRAMME - illustrative only; not a cost estimate for any real place.
+trees=1000  horizon=40 yr  survival=97%/yr  undiscounted costs=$1,068,124  undiscounted benefits=$1,277,748
+dollars: constant SYNTHETIC year-0 dollars, real (no real price year)
+timing: year-0 flows undiscounted; later flows end-of-year, discounted by (1+r)^t
+benefits: one SYNTHETIC lump per tree; no VSL basis, so no VSL sensitivity is run
+
+ rate     PV costs  PV benefits          NPV    B/C  PVben yr>20
+   1%      982,740    1,016,954       34,214   1.03         55%  +
+   2%      915,084      817,706      -97,379   0.89         52%  -
+   3%      860,763      664,013     -196,750   0.77         48%  -
+   4%      816,580      544,339     -272,241   0.67         45%  -
+   5%      780,190      450,296     -329,894   0.58         41%  -
+   6%      749,856      375,730     -374,125   0.50         38%  -
+   7%      724,279      316,096     -408,183   0.44         35%  -
+
+internal rate of return (NPV = 0): 1.23%
+NPV is positive below that rate and negative above it.
+
+at 2%, benefits x0.7: NPV = $-342,690
+at 2%, benefits x1.0: NPV = $-97,379
+at 2%, benefits x1.3: NPV = $147,933
+
+Benefits +/-30% at every rate (NPV, $):
+ rate         x0.7         x1.0         x1.3
+   1%     -270,872       34,214      339,300
+   2%     -342,690      -97,379      147,933
+   3%     -395,954     -196,750        2,453
+   4%     -435,542     -272,241     -108,939
+   5%     -464,983     -329,894     -194,805
+   6%     -486,844     -374,125     -261,406
+   7%     -503,012     -408,183     -313,355
+
+at 2%, annual survival 95%: NPV = $-281,736; IRR -0.85%
+at 2%, annual survival 97%: NPV = $-97,379; IRR 1.23%
+at 2%, annual survival 99%: NPV = $221,992; IRR 3.32%
+
+Reading: the same SYNTHETIC programme passes at low rates and fails at high ones,
+because costs come first and benefits arrive as canopy matures. Always show the rate,
+the sensitivity range and the sign change; never a single NPV.

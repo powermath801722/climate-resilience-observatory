@@ -1,0 +1,116 @@
+CITATION AUDIT TRIAGE (offline; reads saved files only)
+audit run: 2026-12-10 05:05 UTC   sources: 404   orphan claims: 0
+status counts from the audit file: mismatch_reviewed=1, url_ok=5, url_unreachable=29, verified=369
+blocking under --strict: 0 sources, 0 orphan claims -> --strict would PASS
+
+== verified+flag (9) - Read the correction/erratum notice; record whether it changes the cited finding.
+  hsu2021-suhi-disparities                      claims=2   x-verified=crossref   division=environmental-justice,remote-sensing-gis
+      correction (Crossref)
+  choi2022-greenness-heat-mortality             claims=1   x-verified=crossref   division=urban-ecology
+      erratum (Crossref)
+  liu2022-cardiovascular                        claims=1   x-verified=crossref   division=public-health
+      erratum (Crossref)
+  mistry2022-station-vs-reanalysis              claims=1   x-verified=crossref   division=climate-science
+      correction (Crossref)
+  rojasrueda2019-greenspace-mortality-meta      claims=1   x-verified=crossref   division=urban-ecology
+      erratum (Crossref)
+  stott2004-european-heatwave-2003              claims=1   x-verified=crossref   division=climate-science
+      erratum (Crossref)
+  thompson2023-mentalhealth                     claims=1   x-verified=crossref   division=public-health
+      erratum (Crossref)
+  park2020-learning-heat-international          claims=0   x-verified=crossref   division=environmental-economics
+      correction (Crossref)
+  zscheischler2018-compound                     claims=0   x-verified=crossref   division=risk-and-resilience
+      correction (Crossref)
+
+== url_unreachable (29) - Unchecked from the script's network (warning only): confirm in CI or by WebFetch; never treat as verified.
+  miamidade-extreme-heat-page                   claims=3   x-verified=url        division=public-policy,south-florida-case-study
+      URL returned error: URLError
+  miamidade2022-extreme-heat-action-plan        claims=3   x-verified=url        division=public-policy,south-florida-case-study
+      URL returned error: URLError
+  crs2026-osha-heat                             claims=2   x-verified=url        division=public-policy,south-florida-case-study
+      URL returned error: URLError
+  flsenate2024-hb433                            claims=2   x-verified=url        division=public-policy,south-florida-case-study
+      URL returned error: URLError
+  nws-mfl2024-heat-criteria                     claims=2   x-verified=url        division=public-policy,south-florida-case-study
+      URL returned error: URLError
+  openmeteo-climate-api                         claims=2   x-verified=url        division=climate-science
+      URL returned error: URLError
+  usgs-landsat-c2-st-page                       claims=2   x-verified=url        division=remote-sensing-gis
+      URL returned error: URLError
+  atsdr2024-svi                                 claims=1   x-verified=url        division=environmental-justice
+      URL returned error: URLError
+  broward-resilience-plan                       claims=1   x-verified=url        division=south-florida-case-study
+      URL returned error: URLError
+  edgi2025-ejscreen-removal                     claims=1   x-verified=url        division=environmental-justice
+      URL returned error: URLError
+  miamidade-cho-page                            claims=1   x-verified=url        division=public-policy,south-florida-case-study
+      URL returned error: URLError
+  openmeteo-historical-api                      claims=1   x-verified=url        division=climate-science
+      URL returned error: URLError
+  osha2025-heat-rulemaking-page                 claims=1   x-verified=url        division=public-policy
+      URL returned error: URLError
+  pbc2024-climate-vulnerability-assessment      claims=1   x-verified=url        division=south-florida-case-study
+      URL returned error: URLError
+  pedp2025-cejst-reconstruction                 claims=1   x-verified=url        division=environmental-justice
+      URL returned error: URLError
+  pedp2025-ejscreen-reconstruction              claims=1   x-verified=url        division=environmental-justice
+      URL returned error: URLError
+  sefl-compact-temperature-indicator            claims=1   x-verified=url        division=south-florida-case-study
+      URL returned error: URLError
+  cdc-heat-health-tracker                       claims=0   x-verified=unverified division=public-health
+      URL returned error: URLError
+  cdc-places-methodology                        claims=0   x-verified=url        division=public-health
+      URL returned error: URLError
+  census-ahs                                    claims=0   x-verified=unverified division=environmental-economics
+      URL returned error: URLError
+  census2020-acs-general-handbook               claims=0   x-verified=url        division=environmental-justice
+      URL returned error: URLError
+  doe-lead-tool                                 claims=0   x-verified=unverified division=environmental-economics
+      URL returned error: URLError
+  edgi2025-cejst-removal                        claims=0   x-verified=url        division=environmental-justice
+      URL returned error: URLError
+  eia-recs                                      claims=0   x-verified=unverified division=environmental-economics,infrastructure
+      URL returned error: URLError
+  fema-nri-techdoc                              claims=0   x-verified=unverified division=risk-and-resilience
+      URL returned error: URLError
+  nws-heat-index-equation                       claims=0   x-verified=url        division=atmospheric-science
+      URL returned error: URLError
+  nws-heatrisk                                  claims=0   x-verified=url        division=atmospheric-science
+      URL returned error: URLError
+  ornl-eagle-i                                  claims=0   x-verified=unverified division=infrastructure
+      URL returned error: URLError
+  usgs-landsat-c2-qa-bands                      claims=0   x-verified=url        division=remote-sensing-gis
+      URL returned error: URLError
+
+== mismatch_reviewed (1) - Allowed: confirm the x-audit-note is specific and dated.
+  usgs2020-landsat89-c2l2                       claims=0   x-verified=openalex   division=remote-sensing-gis
+      year 2020 vs registry [2013]; reviewed: Year follows the official USGS citation (2020, Collection 2 release); OpenAlex lists 2013 (Landsat 8 launch). 
+
+== verified (369, of which 9 listed above with flags); url_ok (5): no action.
+
+consistency notes (23):
+  atsdr2024-svi: x-verified=url but the URL was unreachable in the audit run (recheck)
+  broward-resilience-plan: x-verified=url but the URL was unreachable in the audit run (recheck)
+  cdc-places-methodology: x-verified=url but the URL was unreachable in the audit run (recheck)
+  census2020-acs-general-handbook: x-verified=url but the URL was unreachable in the audit run (recheck)
+  crs2026-osha-heat: x-verified=url but the URL was unreachable in the audit run (recheck)
+  edgi2025-cejst-removal: x-verified=url but the URL was unreachable in the audit run (recheck)
+  edgi2025-ejscreen-removal: x-verified=url but the URL was unreachable in the audit run (recheck)
+  flsenate2024-hb433: x-verified=url but the URL was unreachable in the audit run (recheck)
+  miamidade-cho-page: x-verified=url but the URL was unreachable in the audit run (recheck)
+  miamidade-extreme-heat-page: x-verified=url but the URL was unreachable in the audit run (recheck)
+  miamidade2022-extreme-heat-action-plan: x-verified=url but the URL was unreachable in the audit run (recheck)
+  nws-heat-index-equation: x-verified=url but the URL was unreachable in the audit run (recheck)
+  nws-heatrisk: x-verified=url but the URL was unreachable in the audit run (recheck)
+  nws-mfl2024-heat-criteria: x-verified=url but the URL was unreachable in the audit run (recheck)
+  openmeteo-climate-api: x-verified=url but the URL was unreachable in the audit run (recheck)
+  openmeteo-historical-api: x-verified=url but the URL was unreachable in the audit run (recheck)
+  osha2025-heat-rulemaking-page: x-verified=url but the URL was unreachable in the audit run (recheck)
+  pbc2024-climate-vulnerability-assessment: x-verified=url but the URL was unreachable in the audit run (recheck)
+  pedp2025-cejst-reconstruction: x-verified=url but the URL was unreachable in the audit run (recheck)
+  pedp2025-ejscreen-reconstruction: x-verified=url but the URL was unreachable in the audit run (recheck)
+  sefl-compact-temperature-indicator: x-verified=url but the URL was unreachable in the audit run (recheck)
+  usgs-landsat-c2-qa-bands: x-verified=url but the URL was unreachable in the audit run (recheck)
+  usgs-landsat-c2-st-page: x-verified=url but the URL was unreachable in the audit run (recheck)
+sources with zero claims in the register: 97 (cited in dossiers only, or unused; check before pruning)

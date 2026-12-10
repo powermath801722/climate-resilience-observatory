@@ -1,0 +1,18 @@
+SYNTHETIC DATA - illustrative only; not real ED visits, deaths or alerts.
+seed=20261210  heat-season months=66 (2016-2026, May-Oct)  intervention season=2023 (SYNTHETIC)
+pre-period months=42  post-period months=24
+true simulated level change in treated: -10%; slope change: none
+
+Comparative ITS on log(rate_treated) - log(rate_comparison), OLS + Newey-West(3):
+  level_change  ratio 0.895 (95% CI 0.818 to 0.981)  = -10.5%
+  slope_change  +0.0002 per month index (95% CI -0.0068 to +0.0072)
+  time          -0.0007 per month index (95% CI -0.0038 to +0.0023)
+  lag-1 autocorrelation of residuals: 0.029
+
+Placebo (fake intervention 2020, pre-period only): level ratio 0.983 (95% CI 0.866 to 1.117)
+
+Reading: with a comparison series and a clean placebo, a level change of this size
+is detectable in SYNTHETIC data. Real data add what this toy omits: co-interventions
+in the treated county (e.g. Heat Season outreach), Broward's later switch (exclude it
+as a comparison), the 2025 renaming of NWS heat products, coding changes, small counts.
+Even a clean real result would support 'associated with', graded at most moderate.

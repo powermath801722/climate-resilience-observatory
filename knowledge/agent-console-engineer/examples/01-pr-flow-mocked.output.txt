@@ -1,0 +1,31 @@
+# command: node 01-pr-flow-mocked.mjs | run: 2026-12-10T04:45Z | node v22.23.5
+      GET  /git/commits/cccccccccccccccccccccccccccccccccccccccc
+      POST /git/blobs
+      POST /git/blobs
+      POST /git/trees
+      POST /git/commits
+      POST /git/refs
+      POST /pulls
+      -> pr_open agent/p-0001 PR #101
+PASS [mock] happy path walks commit->blobs->tree->commit->ref->PR in order
+PASS [mock] tree always carries base_tree; delete entry has sha null; only mode 100644
+PASS [mock] commit parent is the stored base_commit_sha; ref is refs/heads/agent/<id>; PR base is main
+      errors: .github/workflows/ci.yml: on deny-list
+PASS [mock] allow-list rejects workflow file (.github/workflows/ci.yml) before ANY GitHub call
+      errors: netlify.toml: on deny-list
+PASS [mock] allow-list rejects netlify.toml (netlify.toml) before ANY GitHub call
+      errors: supabase/migrations/001.sql: on deny-list
+PASS [mock] allow-list rejects migration (supabase/migrations/001.sql) before ANY GitHub call
+      errors: docs/research/../../netlify.toml: dot or empty segment; docs/research/../../netlify.toml: not on allow-list
+PASS [mock] allow-list rejects path traversal (docs/research/../../netlify.toml) before ANY GitHub call
+      errors: /etc/passwd: absolute or backslash path; /etc/passwd: dot or empty segment; /etc/passwd: not on allow-list
+PASS [mock] allow-list rejects absolute path (/etc/passwd) before ANY GitHub call
+      errors: docs/research/.env.local: on deny-list
+PASS [mock] allow-list rejects env file (docs/research/.env.local) before ANY GitHub call
+      errors: src/app/main.ts: not on allow-list
+PASS [mock] allow-list rejects not allow-listed (src/app/main.ts) before ANY GitHub call
+PASS [mock] allow-list rejects >20 files and >200 KB file
+      last_error: POST /git/refs -> 422 Reference already exists (mock text)
+PASS [mock] 422 on create-ref stops: no PR call, no retry, no force update
+summary: 12 passed, 0 failed. ALL MOCKED: no request reached GitHub; token string is a placeholder.
+# exit code: 0

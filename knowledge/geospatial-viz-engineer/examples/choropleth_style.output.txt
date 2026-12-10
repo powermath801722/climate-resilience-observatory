@@ -1,0 +1,103 @@
+PASS  step expression has 1 + 2 x breaks outputs
+PASS  step stops strictly ascending numeric literals
+PASS  map colour equals legend colour for every synthetic value
+PASS  suppressed tracts are transparent, not class 1
+PASS  promoteId set for string GEOIDs (feature-state requirement)
+PASS  selection encoded by outline width, not only colour
+PASS  source carries attribution text
+
+--- feature-state calls the app would make (SYNTHETIC) ---
+map.setFeatureState({source: 'tracts', id: 'SYN-01'}, {value: 38.2})  -> #fdc98a
+map.setFeatureState({source: 'tracts', id: 'SYN-02'}, {value: 44.9})  -> #d4613a
+map.setFeatureState({source: 'tracts', id: 'SYN-03'}, {value: null})  -> transparent + hatch layer
+map.setFeatureState({source: 'tracts', id: 'SYN-04'}, {value: 47.3})  -> #8f2d1f
+map.setFeatureState({source: 'tracts', id: 'SYN-05'}, {value: null})  -> transparent + hatch layer
+map.setFeatureState({source: 'tracts', id: 'SYN-06'}, {value: 42.4})  -> #f39a5a
+map.setFeatureState({source: 'tracts', id: 'SYN-07'}, {value: 39.9})  -> #fdc98a
+map.setFeatureState({source: 'tracts', id: 'SYN-08'}, {value: 45.8})  -> #d4613a
+
+--- style JSON ---
+{
+  "sources": {
+    "tracts": {
+      "type": "geojson",
+      "data": "data/releases/<version>/tracts.geojson",
+      "promoteId": "GEOID",
+      "attribution": "Tract boundaries: US Census Bureau TIGER/Line (vintage per release manifest)"
+    }
+  },
+  "layers": [
+    {
+      "id": "lst-tract-fill",
+      "type": "fill",
+      "source": "tracts",
+      "paint": {
+        "fill-color": [
+          "case",
+          [
+            "==",
+            [
+              "typeof",
+              [
+                "feature-state",
+                "value"
+              ]
+            ],
+            "number"
+          ],
+          [
+            "step",
+            [
+              "feature-state",
+              "value"
+            ],
+            "#fff3d6",
+            38,
+            "#fdc98a",
+            41,
+            "#f39a5a",
+            44,
+            "#d4613a",
+            47,
+            "#8f2d1f"
+          ],
+          "rgba(0,0,0,0)"
+        ],
+        "fill-opacity": [
+          "case",
+          [
+            "boolean",
+            [
+              "feature-state",
+              "selected"
+            ],
+            false
+          ],
+          1,
+          0.85
+        ]
+      }
+    },
+    {
+      "id": "lst-tract-outline",
+      "type": "line",
+      "source": "tracts",
+      "paint": {
+        "line-color": "#1f1f1f",
+        "line-width": [
+          "case",
+          [
+            "boolean",
+            [
+              "feature-state",
+              "selected"
+            ],
+            false
+          ],
+          3,
+          0.4
+        ]
+      }
+    }
+  ]
+}

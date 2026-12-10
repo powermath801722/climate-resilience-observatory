@@ -1,0 +1,25 @@
+input  docs/research/samples/data-sources/open-meteo-historical-era5.json
+sha256 38a18e0f4921fd64fe771a41463cf5ebda47f77311c566561355a7d268577851
+wrote  knowledge/data-pipeline-engineer/examples/open-meteo-historical-era5.provenance.json
+--- sidecar built from saved sample
+required fields checked: 28
+WARNING retrieved_at is a date only (2026-12-10); pipeline runs must record a UTC instant like 2026-12-10T02:48:13Z
+WARNING generated_at is a date only (2026-12-10); pipeline runs must record a UTC instant like 2026-12-10T02:48:13Z
+WARNING models=best_match: acceptable for a one-off sample, NOT for trend work (pin models=era5)
+WARNING grid snap: requested [25.7617, -80.1918] -> returned [25.764498, -80.196075] (store both; do not present as point value)
+WARNING API reported UTC offset -18000 s (UTC-5) for a July period in America/New_York, where civil time is UTC-4 (EDT). Day boundaries may be standard-time; cause unverified, check Open-Meteo docs before using daily extremes near midnight
+RESULT  PASS (0 errors, 5 warnings)
+--- deliberately broken copy (blank units, vague quantity, unredacted key)
+required fields checked: 28
+ERROR   missing or empty required field: units
+ERROR   quantity_kind not in controlled vocabulary: 'temperature'
+ERROR   units blank
+ERROR   possible secret in request_urls (pattern key=(?!REDACTED)[^&\s]+): redact before saving
+WARNING retrieved_at is a date only (2026-12-10); pipeline runs must record a UTC instant like 2026-12-10T02:48:13Z
+WARNING generated_at is a date only (2026-12-10); pipeline runs must record a UTC instant like 2026-12-10T02:48:13Z
+WARNING models=best_match: acceptable for a one-off sample, NOT for trend work (pin models=era5)
+WARNING grid snap: requested [25.7617, -80.1918] -> returned [25.764498, -80.196075] (store both; do not present as point value)
+WARNING API reported UTC offset -18000 s (UTC-5) for a July period in America/New_York, where civil time is UTC-4 (EDT). Day boundaries may be standard-time; cause unverified, check Open-Meteo docs before using daily extremes near midnight
+RESULT  FAIL (4 errors, 5 warnings)
+
+summary: good sidecar passes=True; broken sidecar rejected=True

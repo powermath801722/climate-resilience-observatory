@@ -1,0 +1,24 @@
+SYNTHETIC pixel values - demonstration of the conversion and masking rules only
+
+Endpoints of the encoding: DN 1 -> 149.00342 K; DN 65535 (uint16 max) -> 373.00 K
+pixel                            DN        K       C ST_QA K  QA_PIXEL flags -> decision
+roof-like hot pixel           48000   313.06   39.91    1.20  ['clear'] -> KEEP
+park-like cooler pixel        44500   301.10   27.95    0.95  ['clear'] -> KEEP
+road-like pixel               46800   308.96   35.81    1.50  ['clear'] -> KEEP
+fill (DN 0)                       0      nan     nan     nan  ['fill'] -> null (DN 0 nodata)
+cloud                         41000   289.14   15.99    4.80  ['dilated_cloud', 'cloud'] -> masked: dilated_cloud,cloud
+cloud shadow                  43800   298.71   25.56    2.60  ['cloud_shadow'] -> masked: cloud_shadow
+water (canal)                 44100   299.73   26.58    1.10  ['clear', 'water'] -> masked: water
+clear but high uncertainty    47200   310.33   37.18    3.10  ['clear'] -> masked: ST uncertainty 3.10 K > 2.0 K (placeholder)
+cirrus                        45500   304.52   31.37    2.20  ['cirrus'] -> masked: cirrus
+
+hand check: DN 48000 -> 48000*0.00341802 + 149.0 = 313.06496 K = 39.91 C  OK
+
+Kept 3 of 9 synthetic pixels (clear-sky land, uncertainty <= 2.0 K):
+  roof-like hot pixel          LST  39.91 C, ST_QA uncertainty 1.20 K (USGS does not state the confidence level on the page read)
+  park-like cooler pixel       LST  27.95 C, ST_QA uncertainty 0.95 K (USGS does not state the confidence level on the page read)
+  road-like pixel              LST  35.81 C, ST_QA uncertainty 1.50 K (USGS does not state the confidence level on the page read)
+  mean of kept = 34.56 C (a pixel-count of 3; report n and clear fraction with any mean)
+  clear-pixel fraction of non-fill land pixels = 3/7
+
+Labels: Land surface temperature (NOT air temperature); satellite retrieval; synthetic pixels; uncertainty = per-pixel ST_QA; real accuracy: RMSE about 2.2-2.3 K at non-urban land validation sites (Landsat 5/7) [malakar2018-landsat-lst]; 0.6-0.7 K only over water; urban and humid error not quantified.

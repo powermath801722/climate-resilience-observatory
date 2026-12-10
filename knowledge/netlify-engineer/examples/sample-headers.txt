@@ -1,0 +1,14 @@
+# SYNTHETIC sample _headers file for the checker (examples/01-check-headers.mjs). Not deployed.
+# Shape follows https://docs.netlify.com/manage/routing/headers/ (retrieved 2026-12-10).
+# <ref> stands for the Supabase project ref; it is not a real project id.
+
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://<ref>.supabase.co wss://<ref>.supabase.co; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+  Strict-Transport-Security: max-age=63072000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), payment=(), usb=(), geolocation=(self)
+  X-Frame-Options: DENY
+
+/sw.js
+  Cache-Control: no-cache

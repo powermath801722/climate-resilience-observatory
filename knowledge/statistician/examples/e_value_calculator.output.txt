@@ -1,0 +1,40 @@
+E-value calculator - test cases (T*) are arithmetic checks; applied cases (A*) use published estimates
+from bibliography.json records and carry the stated rare-outcome assumption. Standard library only.
+
+T1 textbook arithmetic, RR 3.9 (no CI)
+    E(point) = 7.2630  expected 7.2630  PASS
+    note: 3.9 + sqrt(3.9*2.9) = 3.9 + 3.3630
+
+T2 null, RR 1.0
+    E(point) = 1.0000  expected 1.0000  PASS
+    E(CI)    = 1.0000  expected 1.0000  PASS
+    note: RR = 1 gives E = 1
+
+T3 protective, RR 0.5 (0.4-0.625)
+    E(point) = 3.4142  expected 3.4142  PASS
+    E(CI)    = 2.5798  expected 2.5798  PASS
+    note: 1/0.5 = 2 -> 2 + sqrt(2); CI limit 0.625 -> 1.6 -> 1.6 + sqrt(0.96) = 1.6 + 0.9798
+
+T4 CI crosses 1, RR 1.30 (0.95-1.78)
+    E(point) = 1.9245  expected 1.9245  PASS
+    E(CI)    = 1.0000  expected 1.0000  PASS
+    note: 1.3 + sqrt(0.39); CI includes 1 -> 1
+
+A1 Irma power loss, 7-day mortality OR 1.25 (1.05-1.48) [skarha2021-irma-nursing-homes-power]
+    E(point) = 1.8090  expected 1.8090  PASS
+    E(CI)    = 1.2791  expected 1.2791  PASS
+    note: OR treated as RR ONLY under a rare-outcome assumption (7-day death assumed rare); not verified
+
+A2 greenness and all-cause mortality HR 0.96 (0.94-0.97) per 0.1 NDVI [rojasrueda2019-greenspace-mortality-meta]
+    E(point) = 1.2500  expected 1.2500  PASS
+    E(CI)    = 1.2095  expected 1.2095  PASS
+    note: HR treated as RR under a rare-outcome assumption; pooled estimate with I2 = 95%
+
+property checks: E(RR) == E(1/RR); E >= max(RR, 1/RR)  PASS
+
+Reading A1: an unmeasured confounder associated with both power loss and 7-day death by a risk ratio of about
+1.81 each (above measured covariates) could explain away the point estimate; about 1.28 each could move the
+lower CI limit to 1. This is not evidence of causation or its absence, and ignores selection (evacuated
+residents excluded) and exposure misclassification (facility-level power status).
+
+ALL TESTS PASS

@@ -1,0 +1,18 @@
+ADR-0001  status: accepted (proposed by architecture agent, 2026-12-10; human 
+ADR-0002  status: accepted (proposed 2026-12-10; human to confirm repository v
+ADR-0003  status: accepted (proposed 2026-12-10)                              
+ADR-0004  status: accepted (proposed 2026-12-10)                              
+ADR-0005  status: accepted by the project owner (2026-12-10), see ADR-0009    
+ADR-0006  status: accepted (proposed 2026-12-10)                              
+ADR-0007  status: accepted (proposed 2026-12-10)                              
+ADR-0008  status: accepted (proposed 2026-12-10)                                no Alternatives
+ADR-0009  status: accepted (the project owner approved the recommendations wit  no Alternatives, Sources
+ADR-0010  status: accepted (project owner instruction, 2026-12-10)              no Alternatives, Sources
+ADR-0011  status: accepted (step 7, 2026-12-10)                                 no Alternatives, Sources
+
+11 ADRs, numbers 1..11, contiguous
+next free number: ADR-0012
+system-architecture.md section 7 lists: 0001, 0002, 0003, 0004, 0005, 0006, 0007, 0008, 0009, 0010, 0011
+not listed there: none
+
+format issues: none

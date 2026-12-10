@@ -1,0 +1,30 @@
+PASS  layer label present: metric
+PASS  layer label present: units
+PASS  layer label present: dataType
+PASS  layer label present: placeScale
+PASS  layer label present: time
+PASS  layer label present: uncertainty
+PASS  layer label present: source
+PASS  layer label present: release
+PASS  metric names LST explicitly
+PASS  no air-temperature wording on an LST layer
+PASS  caveat says LST is not air temperature
+PASS  every legend class has a text range with units
+PASS  legend has a no-data entry that is not a colour
+PASS  legend text does not rely on colour names
+PASS  palette and class count agree
+PASS  breaks strictly ascending
+PASS  every tract appears in the table
+PASS  every suppressed row states a reason
+PASS  no suppressed value leaks into the table
+PASS  table has caption and scoped headers
+PASS  text summary present and non-causal
+PASS  legend counts sum to tract count
+PASS  output marked SYNTHETIC
+NEGATIVE TEST (missing uncertainty label is caught): PASS
+
+23/23 checks passed; wrote knowledge/geospatial-viz-engineer/examples/legend_and_table.example.html
+tracts: 8, shown: 6, suppressed: 2
+
+--- text summary ---
+SYNTHETIC example. Of 8 tracts, 6 have enough clear-sky observations to show. Median clear-sky land surface temperature ranges from 38.2 °C (Synthetic tract 1) to 47.3 °C (Synthetic tract 4). 2 tracts are marked insufficient data. These are surface temperatures, not air temperatures, and describe areas, not people.

@@ -1,0 +1,15 @@
+# command: node 03-authorize-request.mjs | run: 2026-12-10T04:43Z | node v22.23.5 | exit code follows output
+[mock] authorize() decision table for required role super_admin
+PASS [mock] no Authorization header            -> 401 (missing or malformed bearer token)
+PASS [mock] malformed header                   -> 401 (missing or malformed bearer token)
+PASS [mock] unknown token                      -> 401 (token not accepted by Auth)
+PASS [mock] viewer (metadata claims admin)     -> 403 (role not sufficient)
+PASS [mock] editor                             -> 403 (role not sufficient)
+PASS [mock] user with no role row              -> 403 (role not sufficient)
+PASS [mock] super_admin                        -> 200 (ok)
+PASS [mock] super_admin, kill switch on        -> 503 (kill switch: agents disabled)
+PASS [mock] anon probing kill switch           -> 401 (missing or malformed bearer token)
+PASS [mock] role revoked, next request          -> 403 (role not sufficient)
+role lookups performed: 6
+summary: 10 passed, 0 failed, all MOCKED (no live Supabase call)
+# exit code: 0

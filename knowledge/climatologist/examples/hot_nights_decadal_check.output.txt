@@ -1,0 +1,31 @@
+1. Daily -> count on the saved 10-day trims (the only daily data in the repo)
+  sample_era5_1991_2020_trimmed.json: 10 days 1991-01-01..1991-01-10, tz=America/New_York, cell=(25.75, -80.25), Tmin range 21.2-23.4 C, hot nights in trim=0
+  sample_era5_2024_trimmed.json: 10 days 2024-01-01..2024-01-10, tz=America/New_York, cell=(25.75, -80.25), Tmin range 14.1-23.0 C, hot nights in trim=0
+  sample_cmip6_mri_2041_2050_trimmed.json: 10 days 2041-01-01..2041-01-10, tz=GMT, cell=(25.800003, -80.2), Tmin range 18.7-24.5 C, hot nights in trim=0
+  OK   served ERA5 cell latitude matches miami_results.json: recomputed 25.75 vs stored 25.75
+  OK   served ERA5 cell longitude matches miami_results.json: recomputed -80.25 vs stored -80.25
+  NOTE day definitions differ: ERA5 uses America/New_York days, CMIP6 sample uses GMT days; counts are not day-for-day comparable (skill climate-data-analysis step 8).
+
+2. Annual -> decadal and baseline statistics (ERA5 1991-2020, from stored per-year counts)
+  OK   decadal mean 1991-2000: recomputed 15.1 vs stored 15.1
+  OK   decadal mean 2001-2010: recomputed 34 vs stored 34
+  OK   decadal mean 2011-2020: recomputed 44.3 vs stored 44.3
+  OK   1991-2020 mean per year: recomputed 31.1 vs stored 31.1
+  OK   1991-2020 minimum: recomputed 6 vs stored 6
+  OK   1991-2020 maximum: recomputed 68 vs stored 68
+  OK   OLS trend, days per decade: recomputed 16.3 vs stored 16.3
+  naive 95% interval for trend: 10.6 to 22.0 days/decade (OLS, assumes independent residuals; lag-1 residual autocorrelation = 0.00; statistician to review)
+
+3. 2024 versus the baseline
+  2024 count = 83; baseline max = 68 (2020); 2024 would rank 1 of 31
+  2024 minus 1991-2020 mean = 51.9; 2024 minus 2011-2020 mean = 38.7 (the within-baseline trend explains part of the excess)
+
+4. Same decadal summary for the single CMIP6 model (model vs its OWN historical run only)
+  MRI_AGCM3_2_S 1991-2000: 18.6
+  MRI_AGCM3_2_S 2001-2010: 27.0
+  MRI_AGCM3_2_S 2011-2020: 33.1
+  OK   model 2041-2050 mean: recomputed 101.4 vs stored 101.4
+  model change 2041-2050 minus model 1991-2020 = 75.2 nights/yr (ONE model, one run, scenario unconfirmed: illustration only, not a projection)
+
+Labels: metric = count of days with Tmin >= 26.67 C; data type = ERA5 reanalysis (sections 1-3), CMIP6 model (section 4); place = one ~0.25 deg grid cell near Miami; time = local calendar days 1991-2020 and 2024; uncertainty = naive OLS interval above, threshold sensitivity NOT quantifiable without full daily data.
+ALL CHECKS PASSED

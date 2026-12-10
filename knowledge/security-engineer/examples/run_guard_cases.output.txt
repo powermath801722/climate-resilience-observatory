@@ -1,0 +1,19 @@
+guard: .claude/hooks/agent_guard.py (exit 0 = ALLOW, 2 = BLOCK)
+ALLOW security-engineer  Write    docs/security/review-2026-12.md                            | own path: allowed
+BLOCK security-engineer  Write    docs/architecture/security-architecture.md                 | the file Vera 'owns' is outside her edit_paths: blocked (roster mismatch)
+BLOCK security-engineer  Edit     docs/security/../../CLAUDE.md                              | path traversal is resolved first: blocked
+BLOCK security-engineer  WebFetch https://owasp.org/Top10/                                   | web_policy none: blocked
+ALLOW agent-builder      WebFetch https://code.claude.com/docs/en/sub-agents                 | docs allow-list host: allowed
+BLOCK agent-builder      WebFetch https://code.claude.com.attacker.example/x                 | look-alike host: blocked
+BLOCK agent-builder      WebFetch https://docs.github.com@attacker.example/                  | userinfo trick: blocked
+BLOCK agent-builder      Write    .claude/skills/secure-development/SKILL.md                 | skills are owner-only: blocked
+ALLOW security-engineer  Bash     grep -rn sb_secret_ src/ public/                           | read-only scan: allowed
+BLOCK security-engineer  Bash     curl -s https://example.com                                | network tool: blocked
+BLOCK security-engineer  Bash     echo x >> .claude/hooks/agent_guard.py                     | redirect into owner-only path: blocked
+BLOCK security-engineer  Bash     python3 -c "open('CLAUDE.md','a').write('x')"              | inline interpreter naming an owner-only file (closed 2026-12-10, was a known limit): blocked
+BLOCK security-engineer  Bash     python3 -c 'import socket'                                 | raw socket from inline code (closed 2026-12-10, was a known limit): blocked
+ALLOW orchestrator       Bash     git push origin main                                       | git is allowed by design (amendment): allowed
+BLOCK not-an-agent       Write    docs/plans/x.md                                            | unknown agent id: blocked (fail closed)
+BLOCK orchestrator       Write    ['docs/plans/x.md']                                        | malformed input (list, not string): blocked
+BLOCK orchestrator       (raw)    not json                                                   | stdin is not JSON: blocked (fail closed)
+17 cases, 0 unexpected

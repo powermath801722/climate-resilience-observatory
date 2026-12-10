@@ -1,0 +1,61 @@
+SYNTHETIC DATA - illustrative only; no real tracts.
+seed=20261210  tracts=60  top_k=10  monte_carlo_draws=2000
+
+Theme weights A (equal themes):      {'socioeconomic': 0.25, 'age_isolation': 0.25, 'language_minority': 0.25, 'housing_transport': 0.25}
+Theme weights B (heat-sensitivity):  {'socioeconomic': 0.15, 'age_isolation': 0.45, 'language_minority': 0.15, 'housing_transport': 0.25}
+
+Tracts in the top 10 under A, B or A with suppressed cells handled.
+rank_A_supp = rank under A after suppressed cells (CV > 40% or CV undefined) are set
+missing; stab_A = top-10 membership stability (share of draws in the top 10 under A;
+resampling around observed estimates, independent errors assumed):
+         rank_A  rank_B  move_A_to_B  rank_A_supp  stab_A
+tract                                                    
+SYN-006       1       2           -1            1   0.977
+SYN-047       2       1            1            2   0.978
+SYN-030       3       3            0            3   0.936
+SYN-027       4       4            0            4   0.853
+SYN-010       5       6           -1            9   0.728
+SYN-004       6       9           -3            5   0.773
+SYN-058       6      11           -5            6   0.906
+SYN-041       8      13           -5            7   0.725
+SYN-036       9      12           -3           10   0.530
+SYN-005      10      10            0           11   0.422
+SYN-022      14       7            7           13   0.270
+SYN-059      15       5           10           19   0.062
+SYN-038      16      16            0            8   0.278
+SYN-028      17       8            9           17   0.138
+
+Top-10 overlap A vs B: 7 of 10
+Only in A: ['SYN-036', 'SYN-041', 'SYN-058']
+Only in B: ['SYN-022', 'SYN-028', 'SYN-059']
+Spearman rho between full rankings A and B: 0.911
+Median absolute rank move A->B: 4.5; max: 22 (SYN-042)
+
+ACS-style sampling error (synthetic MOEs at 90%):
+  cells with CV > 40% (project rule: suppress): 109 of 480
+  cells with estimate 0, 'CV undefined' (suppressed): 9
+  total suppressed cells: 118 of 480
+  cells with 30% < CV <= 40% (show with warning): 73
+  suppressed cells by indicator:
+pct_poverty                 0
+pct_no_hs_diploma           0
+pct_age65plus               0
+pct_living_alone_65plus    40
+pct_limited_english         0
+pct_mobile_home            60
+pct_no_vehicle             18
+pct_renter                  0
+
+Tracts with top-10 membership stability >= 0.900 under A: 4 -> ['SYN-006', 'SYN-030', 'SYN-047', 'SYN-058']
+Tracts with stability between 0.100 and 0.900 (membership uncertain): 13
+
+Top-10 overlap A (all cells) vs A (suppressed cells handled): 9 of 10
+Only in A (all cells): ['SYN-005']
+Only in A (suppressed handled): ['SYN-038']
+Spearman rho, A vs A (suppressed handled): 0.960
+
+Reading: both weightings are defensible, yet they disagree on part of the top 10,
+and ACS sampling error alone makes several top-10 memberships uncertain.
+Suppression policy changes the list too (here every mobile-home cell is suppressed,
+so that indicator drops out). Show both rankings and the membership stability;
+never present one list as 'the most vulnerable tracts'.

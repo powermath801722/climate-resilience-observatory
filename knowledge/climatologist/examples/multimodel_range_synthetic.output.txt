@@ -1,0 +1,20 @@
+SYNTHETIC DATA - presentation method only - not a projection for any place
+
+Per-model historical means (synthetic, days/yr): SYN-A 29.9, SYN-B 27.3, SYN-C 33.2, SYN-D 44.2, SYN-E 33.9, SYN-F 46.1, SYN-G 24.0, SYN-H 34.4
+
+Scenario                  n  median    min    max    P10    P90   (change, days/yr)
+SSP1-2.6 (synthetic)      6    24.1   17.8   38.4   18.2   35.0
+                         note: reduced ensemble, 2 models lack this scenario
+SSP2-4.5 (synthetic)      8    43.8   31.8   62.3   32.0   58.3
+SSP5-8.5 (synthetic)      8    65.3   32.1   85.1   41.3   78.8
+
+Scenarios are shown side by side and never pooled into one envelope (SSPs carry no probabilities).
+
+Wrong way (do NOT do this): one model's future minus the reanalysis baseline
+  SYN-F SSP2-4.5 (synthetic): future 77.9 - reanalysis 31.1 = 46.8  (mixes model bias into 'change')
+  SYN-F SSP2-4.5 (synthetic): future 77.9 - own historical 46.1 = 31.8  (correct delta for this one model)
+  difference caused purely by model bias: 15.0 days/yr; and one model hides the spread shown above
+
+Suggested on-screen wording (for real data; values here are synthetic):
+  'Projected change in days with Tmin >= 80 F, 2041-2060 vs 1995-2014, grid cell near Miami: median X days/yr,
+   range Y to Z across N models (scenario S). Projection, statistically downscaled, not a forecast.'

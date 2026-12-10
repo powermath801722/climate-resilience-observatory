@@ -73,7 +73,7 @@ Evidence is thin: no meta-analysis quantifying LST–air temperature agreement a
 
 ## Consensus
 
-1. Landsat C2 ST is accurate to about 1–2 K over homogeneous validation sites. Mean bias was 0.7–0.9 K and RMSE about 2.2–2.3 K at SURFRAD for Landsat 5 and 7 [malakar2018-landsat-lst]. This is not urban-site validation.
+1. Landsat C2 ST accuracy was assessed over homogeneous, non-urban validation sites: mean bias 0.7–0.9 K and RMSE about 2.2–2.3 K at SURFRAD for Landsat 5 and 7 [malakar2018-landsat-lst]. This is not urban-site validation.
 2. SUHI strongly overstates canopy-layer UHI and is not an air temperature or heat-stress measure [venter2021-crowdsourced-cuhi; chakraborty2022-urban-humidity; naserikia2023-lst-air-temp].
 3. Vegetation (NDVI or canopy) and impervious fraction are the dominant correlates of intra-urban LST [zhou2018-suhi-review; chakraborty2019-income-uhi; benz2021-heat-disparities].
 4. Tract-level LST disparities by income and race are widespread in the US [hsu2021-suhi-exposure; benz2021-heat-disparities]. Note these are LST disparities.
@@ -168,7 +168,7 @@ The app MAY NOT:
 
 - Call LST "air temperature", "feels-like" or "heat exposure" without qualification.
 - Claim summer LST maps represent the air temperatures residents experience in Miami-Dade. The summer relationship was not significant [muse2024-miami-lst-sat].
-- Present a 30 m pixel value as precise. Native thermal resolution is 60–120 m, and accuracy is about 1–2 K at best.
+- Present a 30 m pixel value as precise. Native thermal resolution is 60–120 m, and the measured error is an RMSE of about 2.2–2.3 K at non-urban land sites, with urban error not quantified [malakar2018-landsat-lst].
 - Present tract-level statistics as individual exposure (ecological fallacy, UGCoP).
 - Treat land cover–LST associations as causal effects of interventions.
 - Mix data vintages silently.

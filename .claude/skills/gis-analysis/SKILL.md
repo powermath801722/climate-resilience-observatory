@@ -45,7 +45,7 @@ docs/research/remote-sensing-gis.md.
 ## Common failure modes
 - Mean in EPSG:4326 or Web Mercator (area distortion).
 - Water and park pixels pulling tract LST down, or airports pushing it up, with no flag.
-- 30 m pixels treated as independent or precise (native thermal 60-120 m, ~1-2 K accuracy; remote-sensing-gis.md).
+- 30 m pixels treated as independent or precise (native thermal 60-120 m, RMSE about 2.2-2.3 K at non-urban land sites [malakar2018-landsat-lst]).
 - 2010 and 2020 GEOIDs joined as if identical.
 - Upsampled ERA5 shown as intra-county variation.
 

@@ -1,0 +1,26 @@
+# Open questions (supabase-auth-engineer)
+
+Last updated 2026-12-10. Do not paper over these; each names who can resolve it.
+
+1. **SMTP provider** (deferred to step 11 by ADR-0009 decision 4). Until chosen, only team members receive mail, 2/hour.
+   Resolve: project owner, with security-engineer on DKIM/SPF/DMARC and data handling. If configured by Management API, the
+   limit stays at 2/hour until `rate_limit_email_sent` is set (docs/03).
+2. **getUser vs getClaims.** Default is `getUser` per request (docs/01). Switching trades revocation lag for latency.
+   Resolve: security-engineer (Vera) after a latency measurement.
+3. **Kill switch before or after authentication?** The secure-development skill says check the kill switch "first";
+   methods/01 authenticates first so anonymous callers cannot learn the switch state. Both stop the action. Resolve:
+   security-engineer; then the agent-builder proposes the skill wording to the owner.
+4. **Does `set local request.jwt.claim.sub` drive `auth.uid()` on our CLI/Postgres version?** Confirm on the first local
+   `supabase test db` run (docs/04). Resolve: supabase-auth-engineer, recorded in the hand-off.
+5. **JWT signing keys.** Is the project on asymmetric signing keys? Determines whether `getClaims` verifies locally.
+   Resolve: owner (dashboard) or supabase-auth-engineer with dashboard access.
+6. **Legacy keys.** Are `anon`/`service_role` enabled on "Climate Research Observatory"? If unused, disable them before early
+   2027. Resolve: owner.
+7. **MFA for `super_admin`** (optional per T1). Needs a restrictive `aal2` policy and UI. Resolve: owner and security-engineer.
+8. **Auditing denials.** Should 401/403 on admin routes be written to `audit_log` (tamper-evident) or only counted
+   (cheaper, ADR-0010)? Resolve: security-engineer.
+9. **Redirect allow list** for local development port and any future preview contexts (previews are off for `agent/*`).
+   Resolve: netlify-engineer with supabase-auth-engineer.
+
+## Sources to add (for the evidence librarian)
+None. This role cites official documentation URLs, not literature.

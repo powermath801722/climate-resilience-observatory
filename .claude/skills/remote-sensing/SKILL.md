@@ -54,7 +54,7 @@ summer LST is not significantly related to air temperature in Miami-Dade (see do
 - Every LST value carries the five labels (docs/research/scientific-uncertainty.md §1): "Land surface temperature",
   "Satellite retrieval (Landsat 8/9 C2 L2)", tract or grid, "clear-sky scenes, dates, ~late-morning overpass", uncertainty.
 - Clear-pixel fraction and observation count reported per tract; suppressed tracts say "insufficient data".
-- Accuracy stated as about 1-2 K at best, from non-urban validation [malakar2018-landsat-lst].
+- Accuracy stated as RMSE about 2.2-2.3 K at non-urban land validation sites (Landsat 5/7), 0.6-0.7 K over water; urban and humid error not quantified [malakar2018-landsat-lst]; never "1-2 K at best".
 - Tract results labelled residential-area exposure (UGCoP) with a MAUP sensitivity note; hand MAUP tests to `spatial-statistics`.
 
 ## Common failure modes

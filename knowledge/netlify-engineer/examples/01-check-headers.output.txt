@@ -1,0 +1,15 @@
+# command: node 01-check-headers.mjs | run: 2026-12-10T04:48Z | node v22.23.5
+file: sample-headers.txt -> 2 rules: /* (6 headers), /sw.js (1 headers)
+PASS sample: all required security headers present on /*
+PASS variant "missing HSTS" rejected: missing Strict-Transport-Security
+PASS variant "unsafe-inline script" rejected: CSP script-src allows 'unsafe-inline'
+PASS variant "wildcard connect-src" rejected: CSP connect-src is a wildcard
+PASS variant "Report-Only instead of enforcing CSP" rejected: missing Content-Security-Policy (Report-Only alone does not enforce)
+PASS variant "weak HSTS max-age" rejected: HSTS max-age 300 < 31536000 (1 year)
+PASS variant "sniffing allowed" rejected: X-Content-Type-Options is not "nosniff"
+PASS variant "lax referrer" rejected: Referrer-Policy "unsafe-url" is not one of the strict values
+PASS variant "no Permissions-Policy" rejected: missing Permissions-Policy
+PASS variant "headers only on /index.html" rejected: no "/*" rule: required headers are not applied site-wide
+PASS variant "Anthropic in connect-src" rejected: CSP connect-src allows Anthropic: the browser must never call it
+summary: sample passed; 10 synthetic bad variants, 0 unexpected results. Static text check only: it does not prove what the deployed site serves.
+# exit code: 0

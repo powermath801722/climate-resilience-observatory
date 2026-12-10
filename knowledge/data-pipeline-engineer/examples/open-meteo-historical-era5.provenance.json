@@ -1,0 +1,67 @@
+{
+  "layer_id": "openmeteo_bestmatch_tmax_daily_miami_point_2024-07-01_07",
+  "title": "Daily maximum 2 m air temperature, Open-Meteo historical (best_match), downtown Miami grid cell",
+  "description": "Gridded daily maximum air temperature at 2 m for the grid cell nearest downtown Miami, 1-7 July 2024. Reanalysis-based model output, not a station observation and not land surface temperature.",
+  "variable": "temperature_2m_max",
+  "quantity_kind": "air_temperature",
+  "variable_kind": "reanalysis",
+  "units": "Cel",
+  "source_ids": [
+    "openmeteo-historical"
+  ],
+  "source_version": "Open-Meteo Historical Weather API v1, models=best_match (NOT pinned)",
+  "source_items": [
+    "archive-api.open-meteo.com/v1/archive daily temperature_2m_max"
+  ],
+  "request_urls": [
+    "https://archive-api.open-meteo.com/v1/archive?latitude=25.7617&longitude=-80.1918&start_date=2024-07-01&end_date=2024-07-07&daily=temperature_2m_max,temperature_2m_min,apparent_temperature_max&timezone=America%2FNew_York"
+  ],
+  "retrieved_at": "2026-12-10",
+  "source_last_modified": "not provided by the API (no Last-Modified recorded in the sample)",
+  "checksum_sha256": "38a18e0f4921fd64fe771a41463cf5ebda47f77311c566561355a7d268577851",
+  "checksum_scope": "saved trimmed sample file open-meteo-historical-era5.json (1495 bytes), not the original HTTP body",
+  "licence": "CC BY 4.0",
+  "attribution": "Weather data by Open-Meteo.com",
+  "spatial_unit": "single model grid cell (best_match blend of ERA5 0.25 deg, ERA5-Land 0.1 deg, IFS 9 km)",
+  "requested_coordinates": [
+    25.7617,
+    -80.1918
+  ],
+  "returned_coordinates": [
+    25.764498,
+    -80.196075
+  ],
+  "crs": "EPSG:4326",
+  "geography_vintage": "not applicable (grid cell, not a census geography)",
+  "temporal_coverage": "2024-07-01/2024-07-07",
+  "temporal_aggregation": "daily maximum of hourly values, local civil days (timezone=America/New_York requested)",
+  "time_zone": "America/New_York",
+  "api_reported_utc_offset_seconds": -18000,
+  "processing_steps": [
+    {
+      "step": 1,
+      "op": "fetch",
+      "params": {
+        "daily": "temperature_2m_max",
+        "timezone": "America/New_York"
+      },
+      "code_commit": "none (manual sample, 2026-12-10)"
+    },
+    {
+      "step": 2,
+      "op": "trim",
+      "params": {
+        "kept": "daily block only"
+      },
+      "code_commit": "none"
+    }
+  ],
+  "uncertainty": "not quantified by the source. Cross-check: grid-cell TMAX minus Miami Intl station TMAX = [-2.0, -2.4, -2.4] degC on the overlapping days (reanalysis cooler than the airport station).",
+  "missing_data": "0 of 7 daily values null",
+  "status_flags": [
+    "model-unpinned",
+    "sample-not-pipeline"
+  ],
+  "generated_by": "knowledge/data-pipeline-engineer/examples/build_provenance_sidecar.py",
+  "generated_at": "2026-12-10"
+}

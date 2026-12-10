@@ -1,0 +1,10 @@
+# command: node 02-stop-reason-router.mjs | run: 2026-12-10T04:46Z | node v22.23.5
+PASS [mock] end_turn, second call reads cache    model=claude-opus-5-5   action=store_complete           cost_usd=0.017680
+PASS [mock] tool_use                             model=claude-sonnet-5-5 action=run_tools                cost_usd=0.016500
+PASS [mock] max_tokens mid tool_use              model=claude-opus-5-5   action=retry_higher_max_tokens  cost_usd=0.083920
+PASS [mock] max_tokens in text                   model=claude-haiku-5-5  action=store_truncated          cost_usd=0.000712
+PASS [mock] refusal (HTTP 200)                   model=claude-opus-5-5   action=hold_for_admin           cost_usd=0.000000
+PASS [mock] unknown future stop_reason           model=claude-opus-5-5   action=fail_unknown_stop_reason cost_usd=0.000040
+PASS [mock] stream usage: last message_delta output_tokens=15 (summing would wrongly give 24); stop_reason=end_turn
+summary: 7 passed, 0 failed. ALL MOCKED (SYNTHETIC responses; no Claude API call).
+# exit code: 0

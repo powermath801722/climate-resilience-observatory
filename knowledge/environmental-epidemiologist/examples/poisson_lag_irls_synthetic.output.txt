@@ -1,0 +1,27 @@
+SYNTHETIC DATA - illustrative only; not real health or weather data.
+seed=20261210  days=2918  years=8  mean daily count=40.9
+exposure: mean air temperature, lag 0-2 moving average; threshold 27.0 degC (fixed)
+days with lag 0-2 mean above threshold: 860 (29.5%)
+IRLS converged in 4 iterations
+
+true RR used to simulate:          1.040 per 1 degC above 27.0 degC
+estimated log-RR (beta):           0.0555  (SE 0.0056)
+Poisson RR (95% CI):               1.057 (1.046 to 1.069)
+Pearson dispersion phi:            1.81
+quasi-Poisson RR (95% CI):         1.057 (1.042 to 1.073)
+lag-1 autocorrelation of Pearson residuals: 0.035
+this draw's quasi-Poisson 95% CI (1.042 to 1.073) MISSES the true RR 1.040
+
+replicates=200: mean estimated RR 1.041; mean phi 1.82
+95% CI coverage: quasi-Poisson 93.5% (Monte Carlo SE 1.7 points), Poisson 84.5% (Monte Carlo SE 2.6 points)
+expected Poisson coverage given mean phi: 0.854; the observed Poisson coverage matches it
+within Monte Carlo error (Poisson CIs under-cover when phi > 1).
+Coverage here is optimistic: the fitted model uses the true threshold (27 degC) and the true
+lag form (0-2 mean), which a real analysis must estimate. The single series above is one draw;
+a 95% CI is expected to miss in about 1 draw in 20.
+
+Reading: RR is per 1 degC of lag 0-2 mean air temperature above 27 degC,
+adjusted for trend, seasonality and day of week, in a SYNTHETIC population.
+A real analysis must also choose and justify the lag window, model the
+exposure-response as a curve (MMT estimated, not fixed), adjust for
+ozone/PM2.5 and holidays, and report sensitivity to these choices.

@@ -1,0 +1,21 @@
+SYNTHETIC INPUTS, MODELLED OUTPUT - teaching example, not a prediction for any building or place
+model=1R1C lumped capacitance  dt=60s  UA=250 W/K  Q_int=300 W  T_start=24.0 degC  outage starts 12:00 (synthetic clock)
+outdoor air: synthetic sinusoid 26-33 degC (min 06:00, max 18:00); solar: synthetic half-sine 07-19 h
+
+check 1  Euler vs analytic decay (tau=10 h, T_out=32 constant): max abs error = 0.0025 K  PASS
+check 2  steady state with constant forcing: simulated 31.200 degC vs Q/UA rule 31.200 degC  PASS
+
+scenario                                   T@6h  T@24h  max d1  max d3  min d3   h>=26   h>=28   h>=31
+------------------------------------------------------------------------------------------------------
+light construction (tau=10 h)              30.1   30.8    31.4    34.3    30.5     1.6     3.4     8.4
+medium construction (tau=20 h)             27.5   29.5    29.5    33.0    31.2     3.1     7.4    27.9
+heavy construction (tau=40 h)              25.9   27.7    27.7    31.1    29.7     6.4    25.3    55.9
+medium, solar gain reduced to 1000 W       27.1   29.1    29.1    32.3    30.6     3.7     8.7    30.5
+
+Columns: T@6h, T@24h = modelled indoor temperature 6 and 24 h after power loss; max d1 = maximum in the
+first 24 h; max d3 / min d3 = maximum / minimum during hours 48-72; h>=X = hours until indoor first reaches X degC.
+Reference lines 26 and 31 degC are the indoor ambient conditions in a laboratory crossover trial in which core
+temperature rose meaningfully at 31 degC but not at 26 degC [meade2024-indoor-overheating-rct]; they are NOT
+validated safety thresholds for humid South Florida homes. 28 degC is an arbitrary midpoint.
+Interpretation limits: the 'solar gain reduced' row is a parameter change, not an estimate of any real cool roof;
+humidity is ignored, so heat stress (heat index) is not represented at all. Grade as evidence: none (synthetic).

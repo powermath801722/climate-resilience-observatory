@@ -1,0 +1,21 @@
+SYNTHETIC DATA ONLY - simulated 32x32 lattice, not real places
+seed=20261210  DGP: x ~ SAR(0.7); y = 30 - 0.5x + SAR(0.5) noise; weights=rook, row-standardised; perms=999
+Note: units of 2x2 blocks, 1x4 strips and 4x1 strips all hold 4 cells (256 units): same scale, different zoning.
+'naive 95% CI' = OLS slope +/- t quantile (df = units - 2) x OLS SE; 'naive' because it ignores the residual
+spatial autocorrelation shown in 'resid I', so it is too narrow when resid I is clearly non-zero.
+
+configuration       MAUP face  units    I(y)      p  r(x,y)   slope        naive 95% CI  resid I    df  t.975
+-------------------------------------------------------------------------------------------------------------
+fine cells 1x1      scale       1024   0.337  0.001  -0.528  -0.513    [-0.564, -0.463]    0.286  1022  1.962
+2x2 blocks          scale        256   0.214  0.001  -0.571  -0.494    [-0.581, -0.406]    0.116   254  1.969
+4x4 blocks          scale         64   0.015  0.399  -0.671  -0.523    [-0.670, -0.376]   -0.077    62  1.999
+8x8 blocks          scale         16   0.169  0.089  -0.725  -0.363    [-0.561, -0.166]   -0.300    14  2.145
+1x4 strips (E-W)    zoning       256   0.241  0.001  -0.592  -0.526    [-0.614, -0.438]    0.107   254  1.969
+4x1 strips (N-S)    zoning       256   0.251  0.001  -0.573  -0.498    [-0.586, -0.410]    0.194   254  1.969
+
+How to read this run (seed above; synthetic): |r(x,y)| grows steadily with aggregation (averaging removes
+cell-level noise), so a correlation reported at a coarse scale looks stronger than at a fine one. Moran's I
+of y does NOT move monotonically: it falls from fine cells to 4x4 blocks and its permutation test loses power
+as units drop to 64 and 16. The slope stays near the true -0.5 down to 64 units, then shifts at 16 units, and
+residual Moran's I changes sign. Blocks vs strips with the same 256 units (zoning) move I, r and the slope a
+little. Report every scale and zoning used; never pick the configuration with the 'best' result.
