@@ -15,7 +15,7 @@ Updated 2026-12-10 (step 11).
 | 8 Knowledge folders | Done: 27 folders + shared glossary, 59 examples (31 runnable, all reproduce), audited intervention grades, cross-review applied | `knowledge/`, `knowledge/COVERAGE.md`, `docs/research/audits/` |
 | 9 Brains and personalities | Done: model IDs verified; 7 Opus (high), 20 Sonnet (10 high, 10 medium); personalities written for independence | `docs/agent-brains.md`, `docs/agent-personalities.md`, `docs/model-selection-policy.md` |
 | 10 Interviews | Done: rounds A, B, C and red team; every output independently reviewed, one revision each, all blocks cleared on re-check. Nothing built | `docs/research/interviews/round-a/`, `docs/research/scientific-design-review.md`, `docs/architecture/design-review.md`, ADR-0012..0019, `docs/product/`, `docs/qa/`, `design/`, `docs/research/audits/red-team.md` |
-| 11 Login and roles | Done in the repo, tested locally; security sign-off with conditions. NOT yet applied to the live Supabase project (owner step) | `supabase/`, `src/auth/`, `netlify/functions/_auth/`, `tests/auth/`, `docs/security/step11-security-review-2026-12-10.md`, `docs/qa/step11-test-report-2026-12-10.md` |
+| 11 Login and roles | Done: migrations applied to the live Supabase project on 2026-12-10 with the owner's approval; live smoke test passed; full suite on the real stack (K1) still to do | `supabase/`, `src/auth/`, `netlify/functions/_auth/`, `tests/auth/`, `docs/security/step11-security-review-2026-12-10.md`, `docs/qa/step11-test-report-2026-12-10.md` |
 | 12 Build | Next: waits for the owner's go | `docs/BUILD-PLAN.md` |
 
 ## Step 6 review record
@@ -123,8 +123,9 @@ Wave 4 (nested orchestrator runs were handed back early by the platform; their p
 
 ## Decisions raised in step 11
 
-1. **Apply the migrations to the live project** ("Climate Research Observatory", ref `falvyfrlmeeztvxnhswc`): yes/no, and
-   then run the suites against the real stack before any second account exists (security K1).
+1. **Migrations applied** to the live project on 2026-12-10 (owner approved). Advisors clean; RLS forced on all 5 tables;
+   168 kB; rolled-back smoke test passed (`supabase/README.md`). Still to do before any second account (K1): a real
+   sign-up, Google sign-in and deletion through Supabase Auth, and the remaining suite checks on the real stack.
 2. **Self-review rule (D2):** nobody, including super_admin, may review their own submission (built; security recommends
    keeping it) or super_admin may (your original prompt).
 3. **MFA for super_admin writes:** `app_settings.require_mfa_super_admin` defaults on (aal2); keep or relax.

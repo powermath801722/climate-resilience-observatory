@@ -46,3 +46,30 @@ Pattern each must follow:
 - Supabase-specific facts not verifiable offline (supabase.com was not reachable): that the migration role holds
   BYPASSRLS (migration 1 asserts it and stops otherwise), that `supabase_auth_admin` is the role firing the
   `auth.users` trigger, and the default function privileges. See the hand-off for the list.
+
+## Applied to the live project (2026-12-10)
+
+Applied by the main session with the owner's approval to "Climate Research Observatory" (ref `falvyfrlmeeztvxnhswc`,
+Postgres 17.12; the local tests ran on Postgres 16). Supabase recorded the migrations under its own version numbers:
+
+| Repo file | Live version | Name |
+|---|---|---|
+| 20261210120100_roles_and_helpers.sql | 20261210155234 | roles_and_helpers |
+| 20261210120200_audit_log.sql | 20261210155446 | audit_log |
+| 20261210120300_profiles_and_signup.sql | 20261210155542 | profiles_and_signup |
+| 20261210120400_app_settings.sql | 20261210155559 | app_settings |
+| 20261210120500_submissions.sql | 20261210155711 | submissions |
+
+The SQL applied is byte-identical to the repo files (their header comment "Not applied to any live project" predates this).
+
+Checked on the live project after applying:
+- Preconditions: migration role `postgres` has BYPASSRLS; `supabase_auth_admin` exists; no prior trigger on auth.users.
+- Security advisor: no lints. RLS enabled and forced on all 5 public tables. `anon` can execute 0 functions in
+  public/private. No SECURITY DEFINER trigger function of ours (the 3 found belong to Supabase's `storage` schema).
+- Size: our schemas 168 kB; whole database 11 MB (Free plan limit 500 MB; ADR-0010).
+- Live smoke test in one transaction that was rolled back (nothing kept): a sign-up with metadata `role: super_admin`
+  got role `user` and a profile; self-promotion through the `authenticated` role was blocked (42501); the user saw only
+  their own role row; `service_role` could not change a role (42501). Afterwards: 0 users, 0 roles, 0 audit rows,
+  1 settings row (agents off).
+- NOT yet done (security K1): the full pgTAP suite against the real stack (pgTAP is not installed on the live project), a
+  real sign-up through Supabase Auth, Google sign-in, and deletion through Auth. Do these before a second account exists.
