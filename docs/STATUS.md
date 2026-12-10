@@ -1,6 +1,6 @@
 # Status
 
-Updated 2026-12-10 (step 9).
+Updated 2026-12-10 (step 10).
 
 | Guide step | State | Where |
 |---|---|---|
@@ -14,7 +14,8 @@ Updated 2026-12-10 (step 9).
 | 7 Agents and skills | Done: 27 agents, 37 skills, guard hook, validator; three independent reviews applied | `.claude/`, `CLAUDE.md`, ADR-0011 |
 | 8 Knowledge folders | Done: 27 folders + shared glossary, 59 examples (31 runnable, all reproduce), audited intervention grades, cross-review applied | `knowledge/`, `knowledge/COVERAGE.md`, `docs/research/audits/` |
 | 9 Brains and personalities | Done: model IDs verified; 7 Opus (high), 20 Sonnet (10 high, 10 medium); personalities written for independence | `docs/agent-brains.md`, `docs/agent-personalities.md`, `docs/model-selection-policy.md` |
-| 10 Interviews | Next: in a NEW session (agents load at session start), rounds A, B, C and the red team | `docs/BUILD-PLAN.md` |
+| 10 Interviews | Done: rounds A, B, C and red team; every output independently reviewed, one revision each, all blocks cleared on re-check. Nothing built | `docs/research/interviews/round-a/`, `docs/research/scientific-design-review.md`, `docs/architecture/design-review.md`, ADR-0012..0019, `docs/product/`, `docs/qa/`, `design/`, `docs/research/audits/red-team.md` |
+| 11 Login and roles | Next: waits for the owner's go and the step-11 decisions below | `docs/BUILD-PLAN.md` |
 
 ## Step 6 review record
 
@@ -55,7 +56,105 @@ Updated 2026-12-10 (step 9).
   overpass time, LST accuracy (RMSE 2.2-2.3 K, not "1-2 K"), OSHA citation year, CV cut-offs as project convention.
 - Checker and guard hardened (check_error, Retry-After, exact accepted problems; two shell gaps closed).
 
-## Decisions waiting for the project owner
+## Step 10 review record
+
+Run 2026-12-10 in a new session; the main session acted as orchestrator for Round C, Round B Waves 3-4 and Round A
+Wave 4 (nested orchestrator runs were handed back early by the platform; their plans and hand-off logs are in
+`docs/plans/`). A usage-limit pause interrupted six agents; each was resumed from where it stopped.
+
+- **Round A (science).** Five scientists answered separately (`docs/research/interviews/round-a/`). The climatologist
+  had no network, so the data-pipeline engineer wrote `pipeline/fetch/open_meteo_miami_step10.py` and the main session
+  ran it (raw JSON git-ignored; provenance sidecars committed). Open-Meteo's Climate API rejects end dates after
+  2050-12-31, so 2041-2050 was used, not 2041-2060. The auditor challenged each answer independently (all
+  "revise"; five blocking findings), the research director reconciled them into
+  `docs/research/scientific-design-review.md`, the auditor and epidemiologist reviewed it, it was revised once, and
+  the auditor's re-check accepted it (nothing blocks; residuals r1-r4).
+- **Round B (technical).** Six engineers' sections (`docs/plans/design-review/`) reconciled by the architect into
+  `docs/architecture/design-review.md` and ADR-0012..0019. Reviews: security (approve with conditions S1-S12),
+  remote sensing (CRS settled; one blocking schema gap, fixed), UI and QA. One architect revision; security re-check:
+  every condition is in the design, sign-off on the design stands, R1-a..c apply before step-11 migrations.
+- **Round C (product).** `docs/product/` (information architecture, 36 page specs, four journeys, visualization
+  standards, accessibility requirements, report template and flow, claim-provenance display), `docs/qa/`,
+  `design/`. Peer reviews in `docs/product/reviews/` and `docs/research/audits/round-c-*`; one revision each;
+  blocking findings on the QA strategy (security) and the report template (auditor, epidemiologist) cleared on
+  re-check. Non-blocking revisions of the IA, page specs, visual design and claim-provenance design were not
+  re-reviewed. Palette checker run by the main session: 0 FAIL, 5 WAIVED with reasons; CVD simulation not run.
+- **Red team** (`docs/research/audits/red-team.md`, auditor's write path instead of `docs/research/red-team.md`):
+  ten risks ranked by harm; items 1-6 would block the step-14 release if still open. Item 9 is partly fixed:
+  the auditor's errata on 2026-12-10 lowered rows 2b and 9a to Very low and removed "2 m" from 2d.
+- **Checks run after each round:** render_roster, build_agents, validate_agents, validate_knowledge --run (all
+  examples reproduce), build_bibliography (404 sources, 395 claims). `verify_citations.py` not run (no sources added).
+- **Not done / unverified:** nothing built or tested; no web documentation re-read for most platform facts (DNS failures
+  on several allow-listed hosts); no CVD simulation; Mermaid diagrams not rendered.
+
+## Decisions raised in step 10 (one list)
+
+D, F and G stay open. Recommendations are the agents', not decisions. Full context: Round A `scientific-design-review.md`
+section 6; Round B `design-review.md` section 10; Round C the files named; red team section "Decisions".
+
+**Needed before step 11 (login and roles)**
+
+1. **D. `main` ruleset** (open). Security engineer and red team: enable before the first 12A data-release PR, with no
+   Actions or token bypass actor; every CI gate is advisory until then.
+2. **Role vocabulary** (Round B 9, Round C IA 1, report P3): BUILD-PLAN's user/researcher/reviewer/super_admin vs
+   ADR-0017's super_admin/editor/viewer. ADR-0017 now lets step 11 create researcher and reviewer with no rights until an
+   ADR grants them; R1-a..c apply.
+3. **MFA**: confirm on GitHub, Netlify, Supabase, Anthropic and Google; required or optional for super_admin.
+4. **Owner evidence**: Environment branch policies (`main` only) for pipeline, db-sync and migrate; Netlify branch
+   deploys "production branch only".
+5. **Sign-in method** (email+password+Google per BUILD-PLAN; Sol to confirm one-time codes) and session-expiry lead time.
+
+**Science (Round A)**
+
+6. **S1 = D1. AC certainty, heat-wave death (row 1a):** Low (auditor and research director), Very low (recorded
+   reading) or Moderate (recorded case); shown as contested whatever the grade; choose the card wording (two versions).
+7. D2 auditor's audit corrections (items 1-6; errata 1-3 already applied); D3 grading-rule wording (rate-up with a
+   serious risk-of-bias rate-down) and the claim-rule AC sentence; D4 the "603" figure (withhold until checks, proposed);
+   D5 E1 on published ACS estimates or true income (blocking finding ST-B2, open); D6 income-gap framing; D7 meaning of
+   "population-weighted"; D8 scope of the CV>40% rule; D9 composite index or none; D10 race and ethnicity as stratifier
+   or index input; D11 "exposure proxy" in LST titles or name the metric; D12 block group co-primary or sensitivity;
+   D13 data to pursue (health DUA with steward; AC/outage/energy burden; air-temperature or heat-index layer);
+   D14 climate products (NEX-GDDP-CMIP6 spec, station comparison, hot-night definition, comparator, single-model
+   values); D15 LST counts-only pilot, summer window, ranking gate; D16 freeze the statistical plan; D17 allow
+   open-meteo.com, cdc.gov and other hosts (security review first); D18 no Heat and Health Tracker figures;
+   D19 route document corrections and reword the LST/air-temperature rule; D20 one revision round for the six Round A
+   answers before section 1 is frozen; D21 `build_bibliography.py` drops division-level x-findings when merging aliases.
+   Auditor residuals r1-r4.
+
+**Technical (Round B)**
+
+8. **S1 Netlify Free vs Pro**: on Free every secret is readable by the production build (mitigated by an extension
+   allow-list and an in-build secret scan).
+9. F refusal retry policy (security engineer: do not retry on another model); G Crossref contact (role address or none).
+10. Approve ADR-0013 (release hosting); accept or reject ADR-0014..0019; decision 10 prompt location; decision 8 tile
+    host (deferred); Netlify Personal trigger; other projects on the Netlify account; keys (`CENSUS_API_KEY` required);
+    owner-only text that conflicts with ADR-0012 (agent-builder to propose).
+11. Real devices for testing, a cloud device service, whether the Quality gate may be signed with real-device rows
+    "not run"; whether an app-store presence is ever wanted.
+
+**Product and research experience (Round C)**
+
+12. Basemap: none in v1 with orientation from our own geometry (Wren; Sable accepts) vs opt-in streets layer.
+13. Place search and privacy: whether typed places go to a geocoder, are stored or logged (also red team 10).
+14. Alerts as a section, not a tab; English only in Release 1 or translations; ship unpublished blocks ("Not yet
+    published, and why") for hot nights and projections.
+15. Eight data-type chips plus a separate Measured/Modelled tag; "no brand colour" identity.
+16. Evidence librarian and auditor: write audited grades into the register via `grade_ref` (O1 schema fields,
+    D1); `x-climate` field (D2); `claim_type` instead of a heuristic (D3); export of unverified/retracted sources (D4);
+    framework label on every grade (D5); machine-readable audit-row table (O2); governance section 4 one-sided wording (O3).
+17. Report flow P1-P13: protocol approval before search; canonical copy via PR (needs D); role vocabulary; DOI vs
+    permalink; names vs roles; audit depth; researcher notes; licence; version rule; P10 does publishing count as a
+    release; P11 disclosure overrides snapshot; P12 health analyses outside public CI; P13 one person holding several gates.
+18. QA: science-comprehension blockers block release; usability recruitment; reading-level target; ADR-0008 amendment
+    (wcag22aa, science suite, L3 integration); flaky-test waivers; D7 live adversarial runs; D9 mutation-job cadence.
+
+**Red team**
+
+19. Before any 12A content: three claim-rule edits (AC sentence, name the "600" source, LST/air wording) plus a new rule
+    that the app may not imply heeding warnings or cooling sites does not help an individual; branch protection before
+    the first 12A data PR; schedule D2; FEMA heat-wave layer only after FEMA's documentation is read; release seed policy.
+
+## Decisions waiting for the project owner (earlier steps)
 
 **From step 8**
 
@@ -63,10 +162,12 @@ Updated 2026-12-10 (step 9).
 - F. Claude refusals: retry on another model (Anthropic's recommendation) or never retry (current skill), against the $10 cap.
 - G. Contact address for Crossref's polite pool in the citation checker (no personal email added without approval).
 
-**For agents (step 10 interviews)**
+**Answered by agents in step 10**
 
-- Research director: AC certainty Low (auditor) or Moderate (case recorded in the audit).
-- Security engineer: check the kill switch before or after authentication.
+- Security engineer (binding): the kill switch `AGENTS_ENABLED` is checked BEFORE authentication, fails closed, and
+  works with the database flags (ADR-0012; `docs/security/kill-switch-decision-2026-12-10.md`).
+- Research director: AC certainty for heat-wave death (row 1a) should be **Low**, agreeing with the auditor. The final
+  grade is the owner's (S1 below).
 
 
 **From step 7 (security review)**
@@ -96,7 +197,7 @@ From `docs/architecture/system-architecture.md`:
 
 ## Keys the project will need
 
-`CENSUS_API_KEY` (required for ACS data), `ANTHROPIC_API_KEY`, `GITHUB_TOKEN`; optional `NOAA_CDO_TOKEN`, `OPENALEX_API_KEY`.
+`CENSUS_API_KEY` (required for ACS data), `ANTHROPIC_API_KEY`, `GITHUB_TOKEN_AGENT` (fine-grained, 90-day maximum; TM-K9); optional `NOAA_CDO_TOKEN`, `OPENALEX_API_KEY`.
 
 ## Known limits of the research
 
