@@ -7,8 +7,9 @@ Outputs: docs/research/bibliography.json  (deduplicated CSL-JSON)
          docs/research/evidence-register.csv
 
 Duplicates are merged by DOI (case-insensitive) or, without a DOI, by id. When the same work
-was found by several divisions, x-division becomes a list and source ids used in claims are
-remapped to the surviving id.
+was found by several divisions, x-division becomes a list, other ids are kept in x-aliases, and
+source ids used in claims are remapped to the surviving id. If one id names two different works,
+the script stops with an error instead of renaming, so no citation can silently point elsewhere.
 """
 import csv
 import glob
@@ -31,7 +32,7 @@ def norm_doi(d):
 
 
 def main():
-    merged, by_key, remap = [], {}, {}
+    merged, by_key, remap, collisions = [], {}, {}, []
     for path in sorted(glob.glob(os.path.join(RES, "_sources", "*.json"))):
         with open(path, encoding="utf-8") as f:
             try:
@@ -56,10 +57,13 @@ def main():
                     divs.append(div)
                 keep["x-division"] = divs
                 continue
-            if any(m["id"] == it["id"] for m in merged):  # same id, different work
-                it["id"] = f'{it["id"]}-{div}'
+            if any(m["id"] == it["id"] for m in merged):  # same id, different work: never rename silently
+                collisions.append(f'{it["id"]} ({path.split("/")[-1]}) is already used for a different work')
+                continue
             by_key[key] = it
             merged.append(it)
+    if collisions:
+        sys.exit("Source id collisions (rename one of each pair in its _sources file, and its claims):\n  " + "\n  ".join(collisions))
     merged.sort(key=lambda x: x["id"])
     with open(os.path.join(RES, "bibliography.json"), "w", encoding="utf-8") as f:
         json.dump(merged, f, indent=1, ensure_ascii=False)

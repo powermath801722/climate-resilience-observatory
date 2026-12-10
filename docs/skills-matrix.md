@@ -9,7 +9,7 @@
 | Skill | Purpose | Agents |
 |---|---|---|
 | `literature-search` | Find sources through live scholarly APIs only (OpenAlex, Crossref, Europe PMC, PubMed) | climatologist, heat-stress-scientist, urban-climatologist, environmental-justice-researcher, environmental-epidemiologist, environmental-economist, policy-programme-researcher, urban-ecologist, infrastructure-resilience-engineer, evidence-librarian (10) |
-| `source-verification` | Resolve DOIs, compare metadata, check retractions; run scripts/verify_citations.py | methodology-auditor, evidence-librarian (2) |
+| `source-verification` | Resolve DOIs and compare metadata; read the CI citation audit (scripts/verify_citations.py runs in CI) and fix what it flags | methodology-auditor, evidence-librarian (2) |
 | `evidence-grading` | GRADE-style certainty with ROBINS-E risk of bias; measured vs modelled tags | research-director, methodology-auditor, environmental-epidemiologist, environmental-economist, policy-programme-researcher, urban-ecologist, infrastructure-resilience-engineer (7) |
 | `systematic-review-method` | PRISMA 2020 search, screening and extraction records | research-director, evidence-librarian (2) |
 | `research-synthesis` | Combine findings across studies and divisions; show agreement and disagreement | orchestrator, research-director, environmental-justice-researcher, urban-ecologist, infrastructure-resilience-engineer (5) |

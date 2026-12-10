@@ -44,7 +44,7 @@ The methodology auditor and the security engineer report to the orchestrator but
 | `urban-ecologist` | Oren | Research department | sonnet | Owns trees and green space: cooling by metric, the humidity trade-off, species and hurricane survival, and displacement risk. |
 | `infrastructure-resilience-engineer` | Hugo | Research department | sonnet | Covers buildings, roofs, pavements, the grid and compound hazards such as heat after hurricanes and power outages. |
 | `statistician` | Theo | Research department | opus | Designs and checks every analysis: effect sizes with intervals, spatial autocorrelation, MAUP, causal assumptions. |
-| `evidence-librarian` | Margo | Research department | sonnet | Finds and verifies literature, keeps the bibliography and evidence register clean, and runs the citation check. |
+| `evidence-librarian` | Margo | Research department | sonnet | Finds and verifies literature and keeps the bibliography and evidence register clean; reads the CI citation audit and fixes what it flags. |
 | `data-pipeline-engineer` | Dev | Engineering and design | sonnet | Builds the reproducible data pipeline and the lean Supabase schema, with provenance on every derived layer. |
 | `geospatial-viz-engineer` | Juno | Engineering and design | sonnet | Builds the maps and charts: MapLibre layers, accessible scales, units, sources and caveats on every view. |
 | `pwa-mobile-engineer` | Pip | Engineering and design | sonnet | Makes the app installable and safe offline on iPhone and Android, caching only public data with dates shown. |
@@ -337,9 +337,9 @@ Designs and checks every analysis: effect sizes with intervals, spatial autocorr
 
 #### Margo: `evidence-librarian`
 
-Finds and verifies literature, keeps the bibliography and evidence register clean, and runs the citation check.
+Finds and verifies literature and keeps the bibliography and evidence register clean; reads the CI citation audit and fixes what it flags.
 
-- **Owns:** bibliography.json, evidence-register.csv, citation-audit.md, search logs
+- **Owns:** bibliography.json, evidence-register.csv, search logs; acting on citation-audit.md (the check itself runs in CI from the base branch)
 - **Never decides:** Interpreting findings beyond the source text
 - **Knowledge:** docs/research/README.md, scripts/verify_citations.py
 - **Skills:** literature-search, source-verification, citation-management, systematic-review-method
@@ -545,15 +545,15 @@ Claude Code limits *which tools* an agent may use, not *which paths* it may edit
 | Theo | 10: climatologist, heat-stress-scientist, urban-climatologist, remote-sensing-specialist, environmental-justice-researcher, environmental-epidemiologist, environmental-economist, policy-programme-researcher, urban-ecologist, infrastructure-resilience-engineer |
 | Vera | 8: agent-builder, software-architect, data-pipeline-engineer, pwa-mobile-engineer, supabase-auth-engineer, agent-console-engineer, netlify-engineer, qa-accessibility-engineer |
 | Quinn | 7: agent-builder, geospatial-viz-engineer, pwa-mobile-engineer, supabase-auth-engineer, agent-console-engineer, ui-designer-apple-liquid-glass, ux-designer-apple-hig |
-| Project owner | 4: orchestrator, agent-builder, methodology-auditor, security-engineer |
 | Ruth | 4: research-director, environmental-justice-researcher, policy-programme-researcher, infrastructure-resilience-engineer |
+| Project owner | 4: orchestrator, agent-builder, methodology-auditor, security-engineer |
 | Leila | 3: climatologist, environmental-epidemiologist, infrastructure-resilience-engineer |
 | Tomas | 2: heat-stress-scientist, urban-ecologist |
 | Priya | 2: urban-climatologist, data-pipeline-engineer |
-| Sable | 1: geospatial-viz-engineer |
-| Kai | 1: software-architect |
-| Wren | 1: ui-designer-apple-liquid-glass |
 | Rowan | 1: netlify-engineer |
-| Miriam | 1: orchestrator |
+| Kai | 1: software-architect |
 | Amara | 1: environmental-economist |
+| Miriam | 1: orchestrator |
+| Wren | 1: ui-designer-apple-liquid-glass |
 | Cyrus | 1: remote-sensing-specialist |
+| Sable | 1: geospatial-viz-engineer |

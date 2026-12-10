@@ -8,7 +8,7 @@
   },
   "skills": {
     "literature-search": "Find sources through live scholarly APIs only (OpenAlex, Crossref, Europe PMC, PubMed)",
-    "source-verification": "Resolve DOIs, compare metadata, check retractions; run scripts/verify_citations.py",
+    "source-verification": "Resolve DOIs and compare metadata; read the CI citation audit (scripts/verify_citations.py runs in CI) and fix what it flags",
     "evidence-grading": "GRADE-style certainty with ROBINS-E risk of bias; measured vs modelled tags",
     "systematic-review-method": "PRISMA 2020 search, screening and extraction records",
     "research-synthesis": "Combine findings across studies and divisions; show agreement and disagreement",
@@ -81,7 +81,12 @@
         "Bash",
         "Agent"
       ],
-      "edit_scope": "docs/STATUS.md, plans; never application code directly"
+      "edit_scope": "docs/STATUS.md, plans; never application code directly",
+      "edit_paths": [
+        "docs/STATUS.md",
+        "docs/plans/"
+      ],
+      "web_policy": "none"
     },
     {
       "id": "agent-builder",
@@ -117,7 +122,13 @@
         "WebFetch"
       ],
       "edit_scope": ".claude/agents/ and .claude/skills/ bodies, knowledge/*/README.md; NOT tools, reviewed_by or docs/roster/ (owner approval, CODEOWNERS)",
-      "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)"
+      "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)",
+      "edit_paths": [
+        ".claude/skills/",
+        "knowledge/",
+        "docs/roster/proposals/"
+      ],
+      "web_policy": "docs"
     },
     {
       "id": "research-director",
@@ -155,7 +166,12 @@
         "WebSearch",
         "WebFetch"
       ],
-      "edit_scope": "docs/research/, knowledge/"
+      "edit_scope": "docs/research/, knowledge/",
+      "edit_paths": [
+        "docs/research/",
+        "knowledge/"
+      ],
+      "web_policy": "open"
     },
     {
       "id": "methodology-auditor",
@@ -191,7 +207,11 @@
         "Write",
         "WebFetch"
       ],
-      "edit_scope": "docs/research/audits/ reports only; never the audited text"
+      "edit_scope": "docs/research/audits/ reports only; never the audited text",
+      "edit_paths": [
+        "docs/research/audits/"
+      ],
+      "web_policy": "open"
     },
     {
       "id": "software-architect",
@@ -228,7 +248,12 @@
         "WebFetch"
       ],
       "edit_scope": "docs/architecture/, scaffolding",
-      "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)"
+      "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)",
+      "edit_paths": [
+        "docs/architecture/",
+        "docs/plans/"
+      ],
+      "web_policy": "docs"
     },
     {
       "id": "security-engineer",
@@ -264,7 +289,12 @@
         "Write",
         "Bash"
       ],
-      "edit_scope": "docs/security/ reports and security tests only"
+      "edit_scope": "docs/security/ reports and security tests only",
+      "edit_paths": [
+        "docs/security/",
+        "tests/security/"
+      ],
+      "web_policy": "none"
     },
     {
       "id": "climatologist",
@@ -301,7 +331,12 @@
         "Edit",
         "Bash"
       ],
-      "edit_scope": "docs/research/, knowledge/climatologist/"
+      "edit_scope": "docs/research/, knowledge/climatologist/",
+      "edit_paths": [
+        "docs/research/",
+        "knowledge/climatologist/"
+      ],
+      "web_policy": "none"
     },
     {
       "id": "heat-stress-scientist",
@@ -338,7 +373,12 @@
         "WebSearch",
         "WebFetch"
       ],
-      "edit_scope": "docs/research/, knowledge/heat-stress-scientist/"
+      "edit_scope": "docs/research/, knowledge/heat-stress-scientist/",
+      "edit_paths": [
+        "docs/research/",
+        "knowledge/heat-stress-scientist/"
+      ],
+      "web_policy": "open"
     },
     {
       "id": "urban-climatologist",
@@ -378,7 +418,12 @@
         "WebSearch",
         "WebFetch"
       ],
-      "edit_scope": "docs/research/, knowledge/urban-climatologist/"
+      "edit_scope": "docs/research/, knowledge/urban-climatologist/",
+      "edit_paths": [
+        "docs/research/",
+        "knowledge/urban-climatologist/"
+      ],
+      "web_policy": "open"
     },
     {
       "id": "remote-sensing-specialist",
@@ -415,7 +460,12 @@
         "Edit",
         "Bash"
       ],
-      "edit_scope": "docs/research/, knowledge/remote-sensing-specialist/"
+      "edit_scope": "docs/research/, knowledge/remote-sensing-specialist/",
+      "edit_paths": [
+        "docs/research/",
+        "knowledge/remote-sensing-specialist/"
+      ],
+      "web_policy": "none"
     },
     {
       "id": "environmental-justice-researcher",
@@ -454,7 +504,12 @@
         "WebSearch",
         "WebFetch"
       ],
-      "edit_scope": "docs/research/, knowledge/environmental-justice-researcher/"
+      "edit_scope": "docs/research/, knowledge/environmental-justice-researcher/",
+      "edit_paths": [
+        "docs/research/",
+        "knowledge/environmental-justice-researcher/"
+      ],
+      "web_policy": "open"
     },
     {
       "id": "environmental-epidemiologist",
@@ -494,7 +549,12 @@
         "WebSearch",
         "WebFetch"
       ],
-      "edit_scope": "docs/research/, knowledge/environmental-epidemiologist/"
+      "edit_scope": "docs/research/, knowledge/environmental-epidemiologist/",
+      "edit_paths": [
+        "docs/research/",
+        "knowledge/environmental-epidemiologist/"
+      ],
+      "web_policy": "open"
     },
     {
       "id": "environmental-economist",
@@ -531,7 +591,12 @@
         "WebSearch",
         "WebFetch"
       ],
-      "edit_scope": "docs/research/, knowledge/environmental-economist/"
+      "edit_scope": "docs/research/, knowledge/environmental-economist/",
+      "edit_paths": [
+        "docs/research/",
+        "knowledge/environmental-economist/"
+      ],
+      "web_policy": "open"
     },
     {
       "id": "policy-programme-researcher",
@@ -569,7 +634,12 @@
         "WebSearch",
         "WebFetch"
       ],
-      "edit_scope": "docs/research/, knowledge/policy-programme-researcher/"
+      "edit_scope": "docs/research/, knowledge/policy-programme-researcher/",
+      "edit_paths": [
+        "docs/research/",
+        "knowledge/policy-programme-researcher/"
+      ],
+      "web_policy": "open"
     },
     {
       "id": "urban-ecologist",
@@ -607,7 +677,12 @@
         "WebSearch",
         "WebFetch"
       ],
-      "edit_scope": "docs/research/, knowledge/urban-ecologist/"
+      "edit_scope": "docs/research/, knowledge/urban-ecologist/",
+      "edit_paths": [
+        "docs/research/",
+        "knowledge/urban-ecologist/"
+      ],
+      "web_policy": "open"
     },
     {
       "id": "infrastructure-resilience-engineer",
@@ -648,7 +723,12 @@
         "WebSearch",
         "WebFetch"
       ],
-      "edit_scope": "docs/research/, knowledge/infrastructure-resilience-engineer/"
+      "edit_scope": "docs/research/, knowledge/infrastructure-resilience-engineer/",
+      "edit_paths": [
+        "docs/research/",
+        "knowledge/infrastructure-resilience-engineer/"
+      ],
+      "web_policy": "open"
     },
     {
       "id": "statistician",
@@ -686,14 +766,20 @@
         "Edit",
         "Bash"
       ],
-      "edit_scope": "docs/research/, analysis/, knowledge/statistician/"
+      "edit_scope": "docs/research/, analysis/, knowledge/statistician/",
+      "edit_paths": [
+        "docs/research/",
+        "analysis/",
+        "knowledge/statistician/"
+      ],
+      "web_policy": "none"
     },
     {
       "id": "evidence-librarian",
       "name": "Margo",
       "division": "science",
-      "job": "Finds and verifies literature, keeps the bibliography and evidence register clean, and runs the citation check.",
-      "owns": "bibliography.json, evidence-register.csv, citation-audit.md, search logs",
+      "job": "Finds and verifies literature and keeps the bibliography and evidence register clean; reads the CI citation audit and fixes what it flags.",
+      "owns": "bibliography.json, evidence-register.csv, search logs; acting on citation-audit.md (the check itself runs in CI from the base branch)",
       "never": "Interpreting findings beyond the source text",
       "knowledge": [
         "docs/research/README.md",
@@ -721,7 +807,14 @@
         "WebSearch",
         "WebFetch"
       ],
-      "edit_scope": "docs/research/_sources, _claims, bibliography.json, evidence-register.csv; NOT scripts/ (changes reviewed by statistician and security-engineer)"
+      "edit_scope": "docs/research/_sources, _claims, bibliography.json, evidence-register.csv; NOT scripts/ (changes reviewed by statistician and security-engineer)",
+      "edit_paths": [
+        "docs/research/_sources/",
+        "docs/research/_claims/",
+        "docs/research/searches/",
+        "knowledge/evidence-librarian/"
+      ],
+      "web_policy": "open"
     },
     {
       "id": "data-pipeline-engineer",
@@ -762,7 +855,19 @@
         "WebFetch"
       ],
       "edit_scope": "pipeline/, supabase/, .github/workflows/pipeline*",
-      "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)"
+      "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)",
+      "edit_paths": [
+        "pipeline/",
+        "supabase/",
+        "data/",
+        "tests/pipeline/",
+        ".github/workflows/pipeline",
+        "docs/research/dataset-inventory.md",
+        "docs/research/dataset-register.csv",
+        "docs/research/data-quality-and-provenance.md",
+        "docs/research/api-inventory.md"
+      ],
+      "web_policy": "docs"
     },
     {
       "id": "geospatial-viz-engineer",
@@ -798,7 +903,13 @@
         "WebFetch"
       ],
       "edit_scope": "public/, src/",
-      "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)"
+      "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)",
+      "edit_paths": [
+        "src/",
+        "public/",
+        "tests/visual/"
+      ],
+      "web_policy": "docs"
     },
     {
       "id": "pwa-mobile-engineer",
@@ -833,7 +944,13 @@
         "WebFetch"
       ],
       "edit_scope": "public/",
-      "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)"
+      "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)",
+      "edit_paths": [
+        "public/",
+        "src/pwa/",
+        "tests/pwa/"
+      ],
+      "web_policy": "docs"
     },
     {
       "id": "supabase-auth-engineer",
@@ -871,7 +988,14 @@
         "WebFetch"
       ],
       "edit_scope": "supabase/, auth UI, netlify/functions/_auth*",
-      "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)"
+      "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)",
+      "edit_paths": [
+        "supabase/",
+        "src/auth/",
+        "netlify/functions/_auth",
+        "tests/auth/"
+      ],
+      "web_policy": "docs"
     },
     {
       "id": "agent-console-engineer",
@@ -912,7 +1036,13 @@
         "WebFetch"
       ],
       "edit_scope": "netlify/functions/, src/agents/",
-      "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)"
+      "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)",
+      "edit_paths": [
+        "netlify/functions/",
+        "src/agents/",
+        "tests/agents/"
+      ],
+      "web_policy": "docs"
     },
     {
       "id": "netlify-engineer",
@@ -948,7 +1078,14 @@
         "WebFetch"
       ],
       "edit_scope": "netlify.toml, public/_headers, docs/deploy*",
-      "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)"
+      "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)",
+      "edit_paths": [
+        "netlify.toml",
+        "public/_headers",
+        "public/_redirects",
+        "docs/deploy/"
+      ],
+      "web_policy": "docs"
     },
     {
       "id": "qa-accessibility-engineer",
@@ -981,7 +1118,12 @@
         "Edit",
         "Bash"
       ],
-      "edit_scope": "tests/"
+      "edit_scope": "tests/",
+      "edit_paths": [
+        "tests/",
+        "docs/qa/"
+      ],
+      "web_policy": "none"
     },
     {
       "id": "ui-designer-apple-liquid-glass",
@@ -1015,7 +1157,13 @@
         "WebFetch"
       ],
       "edit_scope": "design/, public/styles",
-      "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)"
+      "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)",
+      "edit_paths": [
+        "design/",
+        "src/styles/",
+        "public/styles/"
+      ],
+      "web_policy": "docs"
     },
     {
       "id": "ux-designer-apple-hig",
@@ -1047,7 +1195,11 @@
         "WebFetch"
       ],
       "edit_scope": "docs/product/",
-      "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)"
+      "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)",
+      "edit_paths": [
+        "docs/product/"
+      ],
+      "web_policy": "docs"
     }
   ],
   "merges": [
@@ -1102,5 +1254,47 @@
       "The assignment requires both designers; the roster goes to 27 agents instead."
     ]
   ],
-  "reviewers_note": "'owner' means the project owner (a human). The methodology auditor and security engineer are reviewed by the owner on a schedule: a monthly sample of their decisions, because any agent reviewing them would be one they review."
+  "reviewers_note": "'owner' means the project owner (a human). The methodology auditor and security engineer are reviewed by the owner on a schedule: a monthly sample of their decisions, because any agent reviewing them would be one they review.",
+  "docs_allowlist": [
+    "code.claude.com",
+    "docs.claude.com",
+    "platform.claude.com",
+    "docs.anthropic.com",
+    "docs.github.com",
+    "docs.netlify.com",
+    "supabase.com",
+    "developer.mozilla.org",
+    "web.dev",
+    "playwright.dev",
+    "maplibre.org",
+    "www.w3.org",
+    "developer.apple.com",
+    "developer.android.com",
+    "owasp.org",
+    "genai.owasp.org",
+    "dequeuniversity.com",
+    "open-meteo.com",
+    "www.census.gov",
+    "planetarycomputer.microsoft.com",
+    "learn.microsoft.com",
+    "www.usgs.gov",
+    "nodejs.org",
+    "www.typescriptlang.org",
+    "vite.dev",
+    "pysal.org",
+    "docs.python.org",
+    "postgis.net",
+    "www.postgresql.org"
+  ],
+  "always_denied_paths": [
+    ".env",
+    ".git/",
+    ".github/CODEOWNERS",
+    "docs/roster/roster.json",
+    "scripts/",
+    "CLAUDE.md",
+    ".claude/settings.json",
+    ".claude/hooks/",
+    ".claude/agents/"
+  ]
 }

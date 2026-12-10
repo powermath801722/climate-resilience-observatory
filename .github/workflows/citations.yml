@@ -1,7 +1,7 @@
-name: Citation check
+name: Research and governance checks
 on:
   pull_request:
-    paths: ["docs/research/**", "knowledge/**", "docs/roster/**", "scripts/**"]
+    paths: ["docs/research/**", "knowledge/**", "docs/roster/**", "scripts/**", ".claude/**", "CLAUDE.md"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -31,7 +31,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with: { name: citation-audit, path: "docs/research/citation-audit.*" }
-  roster:
+  governance:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -44,8 +44,15 @@ jobs:
           BASE_REF: ${{ github.base_ref }}
         run: |
           git fetch --depth=1 origin "refs/heads/${BASE_REF}"
-          git show FETCH_HEAD:scripts/render_roster.py > scripts/render_roster.py || echo "No base roster checker yet; using this branch's copy."
+          for f in render_roster.py build_agents.py validate_agents.py; do
+            git show "FETCH_HEAD:scripts/$f" > "scripts/$f" 2>/dev/null || echo "No base copy of $f yet; using this branch's copy."
+          done
+          git show FETCH_HEAD:.claude/hooks/agent_guard.py > .claude/hooks/agent_guard.py 2>/dev/null || true
       - name: Roster governance rules and generated documents are current
         run: |
           python3 scripts/render_roster.py
           git diff --exit-code docs/expert-roster.md docs/skills-matrix.md docs/collaboration-matrix.md || { echo "::error::Roster documents are out of date: run python3 scripts/render_roster.py and commit."; exit 1; }
+      - name: Agents, skills and guard hook are valid
+        run: |
+          pip install pyyaml==6.0.2
+          python3 scripts/validate_agents.py
