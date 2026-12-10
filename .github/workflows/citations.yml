@@ -1,0 +1,23 @@
+name: Citation check
+on:
+  pull_request:
+    paths: ["docs/research/**", "knowledge/**", "scripts/verify_citations.py", "scripts/build_bibliography.py"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Rebuild bibliography from division files
+        run: python3 scripts/build_bibliography.py
+      - name: Verify every citation against Crossref and OpenAlex
+        run: python3 scripts/verify_citations.py --strict
+      - name: Upload audit
+        if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: citation-audit, path: "docs/research/citation-audit.*" }

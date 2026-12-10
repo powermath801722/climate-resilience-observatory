@@ -1,0 +1,129 @@
+# Data architecture
+
+Status: proposed (2026-12-10). Database: Supabase Postgres with RLS on every table in exposed schemas; PostGIS enabled in schema
+`extensions` ([ADR-0004](decisions/ADR-0004-postgis-yes-limited.md)). Free-tier database cap is 500 MB, so large rasters and
+documents live in Storage or static release bundles, never in Postgres (see [platform-limits.md](platform-limits.md)).
+
+## 1. Principles
+
+1. **Every number has provenance.** Any metric shown on the map or in a claim traces to a `dataset_version` (inputs, code commit,
+   parameters, hashes) and any claim traces to a `source` and a location in that source.
+2. **Observation vs projection vs model output** is an explicit column, never inferred from a name.
+3. **Area-level only.** Tract metrics describe areas, not individuals (ecological-fallacy guard); the schema has no person-level
+   health data.
+4. **Immutable versions.** Dataset versions and claims are append-only; corrections create a new row that `supersedes` the old one.
+5. **Region is data.** `regions` and `geographies` make the pilot counties one configuration among many.
+6. **Agents write drafts, humans publish.** Agent-created rows enter with `review_status = 'draft'`; only `super_admin` (or a later
+   `editor` role) can set `published`.
+
+## 2. Provenance fields (shared column set)
+
+Applied to `sources`, `datasets`, `dataset_versions`, `claims`, `tract_metrics` where meaningful:
+
+| Column | Type | Meaning |
+|---|---|---|
+| `created_by` | uuid | `auth.users.id` of human, or null when created by an agent |
+| `created_by_agent` | text | agent id + prompt version, e.g. `heat-health-expert@2026-12-10` |
+| `agent_job_id` | uuid | job that produced the row |
+| `model_id` | text | exact Claude model id used, e.g. `claude-sonnet-5-5` |
+| `retrieved_at` | timestamptz | when the external content was fetched |
+| `retrieval_method` | text | `openalex`, `crossref`, `europepmc`, `pubmed`, `url_fetch`, `pipeline`, `manual` |
+| `verification` | text | `crossref` / `openalex` / `url` / `unverified` (same vocabulary as the research brief) |
+| `content_sha256` | text | hash of the fetched bytes (documents) or file (datasets) |
+| `review_status` | text | `draft` / `in_review` / `published` / `retracted` |
+| `reviewed_by`, `reviewed_at` | uuid, timestamptz | human reviewer |
+| `supersedes` | uuid | previous version of the same logical record |
+
+## 3. Tables
+
+### Reference and geography
+
+- **regions** `(id text pk, name, state_fips, county_fips text[], crs, bbox geometry(Polygon,4326), config jsonb)`
+- **geographies** `(geoid text, vintage int, region_id fk, geo_type text check in ('tract','block_group','county'), name,
+  geom geometry(MultiPolygon,4326) simplified, area_land_m2, pk (geoid, vintage))` — tract boundaries change by census vintage, so
+  vintage is part of the key.
+
+### Evidence library
+
+- **sources** — one row per citable work or dataset descriptor. CSL-JSON-compatible: `id text pk` (e.g. `lastname2019-keyword`),
+  `type`, `title`, `authors jsonb`, `institution`, `issued_year`, `container_title`, `doi` (lowercase, unique when present), `url`,
+  `study_design`, `evidence_class` (primary / systematic-review / meta-analysis / assessment / official-report / dataset /
+  technical-doc / commentary), `geography`, `findings_summary`, `limitations`, `division`, `retraction_status` (from Crossref
+  `update-to`), `storage_path` (PDF in Storage, if licence allows), plus provenance fields. Loaded from
+  `docs/research/_sources/*.json` by a CI-validated import.
+- **claims** — `claim_id text pk` (e.g. `heat-health-001`), `division`, `claim_text`, `source_id fk`, `location` (abstract / section),
+  `evidence_class`, `confidence` (high/moderate/low), `claim_type` (association / causal / descriptive / projection / intervention_effect),
+  `spatial_scope`, `temporal_scope`, `caveats`, provenance fields. Loaded from `docs/research/_claims/*.csv`.
+- **claim_links** `(claim_id, related_claim_id, relation in ('supports','contradicts','qualifies'))` for live disagreements.
+
+### Data products
+
+- **datasets** — logical dataset: `id`, `name`, `publisher`, `licence`, `url`, `variable_kind` (`observation` / `projection` /
+  `model_estimate` / `survey_estimate`), `measure` (e.g. `land_surface_temperature` vs `air_temperature` — never conflated),
+  `spatial_resolution`, `temporal_coverage`, `known_limitations`.
+- **dataset_versions** — `id uuid`, `dataset_id`, `version` (semver or `YYYY.MM.N`), `pipeline_commit_sha`, `pipeline_run_url`
+  (GitHub Actions run), `parameters jsonb`, `input_manifest jsonb` (each raw input URL + hash + retrieved_at), `output_manifest jsonb`
+  (files, hashes, sizes, storage paths), `qa_report jsonb`, `status` (`candidate` / `current` / `deprecated`), provenance fields.
+- **tract_metrics** — long format: `(dataset_version_id, geoid, vintage, metric, value numeric, moe numeric null, ci_low, ci_high,
+  n_obs, unit, period_start, period_end, flags text[])`. `moe` is required for ACS-style survey estimates; `flags` carry QA notes
+  (e.g. `cloud_contaminated`, `small_population`). Size is small (a few metrics x a few thousand tracts x few periods).
+
+### Projects and agents
+
+- **projects** — research projects/questions: `id`, `title`, `question`, `owner`, `status`, `region_id`.
+- **agents** — catalogue: `id`, `name`, `tier` (`lead` / `synthesis` / `extraction`), `default_model_id`, `effort`, `system_prompt_path`
+  (in repo), `prompt_version`, `allowed_tools text[]`, `can_propose_changes bool`.
+- **agent_conversations / agent_messages** — `role`, `content jsonb` (full Claude content blocks), `model_id`, `usage jsonb`
+  (input/output/cache tokens), `stop_reason`, `cost_usd_estimate`, `created_at`.
+- **agent_jobs** — see §4.
+- **agent_job_artifacts** — outputs of jobs: drafts, tables, candidate sources/claims (`kind`, `storage_path` or `content jsonb`).
+- **fetched_documents** — every external document an agent read: `url`, `final_url`, `http_status`, `content_type`, `content_sha256`,
+  `retrieved_at`, `bytes`, `storage_path`, `untrusted bool default true`, `injection_scan jsonb`. Lets reviewers see exactly what text
+  could have influenced an agent.
+
+### Change management and governance
+
+- **change_proposals** — `id uuid`, `agent_job_id`, `title`, `rationale`, `files jsonb` (path, operation add/modify/delete, new content
+  or patch, sha256), `diff_text`, `base_commit_sha`, `allowlist_check jsonb` (server result), `status` (`pending_review` / `rejected` /
+  `approved` / `pr_open` / `merged` / `closed` / `failed`), `approved_by`, `approved_at`, `github_branch`, `github_pr_number`,
+  `github_pr_url`, `ci_status`, `last_error`.
+- **audit_log** — append-only: `id bigserial`, `at timestamptz default now()`, `actor_user_id`, `actor_agent`, `action` (e.g.
+  `job.enqueue`, `proposal.approve`, `pr.create`, `kill_switch.on`, `role.grant`, `secret.rotate.noted`), `target_table`, `target_id`,
+  `request_ip`, `details jsonb`, `prev_hash`, `row_hash` (hash chain for tamper evidence). No UPDATE/DELETE grants to any role;
+  inserts only through a `security definer` function.
+- **app_settings** — singleton-ish key/value: `agents_enabled bool`, `proposals_enabled bool`, `max_concurrent_jobs`,
+  `daily_token_budget`, `current_data_release`. Read by every function on every request (kill switch).
+- **user_roles** — `(user_id, role in ('super_admin','editor','viewer'))`; writable only via migration or secret-key admin path.
+- **rate_limit_counters** — `(user_id, bucket, window_start, count)` for per-user limits beyond Netlify's per-IP rules.
+
+## 4. agent_jobs (queue) columns
+
+`id uuid pk, project_id, agent_id, requested_by, kind ('research'|'synthesis'|'proposal'|'pipeline_dispatch'),
+status ('queued'|'running'|'waiting_review'|'succeeded'|'failed'|'cancelled'), priority int, input jsonb, state jsonb (checkpoint),
+step int, max_steps int, attempts int, max_attempts int default 3, lease_owner text, lease_expires_at timestamptz,
+budget_tokens int, spent_input_tokens, spent_output_tokens, spent_usd numeric, idempotency_key text unique, last_error text,
+created_at, updated_at, finished_at`. Claiming uses an RPC with `FOR UPDATE SKIP LOCKED` (details in
+[ADR-0006](decisions/ADR-0006-job-queue-postgres-leases.md)).
+
+## 5. RLS summary
+
+| Table | anon | authenticated | super_admin | server (secret key) |
+|---|---|---|---|---|
+| regions, geographies, datasets, dataset_versions(status=current), tract_metrics, sources/claims (`published`) | select | select | all | all |
+| sources/claims (draft) | - | - | select/update | all |
+| projects | - | own rows | all | all |
+| agents, agent_* , fetched_documents, change_proposals | - | - | select (+ update status via RPC) | all |
+| audit_log | - | - | select | insert via function only |
+| app_settings, user_roles | - | - | select (update via RPC that also writes audit_log) | all |
+
+Role check helper: `is_super_admin()` SQL function reading `user_roles` for `auth.uid()`; index `user_roles(user_id)`. RLS policies are
+tested with pgTAP in CI (Supabase recommends pgTAP for policy tests).
+
+## 6. Files outside Postgres
+
+| Artifact | Location | Why |
+|---|---|---|
+| Release bundles (GeoJSON/PMTiles, CSV, manifest) | `data/releases/<v>/` in repo when small; Supabase Storage bucket `releases` (public read) when larger | static, cacheable; 50 MB per file on Supabase Free |
+| Raw satellite scenes, intermediates | not stored; re-fetched by pipeline (cached in Actions cache, 10 GB/repo) | reproducibility from manifest, storage limits |
+| Evidence PDFs | Storage bucket `evidence` (private), only when licence allows | copyright |
+| Agent artifacts | Storage bucket `agent-artifacts` (private) | size |
