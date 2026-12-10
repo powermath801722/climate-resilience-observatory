@@ -30,5 +30,13 @@ Last updated 2026-12-10. Do not paper over these; each names who can resolve it.
 13. Can the secret key reach the Auth admin API and mint a `super_admin` session (review R-a)? Resolve: Sol, then Vera.
 14. Roles `researcher` and `reviewer`: test-strategy §4.2 says they are not tested; they are created at step 11. Resolve: Quinn.
 
+## Added 2026-12-10 (step-11 follow-up)
+15. **Question 4, partly answered:** in the local test shim, `request.jwt.claims` drives `auth.uid()`. This holds for the shim
+    only; behaviour on the live Supabase stack is unverified. Resolve: supabase-auth-engineer on a real `supabase test db` run.
+16. **Test harness:** pgTAP via `bash tests/auth/run_local.sh` (local Postgres 16 plus the shim). Mutants serve as negative
+    controls. Design choice: `user_roles` holds a single role per user.
+17. **Deferred items:** C2/C9 (factor age and session checks) move to 12B; S9 (job cancellation) waits for `agent_jobs`;
+    the ADR-0020 publication RPCs wait for the sources and claims tables.
+
 ## Sources to add (for the evidence librarian)
 None. This role cites official documentation URLs, not literature.

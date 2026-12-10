@@ -6,8 +6,15 @@
 - **Security review (Vera, 2026-12-10): approve with conditions C1-C10** (`docs/security/step10-followup-review-2026-12-10.md`
   §1). The step-11 migrations do not ship until every condition is met, and the report template's "Enforcement" line does
   not change until C10 holds. **Item 6 is blocked** (finding F9). Revised the same day to write every condition and
-  finding F1-F9 into the items below; each is tagged with its id.
-- Amends ADR-0007 (publication right; and C1: the secret key cannot grant `super_admin`), `data-architecture.md` §1
+  finding F1-F9 into the items below; each is tagged with its id. **Re-check residuals RC1-RC3 (Vera, 2026-12-10)**
+  written the same day: RC1 and RC2 in items 4-5, RC3 in `design-review.md` §12.8.
+- **Step-11 alignment (Rowan, 2026-12-10, Vera K10, `docs/security/step11-security-review-2026-12-10.md`).** Item 4's
+  `user_roles` guard, grant path and trigger-function bullets now record what `supabase/migrations/` built: the guard
+  rejects every non-owner write except the sign-up insert of `user`; there is no role RPC; sign-up goes through
+  `private.provision_new_user`; every trigger function is `SECURITY INVOKER`. Items 1-3 and 5-8 (publication RPCs,
+  publication trigger, `publication_owner`) are **not built**: no table has `review_status` yet (`supabase/README.md`).
+- Amends ADR-0007 (publication right; C1: the secret key cannot grant `super_admin`; RC1: its "migration/admin RPC"
+  grant path becomes "migration or owner SQL editor script only"), `data-architecture.md` §1
   principle 6, §2, §2a, §3 (`user_roles`) and §5. Carries the methodology auditor's blocking finding B1 on
   `docs/research/report-template-and-flow.md` (S10 required controls 1-4) and red-team item 6 fix 2
   (`docs/research/audits/red-team.md`).
@@ -85,11 +92,40 @@
    - checks transitions against `data-architecture.md` §2a.
    - **Privileges (C5):** `TRUNCATE` is revoked from `anon`, `authenticated` and `service_role` on these tables (row
      triggers do not fire on `TRUNCATE`). None of them owns any table in item 1.
-   - **`user_roles` guard (C1, R-a):** a separate trigger on `user_roles` rejects any insert, update or delete of a
-     `super_admin` row unless it runs as the migration owner role. The secret key cannot grant `super_admin` (ADR-0007).
+   - **`user_roles` guard (C1, R-a; as built at step 11, stricter than first proposed).** The trigger
+     `user_roles_guard` (`private.guard_user_roles`, migration `20261210120100_roles_and_helpers.sql`) rejects **every**
+     insert, update or delete on `user_roles` unless `current_user` is the table owner, whatever the role, with one
+     exception: an `INSERT` of the literal role `user` (sign-up). `user_id` is immutable. `service_role` has `SELECT` only
+     on `user_roles`, and no API role has a write grant or policy, so the secret key can grant no role at all (ADR-0007).
+     Cascade deletes from `auth.users` run as the table owner and pass.
+   - **Sign-up provisioning.** The `auth.users` insert trigger `private.handle_new_user` (`SECURITY INVOKER`) calls
+     `private.provision_new_user` (`SECURITY DEFINER`, `search_path = ''`, in the unexposed `private` schema, EXECUTE
+     revoked from `PUBLIC`, `anon`, `authenticated`, `service_role` and granted only to `supabase_auth_admin`, the role
+     believed to insert into `auth.users`, *unverified* on the live project; if wrong, sign-up fails closed). It writes the
+     profile and the literal role `user`, takes no role argument and never reads a role from user or app metadata (RC1).
+   - **Role grant path (RC1; as built).** **Every** role change, `super_admin` and `researcher`/`reviewer`/back to `user`
+     alike, is made only by a migration or by the owner-run SQL editor scripts `supabase/manual/promote-super-admin.sql`
+     and `supabase/manual/set-role.sql` (the latter refuses `super_admin` and refuses to demote one), running as the
+     table owner. **No RPC, API route or function writes `user_roles`**, apart from the sign-up insert above. The optional
+     `super_admin`-only role RPC that the first draft of this item allowed (own `NOLOGIN` owner role) was **not built**,
+     and the guard would now reject it; adding one needs a new ADR and Vera's review. Reason for the owner-only rule: a
+     `SECURITY DEFINER` function owned by the migration owner (`postgres` on Supabase, *unverified*) runs with that owner as
+     `current_user` and would pass the trigger, reopening the grant path for any caller, including XSS in a
+     `super_admin` session. Each change is audited by an `INVOKER` trigger on `user_roles` through `private.audit_write`.
+   - **Trigger functions are `SECURITY INVOKER` (RC2; as built: every step-11 trigger function).** So `current_user` is
+     the role that ran the statement. A `SECURITY DEFINER` trigger function would always see its own owner and the check
+     would always pass (PostgreSQL behaviour, *unverified*). Privileged work a trigger needs sits in a separate definer
+     function that the API cannot call: `private.provision_new_user` (above) and `private.audit_write` (runs only inside a
+     trigger; granted to `authenticated`, `service_role` and `supabase_auth_admin`, so an auth-user delete can fire the
+     audit trigger). Vera V10 (an `audit_write` forgery path by direct SQL login) is open, to close before step 12B.
+   - **Review attribution (step 11, `submissions`).** `submissions.reviewed_by` has **no FK** to `auth.users` (B3b:
+     attribution outlives the account, like `audit_log.actor_user_id`) and is forced to the caller by an `INVOKER`
+     trigger. Nobody, `super_admin` included, reviews their own submission; whether to keep that tightening is open owner
+     decision **D2** (Vera recommends keeping it). The item-3 rule "the caller is not the human submitter" follows the
+     same principle for reports.
 
    Consequence: secret-key **code paths** (`service_role`: every agent job, the worker, `db-sync`, sync functions)
-   cannot publish, delete a public row, or grant `super_admin`. Agent and background code never receives a user's access
+   cannot publish, delete a public row, or grant any role (`super_admin` included). Agent and background code never receives a user's access
    token (ADR-0015 item 2 passes ids only), and sync functions never forward one (C8). A deliberate secret-key holder and
    the owner's SQL editor are outside these controls (Context; F1).
 5. **pgTAP tests (gate: step-11 CI; none has run).** For each table in item 1, as {`anon`, every role in `user_roles`, an
@@ -101,7 +137,15 @@
    - C5/F2: `DELETE` of a public-state row rejected for every caller; `TRUNCATE` denied to `anon`, `authenticated`,
      `service_role`; no item-1 table owned by those roles; `service_role` cannot `ALTER TABLE` or set
      `session_replication_role`; no exposed function is `SECURITY DEFINER` with dynamic SQL except a reviewed list;
-   - C1: a `service_role` insert of a `super_admin` row into `user_roles` fails;
+   - C1: a `service_role` insert of a `super_admin` row into `user_roles` fails, and so does an update that changes a
+     row to or from `super_admin`;
+   - C1 as built (required): a `service_role` or `authenticated` insert, update or delete of any `user_roles` row
+     fails, `super_admin` included; only the table owner and the sign-up insert of `user` pass. Step-11 cases are in
+     `tests/auth/01_catalog.sql`, `02_roles_rls.sql`, `03_signup.sql`, `08_auth_role_paths.sql`; they ran only on the
+     local shim (`supabase/README.md`), not in CI against Supabase;
+   - RC1: no function in an exposed schema writes `user_roles`; `provision_new_user` is not executable by `anon`,
+     `authenticated` or `service_role`;
+   - RC2: every trigger function has `pg_proc.prosecdef = false` (step 11: `tests/auth/01_catalog.sql`);
    - C6/F3: a stale `content_sha256` is rejected; a content edit on a `ready` row returns it to `in_review`;
    - F6: a `supersedes` pointer to another logical record or table is rejected;
    - F7: a `service_role` write to `reviewed_by` or `reviewed_at` is rejected;
@@ -131,7 +175,7 @@
 
 ## Consequences
 - Secret-key code paths (agent jobs, worker, `db-sync`, sync functions) cannot publish, delete a published row or grant
-  `super_admin`, even with a bug or a compromised dependency; publishing costs one human action per report or import
+  any role, even with a bug or a compromised dependency; publishing costs one human action per report or import
   batch.
 - **Not covered (F1, R-a; residuals Vera accepts):** a person deliberately holding the secret key can still publish by
   minting an identity through the Auth admin API (Vera: assume yes, *unverified*); C1 and C2 raise the cost and C3 makes

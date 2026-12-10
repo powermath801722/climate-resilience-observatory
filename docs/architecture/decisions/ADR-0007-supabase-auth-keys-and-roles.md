@@ -1,7 +1,16 @@
 # ADR-0007: Supabase Auth with email and Google, publishable/secret keys, DB-held roles
 
 - Status: accepted (proposed 2026-12-10)
-- Amended by: [ADR-0017](ADR-0017-role-to-route-deny-by-default.md) (proposed 2026-12-10: role-to-route table, unknown roles denied). Until accepted, this ADR stands unchanged.
+- Amended by: [ADR-0017](ADR-0017-role-to-route-deny-by-default.md) (proposed 2026-12-10: role-to-route table, unknown roles denied)
+  and [ADR-0020](ADR-0020-publish-enforcement.md) item 4 (proposed 2026-12-10, Vera RC1: `super_admin` is granted only by
+  migration or the owner's SQL editor script, **never by an RPC**; other roles may use a `super_admin`-only RPC with
+  `audit_log`). Until accepted, this ADR stands unchanged.
+- Step-11 build note (Rowan, 2026-12-10, Vera K10): what `supabase/migrations/` actually built is narrower than the
+  Decision line below, and ADR-0020 item 4 now records it. Roles are `user`, `researcher`, `reviewer`, `super_admin` in
+  `user_roles`; sign-up inserts `user` via `private.provision_new_user`; **every** role change is an owner-run SQL editor
+  script (`supabase/manual/promote-super-admin.sql`, `set-role.sql`) or a migration; there is **no admin RPC**, and the
+  secret key (`service_role`) has read-only access to `user_roles` (a guard trigger rejects every other writer). The
+  Decision text below is left as accepted; the ADR-0020 amendment governs once accepted.
 
 ## Context
 Users sign in by email or Google. Supabase now issues publishable keys (`sb_publishable_...`, safe in clients, limited by RLS) and

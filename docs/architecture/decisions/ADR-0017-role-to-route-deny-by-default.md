@@ -20,8 +20,8 @@
 
 ## Decision
 1. **Role-to-route table** (server-checked after `ENV_OK` and JWT, ADR-0012). "Other role" means every role in
-   `user_roles` other than `super_admin` (today `editor`, `viewer`; at step 11 possibly `user`, `researcher`,
-   `reviewer`) and any unknown string. The codes shown apply while both switches allow; when `AGENTS_ENABLED` is off,
+   `user_roles` other than `super_admin` (as built at step 11: `user`, `researcher`, `reviewer`) and any unknown
+   string. The codes shown apply while both switches allow; when `AGENTS_ENABLED` is off,
    every `agents` and `proposals` route returns the generic `503` to every caller first (ADR-0012 item 6).
 
 | Route | Scope (ADR-0012 item 5) | `super_admin` | other role | anonymous |
@@ -36,6 +36,11 @@
 2. **Roles.** Step 11 may create the roles the owner's BUILD-PLAN names. None of them gains any right on an agent,
    approval or admin route, or on any RPC in item 6, until a new ADR lists it in this table with its RLS policies and its
    per-user daily limits. Mapping `researcher`/`reviewer` onto `editor`/`viewer` is not done here (owner decision 8).
+   **As built at step 11 (2026-12-10, Vera K10):** `user_roles.role` is one of `user` (sign-up default), `researcher`,
+   `reviewer`, `super_admin`; `editor`/`viewer` are not in the schema. The non-`super_admin` roles have rights only on
+   `submissions` (`researcher` submits, `reviewer` reviews others' submissions; nobody reviews their own, owner decision
+   D2) and on their own `profiles` row; no agent, approval or admin route or RPC. Role changes are owner SQL scripts only
+   (ADR-0020 item 4; `data-architecture.md` §3).
 3. The role check compares against an explicit allow-set per route; it never uses "role is not viewer".
 4. **`public` scope** (Vera S6; gate: before the first `public` function is written, step 12A or 12B, whichever builds
    the live-weather proxies first):

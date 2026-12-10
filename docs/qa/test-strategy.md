@@ -27,7 +27,7 @@
 | L1 | Unit | Pure logic: unit conversions (NWS degF/degC, Landsat scale factor), label builder, ACS MOE retention, allow-list, retry policy, claim linter | Vitest or equivalent (software-architect to choose) | `src/**`, `pipeline/tests/` | live (no dependency replaced) |
 | L2 | Data contract | Each release file: columns, units, GEOID format (11-digit tract), vintage, sidecar metadata fields (source, retrieval date, version, units, resolution, transformations, limits), missing stays missing | pipeline tests against saved samples in `docs/research/samples/` | `pipeline/tests/` | live on saved samples; samples are fixtures, so say "fixture" in the report |
 | L3 | Integration | Functions against a local Supabase stack: role matrix, kill-switch matrix, approval flow, HMAC invocation tokens | local Supabase CLI stack | `tests/integration/` | live against local stack for the property under test; Claude and GitHub replaced, classified per section 9 |
-| L4 | pgTAP / RLS | Per role (`anon`, `authenticated` with no `user_roles` row, `viewer`, `editor`, an unknown role string, `super_admin`; ADR-0017, `researcher` is not created) allowed and denied reads and writes on every table, plus catalog tests (4.2) | pgTAP | `supabase/tests/` | live |
+| L4 | pgTAP / RLS | Per role (`anon`, `authenticated` with no `user_roles` row, `user`, `researcher`, `reviewer`, an unknown role string, `super_admin`; ADR-0007 as amended, ADR-0017) allowed and denied reads and writes on every table, plus catalog tests (4.2) | pgTAP | `supabase/tests/` | live |
 | L5 | Playwright e2e | User flows in a real browser, Chromium and WebKit | `@playwright/test` | `tests/e2e/` | live; network to third parties blocked |
 | L6 | Axe scan | Automatable WCAG failures on every route and key state | `@axe-core/playwright` `AxeBuilder`, tags `wcag2a, wcag2aa, wcag21a, wcag21aa, wcag22aa` | `tests/a11y/` | live |
 | L7 | Visual regression | Unintended layout, legend, colour-scale and label changes at 320, 768, 1280 CSS px | Playwright screenshots, per-browser baselines | `tests/visual/` | live; baselines are reviewed by Sable |
@@ -55,7 +55,7 @@ it needs the amendment in decision D5.
 - **Evidence library:** filters (division, year, design, evidence class, geography) return counts equal to a direct query of the
   mirror; every record has a DOI link or a stated reason it has none.
 - **Transparency pages and footer:** all eight pages reachable from the footer on every route.
-- **Agents (Release 2):** `super_admin` only; `editor`, `viewer` and unknown roles get 403 (ADR-0017; section 4.8).
+- **Agents (Release 2):** `super_admin` only; `user`, `researcher`, `reviewer` and unknown roles get 403 (ADR-0017; section 4.8).
 
 ## 3. Science tests
 
@@ -106,8 +106,8 @@ by automation".
 - These tests run on fixtures. In reports they are "live on fixture data", never "live API".
 
 ### 4.2 pgTAP / RLS
-- Roles under test (ADR-0017): `anon`, `authenticated` with no `user_roles` row, `viewer`, `editor`, an unknown role string,
-  `super_admin`. `researcher` and `reviewer` are not created, so they are not tested until an ADR adds them (TM-A4).
+- Roles under test (ADR-0017): `anon`, `authenticated` with no `user_roles` row, `user`, `researcher`, `reviewer`, an unknown role string,
+  `super_admin` (the step-11 roles; ADR-0007 as amended). Non-admin roles are all denied admin tables and routes (TM-A4).
 - For each table and each role: select, insert, update, delete allowed or denied, per `docs/architecture/security-architecture.md`.
 - `anon` and `authenticated` have no access to admin tables; `service_role`-only objects unreachable with the publishable key.
 - Roles are read from the server-side table, not a client claim (see the metadata-forgery test in 4.8, row R3).
@@ -116,11 +116,11 @@ by automation".
   separate test.
 - **Two-user isolation:** user A against user B's rows for select, update and delete; insert with `user_id = B` is rejected
   (`WITH CHECK`). Workspace tables get the same set once they exist.
-- **Realtime (TM-A5, platform behaviour unverified, so it must be tested):** a `viewer` subscribed to `agent_jobs` receives no
+- **Realtime (TM-A5, platform behaviour unverified, so it must be tested):** a `user` subscribed to `agent_jobs` receives no
   rows. Runs against the local stack; if the local stack cannot show Realtime behaviour, the report says "not run".
 - **Catalog tests (fail if a future migration forgets the control; none depends on a table list written in advance):**
   1. every table in an exposed schema has `rowsecurity = true` (query `pg_class`/`pg_tables`);
-  2. every view in an exposed schema is `security_invoker` (an ordinary view runs as its owner and can bypass RLS; Vera
+  2. (12A item: vacuous until a view exists and no mutant covers it yet; add the view mutant in step 12A) every view in an exposed schema is `security_invoker` (an ordinary view runs as its owner and can bypass RLS; Vera
      flagged this as unverified against current Supabase docs, so the test is written from the docs and records the doc date);
   3. every `security definer` function has a fixed `search_path` in `proconfig` (TM-A2);
   4. `audit_log` has no UPDATE or DELETE privilege or policy for any role, and the hash-chain verifier (security-architecture
@@ -130,7 +130,7 @@ by automation".
   every denial test stays green. Mutants are therefore:
   | Mutant | Must turn red |
   |---|---|
-  | `ALTER TABLE ... DISABLE ROW LEVEL SECURITY` on an admin table | the denial tests for `anon`, `authenticated`, `viewer`; catalog test 1 |
+  | `ALTER TABLE ... DISABLE ROW LEVEL SECURITY` on an admin table | the denial tests for `anon`, `authenticated`, `user`; catalog test 1 |
   | replace one policy with `USING (true)` | the two-user isolation and non-admin denial tests for that table |
   | `GRANT` write on `user_roles` or `app_settings` to `authenticated` | the denied-writes tests |
   | recreate a view without `security_invoker` | catalog test 2 |
@@ -203,18 +203,18 @@ asserts the named test fails; if a mutant leaves the suite green, the job fails.
 - Routes from the ADR-0017 table: `POST /api/agents/chat`, `/api/jobs` (enqueue and status), `POST /api/proposals/:id/approve`,
   `GET` and `POST /api/admin/kill-switch`, and every other function endpoint (the matrix is generated from the enumerated
   function list, so a new function without a row fails).
-- Callers: anonymous, malformed token, expired token, wrong-project token, **metadata-forged** (see below), `viewer`,
-  `editor`, unknown role string, `super_admin`. Expected: the first four `401`; `viewer`, `editor`, unknown and
+- Callers: anonymous, malformed token, expired token, wrong-project token, **metadata-forged** (see below), `user`,
+  `researcher`, `reviewer`, unknown role string, `super_admin`. Expected: the first four `401`; `user`, `researcher`, `reviewer`, unknown and
   metadata-forged `403`; `super_admin` allowed (subject to the kill switch). The role check uses an explicit allow-set per
-  route and never "role is not viewer" (ADR-0017 item 3); a fixture with an unknown role string guards that.
+  route and never "role is not user" (ADR-0017 item 3); a fixture with an unknown role string guards that.
 - **Metadata forgery:** a user calls `auth.updateUser({ data: { role: 'super_admin' } })` on themselves, holds no
   `user_roles` row, and still gets `403` on every admin route. (That a user can write their own `user_metadata` is stated by
   Vera as unverified here; I verify it against current Supabase docs before writing the test, and the test is written to
   pass regardless of the answer.)
 - The `/agents` UI page is **not** the target: hiding a page is cosmetic. The target is the function endpoints and the
   database. A UI test only checks that the page offers nothing to a non-admin.
-- Negative control (mutant): delete the role check in `_lib/auth.ts`, or replace the allow-set with "not viewer" -> the matrix
-  goes red for `editor`, unknown, metadata-forged.
+- Negative control (mutant): delete the role check in `_lib/auth.ts`, or replace the allow-set with "not user" -> the matrix
+  goes red for `researcher`, `reviewer`, unknown, metadata-forged.
 
 #### 4.8.3 Kill switch: tests T1 to T10 from the decision, verbatim, with on/off terms (L1, L3, static)
 
@@ -225,12 +225,12 @@ calls", is live; the replaced dependency is listed).
 - **T1 Unit `parseAgentsEnabled`:** `"true"` gives allowed (switch OFF). `undefined`, `""`, `"false"`, `"TRUE"`, `" true"`,
   `"true\n"`, `"1"`, `"yes"`, `"on"`, `"null"` give stopped (switch ON). A getter that throws gives stopped.
 - **T2 Integration matrix** (local Supabase stack with real Auth; Anthropic and GitHub replaced), for each covered sync route:
-  callers {anonymous, malformed token, expired token, viewer, editor, `super_admin`} x environment {`true`, `false`, missing,
+  callers {anonymous, malformed token, expired token, `user`, `researcher`, `reviewer`, `super_admin`} x environment {`true`, `false`, missing,
   and every malformed value from T1} x database flag {on, off, unreachable}.
   - Environment not exactly `true` (switch ON): `503` with identical body bytes for every caller, **zero** calls to the Auth
     spy, the database spy, Anthropic and GitHub. Byte-compare the generic `503` (status, body and headers) across callers so
     the oracle carries one bit and no more; there is no `Retry-After`, reason, time or deploy id.
-  - Environment `true` (switch OFF): anonymous, malformed and expired give `401`; `viewer` and `editor` give `403` whatever
+  - Environment `true` (switch OFF): anonymous, malformed and expired give `401`; `user`, `researcher` and `reviewer` give `403` whatever
     the database flag says; `super_admin` gets `200`/`202` (flag on), `503 {"error":"disabled"}` (flag off) or
     `503 {"error":"unavailable"}` (`app_settings` unreachable).
   - **Both switches must agree:** the database flag cannot re-enable what the environment stopped (environment ON, flag
@@ -240,7 +240,7 @@ calls", is live; the replaced dependency is listed).
     spy and a row count both assert this.
   - Function response headers on every case: `Cache-Control: no-store`, `X-Content-Type-Options: nosniff`,
     `Content-Type: application/json`, set in function code (decision section 4).
-- **T3 Exempt endpoint (`admin-kill-switch`):** anonymous `401`, `viewer` and `editor` `403`, `super_admin` `200` in every
+- **T3 Exempt endpoint (`admin-kill-switch`):** anonymous `401`, `user`, `researcher` and `reviewer` `403`, `super_admin` `200` in every
   environment state; turning a flag on while the environment is ON (stopped) reports `effective: false`; turning a flag off is
   always allowed. Includes the ADR-0012 item 9 pre-filter: a missing or malformed bearer returns `401` with zero Auth calls,
   and no audit row on any failure.
@@ -601,8 +601,8 @@ is a test result; no test has run.
 | B4 | Value-prefix scan over `dist/` incl. maps, `sw.js`, HTML; front-end env allow-list static test; negative control through a bundler-prefixed fake `sb_secret_FAKE...`; same scan in the Netlify production build (hand-off to netlify-engineer); scanners never print matches (asserted) | 4.8.8, 8 item 10 |
 | M1 | Split into (a) deterministic harness tests with mutants and (b) live adversarial set, not run in CI; T4(g) "run in CI" conflict surfaced; method of live runs left to owner (D7) | 4.8.6, 11 D7 |
 | M2 | Allow-list cases now cover all of section 5 (denials, deny-by-default, canonicalisation, modes, limits, deny-wins, new-tests-only), at creation, approval and CI `allowlist-check` (base-branch copy proof) | 4.8.4 |
-| M3 | Roles per ADR-0017; callers incl. metadata-forged, viewer, editor, unknown; kill-switch endpoint added; target is endpoints, not the `/agents` page; pgTAP denied writes to `user_roles`, `app_settings`, admin RPCs | 2 (L4), 4.2, 4.8.2 |
-| M4 | Two-user select, update, delete, `WITH CHECK` insert; Realtime viewer subscription (flagged unverified); workspace tables when they exist | 4.2 |
+| M3 | Roles per ADR-0017; callers incl. metadata-forged, user, researcher, reviewer, unknown; kill-switch endpoint added; target is endpoints, not the `/agents` page; pgTAP denied writes to `user_roles`, `app_settings`, admin RPCs | 2 (L4), 4.2, 4.8.2 |
+| M4 | Two-user select, update, delete, `WITH CHECK` insert; Realtime user subscription (flagged unverified); workspace tables when they exist | 4.2 |
 | M5 | Renderer, XSS, exfiltration e2e with request listener, CSP, `rel`, and response-header assertions | 4.8.7 |
 | M6 | Workflow lint (permissions, `pull_request_target`, `secrets.*`); judge files run from base branch; repository, diff, proposal and PR-body secret scans; dependencies (decision D, PAT-triggered workflows) stated in section 8 | 4.8.9, 4.8.8, 8 |
 | M7 | Classification by what the claim depends on; per-control coverage table (mocked-only = not met for security sign-off); mock-marker lint; formatter changes proposed (the formatter is under `knowledge/`, outside my paths, so routed through Kai) | 4.3, 9 |

@@ -1,3 +1,4 @@
+-- SUPERSEDED (step 11) by the real, tested suite in tests/auth/ and supabase/migrations/. Kept for history; do not copy.
 -- ILLUSTRATIVE pgTAP SKETCH. NOT RUN. Pairs with 01-user-roles-migration.illustrative.sql.
 -- Real location would be supabase/tests/user_roles_rls_test.sql, run with `supabase test db` on the local stack.
 -- Impersonation pattern from https://supabase.com/docs/guides/database/postgres/row-level-security (retrieved 2026-12-10).

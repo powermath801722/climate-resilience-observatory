@@ -262,3 +262,31 @@ Every Supabase Auth, JWT-claim, Postgres-privilege and logging behaviour marked 
 and paused-site behaviour; NWS API parameters; SAS parameter names; geocoder terms. To close them, Kai can route
 official-documentation reads to a research agent, or to Sol for Supabase and Nico for Netlify. Until then, the pgTAP and
 Playwright tests listed above are the intended proof.
+
+---
+
+## Re-check (Vera, 2026-12-10): conditions as written by Rowan
+
+**Scope.** I checked only that each condition and finding is written faithfully and gated correctly. I read the working-tree
+diffs of ADR-0020, ADR-0014 item 3, ADR-0017 item 6, `data-architecture.md` §1, §2, §2a, §3, §5,
+`deployment-architecture.md` §6-§7, `security-architecture.md` §1, T8, T15, §5, §6, §8, `design-review.md` §12.6-§12.8,
+`research-pipeline.md` step 5, `system-architecture.md` §7 and the plan file. Nothing is built, so **no test ran**.
+Commands: `git diff` on those files; `grep` for `TM-J8` (it exists, threat model line 112), for "enforce" in
+`report-template-and-flow.md`, and for the role-grant path in ADR-0007; `git diff --quiet` on the report template and
+ADR-0007 (both unchanged).
+
+**Verdict: faithful.** C1-C10, F1-F9, D1-D4, U1-U3 and the item-10 recommendation appear in the named documents with
+their ids, my wording and the *unverified* labels intact. The design-review §12.8 table maps every id correctly. Gates are
+correct: the step-11 migrations for C1-C9; CI run plus my re-check for C10 (the template's "not yet technically enforced"
+line is unchanged, as it must be); ADR-0020 item 6 **blocked** until decision D plus a GitHub App or second code owner;
+the published-reports path is on the §5 deny-list; item 10 is recorded as a recommendation only, with ADR-0018 item 4
+correctly left unamended until the owner decides. The minor `research-pipeline.md` wording is fixed. My conditions stand
+as written. I am not signing off the controls themselves, because nothing has been built or tested.
+
+**Residuals found on re-check (precision gaps in my own C1/C4 wording; gate: step-11 migrations).**
+
+| # | Severity | Problem | Fix (Sol at step 11; pgTAP) |
+|---|---|---|---|
+| RC1 | Major | C1 says "unless it runs as the migration owner role". ADR-0007 (unchanged) and `data-architecture.md` §5 still allow a `super_admin` grant through an "admin RPC with audit". A `SECURITY DEFINER` RPC owned by the migration owner (`postgres` on Supabase, *unverified*) runs with that owner as `current_user`, so it passes the C1 trigger. Any such function that writes `user_roles` reopens the grant path, including for an XSS in a `super_admin` session. | Choose one rule. Either `super_admin` rows change **only** by migration, so the admin RPC handles `editor` and `viewer` only, and ADR-0007 line 16 is amended. Or role grants use a dedicated `NOLOGIN` owner, as C4 does. pgTAP: no exposed function owned by the migration owner writes `user_roles`. |
+| RC2 | Minor | C1 and C4 test `current_user` inside trigger functions. If a trigger function is itself `SECURITY DEFINER`, `current_user` is always that function's owner, and the check always passes (PostgreSQL behaviour, *unverified*). | The trigger functions are `SECURITY INVOKER`. pgTAP asserts `prosecdef = false` for them. |
+| RC3 | Minor | The item-10 summary in §12.8 drops two conditions from my recommendation. The tests must pass before the P09 privacy copy ships, and Wren writes the privacy line only from what those tests verified. | Add both conditions when the owner decides item 10. |

@@ -1,6 +1,6 @@
 # Status
 
-Updated 2026-12-10 (step 10).
+Updated 2026-12-10 (step 11).
 
 | Guide step | State | Where |
 |---|---|---|
@@ -15,7 +15,8 @@ Updated 2026-12-10 (step 10).
 | 8 Knowledge folders | Done: 27 folders + shared glossary, 59 examples (31 runnable, all reproduce), audited intervention grades, cross-review applied | `knowledge/`, `knowledge/COVERAGE.md`, `docs/research/audits/` |
 | 9 Brains and personalities | Done: model IDs verified; 7 Opus (high), 20 Sonnet (10 high, 10 medium); personalities written for independence | `docs/agent-brains.md`, `docs/agent-personalities.md`, `docs/model-selection-policy.md` |
 | 10 Interviews | Done: rounds A, B, C and red team; every output independently reviewed, one revision each, all blocks cleared on re-check. Nothing built | `docs/research/interviews/round-a/`, `docs/research/scientific-design-review.md`, `docs/architecture/design-review.md`, ADR-0012..0019, `docs/product/`, `docs/qa/`, `design/`, `docs/research/audits/red-team.md` |
-| 11 Login and roles | In progress: owner said go on 2026-12-10; running in this session | `docs/BUILD-PLAN.md` |
+| 11 Login and roles | Done in the repo, tested locally; security sign-off with conditions. NOT yet applied to the live Supabase project (owner step) | `supabase/`, `src/auth/`, `netlify/functions/_auth/`, `tests/auth/`, `docs/security/step11-security-review-2026-12-10.md`, `docs/qa/step11-test-report-2026-12-10.md` |
+| 12 Build | Next: waits for the owner's go | `docs/BUILD-PLAN.md` |
 
 ## Step 6 review record
 
@@ -86,6 +87,52 @@ Wave 4 (nested orchestrator runs were handed back early by the platform; their p
   examples reproduce), build_bibliography (404 sources, 395 claims). `verify_citations.py` not run (no sources added).
 - **Not done / unverified:** nothing built or tested; no web documentation re-read for most platform facts (DNS failures
   on several allow-listed hosts); no CVD simulation; Mermaid diagrams not rendered.
+
+## Step 10 follow-up record (owner: "address each step fully")
+
+- Every agent-fixable residual from step 10 was routed and closed; log in `docs/plans/2026-12-10-step10-followup.md`.
+- All six Round A answers revised once (D20) and accepted on the auditor's re-check with residuals; nothing contested
+  (`docs/research/audits/round-a-answers-recheck-2026-12-10.md`).
+- Auditor rulings (`docs/research/audits/step10-rulings-2026-12-10.md`): no LST sort on single-summer snapshots, bands
+  from simulated rank distributions, fixed °C breaks; HeatRisk = Forecast chip + experimental badge; on-screen wording
+  "Certainty of evidence"; two-line value card with no "±". Applied to page specs, design and QA tests.
+- New ADR-0020 (publication only by a human super_admin; secret-key code paths cannot publish; PR publish path blocked
+  until decision D plus a GitHub App identity or second code owner). Security conditions C1-C10 written in and re-checked.
+- Palette checker: 0 FAIL, 2 waivers accepted by QA, rejected colours parked. D21: 40 of 61 duplicated source records
+  have differing findings (`docs/research/searches/d21-dropped-findings-2026-12-10.md`). Three CVD sources verified.
+- Proposals waiting for the owner (owner-only files): `docs/roster/proposals/2026-12-10-step10-skill-updates.md`
+  (secure-development step 2, remote-sensing step 8); warnings/cooling-centre claim rule
+  (`docs/research/warnings-cooling-wording-proposal.md`); red-team claim-rule edits.
+
+## Step 11 record
+
+- **Built (repo only):** migrations `supabase/migrations/20261210120100..120500` (user_roles with roles user/researcher/
+  reviewer/super_admin, profiles without a role column, app_settings with the S9 trigger, append-only hash-chained
+  audit_log, submissions); owner scripts `supabase/manual/promote-super-admin.sql` and `set-role.sql` (the only way to
+  change any role); server role check `netlify/functions/_auth/authorize.mjs` (token verified, role read from the
+  database, issuer and audience checked); browser flows `src/auth/client.mjs` (email sign-up/confirm/log-in/log-out/reset,
+  Continue with Google; publishable key only). Workspace and agent tables deferred to 12B (`supabase/README.md`).
+- **Tests that ran (main session reproduced each):** pgTAP 229/229 pass and 21/21 mutants killed; owner-script test
+  22/22; security probes 40/40 (`tests/security/step11/`); node 111/111 and 6/6 node mutants killed. All database results
+  are from local Postgres 16 with a Supabase **shim**, not the live project; node results are **mocked**.
+- **Reviews:** security blocked once (secret key could change researcher/reviewer roles; promote script broken on PG16;
+  account deletion failed), all fixed; re-check: **sign-off with conditions**. QA independent run and gaps closed.
+- **Schema size:** about 184 kB empty (ADR-0010).
+- **Not done:** migrations not applied to the live Supabase project; Supabase/Google console setup; no sign-in UI
+  (step 12); live supabase-js behaviour unverified (supabase.com unreachable from this session).
+
+## Decisions raised in step 11
+
+1. **Apply the migrations to the live project** ("Climate Research Observatory", ref `falvyfrlmeeztvxnhswc`): yes/no, and
+   then run the suites against the real stack before any second account exists (security K1).
+2. **Self-review rule (D2):** nobody, including super_admin, may review their own submission (built; security recommends
+   keeping it) or super_admin may (your original prompt).
+3. **MFA for super_admin writes:** `app_settings.require_mfa_super_admin` defaults on (aal2); keep or relax.
+4. **Secret scan in CI (K8):** add `tests/auth/bundle_secret_scan.mjs` to CI before the first deployed build (`.github` is
+   owner-only).
+5. Console steps for you (from BUILD-PLAN, detailed in `src/auth/README.md`): Supabase URL configuration and redirect
+   URLs; Google Auth Platform client; paste client id/secret into Supabase; add your Gmail as a test user; run
+   `promote-super-admin.sql` with your email.
 
 ## Decisions raised in step 10 (one list)
 

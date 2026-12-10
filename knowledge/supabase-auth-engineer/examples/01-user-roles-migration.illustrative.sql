@@ -1,3 +1,4 @@
+-- SUPERSEDED (step 11) by the real, tested suite in tests/auth/ and supabase/migrations/. Kept for history; do not copy.
 -- ILLUSTRATIVE ONLY. NOT APPLIED ANYWHERE. NOT RUN (no Postgres server in the knowledge-building session).
 -- Purpose: show the shape of the step-11 user_roles migration that ADR-0007 and data-architecture.md §3/§5 describe.
 -- Patterns follow https://supabase.com/docs/guides/database/postgres/row-level-security (retrieved 2026-12-10):
