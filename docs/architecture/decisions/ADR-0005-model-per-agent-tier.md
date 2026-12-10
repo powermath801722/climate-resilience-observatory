@@ -1,6 +1,6 @@
 # ADR-0005: Claude model per agent tier
 
-- Status: proposed (2026-12-10); the human decides the cost/quality trade-off
+- Status: accepted by the project owner (2026-12-10), see ADR-0009
 
 ## Context
 Agents differ: a lead/expert agent that converses with the super_admin and drafts change proposals; synthesis agents that write

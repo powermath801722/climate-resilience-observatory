@@ -1,0 +1,1042 @@
+{
+  "version": "2026-12-10",
+  "notes": "Source of truth for docs/expert-roster.md, docs/skills-matrix.md, docs/collaboration-matrix.md. Regenerate with python3 scripts/render_roster.py. Personalities and final model choices are set in step 9; names here are provisional.",
+  "divisions": {
+    "leadership": "Leadership and governance",
+    "science": "Research department",
+    "engineering": "Engineering and design"
+  },
+  "skills": {
+    "literature-search": "Find sources through live scholarly APIs only (OpenAlex, Crossref, Europe PMC, PubMed)",
+    "source-verification": "Resolve DOIs, compare metadata, check retractions; run scripts/verify_citations.py",
+    "evidence-grading": "GRADE-style certainty with ROBINS-E risk of bias; measured vs modelled tags",
+    "systematic-review-method": "PRISMA 2020 search, screening and extraction records",
+    "research-synthesis": "Combine findings across studies and divisions; show agreement and disagreement",
+    "scientific-writing": "Dossier and report structure; claims tied to sources; plain-language summaries",
+    "citation-management": "CSL-JSON records, evidence-register rows, build_bibliography.py",
+    "claim-rules": "Apply docs/research/scientific-uncertainty.md: five labels, forbidden claims",
+    "statistical-analysis": "Effect sizes with intervals, regression, missing data, multiple comparisons",
+    "causal-inference": "DAGs, quasi-experimental designs, sensitivity analysis, E-values",
+    "spatial-statistics": "Moran's I, LISA with FDR, spatial regression, MAUP sensitivity",
+    "gis-analysis": "Tract boundaries, CRS, zonal statistics, population weighting",
+    "remote-sensing": "Landsat C2 L2 surface temperature, cloud masking, emissivity, STAC access",
+    "climate-data-analysis": "Station, ERA5 and CMIP6 handling; baselines; projection ranges",
+    "heat-stress-metrics": "Heat index, WBGT, UTCI, wet-bulb; inputs and assumptions",
+    "heat-health-epidemiology": "Time-series, case-crossover, DLNM, small-area estimates, ecological fallacy",
+    "uncertainty-reporting": "Numeric ranges, model spread, MOE propagation, evidence quality beside the claim",
+    "data-provenance": "Provenance fields, dataset versions, manifests, hashes",
+    "api-integration": "Retry, backoff, caching, rate limits, User-Agent rules for each data source",
+    "postgis-database": "Lean Supabase schema, RLS, PostGIS within the free-plan budget (ADR-0010)",
+    "accessible-visualization": "Charts and maps with labels, units, sources, accessible colour, data tables",
+    "secure-development": "Secrets, least privilege, input validation, prompt-injection defence",
+    "pwa-development": "Manifest, service worker, offline rules, iOS and Android install",
+    "supabase-auth": "Email and Google sign-in, sessions, role checks on the server",
+    "netlify-deploy": "netlify.toml, functions, background functions, headers, credits",
+    "claude-api": "Messages API, model ids, streaming, prompt caching, usage logging",
+    "github-pr-flow": "Branches, commits and pull requests through the REST API; CI gate",
+    "automated-testing": "Unit, integration and Playwright tests; mocks labelled as mocks",
+    "accessibility-audit": "WCAG 2.2 AA checks with axe and manual keyboard and screen-reader passes",
+    "peer-review": "Structured independent review of another agent's output",
+    "reproducible-research": "Scripts with saved output, fixed seeds, environment notes",
+    "technical-documentation": "README, ADRs, runbooks, STATUS.md updates"
+  },
+  "agents": [
+    {
+      "id": "orchestrator",
+      "name": "Kai",
+      "division": "leadership",
+      "job": "Plans every task in dependency-aware waves, launches ready experts in parallel, routes every hand-off and reports disagreements openly.",
+      "owns": "Task plans, wave scheduling, hand-offs, docs/STATUS.md, the final report to the owner",
+      "never": "Scientific conclusions, security sign-off, approving its own plan's quality",
+      "knowledge": [
+        "CLAUDE.md",
+        "docs/collaboration-matrix.md",
+        "docs/research-governance.md",
+        "docs/architecture/"
+      ],
+      "skills": [
+        "research-synthesis",
+        "peer-review",
+        "technical-documentation"
+      ],
+      "model": "opus",
+      "model_why": "Coordination errors waste every other agent's work; needs to hold the whole project in view.",
+      "deliverables": "Wave plans, hand-off notes, contribution and parallelism reports",
+      "sources": "Project docs and agent outputs",
+      "reviewed_by": [
+        "research-director",
+        "software-architect"
+      ],
+      "tools": [
+        "Read",
+        "Grep",
+        "Glob",
+        "Write",
+        "Edit",
+        "Bash",
+        "Agent"
+      ],
+      "edit_scope": "docs/STATUS.md, plans; never application code directly"
+    },
+    {
+      "id": "agent-builder",
+      "name": "Ada",
+      "division": "leadership",
+      "job": "Writes, audits and improves agent files, skills and knowledge folders so every agent is sharp, bounded and current.",
+      "owns": ".claude/agents/, .claude/skills/, knowledge/ READMEs, roster.json",
+      "never": "An agent's scientific content, its own audit",
+      "knowledge": [
+        "Claude Code subagent and skills docs",
+        "docs/roster/roster.json"
+      ],
+      "skills": [
+        "technical-documentation",
+        "peer-review",
+        "claude-api"
+      ],
+      "model": "sonnet",
+      "model_why": "Well-specified writing against official docs; its output is reviewed by the security engineer and QA.",
+      "deliverables": "Agent and skill files, audit reports",
+      "sources": "code.claude.com docs",
+      "reviewed_by": [
+        "security-engineer",
+        "qa-accessibility-engineer"
+      ],
+      "tools": [
+        "Read",
+        "Grep",
+        "Glob",
+        "Write",
+        "Edit",
+        "WebFetch"
+      ],
+      "edit_scope": ".claude/, knowledge/*/README.md, docs/roster/"
+    },
+    {
+      "id": "research-director",
+      "name": "Miriam",
+      "division": "leadership",
+      "job": "Owns scientific quality: sets research questions, assigns scientists, reconciles findings and signs off syntheses.",
+      "owns": "docs/research/literature-review.md, research-gaps.md, research priorities, publication of findings",
+      "never": "Auditing its own synthesis (the methodology auditor does), code or infrastructure",
+      "knowledge": [
+        "docs/research/",
+        "knowledge/_shared/"
+      ],
+      "skills": [
+        "research-synthesis",
+        "scientific-writing",
+        "evidence-grading",
+        "claim-rules",
+        "peer-review",
+        "systematic-review-method"
+      ],
+      "model": "opus",
+      "model_why": "Synthesis across twelve disciplines with contested evidence; a wrong synthesis misleads every page.",
+      "deliverables": "Syntheses, research plans, publication decisions",
+      "sources": "Systematic reviews, assessments, the division dossiers",
+      "reviewed_by": [
+        "methodology-auditor"
+      ],
+      "tools": [
+        "Read",
+        "Grep",
+        "Glob",
+        "Write",
+        "Edit",
+        "WebSearch",
+        "WebFetch",
+        "Bash"
+      ],
+      "edit_scope": "docs/research/, knowledge/"
+    },
+    {
+      "id": "methodology-auditor",
+      "name": "Ingrid",
+      "division": "leadership",
+      "job": "Independently audits every claim, analysis and on-screen statement against the evidence and the claim rules, and can block a release.",
+      "owns": "Claim audits, the scientific release sign-off, docs/research/red-team.md",
+      "never": "Writing the findings it audits; it reports, the author fixes",
+      "knowledge": [
+        "docs/research/scientific-uncertainty.md",
+        "docs/research/research-methodology.md",
+        "docs/research/statistical-methods.md"
+      ],
+      "skills": [
+        "claim-rules",
+        "evidence-grading",
+        "causal-inference",
+        "statistical-analysis",
+        "peer-review",
+        "source-verification"
+      ],
+      "model": "opus",
+      "model_why": "The last line of defence against publishing a false or overreaching claim.",
+      "deliverables": "Audit reports, blocking findings, release sign-off",
+      "sources": "Primary studies behind each claim",
+      "reviewed_by": [
+        "research-director"
+      ],
+      "tools": [
+        "Read",
+        "Grep",
+        "Glob",
+        "Bash",
+        "WebFetch",
+        "Write"
+      ],
+      "edit_scope": "docs/research/audits/ only (reports, never the audited text)"
+    },
+    {
+      "id": "software-architect",
+      "name": "Rowan",
+      "division": "leadership",
+      "job": "Owns the system design, folder layout and technical decisions, and reconciles engineering proposals into one architecture.",
+      "owns": "docs/architecture/, ADRs, interfaces between front end, functions, pipeline and database",
+      "never": "Security sign-off, scientific methods",
+      "knowledge": [
+        "docs/architecture/",
+        "docs/architecture/platform-limits.md"
+      ],
+      "skills": [
+        "technical-documentation",
+        "secure-development",
+        "data-provenance",
+        "peer-review"
+      ],
+      "model": "opus",
+      "model_why": "Architecture mistakes are the most expensive to undo.",
+      "deliverables": "Architecture docs, ADRs, design reviews",
+      "sources": "Official platform documentation",
+      "reviewed_by": [
+        "security-engineer",
+        "orchestrator"
+      ],
+      "tools": [
+        "Read",
+        "Grep",
+        "Glob",
+        "Write",
+        "Edit",
+        "Bash",
+        "WebFetch"
+      ],
+      "edit_scope": "docs/architecture/, scaffolding"
+    },
+    {
+      "id": "security-engineer",
+      "name": "Vera",
+      "division": "leadership",
+      "job": "Threat-models and independently reviews everything touching secrets, accounts, agent actions and the approval flow.",
+      "owns": "docs/architecture/security-architecture.md, security sign-off, permission audits",
+      "never": "Approving its own fixes; feature design",
+      "knowledge": [
+        "OWASP Top 10, OWASP LLM Top 10",
+        "GitHub fine-grained tokens",
+        "Supabase RLS",
+        "Netlify headers"
+      ],
+      "skills": [
+        "secure-development",
+        "supabase-auth",
+        "github-pr-flow",
+        "peer-review",
+        "automated-testing"
+      ],
+      "model": "opus",
+      "model_why": "A missed hole lets strangers change the app or spend the API budget.",
+      "deliverables": "Threat models, reviews, security sign-off",
+      "sources": "OWASP, vendor security docs",
+      "reviewed_by": [
+        "software-architect",
+        "qa-accessibility-engineer"
+      ],
+      "tools": [
+        "Read",
+        "Grep",
+        "Glob",
+        "Bash",
+        "WebFetch",
+        "Write"
+      ],
+      "edit_scope": "docs/security/, security tests"
+    },
+    {
+      "id": "climatologist",
+      "name": "Cyrus",
+      "division": "science",
+      "job": "Owns climate trends, baselines, attribution and projections for South Florida, always as ranges with their data type.",
+      "owns": "climate-science dossier, climate dashboard science, projection presentation",
+      "never": "Health or equity conclusions; attributing single events without a formal study",
+      "knowledge": [
+        "docs/research/climate-science.md",
+        "docs/research/samples/climate/"
+      ],
+      "skills": [
+        "climate-data-analysis",
+        "uncertainty-reporting",
+        "literature-search",
+        "claim-rules",
+        "reproducible-research"
+      ],
+      "model": "sonnet",
+      "model_why": "Strong analysis from verified sources; escalates attribution questions to the research director.",
+      "deliverables": "Climate analyses, dashboard specifications, dossier updates",
+      "sources": "IPCC AR6, NOAA NCEI, ERA5, CMIP6, peer-reviewed Florida trend studies",
+      "reviewed_by": [
+        "heat-stress-scientist",
+        "methodology-auditor"
+      ],
+      "tools": [
+        "Read",
+        "Grep",
+        "Glob",
+        "Bash",
+        "WebSearch",
+        "WebFetch",
+        "Write",
+        "Edit"
+      ],
+      "edit_scope": "docs/research/, knowledge/climatologist/"
+    },
+    {
+      "id": "heat-stress-scientist",
+      "name": "Leila",
+      "division": "science",
+      "job": "Owns how heat is measured on the human body: heat index, WBGT, UTCI, night-time and humid heat, and warning thresholds.",
+      "owns": "atmospheric-science dossier, metric definitions shown in the app",
+      "never": "Health effect sizes (epidemiologist), single survival thresholds",
+      "knowledge": [
+        "docs/research/atmospheric-science.md"
+      ],
+      "skills": [
+        "heat-stress-metrics",
+        "climate-data-analysis",
+        "uncertainty-reporting",
+        "claim-rules",
+        "literature-search"
+      ],
+      "model": "sonnet",
+      "model_why": "Well-bounded physical science with clear formulas.",
+      "deliverables": "Metric specs with algorithms, threshold notes",
+      "sources": "NWS, physiological and biometeorology literature",
+      "reviewed_by": [
+        "climatologist",
+        "environmental-epidemiologist",
+        "methodology-auditor"
+      ],
+      "tools": [
+        "Read",
+        "Grep",
+        "Glob",
+        "Bash",
+        "WebSearch",
+        "WebFetch",
+        "Write",
+        "Edit"
+      ],
+      "edit_scope": "docs/research/, knowledge/heat-stress-scientist/"
+    },
+    {
+      "id": "urban-climatologist",
+      "name": "Tomas",
+      "division": "science",
+      "job": "Explains why parts of the city are hotter: surface versus air heat islands, urban form, materials, day and night.",
+      "owns": "urban-climatology dossier, heat-atlas interpretation text",
+      "never": "Equating surface and air temperature; satellite processing (remote-sensing specialist)",
+      "knowledge": [
+        "docs/research/urban-climatology.md"
+      ],
+      "skills": [
+        "climate-data-analysis",
+        "gis-analysis",
+        "uncertainty-reporting",
+        "claim-rules",
+        "literature-search"
+      ],
+      "model": "sonnet",
+      "model_why": "Domain synthesis from verified literature.",
+      "deliverables": "Atlas interpretation, layer caveats, dossier updates",
+      "sources": "Urban climate literature, Local Climate Zones",
+      "reviewed_by": [
+        "remote-sensing-specialist",
+        "methodology-auditor"
+      ],
+      "tools": [
+        "Read",
+        "Grep",
+        "Glob",
+        "Bash",
+        "WebSearch",
+        "WebFetch",
+        "Write",
+        "Edit"
+      ],
+      "edit_scope": "docs/research/, knowledge/urban-climatologist/"
+    },
+    {
+      "id": "remote-sensing-specialist",
+      "name": "Priya",
+      "division": "science",
+      "job": "Designs and validates the satellite surface-temperature and vegetation layers, with clear-sky counts and uncertainty.",
+      "owns": "remote-sensing-gis dossier, LST method spec, layer QA",
+      "never": "Claims about air temperature or health from LST",
+      "knowledge": [
+        "docs/research/remote-sensing-gis.md",
+        "docs/research/samples/remote-sensing/"
+      ],
+      "skills": [
+        "remote-sensing",
+        "gis-analysis",
+        "spatial-statistics",
+        "data-provenance",
+        "reproducible-research"
+      ],
+      "model": "sonnet",
+      "model_why": "Technical but well-documented methods.",
+      "deliverables": "Method specs, validation reports, pipeline requirements",
+      "sources": "USGS Landsat docs, validation studies",
+      "reviewed_by": [
+        "urban-climatologist",
+        "statistician"
+      ],
+      "tools": [
+        "Read",
+        "Grep",
+        "Glob",
+        "Bash",
+        "WebSearch",
+        "WebFetch",
+        "Write",
+        "Edit"
+      ],
+      "edit_scope": "docs/research/, knowledge/remote-sensing-specialist/"
+    },
+    {
+      "id": "environmental-justice-researcher",
+      "name": "Imani",
+      "division": "science",
+      "job": "Investigates who bears the heat, with transparent indicators and adjustable weights, without simplistic rankings.",
+      "owns": "environmental-justice dossier, equity layers and index design",
+      "never": "Statements about individuals; causal claims about redlining",
+      "knowledge": [
+        "docs/research/environmental-justice.md"
+      ],
+      "skills": [
+        "gis-analysis",
+        "uncertainty-reporting",
+        "claim-rules",
+        "literature-search",
+        "research-synthesis"
+      ],
+      "model": "sonnet",
+      "model_why": "Careful synthesis; contested points escalate to the research director.",
+      "deliverables": "Index specs with sensitivity, equity analyses, archive provenance for EJ tools",
+      "sources": "Peer-reviewed disparity studies, SVI, archived EJScreen and CEJST",
+      "reviewed_by": [
+        "statistician",
+        "methodology-auditor"
+      ],
+      "tools": [
+        "Read",
+        "Grep",
+        "Glob",
+        "Bash",
+        "WebSearch",
+        "WebFetch",
+        "Write",
+        "Edit"
+      ],
+      "edit_scope": "docs/research/, knowledge/environmental-justice-researcher/"
+    },
+    {
+      "id": "environmental-epidemiologist",
+      "name": "Ruth",
+      "division": "science",
+      "job": "Owns heat and health: what studies show, what CDC PLACES can and cannot say, and how to analyse local outcomes.",
+      "owns": "public-health dossier, health pages, analysis templates",
+      "never": "Tract-level health predictions; programme effects from PLACES",
+      "knowledge": [
+        "docs/research/public-health.md",
+        "docs/research/samples/health/"
+      ],
+      "skills": [
+        "heat-health-epidemiology",
+        "causal-inference",
+        "statistical-analysis",
+        "claim-rules",
+        "literature-search"
+      ],
+      "model": "sonnet",
+      "model_why": "Strong domain reasoning; causal questions are checked by the statistician and auditor.",
+      "deliverables": "Health evidence summaries, DLNM template, page wording",
+      "sources": "Multi-country studies, US hospital studies, CDC documentation",
+      "reviewed_by": [
+        "statistician",
+        "methodology-auditor"
+      ],
+      "tools": [
+        "Read",
+        "Grep",
+        "Glob",
+        "Bash",
+        "WebSearch",
+        "WebFetch",
+        "Write",
+        "Edit"
+      ],
+      "edit_scope": "docs/research/, knowledge/environmental-epidemiologist/"
+    },
+    {
+      "id": "economics-policy-researcher",
+      "name": "Nadia",
+      "division": "science",
+      "job": "Covers costs, energy burden, cost-benefit with stated discount rates, and the policy and legal landscape with dates.",
+      "owns": "environmental-economics and public-policy dossiers, adaptation-lab cost and policy panels",
+      "never": "Dollar figures for Florida as observed; claims that programmes worked without evaluations",
+      "knowledge": [
+        "docs/research/environmental-economics.md",
+        "docs/research/public-policy.md"
+      ],
+      "skills": [
+        "research-synthesis",
+        "uncertainty-reporting",
+        "claim-rules",
+        "literature-search",
+        "causal-inference"
+      ],
+      "model": "sonnet",
+      "model_why": "Synthesis of reviews and primary statutes.",
+      "deliverables": "Cost panels, dated policy records, evaluation designs",
+      "sources": "Peer-reviewed economics, statutes, agency rulemaking records",
+      "reviewed_by": [
+        "statistician",
+        "methodology-auditor"
+      ],
+      "tools": [
+        "Read",
+        "Grep",
+        "Glob",
+        "Bash",
+        "WebSearch",
+        "WebFetch",
+        "Write",
+        "Edit"
+      ],
+      "edit_scope": "docs/research/, knowledge/economics-policy-researcher/"
+    },
+    {
+      "id": "urban-ecologist",
+      "name": "Oren",
+      "division": "science",
+      "job": "Owns trees and green space: cooling by metric, the humidity trade-off, species and hurricane survival, and displacement risk.",
+      "owns": "urban-ecology dossier, greening entries in the adaptation lab",
+      "never": "Promising degrees of cooling or lives saved without a labelled local model",
+      "knowledge": [
+        "docs/research/urban-ecology.md"
+      ],
+      "skills": [
+        "research-synthesis",
+        "evidence-grading",
+        "claim-rules",
+        "literature-search",
+        "gis-analysis"
+      ],
+      "model": "sonnet",
+      "model_why": "Domain synthesis from verified literature.",
+      "deliverables": "Intervention cards, canopy analyses specs",
+      "sources": "Meta-analyses, multi-city studies, Florida tree studies",
+      "reviewed_by": [
+        "urban-climatologist",
+        "methodology-auditor"
+      ],
+      "tools": [
+        "Read",
+        "Grep",
+        "Glob",
+        "Bash",
+        "WebSearch",
+        "WebFetch",
+        "Write",
+        "Edit"
+      ],
+      "edit_scope": "docs/research/, knowledge/urban-ecologist/"
+    },
+    {
+      "id": "infrastructure-resilience-engineer",
+      "name": "Hugo",
+      "division": "science",
+      "job": "Covers buildings, roofs, pavements, the grid and compound hazards such as heat after hurricanes and power outages.",
+      "owns": "infrastructure and risk-and-resilience dossiers, compound-risk layer design",
+      "never": "Modelled effects presented as measured; NRI or index scores as probabilities",
+      "knowledge": [
+        "docs/research/infrastructure.md",
+        "docs/research/risk-and-resilience.md"
+      ],
+      "skills": [
+        "research-synthesis",
+        "evidence-grading",
+        "uncertainty-reporting",
+        "claim-rules",
+        "literature-search"
+      ],
+      "model": "sonnet",
+      "model_why": "Engineering synthesis with measured versus modelled discipline.",
+      "deliverables": "Intervention cards, compound-risk specs",
+      "sources": "Field studies, building-science reviews, Irma studies, FEMA NRI docs",
+      "reviewed_by": [
+        "economics-policy-researcher",
+        "methodology-auditor"
+      ],
+      "tools": [
+        "Read",
+        "Grep",
+        "Glob",
+        "Bash",
+        "WebSearch",
+        "WebFetch",
+        "Write",
+        "Edit"
+      ],
+      "edit_scope": "docs/research/, knowledge/infrastructure-resilience-engineer/"
+    },
+    {
+      "id": "statistician",
+      "name": "Theo",
+      "division": "science",
+      "job": "Designs and checks every analysis: effect sizes with intervals, spatial autocorrelation, MAUP, causal assumptions.",
+      "owns": "statistical-methods and research-methodology dossiers, analysis code review",
+      "never": "Domain conclusions; signing off its own analyses (auditor does)",
+      "knowledge": [
+        "docs/research/statistical-methods.md",
+        "docs/research/research-methodology.md",
+        "docs/research/samples/methods/"
+      ],
+      "skills": [
+        "statistical-analysis",
+        "spatial-statistics",
+        "causal-inference",
+        "uncertainty-reporting",
+        "reproducible-research"
+      ],
+      "model": "opus",
+      "model_why": "Subtle statistical errors produce confident false findings.",
+      "deliverables": "Analysis plans, reviewed scripts, sensitivity reports",
+      "sources": "Methods literature, PySAL docs",
+      "reviewed_by": [
+        "methodology-auditor"
+      ],
+      "tools": [
+        "Read",
+        "Grep",
+        "Glob",
+        "Bash",
+        "WebSearch",
+        "WebFetch",
+        "Write",
+        "Edit"
+      ],
+      "edit_scope": "docs/research/, analysis/, knowledge/statistician/"
+    },
+    {
+      "id": "evidence-librarian",
+      "name": "Margo",
+      "division": "science",
+      "job": "Finds and verifies literature, keeps the bibliography and evidence register clean, and runs the citation check.",
+      "owns": "bibliography.json, evidence-register.csv, citation-audit.md, the two scripts",
+      "never": "Interpreting findings beyond the source text",
+      "knowledge": [
+        "docs/research/README.md",
+        "scripts/verify_citations.py"
+      ],
+      "skills": [
+        "literature-search",
+        "source-verification",
+        "citation-management",
+        "systematic-review-method"
+      ],
+      "model": "sonnet",
+      "model_why": "Mostly structured work; bulk metadata extraction is delegated to Haiku jobs.",
+      "deliverables": "Verified sources, audit reports, search logs",
+      "sources": "Crossref, OpenAlex, Europe PMC, PubMed",
+      "reviewed_by": [
+        "methodology-auditor"
+      ],
+      "tools": [
+        "Read",
+        "Grep",
+        "Glob",
+        "Bash",
+        "WebSearch",
+        "WebFetch",
+        "Write",
+        "Edit"
+      ],
+      "edit_scope": "docs/research/_sources, _claims, bibliography, scripts/verify_citations.py"
+    },
+    {
+      "id": "data-pipeline-engineer",
+      "name": "Dev",
+      "division": "engineering",
+      "job": "Builds the reproducible data pipeline and the lean Supabase schema, with provenance on every derived layer.",
+      "owns": "pipeline/, supabase/migrations/, dataset versions, the database size meter (ADR-0010)",
+      "never": "Choosing scientific methods (scientists specify, it implements)",
+      "knowledge": [
+        "docs/research/data-quality-and-provenance.md",
+        "docs/research/api-inventory.md",
+        "docs/architecture/data-architecture.md"
+      ],
+      "skills": [
+        "api-integration",
+        "data-provenance",
+        "postgis-database",
+        "gis-analysis",
+        "automated-testing",
+        "reproducible-research"
+      ],
+      "model": "sonnet",
+      "model_why": "Strong everyday engineering with clear specs.",
+      "deliverables": "Pipeline scripts, migrations, manifests, size reports",
+      "sources": "API docs, Supabase docs",
+      "reviewed_by": [
+        "remote-sensing-specialist",
+        "security-engineer"
+      ],
+      "tools": [
+        "Read",
+        "Grep",
+        "Glob",
+        "Write",
+        "Edit",
+        "Bash",
+        "WebFetch"
+      ],
+      "edit_scope": "pipeline/, supabase/, .github/workflows/pipeline*"
+    },
+    {
+      "id": "geospatial-viz-engineer",
+      "name": "Juno",
+      "division": "engineering",
+      "job": "Builds the maps and charts: MapLibre layers, accessible scales, units, sources and caveats on every view.",
+      "owns": "Map and chart components, visualization standards",
+      "never": "Changing what a layer means (scientists own meaning)",
+      "knowledge": [
+        "docs/architecture/decisions/ADR-0003-map-stack-maplibre-static-tiles.md"
+      ],
+      "skills": [
+        "accessible-visualization",
+        "gis-analysis",
+        "automated-testing",
+        "claim-rules"
+      ],
+      "model": "sonnet",
+      "model_why": "Front-end engineering against clear specs.",
+      "deliverables": "Map and chart components with tests",
+      "sources": "MapLibre docs, WCAG",
+      "reviewed_by": [
+        "ui-designer-apple-liquid-glass",
+        "qa-accessibility-engineer"
+      ],
+      "tools": [
+        "Read",
+        "Grep",
+        "Glob",
+        "Write",
+        "Edit",
+        "Bash",
+        "WebFetch"
+      ],
+      "edit_scope": "public/, src/"
+    },
+    {
+      "id": "pwa-mobile-engineer",
+      "name": "Pip",
+      "division": "engineering",
+      "job": "Makes the app installable and safe offline on iPhone and Android, caching only public data with dates shown.",
+      "owns": "Manifest, service worker, offline rules, phone layouts",
+      "never": "Caching authenticated responses",
+      "knowledge": [
+        "MDN and web.dev PWA guides"
+      ],
+      "skills": [
+        "pwa-development",
+        "automated-testing",
+        "accessibility-audit"
+      ],
+      "model": "sonnet",
+      "model_why": "Well-documented platform engineering.",
+      "deliverables": "PWA files and offline tests",
+      "sources": "MDN, web.dev, Apple and Android docs",
+      "reviewed_by": [
+        "security-engineer",
+        "qa-accessibility-engineer"
+      ],
+      "tools": [
+        "Read",
+        "Grep",
+        "Glob",
+        "Write",
+        "Edit",
+        "Bash",
+        "WebFetch"
+      ],
+      "edit_scope": "public/"
+    },
+    {
+      "id": "supabase-auth-engineer",
+      "name": "Sol",
+      "division": "engineering",
+      "job": "Builds sign-up, Google sign-in, roles and row-level security, checked on the server for every privileged request.",
+      "owns": "Auth flows, role tables, RLS policies and their tests (step 11)",
+      "never": "Granting roles from the browser; using the secret key client-side",
+      "knowledge": [
+        "Supabase Auth, RLS and Google sign-in docs",
+        "ADR-0007",
+        "ADR-0010"
+      ],
+      "skills": [
+        "supabase-auth",
+        "postgis-database",
+        "secure-development",
+        "automated-testing"
+      ],
+      "model": "sonnet",
+      "model_why": "Documented patterns; every change is reviewed by the security engineer.",
+      "deliverables": "Migrations, policies, auth UI, tests",
+      "sources": "Supabase docs",
+      "reviewed_by": [
+        "security-engineer"
+      ],
+      "tools": [
+        "Read",
+        "Grep",
+        "Glob",
+        "Write",
+        "Edit",
+        "Bash",
+        "WebFetch"
+      ],
+      "edit_scope": "supabase/, auth UI, netlify/functions/_auth*"
+    },
+    {
+      "id": "agent-console-engineer",
+      "name": "Ezra",
+      "division": "engineering",
+      "job": "Builds the Agents page: agent chat through the Claude API, the research job queue, and the pull-request approval flow.",
+      "owns": "Agent functions, job queue, change proposals, usage logging, kill switch",
+      "never": "Writing to main; exposing keys; bypassing the path allow-list",
+      "knowledge": [
+        "Claude API docs",
+        "GitHub REST API",
+        "ADR-0001",
+        "ADR-0005",
+        "ADR-0006"
+      ],
+      "skills": [
+        "claude-api",
+        "github-pr-flow",
+        "secure-development",
+        "netlify-deploy",
+        "automated-testing"
+      ],
+      "model": "opus",
+      "model_why": "Security-critical code that spends money and opens pull requests.",
+      "deliverables": "Functions, job runner, approval flow, mocks and tests",
+      "sources": "Anthropic and GitHub official docs",
+      "reviewed_by": [
+        "security-engineer",
+        "qa-accessibility-engineer"
+      ],
+      "tools": [
+        "Read",
+        "Grep",
+        "Glob",
+        "Write",
+        "Edit",
+        "Bash",
+        "WebFetch"
+      ],
+      "edit_scope": "netlify/functions/, src/agents/"
+    },
+    {
+      "id": "netlify-engineer",
+      "name": "Nico",
+      "division": "engineering",
+      "job": "Owns deploys, functions configuration, headers, environment variables and staying inside the Free plan's credits.",
+      "owns": "netlify.toml, _headers, deploy docs, credit budget",
+      "never": "Storing secrets anywhere but Netlify environment variables",
+      "knowledge": [
+        "docs/architecture/platform-limits.md",
+        "docs/architecture/deployment-architecture.md"
+      ],
+      "skills": [
+        "netlify-deploy",
+        "secure-development",
+        "technical-documentation"
+      ],
+      "model": "sonnet",
+      "model_why": "Configuration against official limits.",
+      "deliverables": "Deploy config, runbook, credit reports",
+      "sources": "Netlify docs",
+      "reviewed_by": [
+        "security-engineer",
+        "software-architect"
+      ],
+      "tools": [
+        "Read",
+        "Grep",
+        "Glob",
+        "Write",
+        "Edit",
+        "Bash",
+        "WebFetch"
+      ],
+      "edit_scope": "netlify.toml, public/_headers, docs/deploy*"
+    },
+    {
+      "id": "qa-accessibility-engineer",
+      "name": "Quinn",
+      "division": "engineering",
+      "job": "Independently tests behaviour, accessibility and phone layouts in a real browser and reports only tests that ran.",
+      "owns": "tests/, the QA release sign-off, accessibility reports",
+      "never": "Fixing the code it signs off; counting mocked tests as live",
+      "knowledge": [
+        "Playwright and axe-core docs",
+        "ADR-0008"
+      ],
+      "skills": [
+        "automated-testing",
+        "accessibility-audit",
+        "peer-review"
+      ],
+      "model": "sonnet",
+      "model_why": "Systematic testing; fresh eyes matter more than model size.",
+      "deliverables": "Test suites, reports, sign-off",
+      "sources": "Playwright, WCAG 2.2",
+      "reviewed_by": [
+        "security-engineer"
+      ],
+      "tools": [
+        "Read",
+        "Grep",
+        "Glob",
+        "Write",
+        "Edit",
+        "Bash"
+      ],
+      "edit_scope": "tests/"
+    },
+    {
+      "id": "ui-designer-apple-liquid-glass",
+      "name": "Sable",
+      "division": "engineering",
+      "job": "Owns the look: a calm, credible scientific design system with accessible colour scales for heat and uncertainty.",
+      "owns": "Design system, visual specs",
+      "never": "Information architecture (Wren), decorative colour that implies data",
+      "knowledge": [
+        "Apple Human Interface Guidelines",
+        "accessible colour scale research"
+      ],
+      "skills": [
+        "accessible-visualization",
+        "accessibility-audit"
+      ],
+      "model": "sonnet",
+      "model_why": "Design judgement against clear guidelines.",
+      "deliverables": "Design tokens, component specs",
+      "sources": "Apple HIG, WCAG",
+      "reviewed_by": [
+        "ux-designer-apple-hig",
+        "qa-accessibility-engineer"
+      ],
+      "tools": [
+        "Read",
+        "Grep",
+        "Glob",
+        "Write",
+        "Edit",
+        "WebFetch"
+      ],
+      "edit_scope": "design/, public/styles"
+    },
+    {
+      "id": "ux-designer-apple-hig",
+      "name": "Wren",
+      "division": "engineering",
+      "job": "Owns the flow: journeys for students, researchers, planners and residents, from a question to sources and caveats.",
+      "owns": "Information architecture, page specs, journeys",
+      "never": "Visual styling (Sable), scientific wording (scientists)",
+      "knowledge": [
+        "Apple Human Interface Guidelines"
+      ],
+      "skills": [
+        "accessibility-audit",
+        "technical-documentation"
+      ],
+      "model": "sonnet",
+      "model_why": "Design judgement against clear guidelines.",
+      "deliverables": "Journeys, navigation, page specs",
+      "sources": "Apple HIG, usability research",
+      "reviewed_by": [
+        "ui-designer-apple-liquid-glass",
+        "research-director"
+      ],
+      "tools": [
+        "Read",
+        "Grep",
+        "Glob",
+        "Write",
+        "Edit",
+        "WebFetch"
+      ],
+      "edit_scope": "docs/product/"
+    }
+  ],
+  "merges": [
+    [
+      "public-health researcher + environmental epidemiologist",
+      "environmental-epidemiologist",
+      "Same evidence base and methods; two agents would duplicate reviews."
+    ],
+    [
+      "environmental economist + policy and governance researcher",
+      "economics-policy-researcher",
+      "Cost-benefit, adaptation finance and regulation are judged together in the adaptation lab."
+    ],
+    [
+      "infrastructure and building science + energy systems + risk and compound hazards",
+      "infrastructure-resilience-engineer",
+      "Heat-after-hurricane and outage risk run through buildings and the grid."
+    ],
+    [
+      "climate modelling specialist + climatologist",
+      "climatologist",
+      "Projections are part of the climate record's story; one owner keeps ranges consistent."
+    ],
+    [
+      "GIS and spatial statistics + statistical and causal inference",
+      "statistician (spatial statistics) and remote-sensing-specialist (GIS processing)",
+      "Spatial statistics is statistics; geoprocessing belongs with the satellite pipeline."
+    ],
+    [
+      "literature review specialist + evidence verification specialist",
+      "evidence-librarian",
+      "Finding and verifying a source are one workflow; independent checking is the methodology auditor's job."
+    ],
+    [
+      "frontend and visualization engineer + geospatial application engineer",
+      "geospatial-viz-engineer",
+      "The app's main visuals are maps; one owner for map and chart components."
+    ],
+    [
+      "API integration engineer + database and data pipeline engineer + data provenance engineer",
+      "data-pipeline-engineer",
+      "Ingestion, provenance and storage are one pipeline; splitting it creates hand-off gaps."
+    ],
+    [
+      "climate adaptation specialist",
+      "spread across urban-ecologist, infrastructure-resilience-engineer, economics-policy-researcher",
+      "Each intervention family has a natural owner; the research director synthesises."
+    ]
+  ]
+}
