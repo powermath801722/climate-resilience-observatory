@@ -20,7 +20,7 @@ grade and measured/modelled tag, then methodology-auditor, then Wren places it, 
 A tree card has at least these rows, because the evidence differs sharply between them (docs/01):
 
 1. Surface temperature (LST) - daytime
-2. Air temperature (2 m) - daytime
+2. Air temperature (state sensor height only where the source record gives it; audit erratum 2, 2026-12-10) - daytime
 3. Night-time temperature (any metric)
 4. Heat index / humid heat stress
 5. Radiant load / shade at street level (if evidence is cited)

@@ -1,4 +1,4 @@
-<!-- Copy of docs/research/report-template-and-flow.md (research director, after Round C revision), saved by the main session. The research copy is canonical. -->
+<!-- Copy of docs/research/report-template-and-flow.md (research director, after the step-10 follow-up), saved by the main session. The research copy is canonical. -->
 # From question to citable report: the research flow and the report template
 
 | Field | Value |
@@ -7,7 +7,7 @@
 | Date | 2026-12-10 |
 | Task | Step 10, Round C (product and research-experience review). Destination: `docs/product/` (copied by the main session). |
 | Status | **Design draft, revision 1. Nothing is built.** Not a finding; nothing here is ready to publish. |
-| Revision | Revision 1, 2026-12-10: the one revision round after the methodology audit (`docs/research/audits/round-c-report-template-review-2026-12-10.md`) and the domain review (`docs/product/reviews/ruth-reviews-report-template.md`). Every finding and what changed is in the **Revision record** at the end. |
+| Revision | Revision 1, 2026-12-10: the one revision round after the methodology audit (`docs/research/audits/round-c-report-template-review-2026-12-10.md`) and the domain review (`docs/product/reviews/ruth-reviews-report-template.md`). Every finding and what changed is in the **Revision record** at the end. Residual fixes after both re-checks (Ingrid R1-R4, Ruth M2), 2026-12-10, are listed at the end of that record. |
 | Binding rules applied | `docs/research-governance.md` §§1-8; `docs/research/scientific-uncertainty.md` §§1-6; `docs/research/data-quality-and-provenance.md` §§1, 4-6; Ruth's health-data governance note (`knowledge/environmental-epidemiologist/docs/05-health-data-governance.md`) and PLACES display protocol (`methods/02-places-display-protocol.md`) |
 | Draft inputs (not accepted) | `docs/research/scientific-design-review.md` (Round A); ADR-0014 and ADR-0019 (proposed); `docs/architecture/data-architecture.md` (proposed) |
 | Build-plan items served | 12A item 5 (evidence library), item 6 (transparency pages); 12B item 3 (research jobs: evidence matrix, side-by-side disagreements, Markdown export), item 5 (workspace, BibTeX/CSL-JSON export, submit to reviewer) |
@@ -111,7 +111,7 @@ For each stage: what the user **sees**, what is **checked** (and by whom: script
   - **Metric guard:** LST, air temperature, heat index and health outcomes are never pooled or averaged.
   - Each row records design, place and climate, and a risk-of-bias judgement. ROBINS-E is used for exposure studies [higgins2024-robins-e], with the caveat that it was built for follow-up studies.
   - Grades come from `docs/research/audits/` where an audited grade exists **and the reuse rule is met**. Otherwise the author proposes one under the project rule (governance §2; [guyatt2008-grade] [guyatt2011-grade-rating-up]), with a written reason for each step up or down.
-  - **Reuse rule for audited grades.** An audited grade may be reused only when the claim's outcome, metric, direction or magnitude, and place all match the audit row, **and** every source the audit row relied on appears in the §3 matrix. The audit file is pinned by commit (`audit_refs` in the front matter), and the reasons for each step are copied into the §9 row, not left as a pointer. Otherwise the grade is proposed afresh and audited.
+  - **Reuse rule for audited grades.** An audited grade may be reused only when the claim's outcome, metric, direction or magnitude, and place all match the audit row, **and** every source the audit row used for a grade step appears in the §3 matrix. Sources the row cites only for coverage or as modelled support not used for the grade go in the §3 coverage note, labelled as such (auditor re-check R1). The audit file is pinned by commit (`audit_refs` in the front matter), and the reasons for each step are copied into the §9 row, not left as a pointer. Otherwise the grade is proposed afresh and audited.
   - Each grade states its framework, because the Navigation Guide starts observational studies at moderate [woodruff2014-navigation-guide].
   - The claims-CSV `confidence` column is **not** the certainty grade and is never shown as one.
   - **Health module columns** (§3) are filled whenever the outcome is a health outcome. A health relative risk (RR) or attributable fraction (AF) with no interval in the text read is not shown as a number: read the full text, or report direction only.
@@ -132,7 +132,7 @@ For each stage: what the user **sees**, what is **checked** (and by whom: script
   - ACS margins of error are carried [census2020-acs-general-handbook].
   - Missing data stays missing.
   - Frozen archives (EJScreen, CEJST) are badged `archived-unofficial`.
-  - **CDC PLACES (`cwsq-ngmh`)** follows Ruth's display protocol: badge "model-based, vulnerability context only" (status flag `model-based`); release year, BRFSS year, crude or age-adjusted, and the 95% CI beside every value; the note "tract values largely reflect population composition". No change between releases is shown as a trend, and no tract ranking or composite is built from PLACES measures.
+  - **CDC PLACES (`cwsq-ngmh`)** follows Ruth's display protocol: badge "model-based, vulnerability context only" (status flag `model-based`); release year, BRFSS year, crude or age-adjusted, and the 95% CI beside every value; the note "tract values largely reflect population composition". No change between releases is shown as a trend, and no tract ranking or composite is built from PLACES measures. **Two tracts are described as different on a PLACES measure only if their 95% CIs do not overlap, and the population-composition note is shown with the comparison** (Ruth's protocol; her re-check residual M2). Overlapping intervals are not described as "no difference".
   - **SVI or any composite index** is never shown as a probability of harm. Its components are shown separately so that exposure, vulnerability and risk stay distinct (scientific-uncertainty §2).
 - **Sign-off:** H2 happened upstream. **By rule**, a release reaches `main` only through a human-merged PR (ADR-0014, proposed). **Enforcement status: advisory.** ADR-0014 states the release PR gate is advisory until decision D (the `main` ruleset) is enabled. A report cannot change data.
 - **Stops when:** the needed data are not in any release. The report becomes evidence-only (`data_release: none`) and says so, or the request goes to the data-pipeline engineer as a pipeline change. **Exception: health outcome data never become a pipeline request.** They go to S5b.
@@ -225,7 +225,7 @@ For each stage: what the user **sees**, what is **checked** (and by whom: script
   - **Suppression (restricted-data reports).** Every table and every export (Markdown, claims CSV, BibTeX and CSL-JSON records, and the publisher's diff against the previous version) is checked for complementary suppression across totals, margins, other tables and other time aggregations. The diff and the claims CSV are generated from the suppressed layer only. Model outputs (curves, RR with CI) are preferred over raw small counts for display.
   - The action is written to `audit_log` (hash-chained).
 - **Sign-off:** **H4. A human publishes.** Where the canonical copy lives is decision P2.
-- **"Only a human publishes" is a rule; its enforcement does not exist yet.** In the proposed design the server role (secret key) has all rights on draft and published `sources`/`claims` rows (data-architecture §5), and agent jobs run server-side, so nothing stops agent-job code from writing `review_status = 'published'`. Publication as a repository merge (P2 options a and c) is a real human gate only once decision D enables a `main` ruleset with code-owner review. **Required controls**, for Vera (security) to assess and Rowan (architecture) to design; I state the requirement only and do not design them:
+- **"Only a human publishes" is a rule; its enforcement does not exist yet.** In the proposed design the server role (secret key) has all rights on draft and published `sources`/`claims` rows (data-architecture §5), and agent jobs run server-side, so nothing stops agent-job code from writing `review_status = 'published'`. Publication as a repository merge (P2 options a and c) is a real human gate only once decision D enables a `main` ruleset with code-owner review. **Required controls**, now designed by Rowan in `docs/architecture/decisions/ADR-0020-publish-enforcement.md` (proposed; Vera's security sign-off is binding and pending); I state the requirement only:
   1. the publish transition is possible only through an RPC that checks `is_super_admin()` (or the publishing role from P3) for a human `auth.uid()`;
   2. a trigger rejects any write of `published` from the secret-key or agent-job context;
   3. a pgTAP test proves that agent-runner credentials cannot publish;
@@ -272,7 +272,7 @@ The last column separates the **rule** from its **enforcement status**. "Rule on
 | Data steward (restricted data only) | Human steward named in the DUA | Use, storage, resolution and suppression meet the DUA | No | Outside the Observatory; recorded in §10 |
 | Agent gates | Librarian (by script), statistician, domain peer, auditor; security engineer for restricted data; Miriam's ready mark | Citations, numbers, science, claim rules, storage and disclosure, readiness | Yes; these are their roles. None of them publishes. | Agents' write paths and web policy are limited by `.claude/hooks/agent_guard.py`; that the right agent signed is recorded in §10, not technically enforced |
 | H3 | Owner | Contested findings the director wrote; remaining auditor objections | No | Rule only |
-| H4 | Human publisher (not the submitter) | Publication of a version | No | **Rule only; not yet technically enforced.** Required controls in S10 (Vera, Rowan) |
+| H4 | Human publisher (not the submitter) | Publication of a version | No | **Rule only; not yet technically enforced.** Required controls in S10; designed in ADR-0020 (proposed; Vera's sign-off pending) |
 | H5 | Human publisher | Corrections, supersession, retraction, urgent withdrawal | No | Same as H4 |
 
 ### Status labels the user sees
@@ -290,7 +290,7 @@ The last column separates the **rule** from its **enforcement status**. "Rule on
 | Withdrawn pending review | Urgent withdrawal for possible disclosure of restricted data; content removed from view (S12, P11) | Everyone sees the banner and the generic reason only |
 | Researcher note: not reviewed by the Observatory | Human workspace output that did not pass S8-S9 (decision P7). May not carry health, causal or intervention-effect claims. | Per owner decision |
 
-`ready`, `superseded` and `withdrawn` are not values of `review_status` in `data-architecture.md` §2 (`draft` / `in_review` / `published` / `retracted`). Routed to Rowan.
+`ready`, `superseded` and `withdrawn` are now values of `review_status`, with their transitions, in `docs/architecture/data-architecture.md` §2a (architect, 2026-12-10). Publish enforcement is designed in `docs/architecture/decisions/ADR-0020-publish-enforcement.md` (status: proposed; Vera's security sign-off binding).
 
 ---
 
@@ -304,7 +304,7 @@ Every section is mandatory. Write "Not applicable, because ..." rather than dele
 ---
 report_id: RPT-YYYY-NNN            # stable across versions
 version: X.Y.Z                     # rule in decision P9
-status: draft | in_review | ready | published | superseded | retracted | withdrawn   # ready, superseded, withdrawn: routed to Rowan
+status: draft | in_review | ready | published | superseded | retracted | withdrawn   # states and transitions: data-architecture.md §2a
 title: ""
 question_as_asked: ""
 route: observatory-report | researcher-note   # P7; researcher notes carry no health, causal or intervention-effect claims
@@ -364,7 +364,7 @@ produced_with:                     # AI provenance (data-architecture §2)
   - *An attributable number is "a model-based estimate, not a count of certified heat deaths".*
 
 ### 3. Evidence matrix
-*One row per (intervention or exposure, outcome, metric, study). Measured and modelled results go in separate rows and are never averaged. No vote-counting. Record read level honestly. Every source an audited grade relied on must have a row here (S4 reuse rule). Risk of bias taken from an audit row is marked "provisional, abstract-level" until a full text is read.*
+*One row per (intervention or exposure, outcome, metric, study). Measured and modelled results go in separate rows and are never averaged. No vote-counting. Record read level honestly. Every source an audited grade used for a grade step must have a row here (S4 reuse rule); sources cited only for coverage or as unused modelled support go in the coverage note. Risk of bias taken from an audit row is marked "provisional, abstract-level" until a full text is read.*
 
 | Row | Exposure or intervention | Outcome and **metric** | Source | Design | Place and climate | Scale | Period and time of day | Measured or modelled | Result as reported (interval) | Read level | Risk of bias (tool) | Feeds claim |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -376,7 +376,7 @@ produced_with:                     # AI provenance (data-architecture §2)
 | E6 (ILLUSTRATIVE) | Urban forest canopy characteristics | Measured microclimate and perceived comfort | [chow2016-tropical-urban-forest-comfort] | Field measurements at 4 sites plus 1,573 visitor surveys, two monsoon seasons | Singapore; humid tropical | One park | Two monsoon seasons | Measured | Significant measured differences between sites; no canopy-air quantity in our record | Abstract | Not assessed | C2 (direction and indirectness only) |
 | E7 (ILLUSTRATIVE) | Tree evapotranspiration, shading and roughness switched on and off | **2 m air temperature** (modelled) | [meili2021-tree-effects-partition] | Mechanistic urban ecohydrological model experiments, idealised canyon | Phoenix, Singapore, Melbourne, Zurich (simulated) | Street canyon | Summer; diurnal | **Modelled** | A non-transpiring tree can raise 2 m air temperature by up to 1.6-2.1 °C in some hours; stomatal closure under high vapour-pressure deficit limits cooling; no interval | Abstract | Not applicable (model) | C2 (reason for the indirectness downgrade only; not effect evidence, as in audit 2d) |
 
-**Coverage note:** *what is under-represented (for example tropical and humid cities), and whether any study is from the three pilot counties.* ILLUSTRATIVE: no row is from the three pilot counties; tropical cities are under-represented in the LST studies [alonzo2025-trees-cooling-review] (as recorded in audit 2a).
+**Coverage note:** *what is under-represented (for example tropical and humid cities), and whether any study is from the three pilot counties.* ILLUSTRATIVE: no row is from the three pilot counties; tropical cities are under-represented in the LST studies [alonzo2025-trees-cooling-review] (as recorded in audit 2a; **coverage only**, not used for a grade step). Audit 2d also cites a modelled range of about 0.3 °C air-temperature cooling per 0.10 canopy [krayenhoff2021-cooling-hot-cities-review] (**modelled, not used for the grade**).
 
 #### [Health module] Matrix columns for health-outcome rows
 *One row per (exposure, health outcome, study). Exposure is station, reanalysis, heat index or WBGT; **never LST**. No RR or AF without an interval: if the text read has none, read the full text or record direction only. A pooled multi-country estimate is never shown as a Miami-Dade figure.*
@@ -476,8 +476,8 @@ produced_with:                     # AI provenance (data-architecture §2)
 | Claim id | Claim type | Certainty | Framework | Measured or modelled (place modelled) | Place and climate of evidence | Pooled or single-site | Metric | Reasons up/down (written here) | Indirectness to South Florida | Contested? | Audit reference (file, commit, row) | Review status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | C1a (ILLUSTRATIVE) | Association | **Moderate** for direction | GRADE-style, project rule | Measured | Europe and global; tropical cities under-represented | Multi-city, not pooled | LST | Start low (cross-sectional). +1 dose-response: a consistent per-percent gradient in two global studies (E2, E4). Risk of bias: some concerns (confounding by income, density, elevation, water), not serious; no step down. No indirectness of outcome: the outcome is LST. | Not graded for South Florida magnitude here; see C1a-SF | Yes (D1) | `intervention-grades-2026-12-10.md`, `<commit>`, 2a | Audited |
-| C1a-SF (ILLUSTRATIVE) | Association (magnitude, South Florida) | **Low** as audited. **Queried**: the steps below, as recorded in 2b, arrive at very low | GRADE-style, project rule | Measured, other climates | As C1a | Multi-city, not pooled | LST | Start low. +1 dose-response (as 2a). −1 inconsistency: humid vs dry disagreement (D1). −1 indirectness: no humid subtropical US city singled out; tropical cities under-represented. | Serious (included in the steps) | Yes (D1) | Same file, `<commit>`, 2b | Audited; arithmetic query open with the auditor |
-| C1b (ILLUSTRATIVE) | Association (class contrast) | **Low, proposed** (draft, pending audit) | GRADE-style, project rule | Measured | 293 European cities | Multi-city, not pooled | LST | Start low (cross-sectional). No dose-response step: a class contrast is not a gradient. Risk of bias: some concerns, not serious (2a's judgement, provisional). Audit 2a's moderate is **not** reused: it covers direction, and C1b states a European magnitude (S4 reuse rule). | Not graded for South Florida | No | None (fresh proposal) | Proposed |
+| C1a-SF (ILLUSTRATIVE) | Association (magnitude, South Florida) | **Very low** | GRADE-style, project rule | Measured, other climates | As C1a | Multi-city, not pooled | LST | Start low. +1 dose-response (as 2a). −1 inconsistency: humid vs dry disagreement (D1). −1 indirectness: no humid subtropical US city singled out; tropical cities under-represented. The steps reach very low; without the rate-up they also reach very low (audit erratum 1). | Serious (included in the steps) | Yes (D1) | Same file, `3b43483664a336a0e07a320a376063dd84c4d918`, 2b | Audited (erratum 1) |
+| C1b (ILLUSTRATIVE) | Association (class contrast) | **Low, proposed** (draft, pending audit; the auditor notes the steps reach low but has not audited it, re-check R4: audit with the first real report) | GRADE-style, project rule | Measured | 293 European cities | Multi-city, not pooled | LST | Start low (cross-sectional). No dose-response step: a class contrast is not a gradient. Risk of bias: some concerns, not serious (2a's judgement, provisional). Audit 2a's moderate is **not** reused: it covers direction, and C1b states a European magnitude (S4 reuse rule). | Not graded for South Florida | No | None (fresh proposal) | Proposed |
 | C2 (ILLUSTRATIVE) | Association | **Low** | GRADE-style, project rule | Measured; modelled study (E7, simulated cities) used only to explain indirectness | Madison, Wisconsin (temperate continental); mainly temperate studies; one humid tropical park | E3 single-site; E5 pooled meta-analysis | Air temperature (sensor height not recorded) | Start low. +1 dose-response: canopy gradient in E3, direction agrees with E5. −1 indirectness, serious: temperate evidence; in humid climates transpiration is limited by stomatal response (E7, modelled, explanation only). Supporting modelled range in 2d not used to raise the grade. | Serious (included in the steps) | No | Same file, `<commit>`, 2d | Audited |
 | C3 (ILLUSTRATIVE) | Association (single-study pattern) | **Very low** | GRADE-style, project rule | Measured | Madison, Wisconsin only | Single-site | Air temperature (sensor height not recorded) | Start low. −1 imprecision: one study, one city, one summer. −1 indirectness: temperate mid-sized city at block scale. The multi-city LST studies report roughly linear slopes, not a threshold. | Serious (included in the steps) | **Yes (§7b)** | Same file, `<commit>`, 2f | Audited |
 | C4 (ILLUSTRATIVE) | Descriptive (model-based estimate) | **Not graded**: no audited health grade file exists yet | GRADE-style, project rule (when graded) | Model-based estimate from observed data | 384 locations, 13 countries including the USA; not Florida | Pooled | MMT percentile | To be supplied by Ruth and audited (her M5). Would start low (observational time series); not upgraded for sample size. | Serious: multi-country; low- and middle-income settings under-represented | Not assessed | None | Not graded |
@@ -558,12 +558,13 @@ Report RPT-YYYY-NNN, version X.Y.Z, published YYYY-MM-DD. Data release YYYY.MM.N
 
 **Routed, not decided here (through Kai):**
 - **Vera (security)** and **Rowan (architecture):** the four publish-enforcement controls in S10 (B1). Vera assesses; Rowan designs; I only state the requirement. Vera also: the S5b restricted-data route, the complementary-suppression check (S10) and the urgent-withdrawal path (S12).
-- **Rowan:** `ready`, `superseded` and `withdrawn` are not `review_status` values in `data-architecture.md` §2.
+- **Rowan:** closed. `ready`, `superseded` and `withdrawn` are in `data-architecture.md` §2a; the S10 controls are designed in ADR-0020 (proposed).
 - **Wren:** UI wording so that the 12B job states (`done`/`succeeded`) never read as "published"; the "not yet technically enforced" wording on screen.
 - **Theo (statistician):** confirm the health-module fields (lag window, df, reference temperature, sensitivity panel) and the S6 residual checks before they are frozen.
 - **Leila (heat-stress scientist):** the exposure-metric fields in the health matrix.
 - **Ruth:** the first graded health claims and the wording of the "attributable burden" claim type (her M5), for the auditor.
-- **Ingrid:** the arithmetic query on audit row 2b (see §9 C1a-SF and the revision record); her committed dated erratum to row 2d ("2 m" is not in the Ziter record).
+- **Ingrid:** closed. She answered the 2b query (erratum 1, very low) and recorded the 2d "2 m" correction (erratum 2); C1a-SF and my knowledge examples now carry both. C1b is to be audited with the first real report (R4).
+- **Kai:** fill the `3b43483664a336a0e07a320a376063dd84c4d918` placeholder in C1a-SF with the commit that holds errata 1-3 (I have no shell to read it), then re-copy this file to `docs/product/` (auditor R5; Ruth residual 4).
 - **Evidence librarian:** check the CSL-JSON and BibTeX field set in §12 against their specifications.
 
 ## 5. What this draft does not cover, and what is unverified
@@ -635,3 +636,18 @@ Every finding from both reviews, with what changed or why not. "Accepted" means 
 ### Not changed
 - No finding was rejected. One request was met differently: Ruth's illustrative health row (B1) shows no RR and withholds the AF, for the reason given above.
 - The copy in `docs/product/` was not updated; I can write only under `docs/research/` and `knowledge/`. Kai should re-copy this file.
+
+### Residuals after the re-checks (Step 10 follow-up, 2026-12-10)
+
+Not a second revision round: these apply the non-blocking residuals both reviewers left for the file's owner. Sources: Ingrid's "Re-check (2026-12-10, revision 1)" in `docs/research/audits/round-c-report-template-review-2026-12-10.md`; Ruth's re-check in `docs/product/reviews/ruth-reviews-report-template.md`.
+
+| Id | Change |
+|---|---|
+| Ingrid R1 | S4 reuse rule and the §3 instruction now read "every source the audit row used for a grade step". The §3 coverage note labels [alonzo2025-trees-cooling-review] "coverage only" and adds [krayenhoff2021-cooling-hot-cities-review] as "modelled, not used for the grade". |
+| Ingrid R2 | §9 C1a-SF: **Very low**, same steps, "queried" removed, status "Audited (erratum 1)", audit reference pinned as `3b43483664a336a0e07a320a376063dd84c4d918` for Kai to fill. The "Raised by me while revising" paragraph above is kept as the historical record; the auditor's answer closes it. |
+| Ingrid R3 | `knowledge/research-director/examples/synthesis-paragraph-canopy.md`: 2b now very low; "2 m" removed for Ziter; verb made associational; dated correction note added. `publication-decision-record.md` line 13: 2b very low (erratum 1), 2d outcome label per erratum 2. |
+| Ingrid R4 | §9 C1b status notes the grade is unaudited and is to be audited with the first real report. |
+| Ingrid R5 | Routed to Kai (re-copy to `docs/product/`). |
+| Ruth M2 | S5 restates the rule in one line: tracts differ on a PLACES measure only if 95% CIs do not overlap, with the composition note shown; overlap is not described as "no difference". The second clause is my addition; Theo may wish to check it. |
+| Kai (pointer update) | "Routed to Rowan" replaced: the `ready`, `superseded` and `withdrawn` states point to `data-architecture.md` §2a; the S10 controls, the H4 sign-off row and the routing list point to ADR-0020 (proposed). Enforcement status unchanged: "not yet technically enforced" until ADR-0020 is accepted, built and tested. |
+| Ruth 2-6 | Not mine to close: Theo and Leila confirmations, Ruth's first graded health claims, the stale product copy (Kai), P11 and P12 (owner), her own record check. |

@@ -44,7 +44,7 @@
     "x-evidence-class": "primary",
     "x-geography": "USA (Miami-Dade County, FL)",
     "x-findings": "Places with highest severe heat-related illness rates had hotter LST and/or more outdoor workers, Indigenous residents, poverty, mobile homes and households with children; 'everyday' summer conditions rather than rare heatwaves raise heat-death risk; 298 community members engaged; plan completed in under two years; co-authored by Miami-Dade's Chief Heat Officer.",
-    "x-limitations": "Descriptive/practice paper; co-authored by the implementing official (not independent evaluation); no outcome evaluation of the plan.",
+    "x-limitations": "Descriptive/practice paper; co-authored by the implementing official (not independent evaluation); no outcome evaluation of the plan. Role not verified on an official page (2026-12-10): the paper's abstract (read via OpenAlex) names Jane Gilbert as the world's first Chief Heat Officer, and OpenAlex lists her among the authors with a Miami-Dade County affiliation; the county page (miamidade.gov) could not be fetched from this session.",
     "x-division": "public-policy",
     "x-retrieved": "2026-12-10"
   },

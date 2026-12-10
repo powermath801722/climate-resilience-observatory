@@ -17,6 +17,7 @@ Last updated 2026-12-10. Do not paper over these; each names who could resolve i
 6. **Which observational reference does NEX-GDDP-CMIP6 bias correction use, and how does that interact with our threshold?**
    Not read in this research. Resolve: evidence librarian retrieves the dataset technical note; climatologist reviews.
 7. **What scenario and processing does Open-Meteo's Climate API apply to HighResMIP models?** Documentation host unreachable.
+   Also unknown (round-a audit B1, M5): the **day boundary** of Climate API daily values (the step 10 `timezone=America/New_York` request gave values identical to the earlier no-timezone, GMT-labelled request, so the parameter had no visible effect), and the **forcing design** (coupled vs prescribed sea-surface temperature) of MRI_AGCM3_2_S.
    Resolve: a web-enabled research agent via the orchestrator reads open-meteo.com/en/docs/climate-api.
 8. **Who could produce a formal attribution of a South Florida hot-night season?** Outside this team's capacity alone.
    Resolve: owner decides whether to seek an external partner; the app shows "no attribution study" meanwhile.

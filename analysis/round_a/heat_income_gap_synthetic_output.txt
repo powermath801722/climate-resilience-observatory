@@ -4,13 +4,13 @@ SYNTHETIC DATA ONLY - invented 24 x 24 lattice; not Miami-Dade, Broward, Palm Be
 SEED = 20261210; n units = 576; W = rook contiguity, row-standardised; Moran permutations = 999
 numpy 2.5.3; Python 3.13.18
 
-A. Descriptive estimand on one realisation (population-weighted; 'LST' is a synthetic variable)
-   income quintile Q1 (1 = lowest): units 116, pop-weighted mean LST  42.80
-   income quintile Q2 (1 = lowest): units 115, pop-weighted mean LST  41.83
-   income quintile Q3 (1 = lowest): units 115, pop-weighted mean LST  41.12
-   income quintile Q4 (1 = lowest): units 115, pop-weighted mean LST  40.76
-   income quintile Q5 (1 = lowest): units 115, pop-weighted mean LST  39.45
-   Q1 - Q5 gap, population-weighted (people):  3.35 K;  unweighted (places):  3.44 K
+A. Descriptive estimand on one realisation (population-weighted fifths; 'LST' is a synthetic variable)
+   income fifth Q1 (1 = lowest): units 117, population share 0.200, pop-weighted mean LST  42.79
+   income fifth Q2 (1 = lowest): units 111, population share 0.200, pop-weighted mean LST  41.84
+   income fifth Q3 (1 = lowest): units 114, population share 0.200, pop-weighted mean LST  41.14
+   income fifth Q4 (1 = lowest): units 115, population share 0.200, pop-weighted mean LST  40.74
+   income fifth Q5 (1 = lowest): units 119, population share 0.200, pop-weighted mean LST  39.51
+   Q1 - Q5 gap, population-weighted fifths (people):  3.28 K;  tract-count fifths, unweighted (places):  3.43 K
    WLS slope of LST per doubling of income: -2.208 K (classical SE 0.134)
 
 B. Global Moran's I (rook, row-standardised, 999 permutations; E[I] = -0.0017)
@@ -34,16 +34,45 @@ D. Coverage over 400 replications (bootstrap B = 199 each)
    block 6x6        mean SE 0.2039  coverage of nominal 95% CI: 0.938
    Monte Carlo SE of a coverage of 0.95 with 400 replications is about 0.011.
 
-E. Adjusting for canopy and impervious cover (mediators of income -> LST in this DGP)
+E. Adding canopy and impervious cover to the model (DGP-1; true by construction)
    mean total slope        -2.5094 K per doubling of income
    mean adjusted slope     -0.3752 K per doubling (canopy + impervious in the model)
-   The adjusted slope is not a 'less biased' disparity; it answers a different question (the gap not
-   accounted for by land cover). What remains here is coast_dist, a shared cause, not a direct income effect.
+   In DGP-1 the whole income-LST association runs through canopy, impervious cover and a shared cause
+   (coast_dist), so this contrast holds by construction. It illustrates what adding these variables does
+   under an assumed DGP; it does not show that land cover is a mediator anywhere real (see G).
 
-F. ACS-style sampling error in income propagated into the Q1 - Q5 gap (1000 Monte Carlo draws)
-   point gap (published estimates as if exact): 3.35 K
-   MC median 2.67 K; 2.5-97.5 percentile 2.34 to 2.99 K
-   Re-ranking under sampling error misclassifies tracts between quintiles and pulls the gap toward 0;
-   the MC interval shows that sensitivity. It is not a correction for the attenuation.
+F. Published vs true income (same realisation as A; invented CVs 5-35%; seed 20261213)
+   E1 option (a), fifths of PUBLISHED income: gap 2.73 K. ACS error adds no uncertainty to this
+      quantity; its interval comes from the LST side (composite and scene choice).
+   E1 option (b), fifths of TRUE income (known only inside a simulation): gap 3.28 K
+   Naive Monte Carlo re-draw around the published estimates (1000 draws): median 2.38 K; 2.5-97.5 percentile 2.11 to 2.68 K
+   The re-draw adds a second round of error to estimates that already carry one. It is centred away from
+   (a) and further still from (b), so it is an interval for neither. It may be shown only as a labelled
+   misclassification-sensitivity row for (a).
+
+G. DGP-2: sorting and latent history (300 replications per row; seed 20261214)
+   A0 (latent past amenity) -> income and canopy; H (latent history) -> income, impervious cover and LST;
+   d = direct income -> LST arrow (K per doubling); h = H -> LST (K per SD of H).
+   Adjusted model: log2 income + canopy + impervious + coast_dist (every MEASURED covariate).
+     d      h    mean total slope   mean adjusted slope   'share explained' (1 - adj/total)
+    0.00  0.00    -2.023              0.030               1.015
+   -0.50  0.00    -2.522             -0.495               0.804
+    0.00  0.35    -2.529             -0.518               0.795
+    0.00  1.00    -3.461             -1.500               0.567
+   -0.50  1.00    -3.953             -2.002               0.494
+   Read across rows: the adjusted slope is close to d only when h = 0. With h > 0 it mixes d with the latent
+   H path (impervious cover, a common effect of income and H, is in the model). Rows (d = -0.5, h = 0) and
+   (d = 0, h = 0.35; h set in a pilot run) give similar adjusted slopes from different direct links: the
+   analyst, who sees only the adjusted slope, cannot separate them. E4 is a description, not an
+   interpretable split.
+
+H. Does ACS-type error attenuate, not reverse, the people-weighted fifth gap? (500 replications per row; seed 20261215)
+   gap_true = fifths of true income; gap_pub = fifths of published income; same LST and population.
+   scenario                                   mean gap_true  mean gap_pub  share |pub|<|true|  share sign flipped
+   1 classical, non-differential, CV 5-35%         3.650         3.085       1.000              0.000
+   2 CV rises with LST (variance differential)     3.622         3.196       0.986              0.000
+   3 hotter tracts read poorer (bias diff.)        3.644         3.888       0.090              0.000
+   4 classical, weak gradient (s = 0.1)            0.355         0.294       0.622              0.076
+   Monte Carlo SE of a share near 0.5 with 500 replications is about 0.022.
 
 SYNTHETIC DATA ONLY - none of these numbers describe a real place.

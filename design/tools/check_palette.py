@@ -48,6 +48,8 @@ TOK = {
              "focus-ring": "#8ab4ff", "border-strong": "#8a95a5", "ink-outline": "#d0d6df",
              "casing": "#111418"},
 }
+# Map selection ring and casing (R-1): identical in both themes because the fills are identical in both themes.
+SEL_RING, SEL_CASING = "#1f1f1f", "#ffffff"
 SURF = {  # "chip" is the chip/caveat surface in light and surface-raised in dark
     "light": {"surface": "#ffffff", "canvas": "#f5f6f8", "chip": "#eef1f5"},
     "dark": {"surface": "#111418", "canvas": "#0b0e11", "chip": "#1a1f26"},
@@ -62,7 +64,8 @@ RAMPS = {  # light -> dark; identical in both themes
 NODATA_FILL = "#a7adb5"      # neutral grey: "no value shown" (no data and suppressed). Not part of any ramp.
 INK_DARK, INK_LIGHT = "#1f1f1f", "#ffffff"   # pattern and boundary inks; chosen per class
 LABEL_TEXT_DARK, LABEL_TEXT_LIGHT = "#1b1f24", "#f2f4f7"
-CATEGORICAL = ["#E69F00", "#56B4E9", "#009E73", "#F0E442", "#0072B2", "#D55E00", "#CC79A7", "#000000"]
+CATEGORICAL = ["#009E73", "#0072B2", "#D55E00", "#CC79A7", "#000000"]  # max 5 (revision D, S-8 waiver withdrawn)
+CATEGORICAL_REMOVED = ["#E69F00", "#56B4E9", "#F0E442"]  # failed 3:1 on white; no waiver
 DARK_CATEGORICAL_SUBSTITUTE = {"#000000": "#f2f4f7"}  # black cannot show on a dark surface
 PARKED_DIVERGING = {"div-blue-orange (removed from v1, S-17)": ["#2f5d8a", "#8fb2d4", "#f2f2f2", "#e3a07b", "#a8432a"]}
 
@@ -231,15 +234,14 @@ for name, c, fam in class_fills():
          f"{c} dark {cr(INK_DARK, c):.2f}, white {cr(INK_LIGHT, c):.2f}, best {best:.2f} need 3.0")
 
 # ================================================================ I. selection ring (S-5)
-print("\n== I. Selection ring geometry: 2 px casing inside, 3 px ring, 2 px casing outside; ring is judged against the casing")
-for theme in ("light", "dark"):
-    check("I-ring", f"ring vs casing {theme}", TOK[theme]["focus-ring"], TOK[theme]["casing"], 3.0)
-    for name, c, fam in class_fills():
-        r_ring = cr(TOK[theme]["focus-ring"], c)
-        r_case = cr(TOK[theme]["casing"], c)
-        emit("I-ring", f"{name} ({theme}) ring/casing vs fill", "INFO",
-             f"ring {r_ring:5.2f}, casing {r_case:5.2f}",
-             "ring below 3:1 on this fill is expected; the casing carries the separation")
+print("\n== I. Selection: 2 px casing, 3 px ring, 2 px casing. Pass: ring vs casing >= 3, and on every fill ring or casing >= 3")
+check("I-ring", "ring vs casing (both themes)", SEL_RING, SEL_CASING, 3.0)
+for name, c, fam in class_fills():
+    r_ring = cr(SEL_RING, c)
+    r_case = cr(SEL_CASING, c)
+    best = max(r_ring, r_case)
+    emit("I-ring", f"{name}: ring or casing vs fill", "PASS" if best >= 3.0 else "FAIL",
+         f"ring {r_ring:5.2f}, casing {r_case:5.2f}, best {best:5.2f} need 3.0")
 
 # ================================================================ J. categorical (S-8)
 print("\n== J. Categorical set (source unverified: evidence-librarian to verify before adoption)")
@@ -253,10 +255,11 @@ for theme in ("light", "dark"):
             emit("J-categ", f"{c} {theme} marks and lines", "PASS", detail)
         else:
             fr = cr(TOK[theme]["ink-outline"], s)
-            emit("J-categ", f"{c} {theme} markers/swatches", "PASS-FRAMED" if fr >= 3.0 else "FAIL",
-                 detail + f", frame {fr:.2f}", "markers and swatches carry the ink-outline frame")
-            emit("J-categ", f"{c} {theme} line series", "WAIVED", detail,
-                 "identity by direct end-of-line label plus line style, not colour; pending Quinn acceptance")
+            emit("J-categ", f"{c} {theme} marks and lines", "FAIL", detail + f", frame {fr:.2f}",
+                 "no waiver: remove the colour from the allowed set")
+for c in CATEGORICAL_REMOVED:
+    emit("J-categ", f"{c} removed from the allowed set", "PARKED",
+         f"{c} on #ffffff {cr(c, SURF['light']['surface']):5.2f}", "below 3:1 on white; S-8 waiver rejected")
 
 # ================================================================ K. evidence-grade bar (S-16)
 print("\n== K. Evidence-grade bar: filled and outlined-empty segments on the chip surface (need 3)")

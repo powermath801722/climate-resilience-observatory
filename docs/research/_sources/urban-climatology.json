@@ -1224,7 +1224,7 @@
   "x-evidence-class": "meta-analysis",
   "x-geography": "Multiple (mostly high-income countries)",
   "x-findings": "People in hotter areas within cities (by LST or modelled air temperature) had 6% higher risk of heat-related mortality/morbidity than those in cooler areas (RRR 1.06, 95% CI 1.03-1.09); less-vegetated areas 5% higher (1.00-1.11).",
-  "x-limitations": "Only 11 studies; heterogeneous exposure metrics; area-level effect modification, not individual exposure.",
+  "x-limitations": "Only 11 studies; heterogeneous exposure metrics; area-level effect modification, not individual exposure. Wording check 2026-12-10 (abstract via PubMed efetch PMID 29149680): the abstract says hotter-area residents had \"6% higher risk\" with 95% CI 1.03-1.09, and defines RRR in its Methods as the ratio of the relative risks (heat-risk estimate in hot strata divided by that in cool strata). The string \"RRR 1.06\" does not appear in the abstract; 1.06 here is our conversion of \"6% higher\". The point estimate 1.06 was not read from the full text.",
   "x-division": "urban-climatology",
   "x-verified": "crossref",
   "x-retrieved": "2026-12-10"

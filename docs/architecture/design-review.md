@@ -948,10 +948,10 @@ the named document, not implemented.
   tested), and class breaks are fixed-interval in °C, not quantiles. Needs Priya and Theo (rule), Quinn (does a
   non-sortable column meet her table test?) and Sable (classing). What would change my mind: Priya or Theo saying a
   user-initiated sort is not a published ranking.
-- **U-2. Where Vera's `public` scope is authoritative.** ADR-0012 says the decision file wins if they differ, and
-  decision §1.5 still lists three scopes with only `admin-kill-switch` exempt. Vera's S6 is a clarification in her review
-  file. I wrote it into ADR-0012 item 5 and ADR-0017 item 4 as hers. **Ask Vera** to amend decision §1.5 or confirm that
-  her review file amends it; until then a reader could find the two documents in conflict.
+- **U-2. Where Vera's `public` scope is authoritative. Closed (2026-12-10).** Vera amended her decision file:
+  `docs/security/kill-switch-decision-2026-12-10.md` §1 item 5 now carries **Amendment A1** (`public` scope, T7 extended,
+  header line), which matches ADR-0012 item 5 and ADR-0017 item 4 and keeps `exempt` as exactly `{admin-kill-switch}`
+  (`docs/security/design-review-security-review-2026-12-10.md` §10.3). The decision file is authoritative for the rule.
 - **U-3. Dev has not confirmed** finding #13, the pipeline split (S3) or B1's long-format load. Vera accepted #13; Priya
   accepted the placements.
 - **U-4. Juno's zoom scheme.** I read "z12-z13" as 256-px numbers (MapLibre 11-12). If she meant MapLibre numbers, the cap
@@ -959,4 +959,16 @@ the named document, not implemented.
 - **U-5, U-6. Files outside my paths:** Priya's method file step 9 and skill text; `docs/research/data-quality-and-provenance.md`
   line 79 overpass wording. For the orchestrator to route.
 - **U-7.** `docs/STATUS.md` still names `GITHUB_TOKEN` (TM-K9); Kai updates it.
+- **Status of U-1, U-3, U-4 after step 10:** *for the main session to fill from Priya, Theo, Quinn, Sable (U-1), Dev
+  (U-3) and Juno (U-4); not updated here.*
+
+### 12.7 Step-10 follow-up (2026-12-10, Rowan)
+
+| Item | Change | Where |
+|---|---|---|
+| ADR-0017 editorial | Item 2 pointed to "item 5" for RPCs; corrected to item 6 | ADR-0017 item 2 |
+| `review_status` vocabulary | Added `ready`, `superseded`, `withdrawn` with a state and transition table matching the report template | `data-architecture.md` §1, §2, §2a, §5 |
+| Auditor B1 (report template S10) | Publication RPCs, trigger rejecting public states from the secret key and agent jobs, pgTAP matrix; decision D as precondition for the PR-based publish path. Gate: step-11 migrations; reports at 12B | ADR-0020 (new, proposed); ADR-0017 item 6 pointer; `security-architecture.md` §8 |
+| Red-team item 1 | Credit exhaustion during a heat event: NWS link-out in every alert state, offline and paused behaviour, credit alarm, heat-event rule, runbook; unverified Netlify behaviour marked | `deployment-architecture.md` §5, §7 |
+
 

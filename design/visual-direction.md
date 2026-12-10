@@ -1,6 +1,6 @@
 # Visual direction: Climate Resilience and Urban Heat Intelligence Observatory
 
-Author: Sable (UI designer). Status: **draft proposal, revision C** (after Wren's and Quinn's Round C reviews; revision record in
+Author: Sable (UI designer). Status: **draft proposal, revision C plus auditor rulings of 2026-12-10 (1, 2, 3, 5)** (after Wren's and Quinn's Round C reviews; revision record in
 `design/visualization-standards.md`). No app exists; this is design only. Companion: `design/visualization-standards.md`
 (scales, chart and map rules).
 
@@ -150,7 +150,8 @@ hidden at any breakpoint (collapse only to a "Details" disclosure that stays rea
 Land surface temperature (LST)            <- type-label: metric, never "temperature" or "heat" alone
 [ Satellite retrieval ]                   <- data-type chip (6.3); status badge and flags (6.5) only when they apply
 <value> °C                                <- type-figure + unit
-<uncertainty: interval and what it is, or "not quantified">   <- same line class, type-body, never smaller than 15 px
+<uncertainty line 1: sampling, this tract's composite>   <- type-body, never smaller than 15 px
+<uncertainty line 2: retrieval accuracy, fixed text>      <- same size class as line 1
 <place and scale; population-weighted or not> · <time period and time of day>   <- type-footnote
 Surface, not air temperature. Not a statement about any resident.   <- fixed caution line for LST
 Source: <source and version>, release <release> · Method and limits   <- type-caption, link
@@ -159,9 +160,20 @@ All content above is **placeholder structure, not data and not a claim**. The ea
 removed: it modelled a quantified urban retrieval error that Round A says is not quantified (Wren F6, Quinn S-15). Interval wording
 belongs to the remote-sensing-specialist and methodology-auditor.
 
-Interval rendering rules: text `<low> to <high> <unit>` or `± <half-width> <unit>` only when the source defines it as symmetric;
-the type of interval is always named on the same line. Accessible name for screen readers: "from `<low>` to `<high>` degrees
-Celsius, `<interval type>`" (never a bare "plus or minus").
+**LST uncertainty lines (auditor ruling 5, 2026-12-10; wording owner Priya, audited by Ingrid).** Two separate statements, neither
+written with "±":
+1. Sampling. If the interval method has passed V21: "`<low>` to `<high>` °C: 95% scene-bootstrap interval over `<n_unique_dates>`
+   clear-sky dates (sampling only)." Otherwise: "Sampling uncertainty not quantified (`<n_unique_dates>` clear-sky dates)."
+2. Retrieval accuracy, fixed text: "Retrieval accuracy: RMSE about 2.2-2.3 K at non-urban land validation sites (Landsat 5/7); error
+   over urban and humid-subtropical surfaces not quantified [malakar2018-landsat-lst]. A sensor-validation figure, not an interval for
+   this tract." The over-water clause stays out of the card (it lives in `uncertainty_text` and "Method and limits").
+Never on the card: RMSE as bounds or "± 2.2"; pixel spread (SD, P90) on the uncertainty lines (if shown elsewhere: "Spread within the
+tract (pixel variation, not uncertainty)"); `st_unc_mean_K` as an interval.
+Accessible names: with interval "from `<low>` to `<high>` degrees Celsius, 95 percent scene-bootstrap interval, sampling only"; without
+"sampling uncertainty not quantified"; line 2 is read as written.
+
+Other value types: "±" only where the source defines a symmetric interval: ACS "± `<MOE>` (90% margin of error, ACS)"; PLACES
+"`<low>` to `<high>`, 95% interval (model-based)". Interval type is always named on the same line. Never a bare "plus or minus".
 
 Spec: `surface`, 1 px `border-subtle`, radius 10, padding 16 (24 on 2-column), gap 8.
 
@@ -190,8 +202,13 @@ scientific-uncertainty.md section 1 (line 11) word for word. Three border classe
 | Survey estimate | clipboard-lines | solid | shows MOE or CV beside the value |
 | Official statistic | ledger | solid | |
 
-Open edge case (Wren F1, not mine to resolve): NWS alerts and HeatRisk fit none of the eight cleanly; "Official statistic" may be the
-wrong label for an NWS product. Methodology-auditor decides; the alert strip (6.6) does not use a data-type chip until then.
+**NWS products (auditor ruling 2, 2026-12-10): no ninth chip.** "Official" names the issuer, which goes in the source line, not a type.
+- **HeatRisk** carries the **Forecast** chip (dashed border) and the **`experimental`** status badge (6.5). Metric text: "index score
+  (HeatRisk level 0-4, relative to local climate)". Issuer line "NWS with CDC". Place as displayed (grid cell or zone). Time: forecast
+  day and issue time with time zone. Uncertainty: "not quantified". Keeps "not an observed health outcome". Observed or retrospective
+  HeatRisk is not designed; if added it returns to the auditor.
+- **NWS alert strip (6.6): no data-type chip and no hazard number** (no heat index figure). An alert is a categorical issued statement.
+  If a later design quotes a value it returns to the auditor.
 
 Behaviour: a chip is not a nested sheet. It is a link to its Glossary (P20) anchor, or a popover where a popover does not sit inside a
 sheet. Hit area 24 px minimum on pointer, 44 px on touch (Wren F6).
@@ -200,14 +217,17 @@ sheet. Hit area 24 px minimum on pointer, 44 px on touch (Wren F6).
 `border-strong`, `type-footnote` 600, text "Measured" or "Modelled · `<place>`". Used on intervention-effect rows (P14, P15, P16) and any
 local scenario. It appears beside, never in place of, the data-type chip.
 
-### 6.4 Evidence-grade badge
+### 6.4 Certainty-of-evidence badge (renamed; auditor ruling 3, 2026-12-10)
 
-Text first: "Evidence grade: `<grade>`" (high, moderate, low, very low, or "Not graded"; the label wording "Evidence grade" versus
-"Certainty" is the methodology-auditor's call, I follow Wren's text meanwhile). Beside it a four-segment bar: filled segment = solid
-`text-primary`, empty segment = 1 px `border-strong` outline with no fill, both on `surface-chip` (checker section K). Not a traffic light.
-Beneath, one line names the framework ("GRADE-style, ROBINS-E"; "Navigation Guide": scientific-uncertainty.md section 5 says grades
-from the two are not comparable, so the framework is always shown). A modelled intervention effect always carries the Modelled tag
-plus the place and can never display above Low.
+Text first: "Certainty of evidence: `<grade>`" (high, moderate, low, very low). Never "Evidence grade", "Quality", "Strength" or
+"Confidence" as a label; never a bare "Certainty: Low" (the words "of evidence", or "that `<question>`" on the card, are always
+present, visibly or in the chip's accessible name). Card line 1 keeps claim-provenance form: "Certainty that `<graded question>`:
+`<grade>` (`<n>` studies). GRADE-style, project rule." Beside the text a four-segment bar: filled segment = solid `text-primary`,
+empty segment = 1 px `border-strong` outline with no fill, both on `surface-chip` (checker section K). Not a traffic light.
+Beneath, the framework line reads **"GRADE-style, project rule"** (not "ROBINS-E", which is a risk-of-bias tool). "Navigation Guide"
+never appears in the badge; only in the panel, as "the source's own rating, not comparable". "Not graded" is replaced by the state
+vocabulary of `docs/product/claim-provenance-display.md` section 1d. The badge displays the audited grade; any mismatch raises a
+validation warning to the auditor (no display cap). A modelled intervention effect still carries the Modelled tag plus the place.
 
 ### 6.5 Status badge and flags (split, Wren F6)
 
@@ -226,7 +246,8 @@ legend disclosure and above the fold. `role="note"`, no `role="banner"`.
 
 **Alert strip** (official NWS alert, Home and Climate > Now; placement decided by Wren). Above all page content, ahead of the caveat
 strip. `surface`, 1 px `text-primary` rule above and below, **no icon, no red, no pulse, no left rule**, text 15 px. First words: issuer
-and product ("National Weather Service, `<product>`"), then expiry time with time zone, then a text link to the full alert. Visibly
+and product ("National Weather Service, `<product>`"), then expiry time with time zone, then a text link to the full alert. **No
+data-type chip and no hazard value** (ruling 2). Visibly
 unlike the caveat strip so a measurement caveat is never read as a warning and the reverse. `role="region"` with an accessible name;
 live announcement only on change, politely.
 
@@ -309,6 +330,7 @@ and must match the shared state vocabulary Wren and I own (Quinn W-2).
   settled). Orientation comes from the same bundled geometry: county names, coast, city names on label chips, major roads and parks
   as thin supplementary lines at zoom 11 and above if the data-pipeline-engineer confirms they can be bundled, and the searched
   tract highlighted and named. **Opt-in streets basemap: Wren says no for v1, I do not insist; owner decides (standards, Decisions).**
+- Classes on a single-summer snapshot LST map are **fixed °C breaks, never quantiles** (ruling 1k; values in standards 1 and 2.1).
 - Tract boundary: **two strokes**, 1 px `ink-outline` (dark) and 1 px `ink-light` (white); on every class fill at least one stroke reaches
   3:1 (checker section H). County boundary 1.5 px `ink-outline`. Replaces the earlier "0.5 px at 60 %", which could not reach 3:1.
 - Selection: three strokes, centred on the tract boundary: 2 px casing, 3 px ring, 2 px casing (7 px total). The ring is `focus-ring`, the
@@ -337,7 +359,7 @@ and must match the shared state vocabulary Wren and I own (Quinn W-2).
 |---|---|---|
 | 1 | Run the revised `check_palette.py`; add CVD simulation (named tool, method and pass criterion fixed first) on sequential ramps, no-data grey and real screenshots | main session for the run; Quinn for CVD method; evidence-librarian to verify CVD sources |
 | 2 | Diverging scale: removed from v1 (standards 3); revisit only if a page needs a departure-from-reference layer | Wren, Sable |
-| 3 | Where NWS alerts and HeatRisk sit in the eight-type vocabulary; "Evidence grade" versus "Certainty" wording | methodology-auditor |
+| 3 | Closed 2026-12-10 (rulings 2 and 3): HeatRisk = Forecast chip plus `experimental`; alert strip no chip; wording is "Certainty of evidence". Wren aligns page-specs C4(c) | Wren |
 | 4 | Phone order of summary, table link and map (Wren's P05 governs) | Wren |
 | 5 | Glass on the tab bar after measurement; default is opaque | pwa-mobile-engineer |
 | 6 | Brand colour: none proposed | owner |

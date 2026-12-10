@@ -136,3 +136,4 @@ every row is "designed" or has an owner decision recorded before the step-12B se
 | S5 server-computed diff | ADR-0016 item 0 | designed | Sol, Ezra |
 | S2 / S3 workflow split and Environments | ADR-0014 item 3; ADR-0013 item 5 | designed; Environment branch policies are owner evidence | Dev, owner |
 | TM-F1 `main` ruleset | decision D | **open, HIGH** | owner |
+| Publish enforcement (auditor B1; red-team item 6): only a human `super_admin` reaches a public `review_status` | ADR-0020 items 3-5 (RPCs, trigger, pgTAP); item 6 (PR path needs decision D) | designed, not reviewed by Vera; gate: step-11 migrations; residual (Auth admin API impersonation) for Vera | Sol, Rowan, Vera |

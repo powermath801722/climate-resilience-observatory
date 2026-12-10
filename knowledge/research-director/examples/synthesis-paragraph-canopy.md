@@ -17,10 +17,10 @@ interval not recorded) [yang2022-global-tree-cooling-efficiency]; across 229 cit
 with 0.25 °C lower daytime LST (machine-learning attribution; period and interval not recorded)
 [yu2025-tree-cooling-229-cities]. Certainty that more canopy is associated with lower daytime LST is **moderate** (audit
 2a; measured; Europe and global), but certainty about how many degrees of LST a given canopy gain would mean in South
-Florida is **low** (audit 2b), because the studies disagree on whether humid or dry cities cool more per unit canopy
-(table below) and tropical cities are under-represented. Air temperature is a different question: in one temperate city,
-daytime air temperature fell non-linearly with canopy, most above about 40% cover at 60-90 m (metric: 2 m air
-temperature; data type: bicycle traverses; place: Madison, Wisconsin; one summer; interval not recorded), while at night
+Florida is **very low** (audit 2b, erratum 1), because the studies disagree on whether humid or dry cities cool more per
+unit canopy (table below) and tropical cities are under-represented. Air temperature is a different question: in one
+temperate city, daytime air temperature was lower where canopy was higher (a non-linear association), most above about
+40% cover at 60-90 m (metric: air temperature, sensor height not recorded; data type: bicycle traverses; place: Madison, Wisconsin; one summer; interval not recorded), while at night
 canopy effects were limited and impervious surface drove warming [ziter2019-canopy-impervious]; certainty is **low** for
 daytime air cooling (audit 2d) and **very low** for night-time air cooling (audit 2e) and for any 40% threshold (audit
 2f). For heat index, the metric that combines temperature and humidity, the only multi-city evidence comes from about
@@ -43,3 +43,7 @@ and "goes with" are used, never "reduces" or "causes"; each grade states measure
 humid-vs-dry disagreement is shown as two positions without a winner; no tree-planting scenario is stated (MAY NOT §4);
 the 40% figure is not presented as a threshold for South Florida; the closing sentence blocks individual inference.
 Remaining gap the auditor should check: intervals and periods are "not recorded" because only abstracts were read.
+
+Corrected 2026-12-10 (auditor's report-template re-check, residual R3): 2b changed from low to very low (audit erratum 1);
+"2 m" removed from the Ziter metric, whose record gives no sensor height (audit erratum 2); "fell non-linearly with
+canopy" reworded as an association. Nothing else changed.

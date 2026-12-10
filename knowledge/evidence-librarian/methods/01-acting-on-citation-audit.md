@@ -56,6 +56,10 @@ Highest dependent-claim count first within each group.
 - Write an `x-audit-note` that does not say what differs, why ours is right, and the date, or without an
   `x-audit-accepts` list of the exact problem strings that were reviewed.
 - Treat url_unreachable as verified.
+- Read audit status `verified` as "the finding is true". It means only that the citation metadata (title, authors, year,
+  identifier) matched the registry. Whether a source says what a claim says is a separate check. In any report or UI text
+  write "citation metadata verified; finding not checked" unless the claim has been read and audited (red-team item 7,
+  `docs/research/audits/red-team.md` section 7).
 - Interpret what a correction means for the science; state what the notice says and hand to the owning scientist.
 
 ## 5. Hand-off report (to the orchestrator; reviewer: methodology-auditor)

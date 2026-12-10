@@ -1366,7 +1366,7 @@
     "x-evidence-class": "primary",
     "x-geography": "Miami-Dade County, Florida, USA",
     "x-findings": "Places with highest severe heat-related illness rates had hotter land surface temperatures and/or higher proportions of outdoor workers, Indigenous residents, people in poverty or mobile homes, and households with children; on hot humid days 7.8% (603 deaths) of summer deaths per year associated with same/previous-day heat; everyday summer conditions rather than rare heatwaves drive risk; recommendations included resilience hubs, affordable housing and greenspace.",
-    "x-limitations": "Area-level (ecological) vulnerability analysis; LST rather than air temperature; workshop recommendations are not effectiveness evidence.",
+    "x-limitations": "Area-level (ecological) vulnerability analysis; LST rather than air temperature; workshop recommendations are not effectiveness evidence. Practice report with a co-author who is Miami-Dade's Chief Heat Officer (not an independent evaluation); role not verified on an official page (2026-12-10): the abstract (read via OpenAlex) names Jane Gilbert as the first Chief Heat Officer and OpenAlex lists her as an author with a Miami-Dade County affiliation; the county page could not be fetched from this session.",
     "x-division": "environmental-economics",
     "x-verified": "crossref",
     "x-retrieved": "2026-12-10"

@@ -6,28 +6,44 @@ Heat-by-income disparity workflow on a SYNTHETIC lattice -- Round A design inter
 !!! impervious cover and a surface-temperature-like variable. Nothing here describes Miami-Dade, Broward, Palm Beach
 !!! or any real place. No tract data have been downloaded. Do not quote any output as a finding.
 
-Purpose: show, before real data exist, how the proposed primary analysis behaves and why each guard-rail is there:
-  A. the descriptive estimand: population-weighted mean "LST" by tract-income quintile and the Q1 - Q5 gap, plus the
+Purpose: illustrate, under ASSUMED generating processes and before real data exist, how the proposed analysis behaves.
+This is a simplified version of the plan, not the plan itself: one invented region, no counties (so neither
+within-county fifths nor county fixed effects are exercised), a regular lattice, population independent of exposure.
+  A. the descriptive estimand: mean "LST" by income fifth and the Q1 - Q5 gap. Fifths are population-weighted (each
+     holds about 20% of people) for the people version and tract-count fifths for the places version; plus the
      population-weighted slope of "LST" per doubling of tract median income;
   B. residual spatial autocorrelation (global Moran's I, rook W, row-standardised, 999 permutations; re-uses the repo
      sample docs/research/samples/methods/morans_i_permutation_synthetic.py, imported not copied);
   C. interval width: classical WLS SE vs iid tract bootstrap vs spatial block bootstrap;
   D. coverage of those 95% intervals over 400 replications of the generating process (superpopulation reading);
-  E. "adjusting" for canopy and impervious cover (mediators in this DGP) changes the question, not the bias;
-  F. ACS-style margin-of-error propagation into the quintile gap by Monte Carlo (finite-population reading).
+  E. adding canopy and impervious cover to the model in DGP-1, where by construction the whole income-LST association
+     runs through canopy, impervious cover and a shared cause (coast_dist). The contrast is true by construction;
+  F. published vs true income (revision B2): E1 on published estimates, E1 on true income, and why a Monte Carlo
+     re-draw of income around the published estimates is an interval for neither;
+  G. DGP-2 with sorting (latent past amenity A0 -> income and canopy), latent history H (-> income, impervious cover
+     and surface temperature) and a direct income -> LST arrow (revision B1): the adjusted slope cannot be read as the
+     direct link or as "the part explained by land cover";
+  H. conditions for "ACS error attenuates, does not reverse, the fifth gap" (design-review AS-15).
 
-Data-generating process (all invented):
+Data-generating process 1 (DGP-1, all invented; sections A-F, H):
   coast_dist in [0, 1] rises from east (0) to west (1)           -- a shared cause of income and temperature
   log income = log(60000) + 0.35 * SAR(0.7) - 0.25 * coast_dist   -- richer near the "coast"
-  canopy %   = clip(20 + 8 z(log income) + 4 SAR(0.5), 1, 80)
-  impervious = clip(55 - 8 z(log income) + 6 SAR(0.5), 5, 95)
-  LST        = 38 + 0.06 impervious - 0.08 canopy + 3.0 coast_dist + 1.2 SAR(0.6)
-  population ~ lognormal (independent of everything else)
-Income has NO direct arrow to LST: its whole association runs through canopy, impervious cover and coast_dist.
+  canopy %   = clip(20 + 8 s z(log income) + 4 SAR(0.5), 1, 80)
+  impervious = clip(55 - 8 s z(log income) + 6 SAR(0.5), 5, 95)
+  LST        = 38 + 0.06 impervious - 0.08 canopy + 3.0 s coast_dist + 1.2 SAR(0.6)
+  population ~ lognormal (independent of everything else); s = 1 except the "weak gradient" scenario in H (s = 0.1)
+In DGP-1 the whole income-LST association runs through canopy, impervious cover and a shared cause (coast_dist).
+That is an assumption of the simulation, not a claim about any real place.
+
+Data-generating process 2 (DGP-2, section G): see simulate_sorting().
+
+Section F is SYNTHETIC: the simulated income plays "true" income and a noisy copy plays the "published" ACS estimate.
 
 Run:  python3 -B analysis/round_a/heat_income_gap_synthetic.py   (numpy only; no network; about 1-2 minutes)
 Output saved beside this file as heat_income_gap_synthetic_output.txt.
-May be used for: explaining method choices. May NOT be used for: any statement about South Florida.
+May be used for: explaining method choices under the stated assumptions. May NOT be used for: any statement about
+South Florida, or as evidence that land cover is a mediator (or a confounder) anywhere real.
+Revised 2026-12-10 (author revision round D20): sections E-H and population-weighted fifths.
 """
 import os
 import sys
@@ -45,7 +61,9 @@ B_BOOT = 199                   # bootstrap draws per interval in the coverage st
 B_BOOT_DEMO = 999              # bootstrap draws for the single demonstration realisation
 R_COVERAGE = 400               # replications for coverage
 R_TRUTH = 4000                 # replications to approximate the superpopulation slope
-MC_MOE = 1000                  # Monte Carlo draws for MOE propagation
+MC_MOE = 1000                  # Monte Carlo draws for the naive re-draw in section F
+R_SORT = 300                   # replications per parameter set in section G
+R_ERR = 500                    # replications per error scenario in section H
 BLOCK_SIDES = (3, 6)           # block bootstrap: 3x3 cells (64 blocks) and 6x6 cells (16 blocks)
 
 n = N_SIDE * N_SIDE
@@ -66,11 +84,29 @@ def z(v):
     return (v - v.mean()) / v.std()
 
 
-def simulate(rng):
+def simulate(rng, s=1.0):
+    """DGP-1. s scales every income-linked path (s = 1 is the main DGP; s = 0.1 the weak-gradient scenario)."""
     log_inc = np.log(60000) + 0.35 * sar(0.7, rng) - 0.25 * coast_dist
-    canopy = np.clip(20 + 8 * z(log_inc) + 4 * sar(0.5, rng), 1, 80)
-    imperv = np.clip(55 - 8 * z(log_inc) + 6 * sar(0.5, rng), 5, 95)
-    lst = 38 + 0.06 * imperv - 0.08 * canopy + 3.0 * coast_dist + 1.2 * sar(0.6, rng)
+    canopy = np.clip(20 + 8 * s * z(log_inc) + 4 * sar(0.5, rng), 1, 80)
+    imperv = np.clip(55 - 8 * s * z(log_inc) + 6 * sar(0.5, rng), 5, 95)
+    lst = 38 + 0.06 * imperv - 0.08 * canopy + 3.0 * s * coast_dist + 1.2 * sar(0.6, rng)
+    pop = np.round(np.exp(rng.normal(np.log(4000), 0.4, n)))
+    return dict(income=np.exp(log_inc), canopy=canopy, imperv=imperv, lst=lst, pop=pop)
+
+
+def simulate_sorting(rng, d_direct, h):
+    """DGP-2 (invented): sorting and latent history, with an optional direct income -> LST arrow.
+    A0 (past amenity, latent) -> income, canopy; H (history, latent) -> income, impervious, LST; coast_dist measured.
+    Coefficients were set after a 60-replication pilot (2026-12-10) so that the latent H path is not negligible; the
+    row h = 0.35 was chosen in that pilot so that a world with no direct link gives about the same adjusted slope as
+    d = -0.5. This is a deliberate illustration of non-identifiability, not an estimate of anything."""
+    a0, hist = sar(0.7, rng), sar(0.7, rng)
+    log_inc = np.log(60000) + 0.20 * sar(0.7, rng) + 0.10 * a0 - 0.30 * hist - 0.25 * coast_dist
+    zi = z(log_inc)
+    canopy = np.clip(20 + 5 * zi + 5 * a0 + 3 * sar(0.5, rng), 1, 80)
+    imperv = np.clip(55 - 5 * zi + 3 * hist + 6 * sar(0.5, rng), 5, 95)
+    lst = (38 + 0.06 * imperv - 0.08 * canopy + 3.0 * coast_dist + d_direct * (log_inc - np.log(60000)) / np.log(2)
+           + h * hist + 1.2 * sar(0.6, rng))
     pop = np.round(np.exp(rng.normal(np.log(4000), 0.4, n)))
     return dict(income=np.exp(log_inc), canopy=canopy, imperv=imperv, lst=lst, pop=pop)
 
@@ -102,19 +138,28 @@ def slope(d, idx=None, adjust=False):
     return wls(y, X, w)[0][1]
 
 
-def quintile_gap(income, lst, pop):
-    """Population-weighted mean LST in bottom minus top quintile of tracts ranked by income (tract cut-points)."""
-    q = np.quantile(income, [0.2, 0.8])
-    lo, hi = income <= q[0], income > q[1]
-    m_lo = np.average(lst[lo], weights=pop[lo])
-    m_hi = np.average(lst[hi], weights=pop[hi])
-    return m_lo - m_hi
+def fifths(income, w):
+    """Fifth (0 = lowest income .. 4) of each unit, with cut-points on the cumulative share of weight w.
+    w = population gives people-weighted fifths (each holds about 20% of residents, as E1 specifies);
+    w = ones gives tract-count fifths (places). A unit is placed by the cumulative share at its midpoint."""
+    order = np.argsort(income, kind="stable")
+    ws = w[order] / w.sum()
+    mid = np.cumsum(ws) - ws / 2
+    g = np.empty(len(income), dtype=int)
+    g[order] = np.minimum((mid * 5).astype(int), 4)
+    return g
 
 
-def quintile_means(income, lst, pop):
-    cuts = np.quantile(income, [0.2, 0.4, 0.6, 0.8])
-    k = np.searchsorted(cuts, income, side="left")   # 0..4; same <= / > convention as quintile_gap
-    return [(int((k == j).sum()), np.average(lst[k == j], weights=pop[k == j])) for j in range(5)]
+def quintile_gap(income, lst, w):
+    """w-weighted mean LST in the lowest minus the highest w-weighted income fifth."""
+    g = fifths(income, w)
+    return np.average(lst[g == 0], weights=w[g == 0]) - np.average(lst[g == 4], weights=w[g == 4])
+
+
+def quintile_means(income, lst, w):
+    g = fifths(income, w)
+    return [(int((g == j).sum()), w[g == j].sum() / w.sum(), np.average(lst[g == j], weights=w[g == j]))
+            for j in range(5)]
 
 
 BLOCK_IDS = {b: (rows // b) * (N_SIDE // b) + (cols // b) for b in BLOCK_SIDES}
@@ -145,12 +190,14 @@ def main():
 
     # ---------------- A. one demonstration realisation ----------------
     d = simulate(rng)
-    print("\nA. Descriptive estimand on one realisation (population-weighted; 'LST' is a synthetic variable)")
-    for j, (cnt, m) in enumerate(quintile_means(d["income"], d["lst"], d["pop"])):
-        print(f"   income quintile Q{j + 1} (1 = lowest): units {cnt:3d}, pop-weighted mean LST {m:6.2f}")
+    print("\nA. Descriptive estimand on one realisation (population-weighted fifths; 'LST' is a synthetic variable)")
+    for j, (cnt, share, m) in enumerate(quintile_means(d["income"], d["lst"], d["pop"])):
+        print(f"   income fifth Q{j + 1} (1 = lowest): units {cnt:3d}, population share {share:.3f}, "
+              f"pop-weighted mean LST {m:6.2f}")
     gap = quintile_gap(d["income"], d["lst"], d["pop"])
     unw = quintile_gap(d["income"], d["lst"], np.ones(n))
-    print(f"   Q1 - Q5 gap, population-weighted (people): {gap:5.2f} K;  unweighted (places): {unw:5.2f} K")
+    print(f"   Q1 - Q5 gap, population-weighted fifths (people): {gap:5.2f} K;  tract-count fifths, unweighted "
+          f"(places): {unw:5.2f} K")
     beta, se, resid = wls(d["lst"], design(d), d["pop"])
     print(f"   WLS slope of LST per doubling of income: {beta[1]:6.3f} K (classical SE {se[1]:.3f})")
 
@@ -200,25 +247,89 @@ def main():
         print(f"   {k:16s} mean SE {np.mean(ses[k]):.4f}  coverage of nominal 95% CI: {hits[k] / R_COVERAGE:.3f}")
     print("   Monte Carlo SE of a coverage of 0.95 with 400 replications is about 0.011.")
 
-    print("\nE. Adjusting for canopy and impervious cover (mediators of income -> LST in this DGP)")
+    print("\nE. Adding canopy and impervious cover to the model (DGP-1; true by construction)")
     print(f"   mean total slope        {t_total:7.4f} K per doubling of income")
     print(f"   mean adjusted slope     {t_adj:7.4f} K per doubling (canopy + impervious in the model)")
-    print("   The adjusted slope is not a 'less biased' disparity; it answers a different question (the gap not")
-    print("   accounted for by land cover). What remains here is coast_dist, a shared cause, not a direct income effect.")
+    print("   In DGP-1 the whole income-LST association runs through canopy, impervious cover and a shared cause")
+    print("   (coast_dist), so this contrast holds by construction. It illustrates what adding these variables does")
+    print("   under an assumed DGP; it does not show that land cover is a mediator anywhere real (see G).")
 
-    # ---------------- F. MOE propagation into the quintile gap ----------------
-    print(f"\nF. ACS-style sampling error in income propagated into the Q1 - Q5 gap ({MC_MOE} Monte Carlo draws)")
-    cv = rng.uniform(0.05, 0.35, n)              # invented tract CVs; real ones come from _M columns (MOE/1.645)
+    # ---------------- F. published vs true income (B2) ----------------
+    rng_f = np.random.default_rng(SEED + 3)
+    cv = rng_f.uniform(0.05, 0.35, n)            # invented tract CVs; real ones come from _M columns (MOE/1.645)
+    inc_true = d["income"]
+    inc_pub = np.maximum(inc_true * (1 + cv * rng_f.standard_normal(n)), 1.0)
+    gap_true = quintile_gap(inc_true, d["lst"], d["pop"])
+    gap_pub = quintile_gap(inc_pub, d["lst"], d["pop"])
     draws = []
     for _ in range(MC_MOE):
-        inc_draw = np.maximum(d["income"] * (1 + cv * rng.standard_normal(n)), 1.0)
+        inc_draw = np.maximum(inc_pub * (1 + cv * rng_f.standard_normal(n)), 1.0)
         draws.append(quintile_gap(inc_draw, d["lst"], d["pop"]))
     draws = np.array(draws)
-    print(f"   point gap (published estimates as if exact): {gap:.2f} K")
-    print(f"   MC median {np.median(draws):.2f} K; 2.5-97.5 percentile {np.percentile(draws, 2.5):.2f} to "
-          f"{np.percentile(draws, 97.5):.2f} K")
-    print("   Re-ranking under sampling error misclassifies tracts between quintiles and pulls the gap toward 0;")
-    print("   the MC interval shows that sensitivity. It is not a correction for the attenuation.")
+    print(f"\nF. Published vs true income (same realisation as A; invented CVs 5-35%; seed {SEED + 3})")
+    print(f"   E1 option (a), fifths of PUBLISHED income: gap {gap_pub:.2f} K. ACS error adds no uncertainty to this")
+    print("      quantity; its interval comes from the LST side (composite and scene choice).")
+    print(f"   E1 option (b), fifths of TRUE income (known only inside a simulation): gap {gap_true:.2f} K")
+    print(f"   Naive Monte Carlo re-draw around the published estimates ({MC_MOE} draws): median {np.median(draws):.2f} K;"
+          f" 2.5-97.5 percentile {np.percentile(draws, 2.5):.2f} to {np.percentile(draws, 97.5):.2f} K")
+    print("   The re-draw adds a second round of error to estimates that already carry one. It is centred away from")
+    print("   (a) and further still from (b), so it is an interval for neither. It may be shown only as a labelled")
+    print("   misclassification-sensitivity row for (a).")
+
+    # ---------------- G. sorting DGP (B1) ----------------
+    rng_g = np.random.default_rng(SEED + 4)
+    print(f"\nG. DGP-2: sorting and latent history ({R_SORT} replications per row; seed {SEED + 4})")
+    print("   A0 (latent past amenity) -> income and canopy; H (latent history) -> income, impervious cover and LST;")
+    print("   d = direct income -> LST arrow (K per doubling); h = H -> LST (K per SD of H).")
+    print("   Adjusted model: log2 income + canopy + impervious + coast_dist (every MEASURED covariate).")
+    print("     d      h    mean total slope   mean adjusted slope   'share explained' (1 - adj/total)")
+    for d_dir, h in ((0.0, 0.0), (-0.5, 0.0), (0.0, 0.35), (0.0, 1.0), (-0.5, 1.0)):
+        tot, adj = [], []
+        for _ in range(R_SORT):
+            dd = simulate_sorting(rng_g, d_dir, h)
+            Xt = np.column_stack([np.ones(n), np.log2(dd["income"])])
+            Xa = np.column_stack([Xt, dd["canopy"], dd["imperv"], coast_dist])
+            tot.append(wls(dd["lst"], Xt, dd["pop"])[0][1])
+            adj.append(wls(dd["lst"], Xa, dd["pop"])[0][1])
+        mt, ma = np.mean(tot), np.mean(adj)
+        print(f"   {d_dir:5.2f}  {h:4.2f}  {mt:8.3f}           {ma:8.3f}              {1 - ma / mt:6.3f}")
+    print("   Read across rows: the adjusted slope is close to d only when h = 0. With h > 0 it mixes d with the latent")
+    print("   H path (impervious cover, a common effect of income and H, is in the model). Rows (d = -0.5, h = 0) and")
+    print("   (d = 0, h = 0.35; h set in a pilot run) give similar adjusted slopes from different direct links: the")
+    print("   analyst, who sees only the adjusted slope, cannot separate them. E4 is a description, not an")
+    print("   interpretable split.")
+
+    # ---------------- H. conditions for attenuation (AS-15) ----------------
+    rng_h = np.random.default_rng(SEED + 5)
+    print(f"\nH. Does ACS-type error attenuate, not reverse, the people-weighted fifth gap? ({R_ERR} replications per"
+          f" row; seed {SEED + 5})")
+    print("   gap_true = fifths of true income; gap_pub = fifths of published income; same LST and population.")
+    print("   scenario                                   mean gap_true  mean gap_pub  share |pub|<|true|  share sign flipped")
+    scenarios = (
+        ("1 classical, non-differential, CV 5-35%", 1.0, "classical"),
+        ("2 CV rises with LST (variance differential)", 1.0, "cv_tracks_lst"),
+        ("3 hotter tracts read poorer (bias diff.)", 1.0, "bias"),
+        ("4 classical, weak gradient (s = 0.1)", 0.1, "classical"),
+    )
+    for label, s_, kind in scenarios:
+        gt_all, gp_all = [], []
+        for _ in range(R_ERR):
+            dd = simulate(rng_h, s_)
+            e = rng_h.standard_normal(n)
+            if kind == "cv_tracks_lst":
+                cv_h = 0.05 + 0.30 * np.argsort(np.argsort(dd["lst"])) / (n - 1)
+                shift = 0.0
+            else:
+                cv_h = rng_h.uniform(0.05, 0.35, n)
+                shift = -0.10 * z(dd["lst"]) if kind == "bias" else 0.0
+            inc_p = np.maximum(dd["income"] * (1 + shift + cv_h * e), 1.0)
+            gt_all.append(quintile_gap(dd["income"], dd["lst"], dd["pop"]))
+            gp_all.append(quintile_gap(inc_p, dd["lst"], dd["pop"]))
+        gt_all, gp_all = np.array(gt_all), np.array(gp_all)
+        att = np.mean(np.abs(gp_all) < np.abs(gt_all))
+        flip = np.mean(np.sign(gp_all) != np.sign(gt_all))
+        print(f"   {label:44s} {gt_all.mean():8.3f}      {gp_all.mean():8.3f}      {att:6.3f}             {flip:6.3f}")
+    print("   Monte Carlo SE of a share near 0.5 with 500 replications is about 0.022.")
     print("\nSYNTHETIC DATA ONLY - none of these numbers describe a real place.")
 
 

@@ -34,7 +34,7 @@
 | Published data and evidence (RLS, publishable key) | n/a | read | read | read |
 
 2. **Roles.** Step 11 may create the roles the owner's BUILD-PLAN names. None of them gains any right on an agent,
-   approval or admin route, or on any RPC in item 5, until a new ADR lists it in this table with its RLS policies and its
+   approval or admin route, or on any RPC in item 6, until a new ADR lists it in this table with its RLS policies and its
    per-user daily limits. Mapping `researcher`/`reviewer` onto `editor`/`viewer` is not done here (owner decision 8).
 3. The role check compares against an explicit allow-set per route; it never uses "role is not viewer".
 4. **`public` scope** (Vera S6; gate: before the first `public` function is written, step 12A or 12B, whichever builds
@@ -60,6 +60,8 @@
      required, recent authentication **inside** the function. They are `SECURITY DEFINER` with `SET search_path = ''`.
    - The lookup RPCs (`tracts_containing`, `tracts_in_bbox`, ADR-0018) are the only RPCs granted to `anon`; they are
      read-only.
+   - The publication RPCs (`publish_records`, `retract_record`, `withdraw_record`, ADR-0020) are `super_admin` RPCs under
+     this item, with the extra human-caller checks in ADR-0020 item 3.
    - pgTAP test: every RPC × {anon, every role in `user_roles`, an unknown role, `super_admin`} gives the expected allow or
      deny.
    - Sol specifies which JWT claim carries "recent sign-in" (*unverified*).

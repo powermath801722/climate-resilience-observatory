@@ -19,6 +19,8 @@ documents live in Storage or static release bundles, never in Postgres (see [pla
 > 6); `change_proposals.files` holds full new content only, never a patch, and `diff_text` is computed by the server
 > (ADR-0016 item 0); a trigger on `app_settings` sets `agents_resumed_at` and cancels jobs on every flag change
 > (ADR-0015 item 3); RPC EXECUTE grants per ADR-0017 item 6.
+> Step-10 follow-up (2026-12-10): `review_status` gains `ready`, `superseded`, `withdrawn` (§2a); public states are set
+> only by the publication RPCs and enforced by a trigger and pgTAP tests (ADR-0020, proposed; gate: step-11 migrations).
 
 ## 1. Principles
 
@@ -29,8 +31,9 @@ documents live in Storage or static release bundles, never in Postgres (see [pla
    health data.
 4. **Immutable versions.** Dataset versions and claims are append-only; corrections create a new row that `supersedes` the old one.
 5. **Region is data.** `regions` and `geographies` make the pilot counties one configuration among many.
-6. **Agents write drafts, humans publish.** Agent-created rows enter with `review_status = 'draft'`; only `super_admin` (or a later
-   `editor` role) can set `published`.
+6. **Agents write drafts, humans publish.** Agent-created rows enter with `review_status = 'draft'`; agents may advance them to
+   `ready` at most. Only a human `super_admin` (or a publishing role a later ADR grants, owner decision P3) can set `published`,
+   and only through the publication RPCs; a trigger rejects every other path, including the secret key (ADR-0020).
 
 ## 2. Provenance fields (shared column set)
 
@@ -46,9 +49,30 @@ Applied to `sources`, `datasets`, `dataset_versions`, `claims`, `tract_metrics` 
 | `retrieval_method` | text | `openalex`, `crossref`, `europepmc`, `pubmed`, `url_fetch`, `pipeline`, `manual` |
 | `verification` | text | `crossref` / `openalex` / `url` / `unverified` (same vocabulary as the research brief) |
 | `content_sha256` | text | hash of the fetched bytes (documents) or file (datasets) |
-| `review_status` | text | `draft` / `in_review` / `published` / `retracted` |
-| `reviewed_by`, `reviewed_at` | uuid, timestamptz | human reviewer |
+| `review_status` | text | `draft` / `in_review` / `ready` / `published` / `superseded` / `retracted` / `withdrawn` (§2a) |
+| `reviewed_by`, `reviewed_at` | uuid, timestamptz | human who made the last public-state change (set by the RPC, ADR-0020) |
 | `supersedes` | uuid | previous version of the same logical record |
+
+### 2a. `review_status` states and transitions
+
+Used by `sources`, `claims` and, if owner decision P2 puts reports in the database, the report tables. Data products
+(`dataset_versions`, `tract_metrics`) do not use it; their status follows the release pointer (ADR-0014). Matches the
+report template's front-matter `status` and its "Status labels the user sees" table.
+
+| State | Meaning | Set by | Allowed next | Who can read (RLS, §5) |
+|---|---|---|---|---|
+| `draft` | Written, not reviewed | server, agents, author | `in_review` | `super_admin` (author access waits for a role ADR, ADR-0017 item 2) |
+| `in_review` | Checks running; reviewers named | server, agents | `draft` (returned: "Revise"), `ready` | `super_admin` (reviewer access: same) |
+| `ready` | Audit passed, marked ready; waiting for a human | server (the research director's ready mark) | `published`, `draft` | `super_admin` (publisher role: P3) |
+| `published` | Published by a human; immutable | `publish_records` RPC only | `superseded`, `retracted`, `withdrawn` | everyone |
+| `superseded` | Replaced by a newer published version (`supersedes` on the new row) | `publish_records`, in the same transaction that publishes the successor | `withdrawn` | everyone, with banner |
+| `retracted` | Withdrawn with a public reason; text stays readable | `retract_record` RPC only | `withdrawn` | everyone, with banner |
+| `withdrawn` | Urgent withdrawal for possible disclosure of restricted data; content redacted | `withdraw_record` RPC only | none (re-issue is a new row) | everyone sees id, version, status and the generic reason only |
+
+Not states: "Revise" is a return to `draft` with a review record; "Contested" is an attribute of the content (answer type,
+`claim_links`), and a published report can be contested; "Researcher note" is a separate record kind (owner decision P7).
+Public states (`published`, `superseded`, `retracted`, `withdrawn`) are terminal for content: corrections are new rows.
+How `withdrawn` overrides the immutable-snapshot rule is owner decision P11; the redaction mechanism waits for it.
 
 ## 3. Tables
 
@@ -125,8 +149,13 @@ created_at, updated_at, finished_at`. Claiming uses an RPC with `FOR UPDATE SKIP
 
 | Table | anon | authenticated | super_admin | server (secret key) |
 |---|---|---|---|---|
-| regions, geographies, datasets, dataset_versions(status=current), tract_metrics, sources/claims (`published`) | select | select | all | all |
-| sources/claims (draft) | - | - | select/update | all |
+| regions, geographies, datasets, dataset_versions(status=current), tract_metrics, sources/claims (`published`, `superseded`, `retracted`) | select | select | all | all |
+| sources/claims (`withdrawn`) | id, version, status, generic reason only (view) | same | select | select |
+| sources/claims (`draft`, `in_review`, `ready`) | - | - | select/update | all |
+
+**Public states are not covered by "all" above.** For `super_admin` and the server (secret key) alike, moving a row into
+or out of a public state, or editing a row in one, is rejected by the ADR-0020 trigger unless it comes through a
+publication RPC called by a human `super_admin`. RLS cannot do this alone, because the secret key bypasses RLS.
 | projects | - | own rows | all | all |
 | agents, agent_* , fetched_documents, change_proposals | - | - | select (+ update status via RPC) | all |
 | audit_log | - | - | select | insert via function only |

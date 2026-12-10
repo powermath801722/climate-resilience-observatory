@@ -1,4 +1,4 @@
-<!-- Copy of docs/qa/accessibility-requirements.md (Quinn, after Round C revision), saved by the main session. The docs/qa/ copy is canonical. -->
+<!-- Copy of docs/qa/accessibility-requirements.md (Quinn), saved by the main session. The docs/qa/ copy is canonical. -->
 # Accessibility requirements (WCAG 2.2 AA) for the Observatory
 
 > **Status: design requirements, 2026-12-10. Nothing is built; no test or audit has run.** Author: Quinn. Standard: WCAG 2.2
@@ -17,7 +17,7 @@ Owners of the fix: Sable (visual), Wren (flow), Juno (map and charts), Pip (PWA)
 
 | ID | Criterion | Requirement | Verified by |
 |---|---|---|---|
-| A11Y-1 | 1.1.1, 1.3.1 | Every map has an adjacent, equivalent **data table** (tract, value, units, the five labels, missing shown as "missing") reachable before the map in reading order, plus a text summary of what the layer shows and its limits. The table is first-class, not hidden. | axe, SR, kbd |
+| A11Y-1 | 1.1.1, 1.3.1 | Every map has an adjacent, equivalent **data table** (tract, value, units, the five labels, and a data state in the exact words of `docs/product/page-specs.md` section 1.3: "Normal", "Use with caution", "Suppressed", "Flagged data", "No data"; a withheld or absent value is never blank, "0" or a bare "missing"; water is not a row) reachable before the map in reading order, plus a text summary of what the layer shows and its limits. The table is first-class, not hidden. | axe, SR, kbd |
 | A11Y-2 | 2.1.1, 2.1.2 | All map functions (pan, zoom, layer switch, tract select, open details) work with the keyboard alone, with no trap; leaving the map is possible with Tab or Escape, and the exit is announced in the instructions. | kbd |
 | A11Y-3 | 2.5.7 | Pan and zoom each have single-pointer alternatives: visible buttons for pan (4 directions), zoom in and out, and "reset". Any slider (time, opacity) has step buttons or typed input. No function needs a drag or a multi-finger gesture. | kbd, meas |
 | A11Y-4 | 4.1.2, 1.3.1 | Map controls have accessible names, roles and states (layer toggles as `aria-pressed` or radio group; current layer announced). The map canvas has a label and a pointer to the table and instructions. | axe, SR |

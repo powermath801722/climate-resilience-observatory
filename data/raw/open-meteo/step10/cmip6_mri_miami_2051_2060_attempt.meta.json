@@ -19,13 +19,14 @@
   "returned_elevation_m": null,
   "timezone_returned": null,
   "units_returned": null,
-  "licence": "Open-Meteo weather data CC BY 4.0 (attribution: 'Weather data by Open-Meteo.com'); free API is non-commercial use. Underlying ERA5: Copernicus Climate Change Service / ECMWF (Copernicus licence). NOT re-verified at fetch time.",
-  "attribution": "Weather data by Open-Meteo.com",
+  "licence": "Open-Meteo weather data CC BY 4.0 (attribution: 'Weather data by Open-Meteo.com'); free API is non-commercial use. UNVERIFIED: open-meteo.com licence page not reachable at fetch time. Underlying data: CMIP6 HighResMIP model MRI_AGCM3_2_S (MRI, Japan), served via Open-Meteo Climate API; the model data terms (CMIP6 licence of the originating group, via ESGF) are UNVERIFIED and not stated here. This is not the Copernicus/ERA5 licence.",
+  "attribution": "Weather data by Open-Meteo.com; CMIP6 HighResMIP model MRI_AGCM3_2_S (MRI); originating-group attribution terms UNVERIFIED",
   "known_limits": "Single CMIP6 HighResMIP model (MRI_AGCM3_2_S, ~20 km); one realisation, no model spread; not bias-corrected by us; a climate simulation, not a forecast: individual years/days are not predictions, use multi-year statistics; API date range documented/observed to end 2050-12-31 (2041-2060 returned 'Invalid date' in an earlier test); the same model's 1991-2020 run is the like-for-like baseline (do not subtract ERA5 from model without noting the model-reanalysis bias).",
   "user_agent": "climate-observatory-research/0.1 (open research project; generic client)",
   "response_headers_subset": {
     "Date": "Thu, 10 Dec 2026 06:48:52 GMT",
     "Content-Type": "application/json; charset=utf-8"
   },
-  "generated_by": "pipeline/fetch/open_meteo_miami_step10.py"
+  "generated_by": "pipeline/fetch/open_meteo_miami_step10.py",
+  "corrected_2026_12_10": "Licence/attribution corrected per audit m4: previous text wrongly cited ERA5/Copernicus licence. Only these fields edited; raw body and sha256_body unchanged; no re-fetch. Terms still UNVERIFIED."
 }

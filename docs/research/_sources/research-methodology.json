@@ -1632,5 +1632,117 @@
   "x-division": "research-methodology",
   "x-verified": "crossref",
   "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "machado2009-cvd-simulation",
+  "type": "article-journal",
+  "title": "A Physiologically-based Model for Simulation of Color Vision Deficiency",
+  "author": [
+   {
+    "family": "Machado",
+    "given": "Gustavo Mello"
+   },
+   {
+    "family": "Oliveira",
+    "given": "Manuel M."
+   },
+   {
+    "family": "Fernandes",
+    "given": "Leandro A. F."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2009
+    ]
+   ]
+  },
+  "container-title": "IEEE Transactions on Visualization and Computer Graphics",
+  "DOI": "10.1109/tvcg.2009.113",
+  "URL": "https://doi.org/10.1109/tvcg.2009.113",
+  "x-study-design": "Model development with experimental validation on observers with and without colour vision deficiency (from abstract)",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "n/a",
+  "x-findings": "Abstract (read via OpenAlex, 2026-12-10, paraphrased): presents one physiologically based model, built on stage theory of colour vision and electrophysiological data, that simulates normal vision, anomalous trichromacy and dichromacy; validated experimentally with observers who have and do not have colour vision deficiency. Matrix values and severity parameters were not read.",
+  "x-limitations": "Simulation of colour vision deficiency, not a measure of any individual's perception. Abstract only; full text not read. A correction notice exists (Crossref 10.1109/tvcg.2010.10, 2010); its content was not read, so check it before quoting matrices or parameters.",
+  "x-audit-note": "2026-12-10: Crossref lists the first author as 'G.M. Machado'; OpenAlex gives 'Gustavo Mello Machado'. Family name agrees; the given name here follows OpenAlex.",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "vienot1999-dichromat-colourmaps",
+  "type": "article-journal",
+  "title": "Digital video colourmaps for checking the legibility of displays by dichromats",
+  "author": [
+   {
+    "family": "Viénot",
+    "given": "Françoise"
+   },
+   {
+    "family": "Brettel",
+    "given": "Hans"
+   },
+   {
+    "family": "Mollon",
+    "given": "John D."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1999
+    ]
+   ]
+  },
+  "container-title": "Color Research & Application",
+  "DOI": "10.1002/(sici)1520-6378(199908)24:4<243::aid-col5>3.0.co;2-3",
+  "URL": "https://doi.org/10.1002/(sici)1520-6378(199908)24:4<243::aid-col5>3.0.co;2-3",
+  "x-study-design": "Method paper: replacement colourmaps for simulating protanopia and deuteranopia on a standard video monitor (from abstract)",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "n/a",
+  "x-findings": "Abstract (read via OpenAlex, 2026-12-10): proposes replacement colourmaps that let a designer check the colours seen by protanopes and deuteranopes; built from the LMS specification of a standard video monitor's primaries; covers 256 colours including 216 common in many Windows and Macintosh graphics applications.",
+  "x-limitations": "Covers protanopes and deuteranopes only (dichromacy); not tritan, and not anomalous trichromacy, per abstract. Abstract only; full text not read.",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "brettel1997-dichromat-simulation",
+  "type": "article-journal",
+  "title": "Computerized simulation of color appearance for dichromats",
+  "author": [
+   {
+    "family": "Brettel",
+    "given": "Hans"
+   },
+   {
+    "family": "Viénot",
+    "given": "Françoise"
+   },
+   {
+    "family": "Mollon",
+    "given": "John D."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1997
+    ]
+   ]
+  },
+  "container-title": "Journal of the Optical Society of America A",
+  "DOI": "10.1364/josaa.14.002647",
+  "URL": "https://doi.org/10.1364/josaa.14.002647",
+  "x-study-design": "Algorithm with colorimetric validation by one protanope and one deuteranope (from abstract)",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "n/a",
+  "x-findings": "Abstract (read via OpenAlex, 2026-12-10, paraphrased): an algorithm that transforms a digital image so observers with normal colour vision can see approximately what a dichromat sees; stimuli are represented in LMS cone space and projected onto a reduced surface defined by a neutral axis and two reference wavelengths; a protanope and a deuteranope judged the simulation to match the original reduction.",
+  "x-limitations": "Validation by two observers (per abstract); dichromacy only. Abstract only; full text not read. Whether this paper treats tritanopia was not read, so the tritan simulation reading in the design notes is unverified.",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
  }
 ]

@@ -188,62 +188,39 @@ PASS        H-bound   teal class 4                                         #2f8f
 PASS        H-bound   teal class 5                                         #0f5456 dark 1.90, white 8.67, best 8.67 need 3.0
 PASS        H-bound   no-data/suppressed grey                              #a7adb5 dark 7.29, white 2.26, best 7.29 need 3.0
 
-== I. Selection ring geometry: 2 px casing inside, 3 px ring, 2 px casing outside; ring is judged against the casing
-PASS        I-ring    ring vs casing light                                 #0b5fff on #ffffff   5.13 need 3.0
-INFO        I-ring    ember class 1 (light) ring/casing vs fill            ring  4.65, casing  1.10  | ring below 3:1 on this fill is expected; the casing carries the separation
-INFO        I-ring    ember class 2 (light) ring/casing vs fill            ring  3.39, casing  1.51  | ring below 3:1 on this fill is expected; the casing carries the separation
-INFO        I-ring    ember class 3 (light) ring/casing vs fill            ring  2.34, casing  2.19  | ring below 3:1 on this fill is expected; the casing carries the separation
-INFO        I-ring    ember class 4 (light) ring/casing vs fill            ring  1.36, casing  3.77  | ring below 3:1 on this fill is expected; the casing carries the separation
-INFO        I-ring    ember class 5 (light) ring/casing vs fill            ring  1.60, casing  8.19  | ring below 3:1 on this fill is expected; the casing carries the separation
-INFO        I-ring    plum class 1 (light) ring/casing vs fill             ring  4.53, casing  1.13  | ring below 3:1 on this fill is expected; the casing carries the separation
-INFO        I-ring    plum class 2 (light) ring/casing vs fill             ring  3.09, casing  1.66  | ring below 3:1 on this fill is expected; the casing carries the separation
-INFO        I-ring    plum class 3 (light) ring/casing vs fill             ring  1.88, casing  2.73  | ring below 3:1 on this fill is expected; the casing carries the separation
-INFO        I-ring    plum class 4 (light) ring/casing vs fill             ring  1.06, casing  5.44  | ring below 3:1 on this fill is expected; the casing carries the separation
-INFO        I-ring    plum class 5 (light) ring/casing vs fill             ring  2.25, casing 11.52  | ring below 3:1 on this fill is expected; the casing carries the separation
-INFO        I-ring    teal class 1 (light) ring/casing vs fill             ring  4.71, casing  1.09  | ring below 3:1 on this fill is expected; the casing carries the separation
-INFO        I-ring    teal class 2 (light) ring/casing vs fill             ring  3.60, casing  1.42  | ring below 3:1 on this fill is expected; the casing carries the separation
-INFO        I-ring    teal class 3 (light) ring/casing vs fill             ring  2.45, casing  2.09  | ring below 3:1 on this fill is expected; the casing carries the separation
-INFO        I-ring    teal class 4 (light) ring/casing vs fill             ring  1.33, casing  3.87  | ring below 3:1 on this fill is expected; the casing carries the separation
-INFO        I-ring    teal class 5 (light) ring/casing vs fill             ring  1.69, casing  8.67  | ring below 3:1 on this fill is expected; the casing carries the separation
-INFO        I-ring    no-data/suppressed grey (light) ring/casing vs fill  ring  2.27, casing  2.26  | ring below 3:1 on this fill is expected; the casing carries the separation
-PASS        I-ring    ring vs casing dark                                  #8ab4ff on #111418   8.84 need 3.0
-INFO        I-ring    ember class 1 (dark) ring/casing vs fill             ring  1.89, casing 16.75  | ring below 3:1 on this fill is expected; the casing carries the separation
-INFO        I-ring    ember class 2 (dark) ring/casing vs fill             ring  1.38, casing 12.22  | ring below 3:1 on this fill is expected; the casing carries the separation
-INFO        I-ring    ember class 3 (dark) ring/casing vs fill             ring  1.05, casing  8.43  | ring below 3:1 on this fill is expected; the casing carries the separation
-INFO        I-ring    ember class 4 (dark) ring/casing vs fill             ring  1.80, casing  4.90  | ring below 3:1 on this fill is expected; the casing carries the separation
-INFO        I-ring    ember class 5 (dark) ring/casing vs fill             ring  3.92, casing  2.25  | ring below 3:1 on this fill is expected; the casing carries the separation
-INFO        I-ring    plum class 1 (dark) ring/casing vs fill              ring  1.84, casing 16.30  | ring below 3:1 on this fill is expected; the casing carries the separation
-INFO        I-ring    plum class 2 (dark) ring/casing vs fill              ring  1.26, casing 11.12  | ring below 3:1 on this fill is expected; the casing carries the separation
-INFO        I-ring    plum class 3 (dark) ring/casing vs fill              ring  1.30, casing  6.78  | ring below 3:1 on this fill is expected; the casing carries the separation
-INFO        I-ring    plum class 4 (dark) ring/casing vs fill              ring  2.61, casing  3.39  | ring below 3:1 on this fill is expected; the casing carries the separation
-INFO        I-ring    plum class 5 (dark) ring/casing vs fill              ring  5.51, casing  1.60  | ring below 3:1 on this fill is expected; the casing carries the separation
-INFO        I-ring    teal class 1 (dark) ring/casing vs fill              ring  1.92, casing 16.95  | ring below 3:1 on this fill is expected; the casing carries the separation
-INFO        I-ring    teal class 2 (dark) ring/casing vs fill              ring  1.47, casing 12.98  | ring below 3:1 on this fill is expected; the casing carries the separation
-INFO        I-ring    teal class 3 (dark) ring/casing vs fill              ring  1.00, casing  8.84  | ring below 3:1 on this fill is expected; the casing carries the separation
-INFO        I-ring    teal class 4 (dark) ring/casing vs fill              ring  1.85, casing  4.77  | ring below 3:1 on this fill is expected; the casing carries the separation
-INFO        I-ring    teal class 5 (dark) ring/casing vs fill              ring  4.15, casing  2.13  | ring below 3:1 on this fill is expected; the casing carries the separation
-INFO        I-ring    no-data/suppressed grey (dark) ring/casing vs fill   ring  1.08, casing  8.17  | ring below 3:1 on this fill is expected; the casing carries the separation
+== I. Selection: 2 px casing, 3 px ring, 2 px casing. Pass: ring vs casing >= 3, and on every fill ring or casing >= 3
+PASS        I-ring    ring vs casing (both themes)                         #1f1f1f on #ffffff  16.48 need 3.0
+PASS        I-ring    ember class 1: ring or casing vs fill                ring 14.95, casing  1.10, best 14.95 need 3.0
+PASS        I-ring    ember class 2: ring or casing vs fill                ring 10.91, casing  1.51, best 10.91 need 3.0
+PASS        I-ring    ember class 3: ring or casing vs fill                ring  7.52, casing  2.19, best  7.52 need 3.0
+PASS        I-ring    ember class 4: ring or casing vs fill                ring  4.37, casing  3.77, best  4.37 need 3.0
+PASS        I-ring    ember class 5: ring or casing vs fill                ring  2.01, casing  8.19, best  8.19 need 3.0
+PASS        I-ring    plum class 1: ring or casing vs fill                 ring 14.55, casing  1.13, best 14.55 need 3.0
+PASS        I-ring    plum class 2: ring or casing vs fill                 ring  9.93, casing  1.66, best  9.93 need 3.0
+PASS        I-ring    plum class 3: ring or casing vs fill                 ring  6.05, casing  2.73, best  6.05 need 3.0
+PASS        I-ring    plum class 4: ring or casing vs fill                 ring  3.03, casing  5.44, best  5.44 need 3.0
+PASS        I-ring    plum class 5: ring or casing vs fill                 ring  1.43, casing 11.52, best 11.52 need 3.0
+PASS        I-ring    teal class 1: ring or casing vs fill                 ring 15.13, casing  1.09, best 15.13 need 3.0
+PASS        I-ring    teal class 2: ring or casing vs fill                 ring 11.58, casing  1.42, best 11.58 need 3.0
+PASS        I-ring    teal class 3: ring or casing vs fill                 ring  7.89, casing  2.09, best  7.89 need 3.0
+PASS        I-ring    teal class 4: ring or casing vs fill                 ring  4.26, casing  3.87, best  4.26 need 3.0
+PASS        I-ring    teal class 5: ring or casing vs fill                 ring  1.90, casing  8.67, best  8.67 need 3.0
+PASS        I-ring    no-data/suppressed grey: ring or casing vs fill      ring  7.29, casing  2.26, best  7.29 need 3.0
 
 == J. Categorical set (source unverified: evidence-librarian to verify before adoption)
-PASS-FRAMED J-categ   #E69F00 light markers/swatches                       #E69F00 on #ffffff  2.25 need 3.0, frame 16.48  | markers and swatches carry the ink-outline frame
-WAIVED      J-categ   #E69F00 light line series                            #E69F00 on #ffffff  2.25 need 3.0  | identity by direct end-of-line label plus line style, not colour; pending Quinn acceptance
-PASS-FRAMED J-categ   #56B4E9 light markers/swatches                       #56B4E9 on #ffffff  2.31 need 3.0, frame 16.48  | markers and swatches carry the ink-outline frame
-WAIVED      J-categ   #56B4E9 light line series                            #56B4E9 on #ffffff  2.31 need 3.0  | identity by direct end-of-line label plus line style, not colour; pending Quinn acceptance
 PASS        J-categ   #009E73 light marks and lines                        #009E73 on #ffffff  3.42 need 3.0
-PASS-FRAMED J-categ   #F0E442 light markers/swatches                       #F0E442 on #ffffff  1.32 need 3.0, frame 16.48  | markers and swatches carry the ink-outline frame
-WAIVED      J-categ   #F0E442 light line series                            #F0E442 on #ffffff  1.32 need 3.0  | identity by direct end-of-line label plus line style, not colour; pending Quinn acceptance
 PASS        J-categ   #0072B2 light marks and lines                        #0072B2 on #ffffff  5.19 need 3.0
 PASS        J-categ   #D55E00 light marks and lines                        #D55E00 on #ffffff  3.87 need 3.0
 PASS        J-categ   #CC79A7 light marks and lines                        #CC79A7 on #ffffff  3.06 need 3.0
 PASS        J-categ   #000000 light marks and lines                        #000000 on #ffffff 21.00 need 3.0
-PASS        J-categ   #E69F00 dark marks and lines                         #E69F00 on #111418  8.20 need 3.0
-PASS        J-categ   #56B4E9 dark marks and lines                         #56B4E9 on #111418  8.00 need 3.0
 PASS        J-categ   #009E73 dark marks and lines                         #009E73 on #111418  5.40 need 3.0
-PASS        J-categ   #F0E442 dark marks and lines                         #F0E442 on #111418 13.97 need 3.0
 PASS        J-categ   #0072B2 dark marks and lines                         #0072B2 on #111418  3.56 need 3.0
 PASS        J-categ   #D55E00 dark marks and lines                         #D55E00 on #111418  4.78 need 3.0
 PASS        J-categ   #CC79A7 dark marks and lines                         #CC79A7 on #111418  6.03 need 3.0
 PASS        J-categ   #000000 dark marks and lines                         #f2f4f7 on #111418 16.76 need 3.0
+PARKED      J-categ   #E69F00 removed from the allowed set                 #E69F00 on #ffffff  2.25  | below 3:1 on white; S-8 waiver rejected
+PARKED      J-categ   #56B4E9 removed from the allowed set                 #56B4E9 on #ffffff  2.31  | below 3:1 on white; S-8 waiver rejected
+PARKED      J-categ   #F0E442 removed from the allowed set                 #F0E442 on #ffffff  1.32  | below 3:1 on white; S-8 waiver rejected
 
 == K. Evidence-grade bar: filled and outlined-empty segments on the chip surface (need 3)
 PASS        K-grade   filled segment (text-primary) on chip light          #1b1f24 on #eef1f5  14.62 need 3.0
@@ -255,14 +232,11 @@ PASS        K-grade   empty segment outline (border-strong) on chip dark   #8a95
 PARKED      L-parked  div-blue-orange (removed from v1, S-17)              ['#2f5d8a', '#8fb2d4', '#f2f2f2', '#e3a07b', '#a8432a']  | orange arm duplicated the ember family; no diverging scale ships in v1
 
 == SUMMARY
-verdict counts: PASS=172, PASS-FRAMED=16, FAIL=0, WAIVED=5, PARKED=1, INFO=38
+verdict counts: PASS=184, PASS-FRAMED=13, FAIL=0, WAIVED=2, PARKED=4, INFO=6
 0 FAIL
-5 WAIVED (each stands only once qa-accessibility-engineer accepts it)
+2 WAIVED (each stands only once qa-accessibility-engineer accepts it)
   WAIVED D-fill: ember class 4 (#d4613a best text  4.39 (dark 4.39, light 3.42) need 4.5) reason: R-NTF: no text on class fills; label chip only (enforced by section C and Juno's layer-config test)
   WAIVED D-fill: teal class 4 (#2f8f8c best text  4.28 (dark 4.28, light 3.51) need 4.5) reason: R-NTF: no text on class fills; label chip only (enforced by section C and Juno's layer-config test)
-  WAIVED J-categ: #E69F00 light line series (#E69F00 on #ffffff  2.25 need 3.0) reason: identity by direct end-of-line label plus line style, not colour; pending Quinn acceptance
-  WAIVED J-categ: #56B4E9 light line series (#56B4E9 on #ffffff  2.31 need 3.0) reason: identity by direct end-of-line label plus line style, not colour; pending Quinn acceptance
-  WAIVED J-categ: #F0E442 light line series (#F0E442 on #ffffff  1.32 need 3.0) reason: identity by direct end-of-line label plus line style, not colour; pending Quinn acceptance
 Not checked here: colour-vision-deficiency simulation; increased-contrast and forced-colors modes; sunlight rendering; real devices; MapLibre rendering of patterns, boundaries and the ring (Juno, with screenshots).
 
-# Run by the main session on 2026-12-10 after Round C revision: python3 -I design/tools/check_palette.py, exit 0.
+# Run by the main session on 2026-12-10 after the Round D follow-up revision: python3 -I design/tools/check_palette.py.

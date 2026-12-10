@@ -16,14 +16,18 @@ decides" "counting mocked tests as live") and the automated-testing skill steps 
 | Class | Meaning | Counts as "passed" for a gate? |
 |---|---|---|
 | `live` | executed against the real component it claims to test (real browser, real local Supabase stack, real API) | yes, if it passed |
-| `mocked` | executed, but a dependency was replaced (recorded responses, fake fetch, stubbed `getUser`) | **no**: reported separately as "passed (mocked)" |
+| `mocked` | executed, and the claim **depends on the replaced behaviour** (recorded responses, "GitHub returns 422 and we stop", "the model refuses") | **no**: reported separately as "passed (mocked)" |
+| `unmarked_stub` | passed, but the source uses `page.route`, a fetch spy, msw or a stubbed `getUser` and carries neither `[mock]` nor `[mock-dep: ...]` | **no**; flagged and blocks the gate until marked |
 | `skipped` | the runner skipped it (`test.skip`, missing env) | no; must give a reason |
 | `not_run` | written but never executed, or only typechecked | no |
 | `flaky` | failed then passed on retry | no; listed as a defect to fix |
 | `failed` | executed and failed | blocks the gate |
 
-A test is `mocked` if its title or tags carry `[mock]` / `@mock`, or its fixture file name starts with `mock_` (skill step
-6). If a test is marked both live and mocked, it is mocked. Unknown status is `not_run`.
+Classification is by what the claim depends on (test-strategy 9.1). A test is `mocked` if its title or tags carry `[mock]` /
+`@mock`, or its fixture file name starts with `mock_` (skill step 6). A test whose claim is about our code, with a dependency
+replaced, carries `[mock-dep: <what>]`: it stays `live` and the report lists the dependency (for example "zero Anthropic
+calls" with a fetch spy). If a test carries both markers, or is marked both live and mocked, it is mocked. Unknown status is
+`not_run`. The formatter detects stubs from test source, so an unlabelled stub cannot be counted as live.
 
 ## Report header (always)
 Command, date (UTC), environment (local machine or CI run URL), commit SHA, browser projects run (Chromium, WebKit),
@@ -34,4 +38,6 @@ counts per class, the list of mocked tests, the list of not-run tests with reaso
 
 ## Gate rule
 `live` failures = 0, `flaky` = 0 (or each has an issue and an owner-accepted waiver), and every required check in
-ADR-0008 has at least one `live` result. Mocked-only coverage of a required check means the check is **not met**.
+ADR-0008 has at least one `live` result, and **each security control** has at least one `live` test (the gate is per
+control, not only per check, so an unrelated live test cannot hide it). Mocked-only coverage of a required check or control
+means it is **not met**. Nothing is relabelled to get green.

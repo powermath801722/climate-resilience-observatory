@@ -1,16 +1,26 @@
 # command: node 01-test-report-formatter.mjs | run: 2026-12-10T04:50Z | node v22.23.5
 TEST REPORT  commit SYNTHETIC0  2026-12-10 (synthetic data, no real run)  env: example only
 command: npx playwright test (illustrative)   projects: chromium, webkit
-passed (live): 3 | passed (MOCKED, not counted as live): 2 | failed: 1 | flaky: 1 | skipped: 1 | not run: 1
+passed (live): 4 | passed (MOCKED, not counted as live): 3 | unmarked stub (not counted as live): 1 | failed: 1 | flaky: 1 | skipped: 1 | not run: 1
 required checks (ADR-0008):
-  - unit                   met (live) (1/2 live)
+  - unit                   met (live) (2/4 live)
   - pgtap-rls              NOT MET (not run or skipped) (0/1 live)
-  - e2e-chromium           met (live) (1/3 live)
+  - e2e-chromium           met (live) (1/4 live)
   - e2e-webkit             FAILED or FLAKY (0/1 live)
   - axe-all-routes         FAILED or FLAKY (1/2 live)
+required security controls (at least one live test each):
+  - T1-kill-switch         met (live) (1/1 live)
+  - TM-J2-422-stop         NOT MET (mocked only) (0/1 live)
+  - path-allowlist         met (live) (1/1 live)
+  - rls-user-roles         NOT MET (not run or skipped) (0/1 live)
 mocked tests:
   - [mock] git data call order
   - [mock] agents page streams reply
+  - [mock] GitHub 422 stops the job
+live tests with a replaced dependency (claim is about our code):
+  - [mock-dep: Anthropic] kill switch off: zero Anthropic calls (replaced: Anthropic)
+UNMARKED STUBS (not counted as live; add [mock] or [mock-dep: ...]):
+  - agents page replies from fixture (uses: page.route)
 FAILED:
   - axe /agents (super_admin)
 FLAKY (failed then passed on retry):
@@ -21,6 +31,7 @@ not run:
   - user_roles: viewer sees 0 rows (reason: local Supabase stack not started)
 WARNING: "[mock] git data call order" claims live but carries a mock marker: counted as mocked
 WARNING: "offline shell loads" skipped without a reason
+WARNING: "agents page replies from fixture" uses page.route without [mock] or [mock-dep: ...]: not counted as live
 gate: BLOCKED
 ---
 PASS mocked pass is never counted as live
@@ -30,6 +41,12 @@ PASS missing or unknown status is not_run, never passed
 PASS required check with no results is NOT MET
 PASS all live and green passes the gate
 PASS skip without reason raises a warning
+PASS [mock-dep: x] keeps a test live and lists the dependency
+PASS [mock] wins over [mock-dep] on the same test
+PASS stub detection: page.route, fetch spy, msw, stubbed getUser
+PASS an unmarked stub is flagged, not live, and blocks the gate
+PASS the gate is per control: a live test in the same check does not hide a mocked-only control
+PASS fixture-network e2e marked [mock-dep: ...] is not automatically NOT MET
 PASS the synthetic report above is BLOCKED for the right reasons
-formatter self-tests: 8 passed, 0 failed (these ran for real; the report data above is SYNTHETIC)
+formatter self-tests: 14 passed, 0 failed (these ran for real; the report data above is SYNTHETIC)
 # exit code: 0

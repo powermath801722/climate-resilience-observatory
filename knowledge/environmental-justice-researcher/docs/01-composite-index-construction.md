@@ -76,8 +76,9 @@ and CEJST all draw on ACS (data-quality-and-provenance.md section 6). Agreement 
 
 ## 4. The Florida AC problem
 
-Reid's national HVI rated the Southeast *least* vulnerable, largely because AC prevalence is high
-[reid2009-heat-vulnerability-mapping]. In South Florida that can mask households that cannot afford to run AC, renters with
+Reid's national HVI rated the Southeast *least* vulnerable, with AC prevalence as one of its four factors (the project
+register records the low score as partly reflecting AC prevalence) [reid2009-heat-vulnerability-mapping]. My reading, not
+Reid's finding: in South Florida that can mask households that cannot afford to run AC, renters with
 little control over cooling, mobile-home residents, outdoor workers and outage exposure (south-florida-case-study.md
 "Housing, AC and power"). An AC-weighted index imported uncritically will under-rank these places.
 

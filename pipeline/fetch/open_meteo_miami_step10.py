@@ -37,9 +37,16 @@ ERA5_VARS = "temperature_2m_max,temperature_2m_min,apparent_temperature_max,appa
 CLIM_VARS = "temperature_2m_max,temperature_2m_min"
 # Licence text per Open-Meteo licence page as recorded in project docs; NOT re-verified in this run
 # (open-meteo.com was not reachable from the build sandbox). Reviewer: confirm at https://open-meteo.com/en/licence
-LICENCE = ("Open-Meteo weather data CC BY 4.0 (attribution: 'Weather data by Open-Meteo.com'); free API is "
-           "non-commercial use. Underlying ERA5: Copernicus Climate Change Service / ECMWF (Copernicus licence). "
-           "NOT re-verified at fetch time.")
+# Licence is per source: the ERA5 wording must not be reused for CMIP6 (audit m4, 2026-12-10).
+LICENCE_OPEN_METEO = ("Open-Meteo weather data CC BY 4.0 (attribution: 'Weather data by Open-Meteo.com'); free API is "
+                      "non-commercial use. UNVERIFIED: open-meteo.com licence page not reachable at fetch time.")
+LICENCE_ERA5 = (LICENCE_OPEN_METEO + " Underlying ERA5: Copernicus Climate Change Service / ECMWF (Copernicus licence). "
+                "NOT re-verified at fetch time.")
+LICENCE_CMIP6 = (LICENCE_OPEN_METEO + " Underlying data: CMIP6 HighResMIP model MRI_AGCM3_2_S (MRI, Japan), served via "
+                 "Open-Meteo Climate API; the model data terms (CMIP6 licence of the originating group, via ESGF) are "
+                 "UNVERIFIED and not stated here. This is not the Copernicus/ERA5 licence.")
+ATTRIBUTION_CMIP6 = ("Weather data by Open-Meteo.com; CMIP6 HighResMIP model MRI_AGCM3_2_S (MRI); "
+                     "originating-group attribution terms UNVERIFIED")
 
 ERA5_LIMITS = ("ERA5 reanalysis ~0.25 deg (about 25 km) grid, returned cell centre differs from requested point; "
                "Open-Meteo may interpolate/downscale and elevation-adjust; reanalysis is not station observation; "
@@ -135,8 +142,11 @@ def main():
             "returned_elevation_m": d.get("elevation"),
             "timezone_returned": d.get("timezone"),
             "units_returned": d.get("daily_units"),
-            "licence": LICENCE,
-            "attribution": "Weather data by Open-Meteo.com",
+            "licence": LICENCE_ERA5 if base == ARCHIVE else LICENCE_CMIP6,
+            "attribution": "Weather data by Open-Meteo.com" if base == ARCHIVE else ATTRIBUTION_CMIP6,
+            "source_version": "not recorded by API; ERA5 vs ERA5T (preliminary) not flagged per value" if base == ARCHIVE else "not recorded by API; CMIP6 HighResMIP run/member not stated in response",
+            "processing_steps": ["none: raw API response stored unmodified"],
+            "uncertainty": "not quantified (single realisation, no model spread)" if base != ARCHIVE else "not quantified; reanalysis, not observation",
             "known_limits": limits,
             "user_agent": UA,
             "response_headers_subset": {k: v for k, v in headers.items() if k.lower() in ("date", "content-type", "retry-after", "last-modified")},

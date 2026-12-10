@@ -92,7 +92,7 @@ Legacy `anon`/`service_role` keys must not be used; Supabase is deprecating them
 
 - **Netlify:** Free gives 300 credits/month; 20 production deploys alone consume it, and overrun pauses all projects on the account.
   Recommend Personal ($9/month, 1,000 credits) once agent jobs and frequent merges start; Pro ($20) if deploy previews with scoped
-  secrets are wanted.
+  secrets are wanted. A pause during a heat event, and what the site shows then: §7.
 - **Supabase:** Free for build phase; Pro (from $25/month) before public launch.
 - **GitHub:** Free. Public repo keeps Actions at $0 on standard runners.
 - **Anthropic:** pay-as-you-go with a Console spend limit (tier caps: Start $500, Build $1,000, Scale $200,000 per month).
@@ -137,3 +137,60 @@ while the app is down. "Owner" means the project owner signed in to the named co
    off** (Vera S9): it turns the flags on and records `agents_resumed_at`, so jobs created before that time are not
    claimed, including after a stop made only with the variable. Confirm: the status endpoint shows both flags `true`.
 3. Owner re-queues, one by one, only the jobs that should run again.
+
+## 7. Availability when Netlify credits run out during a heat event (red-team item 1)
+
+Source of the risk: `docs/research/audits/red-team.md` item 1 (second path). Limits are Nico's, from
+[platform-limits.md](platform-limits.md) §1 and `docs/plans/design-review/netlify-engineer.md` §3.4 (read 2026-12-10).
+Status: proposed; nothing is built and no test has run.
+
+**What is known (PL, verified 2026-12-10 from the Netlify pricing page and docs excerpts).** Free has 300 credits a month,
+a hard limit and no add-on credits. At the limit the site is paused until the next billing cycle, and "if one project
+exceeds its limits, all projects on your account will be paused". Netlify sends email and in-app alerts at 50, 75 and
+100 %. A production deploy costs 15 credits; a rollback costs 0. Personal ($9/month, 1,000 credits) allows add-ons
+($5 per 500). Nico's High case is about 219 % of the allowance after ADR-0015 (arithmetic on assumed inputs, §6 of
+design-review.md).
+
+**What is not verified.** What a visitor receives from a paused site (status code, page, whether `sw.js` requests fail
+or return HTML); whether an installed service worker keeps serving its cached shell while the origin is paused (expected
+from our cache-first shell rule, but not tested against a paused site); how soon a plan upgrade un-pauses the site;
+whether the CDN caches `public` function responses that send `Cache-Control`; whether a redeploy is possible while
+paused (INFERRED no). None of these can be tested without causing a pause; they are checked at step 13 (red-team).
+
+**Design (what the resident sees).**
+
+1. **Every alert state links out to NWS directly.** Live alert, "no active alerts", stale (S-stale) and "Can't check
+   alerts now" all carry a plain link to the official NWS alert page for the area. The link is static HTML in the
+   precached shell and the offline page; it needs no function, no Supabase call and no live data. The exact URLs and the
+   "no alert does not mean safe" line are sourced by the heat-stress scientist from official pages (red-team fix 1);
+   none is chosen here.
+2. **Offline and paused behaviour (installed PWA).** The cache-first shell loads (design-review.md §7); the alert proxy
+   call fails, so the strip shows "Can't check alerts now. Check weather.gov for current heat alerts" with the link.
+   It never shows "No active alerts", and never shows a cached alert as current (alerts are network-only, never stored).
+   The offline page carries the same text and link. Saved data releases keep their offline banner.
+3. **First visit while paused.** We control nothing: the visitor sees whatever Netlify serves (*unverified*). This is a
+   residual risk; only staying under the limit (items 4-6) addresses it.
+4. **Credit alarm.** The owner confirms the 50/75/100 % alerts reach an address read daily (owner evidence, like the
+   Environment branch policies). Nico's weekly ledger (Usage & billing, Credit usage breakdown) goes to Kai for
+   `docs/STATUS.md`.
+5. **Heat-event rule.** While an NWS heat product is active for any pilot county, or usage passes 50 % before day 15 of
+   the cycle: no non-urgent merges (each is 15 credits), agent jobs stopped by the **database flag** (runbook §6 step 1,
+   0 credits; never the env var, 15 credits per flip), no data release. At 75 % the owner decides on Personal; that is a
+   spending decision (ADR-0009 decision 5 keeps Free today), so the owner should decide the trigger in advance, not
+   during the event.
+6. **Keep the public proxies cheap.** `config.rateLimit` and `Cache-Control` on every `public` function (ADR-0017
+   item 4); no polling (`docs/product/page-specs.md` 1.2.1); a dedicated Netlify account so no other project shares the limit (Nico's open
+   question 4).
+7. **Not adopted: browser calls to `api.weather.gov` when the proxy fails.** It would keep alerts working for an
+   installed PWA during a pause, but needs `connect-src` for that host and NWS `User-Agent` and CORS behaviour, all
+   *unverified*. Nico and Pip may propose it after reading the NWS API documentation; Vera reviews the CSP change.
+
+**Runbook: credit alert during a heat event.** Owner, Netlify UI and Supabase SQL editor.
+
+1. On a 50 % or 75 % alert, open Usage & billing, Credit usage breakdown; note the largest line. Confirm: the figure
+   is in the next ledger.
+2. Stop agent jobs with the database flag (§6 stop step 1). Do not change `AGENTS_ENABLED`. Confirm: both flags `false`.
+3. Hold every merge to `main` that is not a safety fix. Confirm: no new production deploy in Deploys.
+4. If the projection still exceeds 300 credits before the cycle ends, decide the plan upgrade (owner only).
+5. If the site is already paused: post the NWS link on the Observatory's other channels, if any (owner decision; none
+   exists today); after an upgrade or the cycle reset, confirm the site loads and the alert strip shows a live state.

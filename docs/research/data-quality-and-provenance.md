@@ -76,7 +76,7 @@ Rules:
 | NASA POWER | daily values in **LST** (local solar time; observed `time_standard: LST`), about 21 min off EST at Miami's longitude and not DST-aware |
 | NCEI GHCN-Daily | observer's day (airport first-order stations: local standard time midnight-to-midnight) |
 | NWS | ISO timestamps with offset; `sent` and `expires` carry offsets |
-| Landsat | `datetime` in UTC; overpass about 15:40 UTC ≈ 10:40-11:40 local |
+| Landsat | `datetime` in UTC; overpass time is not a constant: label it from the observed item datetimes of each release (summer-2024 sample: 11:43-11:55 EDT), derived per release, never a fixed "10:40-11:40" |
 
 - DST: daily maxima straddling DST changes need care. Hourly work should run in UTC, with conversion at the end.
 - Reference periods:

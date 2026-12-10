@@ -1,6 +1,6 @@
-# Claim provenance on every page: revised design (Round C revision), by Margo (evidence-librarian), 2026-12-10
+# Claim provenance on every page: revised design (Round C revision plus step 10 follow-up), by Margo (evidence-librarian), 2026-12-10
 
-Replaces the whole of `docs/product/claim-provenance-display.md`. The main session saves it verbatim. It answers Ingrid's review `docs/research/audits/round-c-claim-provenance-review-2026-12-10.md`: 12 major findings (F1-F4, F6-F12, F15-F16), 5 minor findings (F5, F13, F14, F17), Q1-Q4 and O1-O3.
+Replaces the whole of `docs/product/claim-provenance-display.md`. The main session saves it verbatim. It answers Ingrid's review `docs/research/audits/round-c-claim-provenance-review-2026-12-10.md` (12 major findings F1-F4, F6-F12, F15-F16; 5 minor findings F5, F13, F14, F17; Q1-Q4; O1-O3) and her re-review `docs/research/audits/step10-rulings-2026-12-10.md`: item 4 (residuals R1-R7), ruling 3 (wording "Certainty of evidence"), and red-team item 7 (the "Verified" label, sent by the coordinator).
 
 Register rows, audit rows and bibliography fields are quoted exactly from `evidence-register.csv`, `intervention-grades-2026-12-10.md` and `bibliography.json`. Where a line is mine, it says "proposed". Nothing was run: I have no shell and ran no script. Verification statuses are from `citation-audit.md`, run of 2026-12-10 05:05 UTC.
 
@@ -14,8 +14,8 @@ Register rows, audit rows and bibliography fields are quoted exactly from `evide
    - Consequence 1: the UI never shows `confidence` as a grade. `confidence` is the dossier author's rating (Montreal HAP: `confidence = moderate`; audited grade: Low).
    - Consequence 2: a grade attaches to a claim only through `grade_ref`, a pointer to an audit row (section 1a). Ingrid audits each pointer before any grade displays.
 2. **Place, climate, metric and measured/modelled are not register columns.** They come from the audit row and from the bibliography fields `x-geography`, `x-study-design` and `x-evidence-class`. Climate is not a field anywhere. I propose `x-climate`, filled only from a cited classification and matching the audit where the audit names a climate (D2).
-3. **Verification status is composed from three signals:** `x-verified` in `bibliography.json`, `status` and `flags` in `citation-audit.json`, and an erratum or correction flag (for example `erratum (Crossref)` on `choi2022-greenness-heat-mortality` and on `rojasrueda2019-greenspace-mortality-meta`). The verification **date** is the run timestamp of `citation-audit.json`, not `x-retrieved` (section 3).
-4. **Chip and card wording** comes from the five labels in `scientific-uncertainty.md` §1 and the §6 rule "Show evidence quality next to the claim, not in a footnote."
+3. **Verification status is composed from three signals:** `x-verified` in `bibliography.json`, `status` and `flags` in `citation-audit.json`, and an erratum or correction flag (for example `erratum (Crossref)` on `choi2022-greenness-heat-mortality` and on `rojasrueda2019-greenspace-mortality-meta`). The verification **date** is the run timestamp of `citation-audit.json`, not `x-retrieved` (section 3). **A verification status says only that the citation metadata matched a registry. It never says the finding is true** (section 3, red-team item 7).
+4. **Chip and card wording** comes from the five labels in `scientific-uncertainty.md` §1 and the §6 rule "Show evidence quality next to the claim, not in a footnote." The on-screen name of the grade is "Certainty of evidence" (section 1e).
 5. **No search log exists.** `docs/research/searches/` does not exist. Every "no evidence" statement in the audit comes from the dossiers and bibliography records, not from a logged literature search. The design says so on screen (section 1).
 6. **The text on screen is not the register's `claim` field.** It is an audited display sentence (section 1b).
 
@@ -28,11 +28,12 @@ Register rows, audit rows and bibliography fields are quoted exactly from `evide
 | Field | What it is | Who sets it |
 |---|---|---|
 | `claim_type` | One of `intervention`, `exposure-effect`, `association`, `descriptive`, `method`, `policy-fact`. **No default.** | Authoring scientist; the auditor checks it at audit |
-| `metric` | Exactly one per on-screen sentence: surface temperature, air temperature, heat index, thermal index (MRT, PET), physiological, health outcome, cost, process | Authoring scientist |
+| `metric` | The governance §2 **outcome metric**, exactly one per on-screen sentence: surface temperature, air temperature, heat index, thermal index (MRT, PET), physiological, health outcome, cost, process. The panel's five-label "Metric" (section 2, Level 3, item 2) uses the different `scientific-uncertainty.md` §1 vocabulary; the two are never merged (R5) | Authoring scientist |
 | `grade_ref` | Pointer to the audit row, for example `intervention-grades-2026-12-10#6a`. The mapping from register row to audit row is an interpretive judgement. Ingrid audits the mapping before any grade displays | Librarian proposes, auditor audits |
 | `grade`, `grade_framework`, `grade_reason`, `grade_date`, `grade_supersedes` | Copied from the audit row. A changed grade is a new value pointing to the old `grade_ref`; never overwritten (governance §3) | Librarian copies; the audit is the source |
 | `display_sentence`, `display_sentence_audit_date` | The only claim text shown to the public (section 1b) | Authors propose, auditor audits |
 | `contested_reason`, `contested_decision_by`, `contested_decision_date` | Section 2, Level 3 | Authors and research director or owner |
+| `evaluated_line`, `evaluated_line_audit_date` | The fixed "what was evaluated; this is not advice" line, required on the 7a, 7b and 8a cards (section 1f) | Policy-programme-researcher writes; auditor audits |
 | `aliases` | Other claim ids that resolve to this canonical claim | Librarian |
 
 ### 1b. Display sentence (F16)
@@ -53,10 +54,11 @@ Register rows, audit rows and bibliography fields are quoted exactly from `evide
 
 | State | Chip text | Meaning and source |
 |---|---|---|
-| Graded | `High`, `Moderate`, `Low`, `Very low` | The audited grade, GRADE-style, project rule §2. The UI **displays** the audited grade and never re-applies or tightens the rule. If the build wants a guard (for example "High on a non-randomised design"), it raises a validation warning to the auditor and never changes the grade |
-| Direction-explicit: 7a | `Low (little or no effect)` | Audit 7a: "**Low** certainty of **little or no** mortality reduction in US adults 65+; **very low** for any benefit claim". The card always adds both qualifiers: the population ("US adults 65+") and "Very low certainty for any claim of benefit". The chip never stands alone as "Low" |
-| Direction-explicit: 7b | `Low (increase; meaning uncertain)` | Audit 7b: "**Low** (increase; meaning uncertain)" |
+| Graded | `High`, `Moderate`, `Low`, `Very low` | The audited grade, GRADE-style, project rule §2, shown as "Certainty of evidence" (section 1e). The UI **displays** the audited grade and never re-applies or tightens the rule. If the build wants a guard (for example "High on a non-randomised design"), it raises a validation warning to the auditor and never changes the grade |
+| Direction-explicit: 7a | `Low (little or no effect)` | Audit 7a: "**Low** certainty of **little or no** mortality reduction in US adults 65+; **very low** for any benefit claim". The card always adds both qualifiers: the population ("US adults 65+") and "Very low certainty for any claim of benefit". The chip never stands alone as "Low". The card also carries the evaluated-not-advice line (section 1f) |
+| Direction-explicit: 7b | `Low (increase; meaning uncertain)` | Audit 7b: "**Low** (increase; meaning uncertain)". The card carries the evaluated-not-advice line (section 1f) |
 | Direction-explicit: 10 | `Low (no meaningful benefit)` | Audit 10: "**Low** certainty that fans give **no meaningful** core-temperature benefit above 35 °C". The card carries "above 35 °C" and "critical review; underlying designs not reviewed" |
+| Cooling centres: 8a | `Very low` | Audit 8a: "**Very low**"; "Measured, indirect ("visiting cool places")". The card carries the evaluated-not-advice line (section 1f) |
 | No outcome evaluation found | `No outcome evaluation found` | Audit 5d ("No evidence"; "no evidence found"), audit 1d ("No outcome evidence (not gradable)"). See the notes below this table |
 | Process evidence only | `Process evidence only (not an outcome grade)` | Audit 6b ("No outcome evaluation; process evidence only") and 8b ("Process evidence; not graded as an outcome") |
 | Not graded: out of scope | `Not graded (descriptive)` | `claim_type` is `descriptive`, `method` or `policy-fact`. A grade would be a category error |
@@ -80,14 +82,38 @@ Register rows, audit rows and bibliography fields are quoted exactly from `evide
 - **Fail closed (F6).** A missing `claim_type` renders as `Grade pending audit`. There is no `division` or `evidence_class` heuristic. The author sets `claim_type`; the auditor checks it. `urban-ecology-015` shows why: division urban-ecology, class primary, yet it is a health effect-modification claim that maps to audit row 2h.
 - **Grade colour is never the only signal.** The word and a 4-segment meter carry it. Grades use one neutral hue ramp, not red/green.
 - **Framework label (F17, D5).**
-  - The chip's accessible name includes "GRADE-style, project rule". The card shows it visibly.
-  - A grade from another framework (for example the Navigation Guide [woodruff2014-navigation-guide]) never appears in the chip. It appears only in the panel as "the source's own rating, not comparable".
+  - The chip's accessible name includes "GRADE-style, project rule". The card shows it visibly. ROBINS-E is never named as the framework: it is a risk-of-bias tool, not a grading framework.
+  - A grade from another framework (for example the Navigation Guide [woodruff2014-navigation-guide]) never appears in the chip or badge. It appears only in the panel as "the source's own rating, not comparable".
 - **Measured / modelled token (F4).**
   - Values: `Measured`, `Modelled`, `Mixed`.
   - `Mixed` is defined as "contains modelled evidence". It is rendered with the modelled outline and followed by the modelled place.
   - Where the audit uses modelled values only as support (audit 2d: "Measured (traverses, meta-analysis); modelled values used only as support"), the chip says `Measured`. The panel's modelled block says "not used to set the grade".
   - Audit 4a ("Mixed (narrative review of measured and simulated studies)") shows `Mixed`.
   - Audit 2h ("Measured ecological effect modification + **modelled** HIA") shows `Mixed`.
+
+### 1e. On-screen name of the grade: "Certainty of evidence" (ruling 3)
+
+- **The label is "Certainty of evidence".** The badge (visual-direction 6.4) reads "Certainty of evidence: `<grade>`". The card's line 1 keeps the form "Certainty that `<graded question>`: `<grade>` (`<n>` studies). GRADE-style, project rule."
+- **Why:** governance §2 names the scale "Certainty (GRADE-style)". "Evidence grade: Low" can be read as a low effect or a low mark for one study. The audit warns against that reading (cross-cutting finding 3).
+- **Never on screen as a grade label:** "Evidence grade", "Quality", "Strength" or "Confidence". `confidence` is the register's author-fidelity field and never displays.
+- **Bare "Certainty: Low" is not used.** It can be read as doubt about a number. The words "of evidence", or "that `<question>`", are always present, visibly or in the chip's accessible name.
+- **Narrow chip.** On a phone the visible chip may show only the grade word (for example `Low`). Its accessible name then reads "Certainty of evidence: Low, GRADE-style, project rule", and the card opens with line 1.
+- **Hand-offs this requires (not mine to edit):** visual-direction 6.4 (Sable): the framework line reads "GRADE-style, project rule", not "GRADE-style, ROBINS-E"; "Navigation Guide" never in the badge; "Not graded" replaced by the state vocabulary of section 1d; "Can never display above Low" becomes "the badge displays the audited grade, and any mismatch raises a validation warning to the auditor". page-specs C4(c) (Wren): "Evidence grade" becomes "Certainty of evidence".
+
+### 1f. The "what was evaluated; this is not advice" line on the 7a, 7b and 8a cards (R7, red-team item 2)
+
+Without this line, a direction-explicit chip such as `Low (little or no effect)` can be read as "warnings don't help". The grade is for **issuing warnings** (or running cooling centres) as a programme, not for following protective advice.
+
+- **Where.** Directly after card line 1 on the 7a, 7b and 8a cards. It is also in the panel (Level 3, section 1) and in the claim-level export (section 5). It is never collapsed and never dropped at any screen width.
+- **Fixed structure (proposed).** The line has four slots, filled from the audit row:
+  1. the intervention as delivered;
+  2. the population;
+  3. the outcome;
+  4. the fixed closing sentence from red-team item 2: "This is not advice. For what to do in a heat wave, see [official guidance]".
+- **Who writes what.** The policy-programme-researcher writes the wording of slots 1-3 for each row and I do not. The heat-stress-scientist sources the official guidance link in slot 4. Ingrid audits the wording. Until it is audited, the 7a, 7b and 8a cards are preview-only (`Grade pending audit` rule), because a published chip without the line is the failure the red-team item describes.
+- **Build check.** A card for audit row 7a, 7b or 8a with an empty `evaluated_line` fails validation.
+- **Dependency.** The red-team item 2 claim-rule proposal for `scientific-uncertainty.md` §4 ("That heeding official heat warnings or using cooling sites does not help an individual. Programme evaluations describe population outcomes of the programme, not the value of protective actions.") is pending with the owner. This line does not replace it.
+- **Row 8b** (process evidence) is not named in R7. I have not added the line to it; Ingrid can say whether she wants it there.
 
 ---
 
@@ -97,7 +123,7 @@ Each level contains the previous one. Order within each level is fixed. Fields a
 
 ### Level 1: inline chip (one line, after the display sentence)
 
-Example (wide screen): `[Low · Measured · Montreal; Ahmedabad · Contested ▸]`
+Example (wide screen): `[Low · Measured · Montreal; Ahmedabad · Contested ▸]` (visible label "Certainty of evidence: Low" where space allows; section 1e)
 
 Parts, in **priority order**:
 1. **Grade** (or the direction-explicit, no-outcome, process or pending state), from the audit row via `grade_ref`.
@@ -106,7 +132,7 @@ Parts, in **priority order**:
 4. **Status** (`Corrected`, `Unverified`, `Link unchecked`, `Link failed`, or the suspended state). Verified, `url_ok` and `mismatch_reviewed` show nothing, so a missing badge is the normal state.
 5. **Place** (every place in the graded audit row, shortened).
 
-**Truncation (F7).** The chip drops parts from the bottom of this list. Place goes first. For measured evidence, place is dropped before anything else. A non-normal status first shrinks to a dot, which is the last thing dropped. Contested is **never** dropped before status or place. Examples:
+**Truncation (F7, R3).** The chip drops parts from the bottom of this list. Place goes first. For measured evidence, place is dropped before anything else. Status shrinks to a dot; it is dropped after place and before contested. Contested is therefore never dropped before status or place. Examples:
 - Measured, 360 px: `[Low · Measured · Contested · ●]`
 - Modelled, 360 px: `[Very low · Modelled: 93 European cities · Contested · ●]`
 - Mixed (audit row 2h), 360 px: `[Very low · Mixed: 93 European cities; 97 US cities · ●]`
@@ -116,11 +142,12 @@ The QA engineer tests this order at 320 and 360 px. Tapping opens the card.
 ### Level 2: hover or tap card (about 10 lines)
 
 1. **Line 1: the graded question and its grade.** "Certainty that <audit-row question>: <grade> (<n studies>). GRADE-style, project rule." Example: "Certainty that heat action plans reduce heat-related mortality: Low (2 studies)." The question comes from the audit row's "Intervention - Outcome (metric)".
+1a. **For audit rows 7a, 7b and 8a: the evaluated-not-advice line (section 1f), immediately after line 1.**
 2. **If the sentence is about something other than the graded question, the card says so.** Example: "This sentence measures city greenness (EVI proxy), not tree canopy. The graded question is tree canopy and heat-related mortality."
 3. **Metric** (one), and **Measured / Modelled / Mixed**, with the data type (for example "satellite retrieval", "case-control meta-analysis"). A modelled or mixed row names the modelled place.
 4. **Place and climate of the evidence, every place in the audit row,** quoted as the audit writes them (for example "Montreal (humid continental) and Ahmedabad (hot semi-arid)"). The indirectness note for South Florida appears here when the audit records one. Where the audit gives no climate, the card says "Climate: not in our record" until `x-climate` is filled.
 5. **Contested line, if set:** the reason code (section 2, Level 3) and its one-line reason.
-6. **Sources, up to 3:** `Author Year · journal`, the `x-evidence-class` icon, a verification dot (section 3). Each source is marked for this claim as "this sentence", "same audit row" or "context only".
+6. **Sources, up to 3:** `Author Year · journal`, the `x-evidence-class` icon, a verification dot (section 3; its accessible name is "Citation metadata verified; finding not checked" in the normal state). Each source is marked for this claim as "this sentence", "same audit row" or "context only".
 7. **Reading depth:** "Provisional: abstract-level reading".
 8. `Open full evidence ▸` and `Cite ▸`.
 
@@ -132,9 +159,9 @@ Sections in this order:
 
 1. **Claim and grade**
    - Display sentence and its audit date.
-   - The graded question, the grade, the framework, and `grade_reason` quoted from the audit row as written (start level, each rate-up, each rate-down). The audit report link and `grade_ref`.
+   - The graded question, the certainty of evidence, the framework, and `grade_reason` quoted from the audit row as written (start level, each rate-up, each rate-down). The audit report link and `grade_ref`.
    - "Grade changed on <date> from <old> (<link>)" when `grade_supersedes` is set.
-   - For direction-explicit states, both qualifiers (7a population and "very low for any benefit claim").
+   - For direction-explicit states, both qualifiers (7a population and "very low for any benefit claim"), and for 7a, 7b and 8a the evaluated-not-advice line.
 2. **The five labels** (scientific-uncertainty §1): metric, data type, place and scale, time, uncertainty. Text for a missing label (F12):
    - `Not in our record (abstract-level read)` when we hold only the abstract. The source may still state it.
    - `Not stated in source (full text checked <date>)` only after a full-text check.
@@ -170,16 +197,23 @@ Sections in this order:
 3. `x-evidence-class`, `x-study-design`, `x-geography`, `x-climate` (proposed);
 4. `x-findings`, `x-limitations`;
 5. `x-division` (list), `x-aliases` (ids that resolve here), `x-retrieved`;
-6. verification history: `x-verified`, audit `status` with run timestamp, flags with dates, `x-audit-note`;
-7. "Claims that cite this source": every register row, each with its `grade_ref`, its audited grade, and a mark "relied on", "context only" or "not relied on";
+6. verification history: `x-verified`, audit `status` with run timestamp, flags with dates, `x-audit-note`. Each line is worded as a check of **citation metadata** (section 3), and the page carries the fixed line "Citation metadata verified means the title, authors, year and identifier matched a registry record. It does not mean the findings below were checked.";
+7. "Claims that cite this source": every register row, each with its `grade_ref`, its audited certainty of evidence, and a mark "relied on", "context only" or "not relied on";
 8. where it was found: "No search log yet" until a log exists under `docs/research/searches/`, then a link;
 9. Export.
 
 ---
 
-## 3. Verification status on screen (F8, F9)
+## 3. Verification status on screen (F8, F9, red-team item 7)
 
 The status comes from `citation-audit.json` plus `x-verified`.
+
+**What "verified" means on screen (red-team item 7).**
+- Audit status `verified` means only that the citation metadata (title, authors, year, identifier) matched the registry. Whether a source says what a claim says is a separate check (`knowledge/evidence-librarian/methods/01-acting-on-citation-audit.md`, section 4).
+- **No on-screen label says only "Verified", "Checked" or "Verified source", and no standalone tick is used.** Every normal-state label is the metadata label below. This covers the card dot's accessible name, the panel's source line, the Level 4 page and the claim export.
+- A heading such as "Search 401 verified sources" (P27, Wren's file) must be reworded, for example "Search 401 sources (citation metadata verified)". That is a hand-off to Wren; I cannot edit page-specs.
+- The label changes only for a claim that has been read and audited. Even then the card carries "Provisional: abstract-level reading" (Level 2, line 7) and the grade shows separately; the metadata line is never replaced by a claim-level "verified".
+- Why this matters: `verify_citations.py --strict` checks DOI, title, year and first author only, so a well-formed false `x-findings` entry on a real DOI would still pass. A tick beside it would be read as "the finding is true".
 
 **Dates (F8).** The card and panel show the verification date as the run timestamp of `citation-audit.json` (current run: 2026-12-10 05:05 UTC). `x-retrieved` is shown separately as "Metadata retrieved <date>". The two are never merged.
 
@@ -202,19 +236,19 @@ The status comes from `citation-audit.json` plus `x-verified`.
 | 5 | **url_unreachable** | audit `url_unreachable` | Neutral dot | "Link unchecked: not reachable from the audit network in the run of <timestamp>." Never shown as verified | Warning under `--strict`, re-checked in CI. 29 sources are in this state in the current run, many of them county and agency reports behind local figures. Release gate below |
 | 6 | **Corrected, effect reviewed: none** | flag plus a recorded note "no effect on the cited finding" | Nothing | The note, dated, in the panel | Normal |
 | 6 | **Mismatch reviewed** | audit `mismatch_reviewed` | Nothing | `x-audit-note` shown verbatim, dated (metadata only, for example `usgs2020-landsat89-c2l2`) | Normal |
-| 6 | **Verified, URL only** | audit `url_ok`, `x-verified: url` | Nothing | "Page loaded, no DOI." Run date shown | Normal |
-| 6 | **Verified** | audit `verified`, no unread flags | Nothing | Tick plus "Checked against Crossref in the CI run of <timestamp>. Metadata retrieved <x-retrieved>." | Normal |
+| 6 | **Page loaded, no DOI** (audit `url_ok`, `x-verified: url`) | audit `url_ok` | Nothing | "Page loaded, no DOI (finding not checked)." Run date shown | Normal |
+| 6 | **Citation metadata verified** | audit `verified`, no unread flags | Nothing | "Citation metadata verified (finding not checked): matched <Crossref or OpenAlex, as in `x-verified`> in the CI run of <timestamp>. Metadata retrieved <x-retrieved>." No tick glyph | Normal |
 
 A correction recorded as **affecting** the finding is not a badge state. The author revises the claim, which creates a new record (§3), and Ingrid re-audits it. Until then the claim shows the under-review treatment (proposed).
 
-**Release-gate rule (Ingrid's to apply).** Every source a high-stakes claim relies on must be `verified`, `url_ok` or `mismatch_reviewed` in the CI run of the release commit. `url_failed`, `url_unreachable` and the hard-fail statuses therefore block a high-stakes claim until fixed or re-checked.
+**Release-gate rule (Ingrid's to apply).** Every source a high-stakes claim relies on must be `verified`, `url_ok` or `mismatch_reviewed` in the CI run of the release commit. `url_failed`, `url_unreachable` and the hard-fail statuses therefore block a high-stakes claim until fixed or re-checked. Those three passing statuses are metadata statuses; passing them does not mean the findings were checked.
 
 ### Retraction and hard-fail treatment (one coherent treatment, F9)
 
 - **A claim already published.**
   - The claim text stays, greyed. No grade is shown. The notice reads: "Under review: a source this claim relies on was retracted on <date>." For a hard-fail status the notice reads "Under review: a source this claim relies on failed verification on <run date>."
   - The state returns to `in_review`. The chip reads `Grade suspended: source under review`. This is not `Grade pending audit`: the grade was audited and its basis has failed.
-  - A Crossref retraction notice "triggers automatic review" (§3). Whether the claim ends up retracted, superseded or kept on its other sources is the result of that review. Ingrid decides the consequence. The UI never writes "withdrawn" before the review.
+  - A Crossref retraction notice "triggers automatic review" (§3). Whether the claim ends up retracted, superseded or kept on its other sources is the result of that review. The authoring scientist proposes withdraw, supersede or keep; the auditor audits; a dispute goes per §4 (R4). The UI never writes "withdrawn" before the review.
   - After review the notice becomes "Withdrawn on <date>" or "Superseded by <link>". The page stays (no silent edits, §3).
   - The source card shows the retraction notice (date, notice link). `x-findings` is collapsed behind "Show what the source claimed".
 - **Suspension spreads through `grade_ref`.** A grade rests on every source its audit row relied on. If a source relied on by an audit row fails, **every claim mapped to that row** is suspended, including claims that cite only other sources. Example: if [yang2022-global-tree-cooling-efficiency] were retracted, row 2a's Moderate relies on its dose-response gradient, so every claim mapped to 2a is suspended, including one that cites only [schwaab2021-urban-trees-lst]. Until O2 exists, I list the affected claims by searching the audit's per-row reasoning, and if the row cannot be identified, every claim sharing that `grade_ref` is suspended.
@@ -231,12 +265,13 @@ A correction recorded as **affecting** the finding is not a badge state. The aut
 
 | Attribute | Chip | Card | Panel | Library record |
 |---|---|---|---|---|
-| Grade | yes (audited, via `grade_ref`) | yes, with the graded question and framework | yes, with reason | per claim |
+| Certainty of evidence | yes (audited, via `grade_ref`) | yes, with the graded question and framework | yes, with reason | per claim |
 | Measured / modelled / mixed | yes (modelled place with it) | yes, with data type | yes | `x-study-design` |
 | Place | yes (all places; first to drop) | yes, with climate | yes, with five labels | `x-geography` |
 | Metric | no | yes | yes (label 1) | n/a |
 | Contested | yes (kept on phone) | yes, with code | both positions or one-sided variant, decision record | cross-link |
-| Verification | only non-normal | dot | line per source, run timestamp | full history |
+| Evaluated, not advice (7a, 7b, 8a) | no | yes (line after line 1) | yes | n/a |
+| Verification | only non-normal | dot (metadata only) | line per source, run timestamp, "finding not checked" | full history |
 
 ---
 
@@ -252,9 +287,11 @@ A correction recorded as **affecting** the finding is not a badge state. The aut
   - `Corrected`: note adds "Correction notice exists: see DOI".
   - `Retracted`, `Unverified`, and the other hard-fail statuses: export is disabled by default with a visible reason. "Export anyway" adds `RETRACTED` or `UNVERIFIED` to `note`.
   - `url_failed` and `url_unreachable`: note adds "Link unchecked as of <run timestamp>".
+  - A normal-state export never adds the word "verified" alone; if the note mentions verification it reads "Citation metadata verified (finding not checked)".
 - **Claim-level export (`Cite this claim`) carries the same block as card line 1 (F15).** It is a plain-text block for pasting into a report:
   - the audited display sentence;
-  - the graded question, grade, framework ("GRADE-style, project rule"), `grade_ref` and grade date;
+  - the graded question, "Certainty of evidence", the grade, framework ("GRADE-style, project rule"), `grade_ref` and grade date;
+  - for audit rows 7a, 7b and 8a, the evaluated-not-advice line (section 1f);
   - Measured / Modelled / Mixed, with the modelled place;
   - place and climate of the evidence (all places in the audit row), and the metric;
   - contested, with the reason code (C1-C4);
@@ -269,7 +306,7 @@ A correction recorded as **affecting** the finding is not a badge state. The aut
 
 ## 6. Three worked examples (real rows, quoted exactly)
 
-Grades come from the audit; the register carries "not graded". Display sentences below are **proposed wording awaiting author and auditor sign-off**, not audited text.
+Certainty of evidence comes from the audit; the register carries "not graded". Display sentences below are **proposed wording awaiting author and auditor sign-off**, not audited text.
 
 ### Example A: heat action plans and heat-related mortality (contested, one-sided variant)
 
@@ -283,7 +320,7 @@ Grades come from the audit; the register carries "not graded". Display sentences
   - Metric: health outcome (heat-related mortality). Measured (one difference-in-differences on death registry data 2000-2007, one pre/post).
   - Place and climate, as the audit writes them: "Montreal (humid continental) and Ahmedabad (hot semi-arid)". Indirectness (audit): "Neither resembles humid subtropical, highly air-conditioned Miami-Dade."
   - Contested (C3): "single cities, and different climates."
-  - Sources: Benmarhnia et al. 2016, Environmental Health Perspectives (this sentence); Hess et al. 2018, Journal of Environmental and Public Health (same audit row). Both `x-verified: crossref`; status from the run of 2026-12-10 05:05 UTC.
+  - Sources: Benmarhnia et al. 2016, Environmental Health Perspectives (this sentence); Hess et al. 2018, Journal of Environmental and Public Health (same audit row). Both `x-verified: crossref`, which the card words as "Citation metadata verified (finding not checked)"; status from the run of 2026-12-10 05:05 UTC.
   - "Provisional: abstract-level reading."
 - **Panel, grade reason (audit 6a, as written):**
   - Start: low.
@@ -295,7 +332,12 @@ Grades come from the audit; the register carries "not graded". Display sentences
 - **Panel, contested block (C3, one-sided variant):**
   - Why it is contested: the evidence rests on single cities in different climates (governance §4, third trigger). It is **not** contested because sources conflict.
   - First study: Benmarhnia 2016. Design (`x-study-design`): "Quasi-experimental difference-in-differences on death registry data 2000-2007". Limitation (`x-limitations`): "Single city; DiD relies on parallel-trends assumption; temperate climate."
-  - **Second study, same direction, weaker design:** Hess 2018, Ahmedabad. Design (`x-study-design`): "Pre-post time-series evaluation (DLNM) of heat action plan, 2007-2010 vs 2014-2015". Finding (`x-findings`): "Maximum relative risk of mortality at 47 C fell from 2.34 pre-HAP to 1.25 post-HAP; estimated ~1,190 (95% CI 162-2,218) average annualised deaths avoided post-HAP." The RR carries "interval not in our record". Limitation (`x-limitations`): "Pre-post design without control city; secular trends (incl. AC uptake) may confound; pilot evaluation." Audit 6a adds that `public-policy.md` reports a non-significant post-period IRR for Tmax > 40 °C of 0.95 (0.73-1.22); we did not read it in the source.
+  - **Second study, same direction, weaker design:** Hess 2018, Ahmedabad. Design (`x-study-design`): "Pre-post time-series evaluation (DLNM) of heat action plan, 2007-2010 vs 2014-2015". Finding (`x-findings`): "Maximum relative risk of mortality at 47 C fell from 2.34 pre-HAP to 1.25 post-HAP". The RR carries "interval not in our record". The same record continues "estimated ~1,190 (95% CI 162-2,218) average annualised deaths avoided post-HAP". On screen (R2) this is written as:
+    - "**The authors estimated** about 1,190 average annualised deaths avoided after the plan (95% CI 162 to 2,218)."
+    - Labels on the figure: metric, all-cause mortality (the source title names all-cause mortality); data type, a model estimate (DLNM, a pre/post time-series model); place, Ahmedabad; time, 2014-2015 (post) compared with 2007-2010 (pre); uncertainty, 95% CI 162 to 2,218.
+    - Fixed line directly after it: "Pre/post design with no control city: the Observatory does not treat this as an effect estimate."
+    - The figure is never used in a display sentence, a chip or an export headline. It stays beside the §4 may-not item "heat warnings reduce deaths" only as an attributed author estimate with the line above.
+  - Limitation (`x-limitations`): "Pre-post design without control city; secular trends (incl. AC uptake) may confound; pilot evaluation." Audit 6a adds that `public-policy.md` reports a non-significant post-period IRR for Tmax > 40 °C of 0.95 (0.73-1.22); we did not read it in the source.
   - Opposing position: none shown. The audit names two candidates ([toloo2013-hws-systematic-review], "limited evidence"; [boeckmann2014-planned-adaptation-sr], "methodological problems"), both listed as weak supporting reviews. The policy-programme-researcher decides whether an opposing position exists; if not, this one-sided variant stands. No source is invented.
   - Likely reason line: "Likely reason (interpretation by public-policy, audited <date>)": **missing; the author writes it.**
   - Decision record: `contested_decision_by` and `contested_decision_date` not yet set.
@@ -303,7 +345,7 @@ Grades come from the audit; the register carries "not graded". Display sentences
 - **Trap handled:** both register rows carry `confidence = moderate`. The UI shows Low everywhere; the dossier "Moderate" is never displayed.
 - **Aliases:** the library record has `benmarhnia2016-montreal-hap-did` and `benmarhnia2016-heat-action-plan-did`, so old dossier citations resolve to this page.
 
-### Example B: cool pavements (split rows, contested comfort, no outcome evaluation)
+### Example B: cool pavements (split rows, contested surface temperature and comfort, no outcome evaluation)
 
 - **Register row `infrastructure-005` (quoted):** "Reflective pavement coating lowered surface temperature 4-6 C but raised midday mean radiant temperature ~4 C (measured, Los Angeles)." Source `middel2020-reflective-pavement-mrt`. `confidence`: moderate.
 - **Register row `infrastructure-006` (quoted):** "Cool pavements in Pacoima produced mean afternoon air temperature differences of -0.2 to -1.2 C and MRT -0.9 to -1.3 C (measured)." Source `taha2024-pacoima-cool-pavement`. `confidence`: low.
@@ -312,8 +354,9 @@ Grades come from the audit; the register carries "not graded". Display sentences
   - 5b "Near-surface air temperature (air temperature) | **Very low** | Measured (Los Angeles area)"
   - 5c "Pedestrian MRT / thermal comfort (thermal index) | **Very low, contested** | Measured (Los Angeles area)"
   - 5d "Health outcomes | **No evidence** | None"
+- **Row 5a is contested (R1).** The text of audit row 5a, as I read it, carries no contested flag. Cross-cutting finding 4 of the same audit lists "Rows 2b, 2f, 3a, 5a to 5c, 6a and 7a" as contested. Ingrid's re-review rules that two studies in one metro area in another climate meet governance §4's third trigger, so 5a shows `Contested` (C3). She adds 5a to her D2 amendment record so the row text matches finding 4. **Until that record exists, no grade for 5a displays** (her stated precondition).
 - **Both rows mix metrics, so both are preview-only (F2).**
-  - `infrastructure-005` spans 5a and 5c. Preview chip: `[Very low · Measured · Contested · ●]` (lowest grade, contested because 5c is). Its card lists: "Surface temperature (5a): Low." and "Mean radiant temperature / thermal comfort (5c): Very low, contested."
+  - `infrastructure-005` spans 5a and 5c. Preview chip: `[Very low · Measured · Contested · ●]` (lowest grade, contested because 5a and 5c are). Its card lists: "Surface temperature (5a): Low, contested." and "Mean radiant temperature / thermal comfort (5c): Very low, contested."
   - `infrastructure-006` spans 5b and 5c, and merges two estimators ("-0.2 C (real-time) and -1.2 C (difference-of-difference)"). Same preview chip. Its card lists: "Air temperature (5b): Very low." and "Mean radiant temperature (5c): Very low, contested."
 - **Hand-off to the infrastructure-resilience-engineer:** split each row so one sentence carries one metric and one estimator. The structure I propose (the author writes the wording and confirms the figures from the sources):
 
@@ -327,7 +370,11 @@ Grades come from the audit; the register carries "not graded". Display sentences
   | MRT, Middel | 5c | "mean radiant temperature over reflective pavement was ~4 C higher at midday" |
   | MRT, Taha | 5c | "mean radiant temperature differences -0.9 to -1.3 C" |
 
-- **Chips once split:** `[Low · Measured · Los Angeles area ▸]` for 5a. `[Very low · Measured · Los Angeles area ▸]` for 5b. `[Very low · Measured · Contested · Los Angeles area ▸]` for 5c. Climate on the card: "Los Angeles area (Mediterranean, dry summer)", as the audit writes it; indirectness to South Florida "modest for surface temperature" (audit 5a).
+- **Chips once split:** `[Low · Measured · Contested · Los Angeles area ▸]` for 5a (R1). `[Very low · Measured · Los Angeles area ▸]` for 5b. `[Very low · Measured · Contested · Los Angeles area ▸]` for 5c. At 360 px the 5a chip is `[Low · Measured · Contested ▸]`. Climate on the card: "Los Angeles area (Mediterranean, dry summer)", as the audit writes it; indirectness to South Florida "modest for surface temperature" (audit 5a).
+- **Contested block for 5a (C3, same-direction variant, R1):**
+  - Why it is contested: two studies, one metro area, another climate than South Florida (governance §4, third trigger). It is **not** contested because sources conflict on surface temperature.
+  - Studies: Middel et al. 2020 ("Coated (reflective) asphalt surface was 4-6 C cooler") and Taha 2024 ("mean surface temperature -2.6 to -4.9 C"), shown as "Second study, same direction". No opposing source is shown or invented.
+  - Likely reason line: "interpretation by infrastructure, audited <date>": **missing; the author writes it.** Decision record not yet set.
 - **Contested block for 5c (C1, two positions):**
   - Left: Middel et al. 2020. MRT about 4 °C higher at midday. Design: "Field biometeorological observations with mobile platform (MaRTy), hourly transects on one summer day". Limitation: "Single day, two neighbourhoods; measured effects specific to coating albedo and canyon geometry; pedestrian MRT increase is the key trade-off."
   - Right: Taha 2024. MRT 0.9-1.3 °C lower. Design: "Multi-platform field observational study with real-time and difference-of-difference comparisons". Limitation: "Project installed by a pavement-coating manufacturer (GAF) - potential conflict of interest should be checked in full text; single neighbourhood; results conflict in direction for MRT with Middel et al. 2020."
@@ -344,11 +391,11 @@ Grades come from the audit; the register carries "not graded". Display sentences
 - **The sentence is not the graded question.** The sentence is about city greenness (`x-limitations`: "EVI proxy"), between cities. The graded question is tree canopy and heat-related mortality. The card says so (section 2, Level 2 line 2). Neither study behind the measured part is an intervention study (audit 2h).
 - **Chip (wide):** `[Very low · Mixed: 93 European cities; 97 US cities · Corrected ▸]`. The measured study's place appears on the card ("452 locations in 24 countries", `x-geography`).
 - **Verification:**
-  - `choi2022-greenness-heat-mortality`: `verified`, `erratum (Crossref)`. The `x-limitations` note reads "a corrigendum was published (Crossref 10.1016/j.ebiom.2022.104396) - check before quoting numbers". Effect on this finding: **not yet recorded**.
+  - `choi2022-greenness-heat-mortality`: `verified` (citation metadata only), `erratum (Crossref)`. The `x-limitations` note reads "a corrigendum was published (Crossref 10.1016/j.ebiom.2022.104396) - check before quoting numbers". Effect on this finding: **not yet recorded**.
   - `rojasrueda2019-greenspace-mortality-meta`, also relied on by row 2h, carries an erratum too. Effect: **not yet recorded**.
   - Consequence: the chip shows `Corrected`; the claim is held at `in_review`; and the numbers below are **preview-only** until I record both corrections' effects (template: `knowledge/evidence-librarian/examples/correction-flag-review-record.md`). Ingrid holds row 2h until both are recorded.
 - **Card:**
-  - Line 1: "Certainty that tree canopy reduces heat-related mortality: Very low. GRADE-style, project rule." (The audit row's question; the audit's own wording is "Tree canopy - Heat-related mortality".)
+  - Line 1 (R6): "Certainty that tree canopy reduces heat-related mortality: Very low (2 measured studies; 2 modelled studies). GRADE-style, project rule." The audit's table row gives no study count. The count is mine, from the audit row 2h reasoning, which names two measured studies ([choi2022-greenness-heat-mortality], [sera2019-urban]) and two modelled ones ([iungman2023-trees-mortality], [mcdonald2019-tree-cover-value]); [rojasrueda2019-greenspace-mortality-meta] is cited as indirect, not counted. **Ingrid confirms or corrects the count.** The audit's own wording for the question is "Tree canopy - Heat-related mortality".
   - "This sentence measures city greenness (EVI proxy), not tree canopy. Between-city comparison, not a planting study."
   - Metric: health outcome. Measured ecological effect modification plus modelled HIA.
   - "Provisional: abstract-level reading."
@@ -371,42 +418,49 @@ Grades come from the audit; the register carries "not graded". Display sentences
 
 ## 7. Summary
 
-The chip carries the audited grade (attached to an audit row, not a sentence), measured/modelled/mixed, contested and non-normal status in one line. On a phone it drops place before contested. The card names the question graded and every place the grade rests on. The panel adds the audit reasoning, the four-code contested block with its one-sided variant and decision record, and a modelled block that never shares the measured chip. Every verification status has a defined treatment. One under-review treatment spreads suspension through the audit row. Exports keep every label.
+The chip carries the audited certainty of evidence (attached to an audit row, not a sentence), measured/modelled/mixed, contested and non-normal status in one line. On a phone it drops place, then status, before contested. The card names the question graded and every place the grade rests on; for heat warnings and cooling centres it also says what was evaluated and that it is not advice. The panel adds the audit reasoning, the four-code contested block with its one-sided variant and decision record, and a modelled block that never shares the measured chip. "Verified" on screen always means citation metadata only. Every verification status has a defined treatment. One under-review treatment spreads suspension through the audit row. Exports keep every label.
 
 ## 8. Uncertainty and limits
 
-- I read the register headers, the five rows quoted, the audit rows and reasoning I quote, the review, governance §2-4 and §7, and the bibliography records for the six sources used. I did not read all 14 dossiers or the whole bibliography.
+- I read the register headers, the five rows quoted, the audit rows and reasoning I quote, the review, the step 10 rulings, red-team items 2 and 7, `methods/01-acting-on-citation-audit.md`, governance §2-4 and §7, and the bibliography records for the sources used. I did not read all 14 dossiers or the whole bibliography.
 - Nothing was run. Statuses are from `citation-audit.md` (run 2026-12-10 05:05 UTC). The count of 29 `url_unreachable` sources is Ingrid's, from the same run; I did not recount.
 - I did not read the audit's row 1d reasoning. The 1d line "Modelled estimates exist (Japan); not a programme evaluation" is from Ingrid's review text; the build checks it against the audit.
 - I did not read the corrigenda for `choi2022` or `rojasrueda2019`. Their effects are unrecorded.
+- The study count on the Example C card (2 measured; 2 modelled) is my reading of the audit's row 2h reasoning, not a figure the audit states. I did not re-open the Hess 2018 source itself; the R2 labels come from its bibliography record (title, `x-study-design`, `x-findings`).
+- I did not see the audit's rows 7a, 7b or 8a reasoning in full, and the wording of the evaluated-not-advice line is not mine: it waits for the policy-programme-researcher, the heat-stress-scientist's guidance link, and Ingrid's audit.
 - Display sentences, the split of `infrastructure-005` and `-006`, the canonical choice between `public-policy-015` and `environmental-economics-024`, and every "likely reason" line are proposals or open for the authors; I wrote none of the interpretation.
-- The chip's truncation order, the BibTeX type mapping and Unicode handling are untested design. No lay-reader testing.
-- No `x-climate`, `claim_type`, `grade_ref` or retraction field exists yet.
+- The chip's truncation order, the BibTeX type mapping and Unicode handling are untested design. No lay-reader testing, and no screen-reader check of the new accessible names.
+- No `x-climate`, `claim_type`, `grade_ref`, `evaluated_line` or retraction field exists yet.
 
 ## 9. Open questions
 
 - All four earlier open questions are answered by Ingrid and built in: Q1 (pending is preview-only), Q2 (author writes the likely-reason line, auditor audits), Q3 (worst relevant status wins, with four conditions), Q4 (grades are versioned and dated).
-- Q5 (new). Who owns the dated, machine-readable table of audit rows and the sources each relies on? It drives "relied on" and the suspension spread (O2).
+- Q5. Who owns the dated, machine-readable table of audit rows and the sources each relies on? It drives "relied on" and the suspension spread (O2).
+- Q6 (new). Does Ingrid want the evaluated-not-advice line on audit row 8b (process evidence on reach and access) as well? R7 names 7a, 7b and 8a only.
 
 ## 10. Decisions for the owner (updated)
 
-- **O1.** Register schema: add `grade_ref`, `grade_date`, `grade_supersedes`, `claim_type` (no default; missing renders as pending), `metric`, `contested_reason` (C1-C4), `contested_decision_by`, `contested_decision_date`, `display_sentence` with its audit date, and `aliases`. The same decision covers Ingrid's open question 1 (an operational "high-stakes" field): `claim_type` of `intervention`, `exposure-effect` or `association` marks high-stakes.
+- **O1.** Register schema: add `grade_ref`, `grade_date`, `grade_supersedes`, `claim_type` (no default; missing renders as pending), `metric` (the §2 outcome metric), `contested_reason` (C1-C4), `contested_decision_by`, `contested_decision_date`, `display_sentence` with its audit date, `evaluated_line` with its audit date, and `aliases`. The same decision covers Ingrid's open question 1 (an operational "high-stakes" field): `claim_type` of `intervention`, `exposure-effect` or `association` marks high-stakes.
 - **O2.** Whether Ingrid publishes a machine-readable table of audit rows and the sources each relies on under `docs/research/audits/`. Until it exists, every cited source counts as relied on and suspension spreads by `grade_ref`.
 - **O3.** Clarify governance §4 so that, under the third trigger, "both positions" may be one position plus a stated absence of a second, never an invented opposing source. Section 2 (Level 3) already uses the one-sided variant.
-- **D1 (revised).** Approve writing the 2026-12-10 audited grades into the register's `grade`, `grade_framework` and `grade_reason` columns, with a `grade_ref` on every row. Ingrid audits the register-row-to-audit-row mapping first. The dossier grades in the audit's cross-cutting finding 3 stay excluded. Until then every intervention claim is `Grade pending audit` (preview only).
+- **D1 (revised).** Approve writing the 2026-12-10 audited grades into the register's `grade`, `grade_framework` and `grade_reason` columns, with a `grade_ref` on every row. Ingrid audits the register-row-to-audit-row mapping first, and only after her D2 amendment record exists (2b arithmetic, the 1a and 1b contested flags, 2d, and 5a). The dossier grades in the audit's cross-cutting finding 3 stay excluded. Until then every intervention claim is `Grade pending audit` (preview only).
 - **D2.** Approve `x-climate`, filled only from a cited classification and matching the audit where the audit names a climate.
 - **D3 (replaced).** The `division` and `evidence_class` heuristic is dropped; `claim_type` (O1) replaces it.
 - **D4 (revised).** My recommendation: disable export of `Unverified`, `Retracted` and the hard-fail statuses by default; "export anyway" writes the status into the `note` field, never the title.
 - **D5.** Framework label on the chip's accessible name and visibly on the card. Ingrid agrees; the owner confirms.
-- **D6 (new).** Note the release-gate rule on `url_failed` and `url_unreachable` (section 3). Ingrid applies it; the owner is told because it can hold local-figure claims behind unreachable county or agency pages.
+- **D6.** Note the release-gate rule on `url_failed` and `url_unreachable` (section 3). Ingrid applies it; the owner is told because it can hold local-figure claims behind unreachable county or agency pages.
+- **D7 (new).** The red-team item 2 claim-rule proposal for `scientific-uncertainty.md` §4 (heeding warnings or using cooling sites) is pending with the owner. Section 1f depends on it being decided but does not replace it.
 
 ### Hand-offs through the orchestrator (not owner decisions)
 
-- infrastructure-resilience-engineer: split `infrastructure-005` and `-006` (Example B).
-- policy-programme-researcher: decide whether an opposing position exists for audit row 6a; write the likely-reason line and propose the audited display sentence.
-- infrastructure-resilience-engineer: write the 5c likely-reason line.
+- infrastructure-resilience-engineer: split `infrastructure-005` and `-006` (Example B); write the 5a and 5c likely-reason lines.
+- policy-programme-researcher: decide whether an opposing position exists for audit row 6a; write the likely-reason line and propose the audited display sentence; **write the evaluated-not-advice wording for rows 7a, 7b and 8a** (section 1f).
+- heat-stress-scientist: source the official heat-wave guidance link for the closing sentence of that line.
+- methodology-auditor (Ingrid): add 5a to the D2 amendment record; audit the evaluated-not-advice wording; confirm the Example C study count; answer Q6.
+- ui-designer-apple-liquid-glass (Sable): visual-direction 6.4 fixes listed in section 1e.
+- ux-designer-apple-hig (Wren): page-specs C4(c) "Certainty of evidence"; reword the P27 heading "Search 401 verified sources" (section 3).
 - evidence-librarian (me): record the effects of the `choi2022` and `rojasrueda2019` corrigenda; write search logs under `docs/research/searches/` for the "no outcome evaluation found" rows (1d, 5d), so the card links can change from the audit row to a log.
-- QA engineer: test truncation order at 320 and 360 px.
+- QA engineer: test truncation order at 320 and 360 px; check the new accessible names.
 
 ---
 
@@ -438,8 +492,24 @@ The chip carries the audited grade (attached to an audit row, not a sentence), m
 | O1-O3 | Carried into section 10 |
 | D1-D5 | D1 revised (mapping audited first), D2 kept, D3 replaced by `claim_type`, D4 revised to the `note` field, D5 confirmed. D6 added |
 
-**Files changed:** none. I cannot write `docs/product/`; the main session saves this text.
+## Follow-up revision (step 10 re-review, 2026-12-10)
 
-**Needs review by:** Ingrid (methodology-auditor), for the revised vocabulary, the status-to-claim rules, the contested block and the three examples. The infrastructure-resilience-engineer and the policy-programme-researcher need the hand-offs in section 10.
+Answers `docs/research/audits/step10-rulings-2026-12-10.md` item 4 (accept with seven residuals: three major R1, R2, R7; four minor R3-R6), ruling 3, and red-team item 7 (sent by the coordinator). Nothing else in the design was changed.
 
-**Decisions for the owner:** O1, O2, O3, D1, D2, D4, D5 and D6, as listed above.
+| Item | Severity | Change |
+|---|---|---|
+| R1 | Major | Example B: the 5a chip now shows `Contested` (C3, same-direction variant), including at 360 px; a 5a contested block was added; the `infrastructure-005` card lists "Surface temperature (5a): Low, contested." The text notes that audit row 5a, as I read it, omits the flag that cross-cutting finding 4 lists, that Ingrid adds 5a to her D2 amendment record, and that no 5a grade displays until it exists. D1 now names 5a among the precondition items |
+| R2 | Major | Example A, Hess 2018: the deaths-avoided figure is now "The authors estimated ...", carries its five labels (metric all-cause mortality, model estimate (DLNM), Ahmedabad, 2014-2015 vs 2007-2010, 95% CI 162 to 2,218), and is followed by "Pre/post design with no control city: the Observatory does not treat this as an effect estimate." It is never used in a display sentence, chip or export headline |
+| R7 | Major (carried) | New section 1f and card line 1a: a fixed evaluated-not-advice line (intervention as delivered, population, outcome, then "This is not advice. For what to do in a heat wave, see [official guidance]") on the 7a, 7b and 8a cards, panel and claim export. New fields `evaluated_line` and `evaluated_line_audit_date` (O1). A build check fails a 7a, 7b or 8a card without it. The policy-programme-researcher writes the wording; the heat-stress-scientist sources the guidance link; Ingrid audits. I wrote none of the content. Rows 7a, 7b and 8a are preview-only until it is audited. D7 notes the pending §4 rule proposal. Q6 asks whether 8b needs it |
+| R3 | Minor | Truncation paragraph now reads "Status shrinks to a dot; it is dropped after place and before contested." The contradictory "last thing dropped" sentence is deleted |
+| R4 | Minor | Retraction treatment now reads "The authoring scientist proposes withdraw, supersede or keep; the auditor audits; a dispute goes per §4." "Ingrid decides the consequence" is deleted |
+| R5 | Minor | Section 1a `metric` row says it is the governance §2 outcome metric and that the panel's five-label "Metric" uses the `scientific-uncertainty.md` §1 vocabulary; the two are never merged |
+| R6 | Minor | Example C card line 1 now has a study count: "(2 measured studies; 2 modelled studies)". The audit table row gives no count; the count is mine from the row 2h reasoning and Ingrid confirms it |
+| Ruling 3 | n/a | New section 1e: the on-screen label is "Certainty of evidence"; the card line 1 form is kept; "Evidence grade", "Quality", "Strength" and "Confidence" never appear as grade labels; bare "Certainty: Low" is not used; the narrow chip's accessible name carries the full words. ROBINS-E is never named as the framework. Sable's four visual-direction 6.4 fixes and Wren's page-specs C4(c) change are listed as hand-offs |
+| Red-team 7 | n/a | Section 3: no on-screen label says only "Verified" or "Checked", and no standalone tick is used. The normal-state line (formerly "Checked against Crossref in the CI run of <timestamp>") now reads "Citation metadata verified (finding not checked): matched <Crossref or OpenAlex, as in `x-verified`> in the CI run of <timestamp>. Metadata retrieved <x-retrieved>." The `url_ok` line reads "Page loaded, no DOI (finding not checked)." The card dot's accessible name, the Level 4 verification history (with a fixed explanatory line), the export note, the release-gate rule and the Example C verification line were reworded to match. The P27 heading "Search 401 verified sources" is handed to Wren |
+
+**Files changed:** none. I cannot write `docs/product/`; the main session saves this text verbatim to `/home/user/climate-resilience-observatory/docs/product/claim-provenance-display.md`.
+
+**Needs review by:** Ingrid (methodology-auditor), for R1-R7, the "Certainty of evidence" wording and the "Citation metadata verified" wording. The policy-programme-researcher, heat-stress-scientist, infrastructure-resilience-engineer, Sable and Wren need the hand-offs in section 10.
+
+**Decisions for the owner:** O1, O2, O3, D1, D2, D4, D5, D6 and D7, as listed above.

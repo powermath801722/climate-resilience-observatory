@@ -56,13 +56,13 @@ Five primary sections (tabs), one utility menu, one help entry, account. Route p
 |     /explore/method     Method warnings in full (reached from every chart)
 |
 +-- /adapt                TAB 4  Adapt          (module 4: adaptation lab)
-|     /adapt              Seven interventions as cards, each with evidence grade
+|     /adapt              Seven interventions as cards, each with certainty of evidence
 |     /adapt/:id          One intervention: mechanism, evidence, effect ranges, costs, trade-offs, uncertainty
 |     /adapt/compare      Side-by-side comparison (2 to 3 interventions)
 |
 +-- /evidence             TAB 5  Evidence       (module 5: evidence library)
 |     /evidence           Search + filters (division, year, design, evidence class, geography)
-|     /evidence/:sourceId One record: metadata, DOI link, findings, limitations, grade
+|     /evidence/:sourceId One record: metadata, DOI link, findings, limitations, certainty of evidence
 |
 +-- Menu: About and methods     (module 6: transparency pages; also in footer)
 |     /about                      About
@@ -104,7 +104,7 @@ Page count: 5 tab sections plus Home, 11 transparency pages (the eight original 
 | Five tabs mapped to the five analytical modules (Climate, Atlas, Explore, Adapt, Evidence). | HIG: five or fewer, no "More". Each tab is a different question: "what is the climate doing", "where is it hot", "who is affected unequally", "what can be done", "what do we know". | A comprehension test where residents cannot find "Is there a heat alert today" (open question 6). |
 | **NWS alerts live at the top of Climate > Now, not in their own tab.** Home also shows a one-line alert strip. This resolves `knowledge/ux-designer-apple-hig/open-questions.md` item 3 provisionally. | A dedicated Alerts tab would suggest the Observatory is a warning system. It is a research platform. The alert is an official NWS product shown with its issuer and expiry, and the badge on the Climate tab appears only for an active official heat product (HIG: badges for critical information only). | Heat-stress-scientist or residents' tests showing alerts are missed. Then reinstate as a tab and drop Explore into the menu. |
 | **Methods is not a tab** (I changed my own earlier proposal in `knowledge/.../methods/02-information-architecture.md`). Transparency pages sit under a labelled "About and methods" menu button, the footer, and a fixed "Sources and caveats" link on every page. | Seven modules plus transparency do not fit five tabs without a "More" tab, which HIG discourages. Tab-bar slots are better spent on the four research questions plus evidence. | If testing shows researchers cannot find Methodology, promote "Methods" to a sixth desktop-only nav item; phone keeps the menu. Quinn and Sable to weigh in. |
-| Evidence is a tab, not a footer page. | It is a module with its own search and records, and it is the destination of every claim's "grade" link. | None foreseen. |
+| Evidence is a tab, not a footer page. | It is a module with its own search and records, and it is the destination of every claim's "Certainty of evidence" link. | None foreseen. |
 | Explore and Adapt are separate tabs. | Explore describes unequal exposure (associations). Adapt describes interventions (measured versus modelled). Mixing them invites "these tracts need N trees". | None foreseen. |
 
 ## 3. Navigation
@@ -215,27 +215,27 @@ Claim rules: `docs/research/scientific-uncertainty.md`. Numbers appear only as `
 4. **About this layer (P08):** reads the five labels; the "What it can and cannot tell you" lists.
 5. **Climate > Past (P03):** compares a recent year to the 1991-2020 baseline. The page labels the data type (station or
    reanalysis) and the baseline, and shows one hot year beside the multi-decade record.
-6. **Evidence (P27):** follows a link from a statement to its source record: design, place, grade, limitation.
+6. **Evidence (P27):** follows a link from a statement to its source record: design, place, certainty of evidence, limitation.
 7. **Methodology (P19) and Limitations (P22):** end here with the release version, and "Copy citation" for the report.
 
 | Where the student could be misled | How the design prevents it |
 |---|---|
 | Treats a hot LST map as "the temperature of Miami". | LST is named in the title, not "heat" or "temperature" alone; persistent strip "surface, not air temperature"; in Miami-Dade summer, LST was not significantly related to air temperature in one study [muse2024-miami-lst-sat]. |
 | Confuses weather with climate (one hot year as "climate change"). | Past view puts a single year beside a 30-year baseline and states "one year is weather"; no attribution statement is made (scientific-uncertainty.md section 4). |
-| Reads "associated with less tree cover" as "caused by". | Association wording only; chart annotations say "association" and the layer page links the method. Evidence class and grade shown beside each claim. |
+| Reads "associated with less tree cover" as "caused by". | Association wording only; chart annotations say "association" and the layer page links the method. Evidence class and certainty of evidence shown beside each claim. |
 | Cites a screenshot without the baseline or release. | "Copy citation" on layer, chart and evidence pages gives plain text with release version and date; the five labels are part of the exported alt text. |
 | Reads a chart through a screen reader and hears numbers with no units. | Each chart has an accessible name and description, and a data table; units are in the table header (accessibility-audit skill, step 3). |
 
 ### J2. Public-health researcher: "What does the evidence say about heat and health here, and what can I responsibly compare?"
 
-- **Persona:** an epidemiologist or graduate researcher; desktop; wants methods, grades, reproducibility; uses keyboard heavily.
-- **Honest scope:** published heat-health studies with grades and limits; tract context layers (PLACES, SVI) as labelled context.
+- **Persona:** an epidemiologist or graduate researcher; desktop; wants methods, certainty of evidence, reproducibility; uses keyboard heavily.
+- **Honest scope:** published heat-health studies with certainty of evidence and limits; tract context layers (PLACES, SVI) as labelled context.
   Cannot: provide a local exposure-response estimate for the three counties (none in this library), tract-level heat-health
   predictions, or tract rankings by health.
 
 1. **Evidence (P27).** Searches "heat mortality Florida". Filters: design (time-series, case-crossover), geography, evidence
-   class, year. Results show grade and framework per row.
-2. **Evidence record (P28).** Reads design, place, metric, estimate with its interval, limitations and grade. Sees "Not
+   class, year. Results show certainty of evidence per row.
+2. **Evidence record (P28).** Reads design, place, metric, estimate with its interval, limitations and certainty of evidence. Sees "Not
    Florida-specific" or "Miami-Dade county estimate; method not published" where that applies (scientific-uncertainty.md
    section 4). Where studies disagree (for example cardiovascular outcomes) both positions appear side by side with the reason.
 3. **No local study?** The page for "Is there a Miami-Dade exposure-response study?" states what the library holds and "no local
@@ -257,7 +257,7 @@ Claim rules: `docs/research/scientific-uncertainty.md`. Numbers appear only as `
 | Treats an SVI rank as heat risk. | SVI appears only in the vulnerability group, labelled "composite index, not a probability of harm", never combined with temperature on one colour ramp. |
 | Borrows a global attributable fraction (for example the global cold-versus-heat split) as a Miami figure. | Global and multi-country estimates are tagged "multi-country" with place; a "Not a Miami-Dade figure" badge is mandatory on them. |
 | Believes unreviewed claims are published. | Only `published` records render; each shows its release and review status. |
-| Compares grades across frameworks. | Every grade names its framework (grades from sources using the Navigation Guide are not comparable; scientific-uncertainty.md section 5). |
+| Compares certainty across frameworks. | Every "Certainty of evidence" names its framework (GRADE-style, project rule); a source's own rating, such as the Navigation Guide, appears only in the panel as "the source's own rating, not comparable" (scientific-uncertainty.md section 5). |
 
 ### J3. City planner: "Which neighbourhoods have high surface heat and low tree canopy, and what could we do about it?"
 
@@ -273,13 +273,11 @@ Claim rules: `docs/research/scientific-uncertainty.md`. Numbers appear only as `
    miss narrow street-tree canopy), and "Insufficient data" where under half the land pixels were valid.
 3. **Context beside it.** The sheet shows displacement-pressure context next to any greening or cooling opportunity
    (research-governance.md section 8): a greening map is never shown alone.
-4. **Table (P06).** Switches to the table. Under the **current rule** (not final; the methodology-auditor decides whether sort by
-   LST is acceptable), sort by one exposure or land-cover indicator is allowed, shown with intervals and **rank bands** (tracts whose
-   intervals overlap are grouped, not ordered). Sorting is not offered on a composite, "vulnerability" or any health measure. Selects tracts.
-5. **Adapt (P14, P15).** Opens "Tree canopy". Reads mechanism, evidence with grade, effect ranges **only where studies report
+4. **Table (P06).** Switches to the table. Default order is tract id. **There is no LST sort** on a single-summer snapshot layer, and none on any layer until owner decision D15c, V6 and V7 are in place (methodology-auditor ruling 1); the LST header is plain text with the note "Sorting is not offered for this layer: one summer of satellite data is not enough to put tracts in order." The planner narrows by the county filter and the data-state counts and reads the visible values side by side with canopy. If sorting is later offered, order is by rank band only ("Band `<k>` of `<K>`", from simulated rank distributions, no rank numbers, fixed note, tied tracts in tract-id order). Sorting is never offered on a composite, "vulnerability" or any health measure. Selects tracts.
+5. **Adapt (P14, P15).** Opens "Tree canopy". Reads mechanism, evidence with certainty of evidence, effect ranges **only where studies report
    them**, each tagged measured or modelled with the place, costs only with a source, trade-offs. Notes "No South Florida
    measured effect found" where that is so.
-6. **Compare (P16).** Compares tree canopy, cool roofs and shade structures side by side. The table shows grade and tag per row,
+6. **Compare (P16).** Compares tree canopy, cool roofs and shade structures side by side. The table shows certainty of evidence and tag per row,
    not a computed score or a "best option".
 7. **Export (P05/P06).** "Download with provenance" gives CSV with estimate, margin of error, flags, release, data types, and a
    caveats text file, plus a citation. Ends at Data sources (P18) and Limitations (P22).
@@ -291,7 +289,7 @@ Claim rules: `docs/research/scientific-uncertainty.md`. Numbers appear only as `
 | Reads canopy-LST association as "planting would cool this much". | The canopy layer page says land-cover associations are not intervention effects; any local scenario is labelled "scenario" with uncertainty; Adapt shows no computed benefit for a tract. |
 | Takes a modelled effect as measured. | Mandatory tag "measured" or "modelled" and the place on every effect; modelled effects never graded above low. |
 | Uses a cooling-centre or warning-system claim as proven. | These cards state "no evidence of reduced deaths found in this library" where that is so (scientific-uncertainty.md section 4). |
-| Ranks neighbourhoods whose estimates are not statistically different. | Rank bands; sort not offered on health-outcome columns (headers are plain text with a stated reason); a visible note on any sort. |
+| Ranks neighbourhoods whose estimates are not statistically different, or screenshots a "hottest tracts" list. | Default order tract id; no LST sort on a snapshot or ungated layer; where offered, bands only (never interval overlap), no rank numbers, fixed note ("Tracts in the same band cannot be told apart"); health-outcome headers are plain text with a stated reason. |
 | Exports numbers and loses the caveats. | Export always bundles the caveats and labels; there is no "numbers only" option. |
 
 ### J4. Curious resident: "Why does my neighbourhood look hot on the map? Is it dangerous to live here?"
@@ -307,7 +305,7 @@ Claim rules: `docs/research/scientific-uncertainty.md`. Numbers appear only as `
 3. **See colour.** Tract is outlined (not only recoloured). Title: "Land surface temperature (LST): how hot surfaces get on clear
    summer mornings"; caveat strip "Surface, not air temperature" above the map. [WORDING]
 4. **Tract sheet (P07), "Why does this area look hot?"** (a) what LST is; (b) the value with spread and number of clear scenes;
-   (c) the rank only as a band; (d) "Across US cities, hotter surfaces are associated with more built-up land and less
+   (c) no rank number; a band only where the layer has passed the gate, otherwise "Not ranked: `<reason>`"; (d) "Across US cities, hotter surfaces are associated with more built-up land and less
    vegetation" [benz2021-surface-heat-race-class]; (e) the tract's impervious and canopy share if loaded.
 5. **"Is it dangerous?" box.** A separate block, not part of the map: "This map does not measure the air temperature you feel
    or your personal risk" with the Miami-Dade study sentence [muse2024-miami-lst-sat] and a link to Climate > Now for official
@@ -387,9 +385,7 @@ Claim rules: `docs/research/scientific-uncertainty.md`. Numbers appear only as `
 
 1. Do residents read an LST map as "my home's heat" even with the caveat? Comprehension test; Wren designs it, the owner
    approves recruiting, Quinn includes assistive-technology users. No test has run.
-2. Sorting rule: sort is not offered on PLACES and other health-outcome columns, to avoid a health league table, and is allowed
-   on one exposure or land-cover column with rank bands. Needs the methodology-auditor and the environmental-epidemiologist
-   (the CDC FAQ advises against ranking overall health), including whether sort by LST is acceptable at all. Routed.
+2. Sorting rule: **ruled** (methodology-auditor, 2026-12-10, `docs/research/audits/step10-rulings-2026-12-10.md` ruling 1). Default order tract id; no LST sort until D15c, V6 and V7, never on a single-summer snapshot; bands from simulated rank distributions, no rank numbers, fixed note; no sort on health-outcome columns. Open for others: D15c (owner), band method (Theo), canopy and impervious stability gate (statistician).
 3. Exact plain-language wording for LST, association and uncertainty: remote-sensing-specialist and methodology-auditor.
 4. What planners must export and under what licence (open question 6 of the knowledge folder): with data-pipeline-engineer.
 5. Whether a global search is needed in Release 1 (HIG: one prominent search); today there are two scoped searches.
