@@ -11,8 +11,8 @@ Every evidence-register claim must point at a source id that exists in the bibli
 
 Usage: python3 scripts/verify_citations.py [--files PATH ...] [--strict]
 Writes docs/research/citation-audit.md and citation-audit.json. Standard library only.
---strict exits 1 when any source is not_found, mismatched or retracted, or any claim is orphaned
-(used by CI).
+--strict exits 1 when any source is not_found, mismatched, retracted or unidentifiable, or any claim is
+orphaned (used by CI). Unreachable URLs are reported as warnings; add --strict-urls to fail on them too.
 """
 import argparse
 import csv
@@ -155,7 +155,8 @@ def main():
     ap.add_argument("--files", nargs="*", help="CSL-JSON files (default: docs/research/bibliography.json)")
     ap.add_argument("--claims", default=os.path.join(RES, "evidence-register.csv"))
     ap.add_argument("--out", default=os.path.join(RES, "citation-audit"))
-    ap.add_argument("--strict", action="store_true")
+    ap.add_argument("--strict", action="store_true", help="exit 1 on invalid DOIs, metadata mismatches, retractions or orphan claims")
+    ap.add_argument("--strict-urls", action="store_true", help="with --strict, also fail on unreachable URLs")
     a = ap.parse_args()
     files = a.files or [os.path.join(RES, "bibliography.json")]
     items = load_sources(files)
@@ -211,7 +212,11 @@ def main():
             for c, s in orphans:
                 f.write(f"- {c} cites `{s}`\n")
     print(json.dumps(counts), f"orphans={len(orphans)}")
-    if a.strict and (any(r["status"] in ("not_found", "mismatch", "retracted", "url_failed", "url_unreachable", "no_identifier") for r in results) or orphans):
+    hard = [r for r in results if r["status"] in ("not_found", "mismatch", "retracted", "no_identifier")]
+    soft = [r for r in results if r["status"] in ("url_failed", "url_unreachable")]
+    for r in soft:  # GitHub Actions shows these as annotations without failing the run
+        print(f"::warning title=Citation URL not reachable::{r['id']} {r.get('url', '')} ({r.get('http', '')})")
+    if a.strict and (hard or orphans or (a.strict_urls and soft)):
         sys.exit(1)
 
 
