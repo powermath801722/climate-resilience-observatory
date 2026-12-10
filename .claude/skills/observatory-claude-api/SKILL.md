@@ -1,5 +1,5 @@
 ---
-name: claude-api
+name: observatory-claude-api
 description: "Call the Claude Messages API from Observatory functions with the ADR-0005 model per tier, streaming, prompt caching, strict tools, usage and model_id logging, and correct handling of refusal and max_tokens. Apply to any agent harness or prompt code."
 ---
 

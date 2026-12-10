@@ -28,8 +28,14 @@ docs/research/data-quality-and-provenance.md).
 2. Parse: first row is the header, all values are strings. Convert annotation sentinels (-666666666, -999999999 and related) to null.
 3. Label the period as "ACS 2020-2024 5-year", never "2024". Dollar values are in vintage-year dollars; CPI-adjust with a
    recorded base year before comparing vintages.
-4. Compute CV = (MOE/1.645)/estimate (ACS MOEs are published at the 90% level). Suppress estimates with CV above 40%; show 30-40% with a warning (data-quality §5).
-5. Derived ratios and sums: propagate MOE with the Census approximation formulas and store `moe` in `tract_metrics`.
+4. Compute CV = (MOE/1.645)/estimate (ACS MOEs are published at the 90% level; this is standard Census Bureau guidance,
+   not yet cited in the repo: the evidence librarian adds the official ACS handbook as a verified source in step 8). Suppress estimates with CV above 40%; show 30-40% with a warning (data-quality §5).
+5. Derived ratios and sums: propagate MOE with the Census Bureau approximation formulas (same source, step 8) and store
+   `moe` in `tract_metrics`.
+5a. Composite indices (owner: environmental-justice researcher): document each indicator, direction, transformation and
+   weight; rerun with at least two alternative weightings and aggregation units and show how tract ranks move; carry
+   MOE into the index; validate against local outcomes only with the epidemiologist (research gap 4); never present one
+   index as "the" vulnerability (docs/research/environmental-justice.md, risk-and-resilience.md).
 6. Vintage: join on 11-digit GEOID with matching vintage; 2020-vintage geometry for ACS 2020-2024. CEJST and SVI up to 2018
    are on 2010 tracts: use the Census 2010-to-2020 tract relationship file, allocating by population, not area.
 7. ZCTA vs tract: ZCTAs do not nest in tracts or counties. Do not treat ZCTA values as tract values; allocate through a

@@ -12,7 +12,8 @@ docs/research/statistical-methods.md.
 
 ## When to use
 - Writing health pages or summaries of mortality, ED or hospitalisation evidence.
-- Building the reproducible DLNM / case-crossover template for authorised users.
+- Specifying the reproducible DLNM / case-crossover template for authorised users. The epidemiologist writes the spec;
+  the statistician implements and runs it under `analysis/` (the epidemiologist has no shell).
 - Using CDC PLACES tract estimates as vulnerability context.
 - Reviewing any claim linking LST, canopy or tract vulnerability to health outcomes.
 
@@ -23,13 +24,13 @@ docs/research/statistical-methods.md.
 - For PLACES: dataset `cwsq-ngmh` (2025 release, mostly BRFSS 2023) with 95% CIs; sample in docs/research/samples/health/.
 
 ## Procedure
-1. Design: time-series regression of daily counts (bhaskaran2013) or time-stratified case-crossover with conditional
-   Poisson for aggregated data (tobias2024; equivalence in lu2006). Both control slowly varying confounders by design.
-2. Model exposure-response and lag together with a DLNM cross-basis (gasparrini2010); control seasonality and long-term
+1. Design: time-series regression of daily counts [bhaskaran2013-timeseries] or time-stratified case-crossover with conditional
+   Poisson for aggregated data ([tobias2024-casecrossover]; equivalence in [lu2006-casecrossover]). Both control slowly varying confounders by design.
+2. Model exposure-response and lag together with a DLNM cross-basis [gasparrini2010-dlnm]; control seasonality and long-term
    trend; adjust for air pollution and holidays. Choose and justify lag length (short lags can overstate net burden via
    harvesting; long lags can absorb seasonal effects).
-3. Report the MMT locally; do not import a national threshold (MMT is locally adapted; gasparrini2015).
-4. Burden: attributable fraction and number with intervals, stating forward or backward definition (gasparrini2014). These
+3. Report the MMT locally; do not import a national threshold (MMT is locally adapted; [gasparrini2015-multicountry]).
+4. Burden: attributable fraction and number with intervals, stating forward or backward definition [gasparrini2014-attributable]. These
    are model-based counterfactuals, not certified heat deaths.
 5. Effect modification by age, sex or area characteristics: within the time-series/case-crossover framework or a proper
    multilevel design; between-area modification is ecological.
@@ -53,7 +54,7 @@ docs/research/statistical-methods.md.
 - Unverified CDC Heat & Health Tracker figures shown.
 
 ## Validate
-- Template script runs end to end on synthetic or permitted data with fixed seed and saved output (reproducible-research skill).
+- (Statistician) template script runs end to end on synthetic or permitted data with fixed seed and saved output (reproducible-research skill).
 - Residual autocorrelation and overdispersion checked; sensitivity to lag length and degrees of freedom reported.
 - Statistician review; heat-stress-scientist as domain peer; methodology-auditor audits all health claims in full.
 

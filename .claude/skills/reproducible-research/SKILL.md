@@ -8,7 +8,7 @@ description: "Write analysis and pipeline scripts that save their real output be
 ## Purpose
 Any number in the Observatory must be regenerable by someone else from the repository. The pattern is the one already in
 docs/research/samples/: a runnable script, its saved real output, its inputs or a trimmed copy with checksums, and enough
-environment detail to rerun it. Closed or unrecorded steps hide MAUP-type choices (brunsdon2020, research-methodology.md).
+environment detail to rerun it. Closed or unrecorded steps hide MAUP-type choices ([brunsdon2020-reproducible-spatial-data-science], research-methodology.md).
 
 ## When to use
 - Writing any analysis, sample or teaching script (research samples, analysis/ for the statistician).

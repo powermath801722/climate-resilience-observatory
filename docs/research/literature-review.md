@@ -46,7 +46,11 @@ unequal heat exposure and health risk in South Florida, and which interventions 
 
 6. **The intervention evidence is weaker than the policy discourse suggests.**
 
-   | Intervention | Best evidence | Grade (our reading) | Key caveat |
+   Grades below are **provisional**: they apply the GRADE-style rule in `docs/research-governance.md` section 2 as a first
+   reading, without the per-item reasons that rule requires. They are re-graded with recorded reasons in step 8 and must not
+   be copied into the app until then.
+
+   | Intervention | Best evidence | Provisional grade (GRADE-style, §2) | Key caveat |
    |---|---|---|---|
    | Residential AC access | Long-run US mortality decline [barreca2016-ac-mortality-decline] | Moderate | Energy burden, outages, waste heat |
    | Tree canopy | Consistent daytime LST cooling [schwaab2021-urban-trees-lst]; block-scale air cooling [ziter2019-canopy-impervious] | Moderate (surface), low (air, humid) | Humidity trade-off; 40% threshold is one temperate city; green gentrification |

@@ -24,6 +24,8 @@ summer LST is not significantly related to air temperature in Miami-Dade (see do
   (< 50% valid land pixels) from docs/research/data-quality-and-provenance.md §5.
 
 ## Procedure
+0. You have no web access: steps 1 and 3 are written as a request spec and run by the data-pipeline engineer or the
+   GitHub Actions pipeline; you analyse the saved results. Never call these endpoints from your shell.
 1. Search `https://planetarycomputer.microsoft.com/api/stac/v1/search`, collection `landsat-c2-l2`, POST with
    CQL2/query on `eo:cloud_cover` and `platform in (landsat-8, landsat-9)`; follow `links[rel=next]`. Search needs no key.
    Reuse the pattern in docs/research/samples/remote-sensing/query_landsat_stac.py (User-Agent set, stdlib only).

@@ -29,12 +29,12 @@ to state it in words and on screen.
    - model-based small-area estimates: PLACES 95% CI, plus "modelled, not observed";
    - regression and epidemiology: 95% CI on the effect size;
    - projections: range across models and scenarios; a single CMIP6 run is not "the forecast" (climate-science.md;
-     hawkins2009, deser2010); if a model lacks a variable, report the reduced ensemble size;
+     [hawkins2009-uncertainty], [deser2010-internal-variability]); if a model lacks a variable, report the reduced ensemble size;
    - LST: per-pixel ST uncertainty band and ~1-2 K accuracy at best (remote-sensing-gis.md), clear-sky conditional;
    - costs and present values: discount-rate and VSL sensitivity (economic-evaluation skill);
    - otherwise write "not quantified". Never leave it blank.
 3. Propagate, do not drop: ACS MOEs via Census approximation formulas for derived ratios; Monte Carlo for multi-input
-   scenarios (iungman2023 is the exemplar in research-methodology.md); carry PLACES CIs and CMIP6 spread into derived layers.
+   scenarios ([iungman2023-trees-mortality] is the exemplar in research-methodology.md); carry PLACES CIs and CMIP6 spread into derived layers.
 4. Put evidence quality next to the claim, not in a footnote: grade, framework, measured or modelled, place and climate.
 5. Use numeric ranges rather than vague words (scientific-uncertainty.md §6).
 6. When divisions or sources disagree, show both positions and why they differ (research-governance.md §4).

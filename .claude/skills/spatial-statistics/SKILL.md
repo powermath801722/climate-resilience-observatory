@@ -44,7 +44,7 @@ what a cluster map or spatial model shows. Reference implementation: docs/resear
 
 ## Common failure modes
 - Unadjusted LISA "hot spots" shown as findings (forbidden: scientific-uncertainty.md §4).
-- Claiming a spatial random effect or spatial model fixes confounding (hodges2010; khan2020). It changes estimates
+- Claiming a spatial random effect or spatial model fixes confounding [hodges2010-spatial-confounding] [khan2020-restricted-spatial-regression]. It changes estimates
   without guaranteeing less bias; it corrects standard errors, not causal identification.
 - Presenting Moran's I as spillover strength.
 - Single-scale results with no MAUP note.
@@ -53,7 +53,7 @@ what a cluster map or spatial model shows. Reference implementation: docs/resear
 
 ## Validate
 - `python3 docs/research/samples/methods/morans_i_permutation_synthetic.py` reproduces its saved _output.txt (fixed seed 20261210).
-- Cross-check production code against PySAL esda/libpysal/spreg (rey2021); implementations differ (bivand2018).
+- Cross-check production code against PySAL esda/libpysal/spreg [rey2021-pysal-ecosystem]; implementations differ [bivand2018-comparing-lisa-implementations].
 - Statistician review; methodology-auditor for any map shown as evidence.
 
 ## Knowledge

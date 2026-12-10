@@ -12,14 +12,17 @@ question; mixing them is the most common way to overstate local change.
 
 ## When to use
 - Computing hot-night or heat-day counts, normals or trends for MIA, FLL or PBI or for an ERA5 grid cell.
-- Pulling Open-Meteo Historical (ERA5/ERA5-Land) or Climate (CMIP6 HighResMIP) data, or NEX-GDDP-CMIP6.
+- Specifying an Open-Meteo Historical (ERA5/ERA5-Land), Climate (CMIP6 HighResMIP) or NEX-GDDP-CMIP6 pull, and analysing
+  the cached responses. You do not fetch from the web yourself: write the request spec (endpoint, parameters, models,
+  period, grid point); the data-pipeline engineer or the GitHub Actions pipeline runs it and saves the responses with
+  provenance; re-runs in Validate use the cache only.
 - Writing any sentence about "the future", "record" years, or climate change in the pilot.
 - Supplying temperature and humidity inputs to the `heat-stress-metrics` skill.
 
 ## Inputs
 - Named baseline (default 1991-2020, NOAA normals period) and the exact threshold (e.g. Tmin >= 26.67 C / 80 F).
-- Stations: Miami Intl USW00012839, Fort Lauderdale Intl USW00012849, Palm Beach Intl USW00012844 via NCEI Access Data
-  Service (keyless) or CDO v2 (token, server-side) (docs/research/dataset-inventory.md).
+- Stations: Miami Intl USW00012839, Fort Lauderdale Intl USW00012849, Palm Beach Intl USW00012844 from NCEI Access Data
+  Service (keyless) or CDO v2 (token, server-side), pulled by the pipeline (docs/research/dataset-inventory.md).
 - For reanalysis: pinned `models=era5` or `era5_land`, `timezone=America/New_York`.
 - For projections: list of models, scenarios and members available for the variable.
 

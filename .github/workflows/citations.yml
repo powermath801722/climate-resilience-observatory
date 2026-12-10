@@ -1,7 +1,7 @@
 name: Research and governance checks
 on:
   pull_request:
-    paths: ["docs/research/**", "knowledge/**", "docs/roster/**", "scripts/**", ".claude/**", "CLAUDE.md"]
+    paths: ["docs/research/**", "knowledge/**", "docs/roster/**", "scripts/**", ".claude/**", "CLAUDE.md", ".github/**"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -15,18 +15,22 @@ jobs:
         with: { python-version: "3.12" }
       # A pull request is graded by the checker on the base branch, never by its own copy,
       # so a change cannot weaken the check that grades it (research-governance.md section 5).
+      # Limit: under pull_request the workflow file itself comes from the PR, so a PR that edits this file can
+      # remove this step. Changes to .github/ are owner-only (CODEOWNERS); enforce with a ruleset that requires
+      # these checks and code-owner review on main.
       - name: Use the checker from the base branch
         if: github.event_name == 'pull_request'
         env:
           BASE_REF: ${{ github.base_ref }}
         run: |
           git fetch --depth=1 origin "refs/heads/${BASE_REF}"
-          git show FETCH_HEAD:scripts/verify_citations.py > scripts/verify_citations.py
-          git show FETCH_HEAD:scripts/build_bibliography.py > scripts/build_bibliography.py
+          for f in verify_citations.py build_bibliography.py; do
+            git show "FETCH_HEAD:scripts/$f" > "$RUNNER_TEMP/$f" && mv "$RUNNER_TEMP/$f" "scripts/$f" || { echo "::error::Base branch has no scripts/$f"; exit 1; }
+          done
       - name: Rebuild bibliography from division files
-        run: python3 scripts/build_bibliography.py
+        run: python3 -I scripts/build_bibliography.py
       - name: Verify every citation against Crossref and OpenAlex
-        run: python3 scripts/verify_citations.py --strict
+        run: python3 -I scripts/verify_citations.py --strict
       - name: Upload audit
         if: always()
         uses: actions/upload-artifact@v4
@@ -44,15 +48,18 @@ jobs:
           BASE_REF: ${{ github.base_ref }}
         run: |
           git fetch --depth=1 origin "refs/heads/${BASE_REF}"
-          for f in render_roster.py build_agents.py validate_agents.py; do
-            git show "FETCH_HEAD:scripts/$f" > "scripts/$f" 2>/dev/null || echo "No base copy of $f yet; using this branch's copy."
+          for f in scripts/render_roster.py scripts/build_agents.py scripts/validate_agents.py .claude/hooks/agent_guard.py; do
+            if git cat-file -e "FETCH_HEAD:$f" 2>/dev/null; then
+              git show "FETCH_HEAD:$f" > "$RUNNER_TEMP/base_copy" && mv "$RUNNER_TEMP/base_copy" "$f"
+            else
+              echo "::warning::Base branch has no $f yet; using this branch's copy (first introduction)."
+            fi
           done
-          git show FETCH_HEAD:.claude/hooks/agent_guard.py > .claude/hooks/agent_guard.py 2>/dev/null || true
       - name: Roster governance rules and generated documents are current
         run: |
-          python3 scripts/render_roster.py
+          python3 -I scripts/render_roster.py
           git diff --exit-code docs/expert-roster.md docs/skills-matrix.md docs/collaboration-matrix.md || { echo "::error::Roster documents are out of date: run python3 scripts/render_roster.py and commit."; exit 1; }
       - name: Agents, skills and guard hook are valid
         run: |
           pip install pyyaml==6.0.2
-          python3 scripts/validate_agents.py
+          python3 -I scripts/validate_agents.py

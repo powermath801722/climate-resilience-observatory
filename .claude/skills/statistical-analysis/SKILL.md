@@ -39,13 +39,13 @@ The statistician reviews every number from every science agent (docs/research-go
 8. Write results: effect size and CI first, p-value second if at all, labelled "area-level association".
 
 ## Quality bar
-- No p-value without an effect size and interval; no "significant / non-significant" dichotomy (greenland2016, statistical-methods.md).
+- No p-value without an effect size and interval; no "significant / non-significant" dichotomy ([greenland2016-p-value-misinterpretations], statistical-methods.md).
 - Practical importance discussed separately from statistical significance.
 - Cross-sectional coefficients are called associations, never effects or impacts (scientific-uncertainty.md §2).
 - ACS MOE treated as measurement uncertainty, not missingness, and propagated or displayed.
 
 ## Common failure modes
-- Correlation reported as if it were the adjusted estimand: bivariate fits can overstate (yang2022 example in statistical-methods.md).
+- Correlation reported as if it were the adjusted estimand: bivariate fits can overstate ([yang2022-global-tree-cooling-efficiency] example in statistical-methods.md).
 - Regressing PLACES on ACS-derived covariates without noting shared-input circularity.
 - Complete-case analysis by default, or silent fills.
 - Unweighted tract means presented as "what residents experience".

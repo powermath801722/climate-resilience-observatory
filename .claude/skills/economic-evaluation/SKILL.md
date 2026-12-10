@@ -25,11 +25,11 @@ benefits is visible. Grounded in docs/research/environmental-economics.md.
 ## Procedure
 1. Write the scope: perspective, horizon, discount rate, price year, outcomes valued and outcomes left unvalued.
 2. Discounting: run a central case and a sensitivity range. The dossier cites a median risk-free SDR of 2% as broadly
-   acceptable (drupp2018) and notes multi-decade results such as canopy can change sign across plausible rates. Show the
+   acceptable [drupp2018-discounting-disentangled] and notes multi-decade results such as canopy can change sign across plausible rates. Show the
    rate on screen and let users vary it.
-3. Mortality valuation: state the VSL value, its source and year; it is a convention, not a measurement (mcdonald2019).
+3. Mortality valuation: state the VSL value, its source and year; it is a convention, not a measurement [mcdonald2019-tree-cover-value].
    Run sensitivity on it. The value of trees for avoided deaths has fallen as AC spread.
-4. Energy burden: share of household income on home energy; >6% is a convention, not a physiological limit (scheier2022).
+4. Energy burden: share of household income on home energy; >6% is a convention, not a physiological limit [scheier2022-energy-burden-measurement].
    Distinguish energy insecurity from not owning AC. Tract values are area-level and modelled.
 5. Distribution: report who bears costs and who gets benefits by income and race/ethnicity groups; if using distributional
    weights, state them and show unweighted results too. VSL/WTP monetisation hides distribution.
@@ -46,7 +46,7 @@ benefits is visible. Grounded in docs/research/environmental-economics.md.
 ## Common failure modes
 - A single NPV with a hidden discount rate.
 - Global or national modelled figures (labour hours, GDP shares, US tree values) relabelled as pilot-county costs.
-- "Trees or cool roofs pay back everywhere": depends on place, discount rate and VSL (mcdonald2024).
+- "Trees or cool roofs pay back everywhere": depends on place, discount rate and VSL [mcdonald2024-tree-inequality].
 - Tract energy-burden or AC probability applied to a specific household (ecological fallacy).
 - Causal benefits read off cross-sectional overlays; Florida workplace-law claims taken from commentary rather than statute.
 

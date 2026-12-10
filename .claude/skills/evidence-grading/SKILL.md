@@ -57,7 +57,9 @@ project's single grading rule, so grades are comparable across divisions and sho
 
 ## Validate
 - Re-read section 2 of docs/research-governance.md and check each grade step against it.
-- Confidence in the claims CSV matches the grade (high | moderate | low).
+- The claims CSV `confidence` column (high | moderate | low) is the author's confidence that the claim is a faithful
+  reading of its source, NOT the certainty grade. Record the GRADE certainty (high | moderate | low | very low) and the
+  framework next to the claim in the dossier; a `grade` column is added to the register in step 8.
 - Statistician checks numeric effect estimates; methodology auditor audits the grades before in_review completes.
 
 ## Knowledge

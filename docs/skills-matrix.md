@@ -10,21 +10,21 @@
 |---|---|---|
 | `literature-search` | Find sources through live scholarly APIs only (OpenAlex, Crossref, Europe PMC, PubMed) | climatologist, heat-stress-scientist, urban-climatologist, environmental-justice-researcher, environmental-epidemiologist, environmental-economist, policy-programme-researcher, urban-ecologist, infrastructure-resilience-engineer, evidence-librarian (10) |
 | `source-verification` | Resolve DOIs and compare metadata; read the CI citation audit (scripts/verify_citations.py runs in CI) and fix what it flags | methodology-auditor, evidence-librarian (2) |
-| `evidence-grading` | GRADE-style certainty with ROBINS-E risk of bias; measured vs modelled tags | research-director, methodology-auditor, environmental-epidemiologist, environmental-economist, policy-programme-researcher, urban-ecologist, infrastructure-resilience-engineer (7) |
+| `evidence-grading` | GRADE-style certainty with ROBINS-E risk of bias; measured vs modelled tags | research-director, methodology-auditor, environmental-justice-researcher, environmental-epidemiologist, environmental-economist, policy-programme-researcher, urban-ecologist, infrastructure-resilience-engineer (8) |
 | `systematic-review-method` | PRISMA 2020 search, screening and extraction records | research-director, evidence-librarian (2) |
 | `research-synthesis` | Combine findings across studies and divisions; show agreement and disagreement | orchestrator, research-director, environmental-justice-researcher, urban-ecologist, infrastructure-resilience-engineer (5) |
 | `scientific-writing` | Dossier and report structure; claims tied to sources; plain-language summaries | research-director (1) |
 | `citation-management` | CSL-JSON records, evidence-register rows, build_bibliography.py | evidence-librarian (1) |
-| `claim-rules` | Apply docs/research/scientific-uncertainty.md: five labels, forbidden claims | research-director, methodology-auditor, climatologist, heat-stress-scientist, urban-climatologist, environmental-justice-researcher, environmental-epidemiologist, environmental-economist, policy-programme-researcher, urban-ecologist, infrastructure-resilience-engineer, geospatial-viz-engineer (12) |
-| `statistical-analysis` | Effect sizes with intervals, regression, missing data, multiple comparisons | methodology-auditor, environmental-epidemiologist, statistician (3) |
-| `causal-inference` | DAGs, quasi-experimental designs, sensitivity analysis, E-values | methodology-auditor, environmental-epidemiologist, policy-programme-researcher, statistician (4) |
+| `claim-rules` | Apply docs/research/scientific-uncertainty.md: five labels, forbidden claims | research-director, methodology-auditor, climatologist, heat-stress-scientist, urban-climatologist, remote-sensing-specialist, environmental-justice-researcher, environmental-epidemiologist, environmental-economist, policy-programme-researcher, urban-ecologist, infrastructure-resilience-engineer, statistician, geospatial-viz-engineer (14) |
+| `statistical-analysis` | Effect sizes with intervals, regression, missing data, multiple comparisons | methodology-auditor, environmental-epidemiologist, urban-ecologist, statistician (4) |
+| `causal-inference` | DAGs, quasi-experimental designs, sensitivity analysis, E-values | methodology-auditor, environmental-justice-researcher, environmental-epidemiologist, policy-programme-researcher, statistician (5) |
 | `spatial-statistics` | Moran's I, LISA with FDR, spatial regression, MAUP sensitivity | urban-climatologist, remote-sensing-specialist, environmental-justice-researcher, statistician (4) |
 | `gis-analysis` | Tract boundaries, CRS, zonal statistics, population weighting | urban-climatologist, remote-sensing-specialist, environmental-justice-researcher, urban-ecologist, infrastructure-resilience-engineer, statistician, data-pipeline-engineer, geospatial-viz-engineer (8) |
 | `remote-sensing` | Landsat C2 L2 surface temperature, cloud masking, emissivity, STAC access | remote-sensing-specialist (1) |
 | `climate-data-analysis` | Station, ERA5 and CMIP6 handling; baselines; projection ranges | climatologist, heat-stress-scientist, urban-climatologist (3) |
 | `heat-stress-metrics` | Heat index, WBGT, UTCI, wet-bulb; inputs and assumptions | heat-stress-scientist, urban-climatologist, urban-ecologist, infrastructure-resilience-engineer (4) |
-| `heat-health-epidemiology` | Time-series, case-crossover, DLNM, small-area estimates, ecological fallacy | environmental-epidemiologist (1) |
-| `uncertainty-reporting` | Numeric ranges, model spread, MOE propagation, evidence quality beside the claim | climatologist, heat-stress-scientist, urban-climatologist, environmental-justice-researcher, environmental-economist, infrastructure-resilience-engineer, statistician (7) |
+| `heat-health-epidemiology` | Time-series, case-crossover, DLNM, small-area estimates, ecological fallacy | environmental-epidemiologist, statistician (2) |
+| `uncertainty-reporting` | Numeric ranges, model spread, MOE propagation, evidence quality beside the claim | climatologist, heat-stress-scientist, urban-climatologist, remote-sensing-specialist, environmental-justice-researcher, environmental-economist, infrastructure-resilience-engineer, statistician (8) |
 | `data-provenance` | Provenance fields, dataset versions, manifests, hashes | software-architect, remote-sensing-specialist, data-pipeline-engineer (3) |
 | `api-integration` | Retry, backoff, caching, rate limits, User-Agent rules for each data source | data-pipeline-engineer (1) |
 | `postgis-database` | Lean Supabase schema, RLS, PostGIS within the free-plan budget (ADR-0010) | data-pipeline-engineer, supabase-auth-engineer (2) |
@@ -33,7 +33,6 @@
 | `pwa-development` | Manifest, service worker, offline rules, iOS and Android install | pwa-mobile-engineer (1) |
 | `supabase-auth` | Email and Google sign-in, sessions, role checks on the server | security-engineer, supabase-auth-engineer (2) |
 | `netlify-deploy` | netlify.toml, functions, background functions, headers, credits | agent-console-engineer, netlify-engineer (2) |
-| `claude-api` | Messages API, model ids, streaming, prompt caching, usage logging | agent-builder, agent-console-engineer (2) |
 | `github-pr-flow` | Branches, commits and pull requests through the REST API; CI gate | security-engineer, agent-console-engineer (2) |
 | `automated-testing` | Unit, integration and Playwright tests; mocks labelled as mocks | security-engineer, data-pipeline-engineer, geospatial-viz-engineer, pwa-mobile-engineer, supabase-auth-engineer, agent-console-engineer, qa-accessibility-engineer (7) |
 | `accessibility-audit` | WCAG 2.2 AA checks with axe and manual keyboard and screen-reader passes | pwa-mobile-engineer, qa-accessibility-engineer, ui-designer-apple-liquid-glass, ux-designer-apple-hig (4) |
@@ -41,10 +40,11 @@
 | `reproducible-research` | Scripts with saved output, fixed seeds, environment notes | climatologist, remote-sensing-specialist, statistician, data-pipeline-engineer (4) |
 | `technical-documentation` | README, ADRs, runbooks, STATUS.md updates | orchestrator, agent-builder, software-architect, netlify-engineer, ux-designer-apple-hig (5) |
 | `economic-evaluation` | Cost-benefit and cost-effectiveness with discount-rate sensitivity, VSL, energy burden, distributional weights | environmental-economist (1) |
-| `in-situ-sensing` | Station QC, low-cost and crowdsourced sensor bias and density correction, mobile transects | urban-climatologist (1) |
+| `in-situ-sensing` | Station QC, low-cost and crowdsourced sensor bias and density correction, mobile transects | urban-climatologist, urban-ecologist (2) |
 | `health-data-governance` | Data-use agreements (Florida ESSENCE, vital statistics), small-cell suppression, aggregate data only, no PHI | environmental-epidemiologist (1) |
 | `census-survey-data` | ACS margins of error and CV thresholds, 2010 vs 2020 tract vintages, crosswalks, ZCTA-tract mismatch | environmental-justice-researcher, statistician, data-pipeline-engineer (3) |
 | `qualitative-community-evidence` | Statute and document analysis, grey literature, programme records, community engagement evidence | policy-programme-researcher (1) |
+| `observatory-claude-api` | Messages API, model ids, streaming, prompt caching, usage logging | agent-builder, agent-console-engineer (2) |
 
 ## Grid: Leadership and governance
 
@@ -63,11 +63,11 @@
 | `data-provenance` |  |  |  |  | ● |  |
 | `secure-development` |  |  |  |  | ● | ● |
 | `supabase-auth` |  |  |  |  |  | ● |
-| `claude-api` |  | ● |  |  |  |  |
 | `github-pr-flow` |  |  |  |  |  | ● |
 | `automated-testing` |  |  |  |  |  | ● |
 | `peer-review` | ● | ● | ● | ● | ● | ● |
 | `technical-documentation` | ● | ● |  |  | ● |  |
+| `observatory-claude-api` |  | ● |  |  |  |  |
 
 </div>
 
@@ -79,24 +79,24 @@
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | `literature-search` | ● | ● | ● |  | ● | ● | ● | ● | ● | ● |  | ● |
 | `source-verification` |  |  |  |  |  |  |  |  |  |  |  | ● |
-| `evidence-grading` |  |  |  |  |  | ● | ● | ● | ● | ● |  |  |
+| `evidence-grading` |  |  |  |  | ● | ● | ● | ● | ● | ● |  |  |
 | `systematic-review-method` |  |  |  |  |  |  |  |  |  |  |  | ● |
 | `research-synthesis` |  |  |  |  | ● |  |  |  | ● | ● |  |  |
 | `citation-management` |  |  |  |  |  |  |  |  |  |  |  | ● |
-| `claim-rules` | ● | ● | ● |  | ● | ● | ● | ● | ● | ● |  |  |
-| `statistical-analysis` |  |  |  |  |  | ● |  |  |  |  | ● |  |
-| `causal-inference` |  |  |  |  |  | ● |  | ● |  |  | ● |  |
+| `claim-rules` | ● | ● | ● | ● | ● | ● | ● | ● | ● | ● | ● |  |
+| `statistical-analysis` |  |  |  |  |  | ● |  |  | ● |  | ● |  |
+| `causal-inference` |  |  |  |  | ● | ● |  | ● |  |  | ● |  |
 | `spatial-statistics` |  |  | ● | ● | ● |  |  |  |  |  | ● |  |
 | `gis-analysis` |  |  | ● | ● | ● |  |  |  | ● | ● | ● |  |
 | `remote-sensing` |  |  |  | ● |  |  |  |  |  |  |  |  |
 | `climate-data-analysis` | ● | ● | ● |  |  |  |  |  |  |  |  |  |
 | `heat-stress-metrics` |  | ● | ● |  |  |  |  |  | ● | ● |  |  |
-| `heat-health-epidemiology` |  |  |  |  |  | ● |  |  |  |  |  |  |
-| `uncertainty-reporting` | ● | ● | ● |  | ● |  | ● |  |  | ● | ● |  |
+| `heat-health-epidemiology` |  |  |  |  |  | ● |  |  |  |  | ● |  |
+| `uncertainty-reporting` | ● | ● | ● | ● | ● |  | ● |  |  | ● | ● |  |
 | `data-provenance` |  |  |  | ● |  |  |  |  |  |  |  |  |
 | `reproducible-research` | ● |  |  | ● |  |  |  |  |  |  | ● |  |
 | `economic-evaluation` |  |  |  |  |  |  | ● |  |  |  |  |  |
-| `in-situ-sensing` |  |  | ● |  |  |  |  |  |  |  |  |  |
+| `in-situ-sensing` |  |  | ● |  |  |  |  |  | ● |  |  |  |
 | `health-data-governance` |  |  |  |  |  | ● |  |  |  |  |  |  |
 | `census-survey-data` |  |  |  |  | ● |  |  |  |  |  | ● |  |
 | `qualitative-community-evidence` |  |  |  |  |  |  |  | ● |  |  |  |  |
@@ -119,7 +119,6 @@
 | `pwa-development` |  |  | ● |  |  |  |  |  |  |
 | `supabase-auth` |  |  |  | ● |  |  |  |  |  |
 | `netlify-deploy` |  |  |  |  | ● | ● |  |  |  |
-| `claude-api` |  |  |  |  | ● |  |  |  |  |
 | `github-pr-flow` |  |  |  |  | ● |  |  |  |  |
 | `automated-testing` | ● | ● | ● | ● | ● |  | ● |  |  |
 | `accessibility-audit` |  |  | ● |  |  |  | ● | ● | ● |
@@ -127,5 +126,6 @@
 | `reproducible-research` | ● |  |  |  |  |  |  |  |  |
 | `technical-documentation` |  |  |  |  |  | ● |  |  | ● |
 | `census-survey-data` | ● |  |  |  |  |  |  |  |  |
+| `observatory-claude-api` |  |  |  |  | ● |  |  |  |  |
 
 </div>

@@ -10,7 +10,11 @@ Checks
   5. Every skill folder is used by at least one agent.
   6. Agents with Write, Edit or WebFetch carry the guard hook, and the hook script exists.
   7. Only the orchestrator has the Agent tool.
-  8. The guard hook passes its behaviour tests (allowed and blocked actions).
+  8. The guard hook passes its behaviour tests (allowed and blocked actions, URL tricks, malformed input).
+  9. Skill frontmatter uses only the allowed keys (name, description), so a skill cannot add hooks or tool grants.
+ 10. Every edit_paths and always_denied_paths entry is a folder ending in "/" or an exact file path.
+ 11. Every [source-id] cited in a skill resolves in docs/research/bibliography.json (ids or aliases).
+ 12. python3 resolves on PATH (the guard hook depends on it).
 Exit 1 on any failure. Requires PyYAML (pip install pyyaml).
 """
 import glob
@@ -82,6 +86,26 @@ if missing:
 if not os.path.exists(os.path.join(ROOT, ".claude", "hooks", "agent_guard.py")):
     errors.append("guard hook script missing")
 
+# 10: path entry format (extensionless names that are known files)
+KNOWN_FILES = {"_headers", "_redirects", "CLAUDE.md", "CODEOWNERS"}
+for a in R["agents"]:
+    for p in a["edit_paths"]:
+        if not (p.endswith("/") or "." in os.path.basename(p) or os.path.basename(p) in KNOWN_FILES):
+            errors.append(f"agent {a['id']}: edit path {p!r} is neither a folder ending in / nor a file")
+for p in R.get("always_denied_paths", []):
+    if not (p.endswith("/") or "." in os.path.basename(p) or os.path.basename(p) in KNOWN_FILES):
+        errors.append(f"always_denied_paths entry {p!r} is neither a folder ending in / nor a file")
+
+# 12: python3 available for the hook
+import shutil
+if not shutil.which("python3"):
+    errors.append("python3 not found on PATH; the guard hook would not run")
+
+BIB = set()
+for _r in json.load(open(os.path.join(ROOT, "docs", "research", "bibliography.json"), encoding="utf-8")):
+    BIB.add(_r["id"])
+    BIB.update(_r.get("x-aliases", []))
+
 # 4-5: skills
 used = {s for a in R["agents"] for s in a["skills"]}
 for s in sorted(used):
@@ -96,6 +120,12 @@ for s in sorted(used):
         continue
     if fm.get("name") != s:
         errors.append(f"skill {s}: frontmatter name {fm.get('name')!r} differs from folder")
+    extra = set(fm) - {"name", "description"}
+    if extra:
+        errors.append(f"skill {s}: frontmatter keys not allowed: {sorted(extra)}")
+    for cid in re.findall(r"\[([a-z][a-z0-9-]*(?:19|20)\d{2}[a-z0-9-]*)\]", body):
+        if cid not in BIB:
+            errors.append(f"skill {s}: cites [{cid}], which is not in bibliography.json")
     d = fm.get("description") or ""
     if not d or len(d) > 1536 or "<" in d or ">" in d:
         errors.append(f"skill {s}: description missing, too long, or has angle brackets")
@@ -137,6 +167,21 @@ CASES = [
     ("environmental-epidemiologist", {"tool_name": "WebFetch", "tool_input": {"url": "https://www.nature.com/x"}}, 0),
     ("statistician", {"tool_name": "WebFetch", "tool_input": {"url": "https://pysal.org"}}, 2),
     ("orchestrator", {"tool_name": "Edit", "tool_input": {"file_path": "CLAUDE.md"}}, 2),
+    ("data-pipeline-engineer", {"tool_name": "Write", "tool_input": {"file_path": ".github/workflows/pipeline-evil.yml"}}, 2),
+    ("supabase-auth-engineer", {"tool_name": "Write", "tool_input": {"file_path": "netlify/functions/_authz_admin.js"}}, 2),
+    ("supabase-auth-engineer", {"tool_name": "Write", "tool_input": {"file_path": "netlify/functions/_auth/session.js"}}, 0),
+    ("agent-builder", {"tool_name": "Write", "tool_input": {"file_path": ".claude/skills/x/SKILL.md"}}, 2),
+    ("agent-builder", {"tool_name": "Write", "tool_input": {"file_path": "docs/roster/proposals/p.md"}}, 0),
+    ("urban-ecologist", {"tool_name": "Edit", "tool_input": {"file_path": "docs/research/scientific-uncertainty.md"}}, 2),
+    ("evidence-librarian", {"tool_name": "Edit", "tool_input": {"file_path": "docs/research/bibliography.json"}}, 2),
+    ("evidence-librarian", {"tool_name": "Edit", "tool_input": {"file_path": "docs/research/_sources/x.json"}}, 0),
+    ("agent-builder", {"tool_name": "WebFetch", "tool_input": {"url": "https://evil.example\\@docs.github.com/"}}, 2),
+    ("agent-builder", {"tool_name": "WebFetch", "tool_input": {"url": "https://user@docs.github.com/"}}, 2),
+    ("agent-builder", {"tool_name": "WebFetch", "tool_input": {"url": "http://docs.github.com/"}}, 2),
+    ("agent-builder", {"tool_name": "WebFetch", "tool_input": {"url": "https://140.82.112.3/"}}, 2),
+    ("agent-builder", {"tool_name": "WebFetch", "tool_input": {"url": "https://docs.github.com./"}}, 2),
+    ("agent-builder", {"tool_name": "WebFetch", "tool_input": {"url": "https://docs.github.com/en/rest"}}, 0),
+    ("urban-ecologist", {"tool_name": "Write", "tool_input": {"file_path": ["docs/research/a.md"]}}, 2),
 ]
 env = dict(os.environ, CLAUDE_PROJECT_DIR=ROOT)
 for aid, ev, want in CASES:
@@ -144,10 +189,11 @@ for aid, ev, want in CASES:
                        capture_output=True, text=True)
     if r.returncode != want:
         errors.append(f"guard: {aid} {ev['tool_name']} {ev['tool_input']} returned {r.returncode}, expected {want}")
-r = subprocess.run(["python3", ".claude/hooks/agent_guard.py", "urban-ecologist"], input="not json", cwd=ROOT, env=env,
-                   capture_output=True, text=True)
-if r.returncode != 2:
-    errors.append("guard does not fail closed on malformed input")
+for bad in ("not json", "[]", '{"tool_name": "Write", "tool_input": []}'):
+    r = subprocess.run(["python3", ".claude/hooks/agent_guard.py", "urban-ecologist"], input=bad, cwd=ROOT, env=env,
+                       capture_output=True, text=True)
+    if r.returncode != 2:
+        errors.append(f"guard does not fail closed on input {bad!r} (exit {r.returncode})")
 
 for n in notes:
     print("note:", n)
@@ -156,4 +202,4 @@ if errors:
     for e in errors:
         print("  -", e)
     sys.exit(1)
-print(f"OK: {len(files)} agents, {len(used)} skills, {len(CASES) + 1} guard tests passed.")
+print(f"OK: {len(files)} agents, {len(used)} skills, {len(CASES) + 3} guard tests passed.")

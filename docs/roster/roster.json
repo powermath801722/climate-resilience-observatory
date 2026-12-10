@@ -32,7 +32,6 @@
     "pwa-development": "Manifest, service worker, offline rules, iOS and Android install",
     "supabase-auth": "Email and Google sign-in, sessions, role checks on the server",
     "netlify-deploy": "netlify.toml, functions, background functions, headers, credits",
-    "claude-api": "Messages API, model ids, streaming, prompt caching, usage logging",
     "github-pr-flow": "Branches, commits and pull requests through the REST API; CI gate",
     "automated-testing": "Unit, integration and Playwright tests; mocks labelled as mocks",
     "accessibility-audit": "WCAG 2.2 AA checks with axe and manual keyboard and screen-reader passes",
@@ -43,7 +42,8 @@
     "in-situ-sensing": "Station QC, low-cost and crowdsourced sensor bias and density correction, mobile transects",
     "health-data-governance": "Data-use agreements (Florida ESSENCE, vital statistics), small-cell suppression, aggregate data only, no PHI",
     "census-survey-data": "ACS margins of error and CV thresholds, 2010 vs 2020 tract vintages, crosswalks, ZCTA-tract mismatch",
-    "qualitative-community-evidence": "Statute and document analysis, grey literature, programme records, community engagement evidence"
+    "qualitative-community-evidence": "Statute and document analysis, grey literature, programme records, community engagement evidence",
+    "observatory-claude-api": "Messages API, model ids, streaming, prompt caching, usage logging"
   },
   "agents": [
     {
@@ -92,8 +92,8 @@
       "id": "agent-builder",
       "name": "Ada",
       "division": "leadership",
-      "job": "Writes, audits and improves agent files, skills and knowledge folders so every agent is sharp, bounded and current.",
-      "owns": ".claude/agents/, .claude/skills/, knowledge/ READMEs, roster.json",
+      "job": "Audits agents, skills and knowledge folders and proposes improvements so every agent stays sharp, bounded and current.",
+      "owns": "Proposals for agent, skill and roster changes (docs/roster/proposals/), knowledge folder READMEs; the owner applies approved changes",
       "never": "An agent's scientific content, its own audit",
       "knowledge": [
         "Claude Code subagent and skills docs",
@@ -102,7 +102,7 @@
       "skills": [
         "technical-documentation",
         "peer-review",
-        "claude-api"
+        "observatory-claude-api"
       ],
       "model": "sonnet",
       "model_why": "Well-specified writing against official docs; its output is reviewed by the security engineer and QA.",
@@ -121,10 +121,9 @@
         "Edit",
         "WebFetch"
       ],
-      "edit_scope": ".claude/agents/ and .claude/skills/ bodies, knowledge/*/README.md; NOT tools, reviewed_by or docs/roster/ (owner approval, CODEOWNERS)",
+      "edit_scope": "knowledge/, docs/roster/proposals/ (agents, skills, roster and hooks are owner-only)",
       "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)",
       "edit_paths": [
-        ".claude/skills/",
         "knowledge/",
         "docs/roster/proposals/"
       ],
@@ -177,8 +176,8 @@
       "id": "methodology-auditor",
       "name": "Ingrid",
       "division": "leadership",
-      "job": "Independently audits every claim, analysis and on-screen statement against the evidence and the claim rules, and can block a release.",
-      "owns": "Claim audits, the scientific release sign-off, docs/research/red-team.md; docs/research/scientific-uncertainty.md (the claim rules)",
+      "job": "Independently audits claims and on-screen statements after statistical review, against the evidence and the claim rules, and can block a release. Not for writing or running analyses (statistician).",
+      "owns": "Claim audits, the scientific release sign-off, docs/research/audits/ (including red-team.md); proposes changes to the claim rules, which the owner applies",
       "never": "Writing the findings it audits; it reports, the author fixes",
       "knowledge": [
         "docs/research/scientific-uncertainty.md",
@@ -441,7 +440,9 @@
         "gis-analysis",
         "spatial-statistics",
         "data-provenance",
-        "reproducible-research"
+        "reproducible-research",
+        "claim-rules",
+        "uncertainty-reporting"
       ],
       "model": "sonnet",
       "model_why": "Technical but well-documented methods.",
@@ -484,7 +485,9 @@
         "uncertainty-reporting",
         "claim-rules",
         "literature-search",
-        "research-synthesis"
+        "research-synthesis",
+        "evidence-grading",
+        "causal-inference"
       ],
       "model": "sonnet",
       "model_why": "Careful synthesis; contested points escalate to the research director.",
@@ -516,7 +519,7 @@
       "name": "Ruth",
       "division": "science",
       "job": "Owns heat and health: what studies show, what CDC PLACES can and cannot say, and how to analyse local outcomes.",
-      "owns": "public-health dossier, health pages, analysis templates; health-data access and data-use agreements (Tier-1 gaps 2 and 4)",
+      "owns": "public-health dossier, health pages, analysis templates; health-data access and data-use agreements (Tier-1 gaps 2 and 4); writes the DLNM template spec (the statistician implements and runs it under analysis/)",
       "never": "Tract-level health predictions; programme effects from PLACES",
       "knowledge": [
         "docs/research/public-health.md",
@@ -645,8 +648,8 @@
       "id": "urban-ecologist",
       "name": "Oren",
       "division": "science",
-      "job": "Owns trees and green space: cooling by metric, the humidity trade-off, species and hurricane survival, and displacement risk.",
-      "owns": "urban-ecology dossier, greening entries in the adaptation lab",
+      "job": "Owns trees and green space: cooling by metric, the humidity trade-off and the local test of canopy thresholds, species and hurricane survival. Not for displacement risk (environmental-justice-researcher).",
+      "owns": "urban-ecology dossier, greening entries in the adaptation lab (the displacement-risk layer beside them belongs to the environmental-justice researcher)",
       "never": "Promising degrees of cooling or lives saved without a labelled local model",
       "knowledge": [
         "docs/research/urban-ecology.md"
@@ -657,7 +660,9 @@
         "claim-rules",
         "literature-search",
         "gis-analysis",
-        "heat-stress-metrics"
+        "heat-stress-metrics",
+        "statistical-analysis",
+        "in-situ-sensing"
       ],
       "model": "sonnet",
       "model_why": "Domain synthesis from verified literature.",
@@ -734,7 +739,7 @@
       "id": "statistician",
       "name": "Theo",
       "division": "science",
-      "job": "Designs and checks every analysis: effect sizes with intervals, spatial autocorrelation, MAUP, causal assumptions.",
+      "job": "Designs and writes analysis code and checks every number before audit: effect sizes with intervals, spatial autocorrelation, MAUP, causal assumptions; signs off purely numeric claims. Not for auditing interpretive claims (methodology-auditor).",
       "owns": "statistical-methods and research-methodology dossiers, analysis code review",
       "never": "Domain conclusions; signing off its own analyses (auditor does)",
       "knowledge": [
@@ -749,7 +754,9 @@
         "uncertainty-reporting",
         "reproducible-research",
         "gis-analysis",
-        "census-survey-data"
+        "census-survey-data",
+        "heat-health-epidemiology",
+        "claim-rules"
       ],
       "model": "opus",
       "model_why": "Subtle statistical errors produce confident false findings.",
@@ -779,7 +786,7 @@
       "name": "Margo",
       "division": "science",
       "job": "Finds and verifies literature and keeps the bibliography and evidence register clean; reads the CI citation audit and fixes what it flags.",
-      "owns": "bibliography.json, evidence-register.csv, search logs; acting on citation-audit.md (the check itself runs in CI from the base branch)",
+      "owns": "the per-division source and claim files (docs/research/_sources/, _claims/), search logs; acting on the CI citation audit. bibliography.json and evidence-register.csv are generated from them.",
       "never": "Interpreting findings beyond the source text",
       "knowledge": [
         "docs/research/README.md",
@@ -854,14 +861,13 @@
         "Bash",
         "WebFetch"
       ],
-      "edit_scope": "pipeline/, supabase/, .github/workflows/pipeline*",
+      "edit_scope": "pipeline/, supabase/, data/, tests/pipeline/, dataset docs (CI workflows are owner-only)",
       "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)",
       "edit_paths": [
         "pipeline/",
         "supabase/",
         "data/",
         "tests/pipeline/",
-        ".github/workflows/pipeline",
         "docs/research/dataset-inventory.md",
         "docs/research/dataset-register.csv",
         "docs/research/data-quality-and-provenance.md",
@@ -987,12 +993,12 @@
         "Bash",
         "WebFetch"
       ],
-      "edit_scope": "supabase/, auth UI, netlify/functions/_auth*",
+      "edit_scope": "supabase/, src/auth/, netlify/functions/_auth/, tests/auth/",
       "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)",
       "edit_paths": [
         "supabase/",
         "src/auth/",
-        "netlify/functions/_auth",
+        "netlify/functions/_auth/",
         "tests/auth/"
       ],
       "web_policy": "docs"
@@ -1012,7 +1018,7 @@
         "ADR-0006"
       ],
       "skills": [
-        "claude-api",
+        "observatory-claude-api",
         "github-pr-flow",
         "secure-development",
         "netlify-deploy",
@@ -1289,12 +1295,17 @@
   "always_denied_paths": [
     ".env",
     ".git/",
-    ".github/CODEOWNERS",
-    "docs/roster/roster.json",
-    "scripts/",
+    ".github/",
+    ".claude/",
+    ".mcp.json",
     "CLAUDE.md",
-    ".claude/settings.json",
-    ".claude/hooks/",
-    ".claude/agents/"
+    "scripts/",
+    "docs/roster/roster.json",
+    "docs/research-governance.md",
+    "docs/research/scientific-uncertainty.md",
+    "docs/research/bibliography.json",
+    "docs/research/evidence-register.csv",
+    "docs/research/citation-audit.md",
+    "docs/research/citation-audit.json"
   ]
 }

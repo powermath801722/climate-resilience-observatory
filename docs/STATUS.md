@@ -11,7 +11,8 @@ Updated 2026-12-10 (step 6).
 | 5B Data and architecture | Done: data inventory, 20 live samples, architecture, 8 ADRs | `docs/research/`, `docs/architecture/` |
 | 5C Citation verification | Done: 369 verified, 0 invalid, 0 retracted | `docs/research/citation-audit.md` |
 | 6 Expert roster | Done: 27 agents, 37 skills, two independent critiques applied | `docs/expert-roster.md`, `docs/roster/roster.json` |
-| 7 Agents and skills | Next | |
+| 7 Agents and skills | Done: 27 agents, 37 skills, guard hook, validator; three independent reviews applied | `.claude/`, `CLAUDE.md`, ADR-0011 |
+| 8 Knowledge folders | Next | |
 
 ## Step 6 review record
 
@@ -29,7 +30,29 @@ Updated 2026-12-10 (step 6).
 - Not yet technically enforced: per-agent file limits (CI path guard with `Agent-Id:` trailers, step 12) and the WebFetch
   domain allow-list (`.claude/settings.json`, step 7). CODEOWNERS takes effect once `main` requires code-owner review.
 
+## Step 7 review record
+
+- Agent-builder audit: all agents load; heaviest preloads about 600 lines of skills. Fixed contradictory push rule,
+  agent-builder description, parallel-wave wording, self-references, competing descriptions, duplicated rules; renamed
+  `claude-api` skill to `observatory-claude-api` (name clashed with the built-in skill).
+- Security review: fixed backslash-userinfo URL bypass, loose path prefixes reaching `.github/`, skills writable by an
+  agent with web access, guard failing open on malformed input, CI base-copy truncation and module shadowing. Each is now a
+  permanent test (31 guard tests).
+- Research-director review: removed web pulls from no-web agents, separated claim `confidence` from GRADE certainty, gave
+  the statistician the DLNM template and claim rules, added index-construction guidance, fixed a Shanghai finding stated as
+  South Florida, expanded 29 short citations to verified ids, marked intervention grades provisional until step 8.
+- Waiting on the owner: guard for the main session, stricter deny rules, CLAUDE.md wording, GitHub ruleset (below).
+
 ## Decisions waiting for the project owner
+
+**From step 7 (security review)**
+
+A. Guard the main session with a project-wide hook (would also restrict the build session unless scoped).
+B. Stricter `.claude/settings.json` deny rules or the Claude Code sandbox (a blanket `git push` deny would stop build-step pushes).
+C. Correct three overstated lines in `CLAUDE.md` about what the guard enforces.
+D. Enable a `main` ruleset on GitHub: require the CI checks and code-owner review, block force-pushes.
+
+**From earlier steps**
 
 From `docs/architecture/system-architecture.md`:
 

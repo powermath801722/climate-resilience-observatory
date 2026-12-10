@@ -28,16 +28,19 @@ This skill makes those biases explicit and corrected or disclosed before any map
 2. Official stations: use for regional temporal signal and validation, not as tract values
    (docs/research/data-quality-and-provenance.md §6). Require >= 90% seasonal completeness; check homogeneity before trends.
 3. Citizen and low-cost sensors: screen for siting, solar loading (unshielded or sunlit units read high), indoor placement,
-   and drift; calibrate against a reference station or co-located reference before use (docs/research/urban-climatology.md;
+   and drift; calibrate (proposed method, statistician to
+   approve: against a reference station or co-located reference) before use (docs/research/urban-climatology.md;
    clement2023-miami-hyperlocal). Flag and drop failed sensors; never fill silently.
 4. Density bias: citizen networks follow wealth and can under-sample low-income, hotter neighbourhoods. Map sensor count per
    tract against income and canopy before any spatial summary; report tracts with no sensor as "no data", not as cool.
-   Weight or stratify so dense affluent clusters do not dominate a regional mean, and record the method.
-5. Mobile traverses: time and space are confounded, so detrend to a common reference time using a fixed station and record
-   the method. Campaigns sample few, typically clear and calm days; results describe those conditions, not seasonal exposure.
+   Proposed method (statistician to approve): weight or stratify so dense affluent clusters do not dominate a regional
+   mean, and record the method.
+5. Mobile traverses: time and space are confounded, so detrend to a common reference time (proposed method: against a fixed
+   station; the statistician approves the method before use) and record it. Campaigns sample few, typically clear and calm days; results describe those conditions, not seasonal exposure.
    Check sensor response time against vehicle speed and shielding.
-6. Reference choice: in coastal South Florida an inland, coastal, Everglades or ocean reference changes UHI sign and timing
-   [jiang2019-amplified-uhi-heatwave]. Name the reference and test an alternative.
+6. Reference choice: in a coastal megacity the choice of reference and sea-breeze regime changed UHI behaviour (shown for
+   Shanghai [jiang2019-amplified-uhi-heatwave]; untested in South Florida). Name the inland, coastal or Everglades
+   reference and test an alternative.
 7. Humidity: carry dew point or specific humidity so `heat-stress-metrics` can compute indices; sensor RH needs the same QC.
 8. Validation use: when comparing with LST or ERA5, match times (Landsat overpass ~late morning; ERA5 hourly UTC) and report
    error statistics. Any LST-to-air-temperature model must be documented and validated with error reported.
