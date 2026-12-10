@@ -11,6 +11,9 @@
   `x-limitations` and `x-evidence-class` fields in `bibliography.json`. Every reading is at abstract level, so every
   ROBINS-E judgement below is provisional. Records marked "findings not reviewed" are listed under each row and were
   **not** used for any grade.
+- **Errata (2026-12-10):** three dated corrections are listed under **Errata** at the end of this file and marked in
+  place: rows 2b (grade), 2d (heading) and 9a (grade). The first-recorded value is stated beside each correction. Nothing
+  else was changed.
 
 ## Summary table
 
@@ -25,9 +28,9 @@ outcome.
 | 1c | Residential AC | Share of the historical decline explained by AC, magnitude (health outcome) | **Very low** | Measured (ecological) | Moderate | Down |
 | 1d | Residential AC | AC access or subsidy programmes in South Florida (health outcome) | **No outcome evidence** (not gradable) | None | Moderate (implied) | Down |
 | 2a | Tree canopy | Daytime LST, direction and gradient (surface temperature) | **Moderate** | Measured (satellite retrieval, cross-sectional) | Moderate (surface) | Same, narrowed to direction |
-| 2b | Tree canopy | Daytime LST cooling per % canopy in South Florida, magnitude (surface temperature) | **Low** | Measured (satellite retrieval) | Moderate (surface) | Down (split) |
+| 2b | Tree canopy | Daytime LST cooling per % canopy in South Florida, magnitude (surface temperature) | **Very low** (erratum 1; first recorded as low) | Measured (satellite retrieval) | Moderate (surface) | Down (split) |
 | 2c | Tree canopy | Night-time LST (surface temperature) | **Very low** | Measured (satellite retrieval) | Moderate (surface) | Down (split) |
-| 2d | Tree canopy | Daytime 2 m air temperature (air temperature) | **Low** | Measured (traverses, meta-analysis); modelled values used only as support | Low (air, humid) | Same |
+| 2d | Tree canopy | Daytime air temperature, sensor height not recorded (air temperature) (erratum 2; first headed "2 m") | **Low** | Measured (traverses, meta-analysis); modelled values used only as support | Low (air, humid) | Same |
 | 2e | Tree canopy | Night-time air temperature (air temperature) | **Very low** | Measured | Low (air, humid) | Down (split) |
 | 2f | Tree canopy | ~40% canopy threshold (air temperature) | **Very low** | Measured (one city) | Not graded (caveat only) | New |
 | 2g | Tree canopy | Heat index / heat stress in humid climates (heat index) | **Very low** | Measured (Europe) + modelled mechanism | Low (air, humid) | Down (split) |
@@ -49,7 +52,7 @@ outcome.
 | 7b | Heat warnings alone | Heat-related hospitalisation (health outcome) | **Low** (increase; meaning uncertain) | Measured | Not graded | New |
 | 8a | Cooling centres | Mortality or morbidity (health outcome) | **Very low** | Measured, indirect ("visiting cool places") | Very low | Same |
 | 8b | Cooling centres | Reach and access (process) | Process evidence; **not graded as an outcome** | Measured (process) | Very low | Clarified |
-| 9a | Worker rest, water, shade | Physiological heat strain (core temperature, heat stress) | **Low** | Measured (field and chamber studies) | Moderate (physiology) | Down |
+| 9a | Worker rest, water, shade | Physiological heat strain (core temperature, heat stress) | **Very low** (erratum 3; first recorded as low) | Measured (field and chamber studies) | Moderate (physiology) | Down |
 | 9b | Worker rest, water, shade | Heat-related illness or death (health outcome) | **Very low** | Measured, indirect | Not graded | New |
 | 10 | Fans above 35 °C | Core temperature (physiological) | **Low** certainty that fans give **no meaningful** core-temperature benefit above 35 °C | Measured (critical review; underlying designs not reviewed) | "Not recommended" (no grade) | New grade; advice against reliance unchanged |
 
@@ -188,8 +191,8 @@ Provisional: **Moderate (surface), low (air, humid)**.
 - **Inconsistency (−1):** the studies disagree on whether humid or dry cities cool more per unit canopy
   [yang2022-global-tree-cooling-efficiency] vs [yu2025-tree-cooling-229-cities].
 - **Indirectness (−1):** no humid subtropical US city is singled out, and tropical cities are under-represented.
-- **Final:** **Low**. Measured, other climates. A per-tract LST cooling figure for Miami-Dade may only be shown as a
-  labelled scenario.
+- **Final:** **Very low** (erratum 1, 2026-12-10; first recorded as low, which the steps above do not reach). Measured,
+  other climates. A per-tract LST cooling figure for Miami-Dade may only be shown as a labelled scenario.
 
 **2c. Night-time LST**
 - **Start:** low.
@@ -199,7 +202,8 @@ Provisional: **Moderate (surface), low (air, humid)**.
 - **Final:** **Very low**. Measured. This matters because the South Florida trend is in night-time heat
   (literature-review finding 1).
 
-**2d. Daytime 2 m air temperature**
+**2d. Daytime air temperature** (erratum 2, 2026-12-10: first headed "Daytime 2 m air temperature"; the
+[ziter2019-canopy-impervious] record gives no sensor height)
 - **Start:** low. The evidence is:
   - bicycle traverses in one city [ziter2019-canopy-impervious];
   - a meta-analysis of mostly temperate measured studies, which finds air under trees on average 0.8 °C cooler
@@ -255,9 +259,9 @@ Provisional: **Moderate (surface), low (air, humid)**.
   "N trees prevent Z deaths".
 
 **Difference from provisional:** "Moderate (surface)" holds only for the direction of daytime LST cooling (2a). It
-falls to low for South Florida magnitude and to very low at night. "Low (air)" holds for daytime air temperature only.
-Night-time air temperature, the threshold, heat index and health are very low, and the provisional table did not grade
-them.
+falls to very low for South Florida magnitude (erratum 1; first written as low) and to very low at night. "Low (air)"
+holds for daytime air temperature only. Night-time air temperature, the threshold, heat index and health are very low,
+and the provisional table did not grade them.
 
 ### 3. Shade at transit stops
 
@@ -484,11 +488,14 @@ Provisional: **Moderate (physiology)**.
 - **Indirectness (−1):** the evidence does not isolate rest, water and shade, and it uses chamber and healthy-adult
   outcomes.
 - **Rate-up considered and withheld:** randomisation is not confirmed in the records.
-- **Not downgraded below low:** the direction is consistent with the physiology, and Florida field data show the need.
-  On an average workday, 49% of Florida agricultural workers exceeded 38 °C core temperature
-  [mac2021-florida-agricultural-workers]. In another sample, 66% were dehydrated and they took fewer breaks than
-  recommended [rudner2025-florida-agworkers-heat]. These are exposure studies, not intervention evaluations.
-- **Final:** **Low**. Measured. Place: global; the need data are from Florida (humid subtropical).
+- **Withdrawn by erratum 3 (2026-12-10).** The first text read: "Not downgraded below low: the direction is consistent
+  with the physiology, and Florida field data show the need. On an average workday, 49% of Florida agricultural workers
+  exceeded 38 °C core temperature [mac2021-florida-agricultural-workers]. In another sample, 66% were dehydrated and
+  they took fewer breaks than recommended [rudner2025-florida-agworkers-heat]. These are exposure studies, not
+  intervention evaluations." Neither reason is a rate-up the project rule allows, so it cannot cancel the −1 above. The
+  Florida exposure figures stay as context for need, not as evidence for the grade.
+- **Final:** **Very low** (erratum 3; first recorded as low). Measured. Place: global; the need data are from Florida
+  (humid subtropical).
 
 **9b. Heat-related illness or death**
 - **Start:** low.
@@ -500,9 +507,9 @@ Provisional: **Moderate (physiology)**.
 **Policy context, not evidence:** Florida bars political subdivisions from requiring private-employer heat protections
 from 1 July 2024 [flsenate2024-hb433].
 
-**Difference from provisional:** Moderate → Low. The cited review supports combined gear plus rest, not
-rest/water/shade as a package. The umbrella review's strongest measures are different interventions, and randomisation
-is not established from the records.
+**Difference from provisional:** Moderate → Very low (erratum 3; first written as Low). The cited review supports
+combined gear plus rest, not rest/water/shade as a package. The umbrella review's strongest measures are different
+interventions, and randomisation is not established from the records.
 
 ### 10. Electric fans above 35 °C
 
@@ -562,3 +569,63 @@ meade2024-indoor-overheating-rct; guyatt2011-grade-rating-up; higgins2024-robins
 **Cited but explicitly not relied on (findings not reviewed or results not reviewed):** parker1997-florida-roof-reflectance;
 akbari2005-california-cool-roofs; king2026-phoenix-reflective-pavement; wang2021-cool-pavements-review; bowler2010-greening-sr;
 gettel2025-maricopa-cooling-center-survey (context figure only).
+
+---
+
+## Errata
+
+All three are dated 2026-12-10 and were made by the methodology auditor, who wrote this audit. Each is marked in place
+above with its first-recorded value. No other text was changed.
+
+### Erratum 1. Row 2b: final grade corrected from low to very low
+
+- **What was wrong:** row 2b records four steps: start low, +1 dose-response, −1 inconsistency, −1 indirectness. It
+  then records the final grade as **low**. Applied as written, those steps reach **very low** (low → moderate → low →
+  very low). No reason for a different result was written on the row.
+- **Rule:** `docs/research-governance.md` §2 lists the starting levels and the reasons to rate up and down. It sets no
+  other rule for combining steps. The `bibliography.json` record for [guyatt2011-grade-rating-up] lists the rate-up
+  reasons only and says nothing about how they combine with downgrades. I am not relying on any further GRADE guidance
+  from memory.
+- **Robustness:** the corrected grade does not depend on whether a dose-response rate-up should count for a magnitude
+  question that has serious inconsistency. Without the rate-up, low −1 −1 also ends at very low, the floor.
+- **Unchanged:** 2a (moderate, direction of daytime LST only). 2b stays contested (cross-cutting finding 4). A per-tract
+  LST cooling figure for Miami-Dade may still be shown only as a labelled scenario. Cross-cutting finding 5 still holds.
+- **How it was found:** the research director raised it as a query in revision 1 of
+  `docs/research/report-template-and-flow.md` (revision record, "Raised by me while revising"). The query was correct.
+- **Copies that still say "2b low".** Each owner corrects their own copy, routed through Kai:
+  - research director: `docs/research/report-template-and-flow.md` §9 row C1a-SF; `knowledge/research-director/examples/synthesis-paragraph-canopy.md` (line 20); `knowledge/research-director/examples/publication-decision-record.md` (line 13);
+  - urban ecologist: `knowledge/urban-ecologist/docs/01-tree-cooling-by-metric.md` (line 67); `knowledge/urban-ecologist/examples/street-trees-intervention-card.md` (row 2); `knowledge/urban-ecologist/open-questions.md` (item 6);
+  - orchestrator: the copy at `docs/product/report-template-and-flow.md`;
+  - mine, as historical records left unedited: `docs/research/audits/knowledge-cross-review-2026-12-10.md` (line 41) and `docs/research/audits/round-c-report-template-review-2026-12-10.md` ("What passes"). Both are corrected by this erratum.
+
+### Erratum 2. Row 2d: "2 m" removed from the outcome label
+
+- **What was wrong:** the 2d heading and summary row said "Daytime 2 m air temperature". The
+  [ziter2019-canopy-impervious] record says "daytime air temperature" measured by bicycle traverses and gives no sensor
+  height. The [knight2021-urban-greening-review] record says "air temperature under trees" and also gives no height.
+  "2 m" was my wording, not the sources'.
+- **Corrected label:** "Daytime air temperature (sensor height not recorded)". The grade (low) and its steps are
+  unchanged.
+- **Unaffected:** the 2d mention of "2 m air" for [meili2021-tree-effects-partition], whose record states 2 m, and row
+  4d, whose records ([li2014-cool-green-roofs], [macintyre2019-cool-roofs-mortality]) state 2 m.
+- **Copy that still says "2 m" for Ziter:** `knowledge/research-director/examples/synthesis-paragraph-canopy.md`
+  (line 22), owned by the research director.
+- **How it was found:** my own Round C review, finding m4.
+
+### Erratum 3. Row 9a: final grade corrected from low to very low
+
+- **What was wrong:** row 9a records start low and indirectness (−1). It then says "not downgraded below low" because
+  the direction is consistent with physiology and Florida exposure data show the need. Neither is a reason the project
+  rule allows for rating up (large effect, dose-response gradient, or confounding that would bias toward the null;
+  governance §2). So the reason cannot cancel the −1. The steps reach **very low**.
+- **Unchanged:** 9b (very low). The Florida exposure figures stay as context for need. The HB 433 policy note is
+  unchanged.
+- **Downstream:** a search of `docs/` and `knowledge/` for "9a" found no copies. Dossier text that grades occupational
+  controls (for example `public-policy.md` "Moderate (physiology)", already flagged in cross-cutting finding 3) must not
+  be raised to "low" because of the old row 9a.
+- **How it was found:** I re-checked every row's arithmetic while answering the 2b query. No one raised it. I am
+  recording it here so it is not corrected silently.
+- **Other rows checked:** every other row's steps reach its recorded grade, or the row records a reason not to apply a
+  step: 1a and 1b (no double counting for confounding, already disputed in
+  `round-a-challenge-2026-12-10-research-director-ac-grade.md`), 3a (indirectness applied to magnitude only), 4b (floor)
+  and 7a (inconsistency explained by risk of bias).
