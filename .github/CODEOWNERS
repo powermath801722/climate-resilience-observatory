@@ -1,0 +1,11 @@
+# Changes to governance, permissions, checks, infrastructure and agents need the project owner's review.
+# Enforced once main has a branch rule requiring code-owner review (see docs/architecture/decisions/ADR-0009).
+/.claude/          @powermath801722
+/docs/roster/      @powermath801722
+/docs/research-governance.md  @powermath801722
+/docs/research/scientific-uncertainty.md  @powermath801722
+/scripts/          @powermath801722
+/.github/          @powermath801722
+/supabase/         @powermath801722
+/netlify/          @powermath801722
+/netlify.toml      @powermath801722

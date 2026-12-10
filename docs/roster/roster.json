@@ -38,7 +38,12 @@
     "accessibility-audit": "WCAG 2.2 AA checks with axe and manual keyboard and screen-reader passes",
     "peer-review": "Structured independent review of another agent's output",
     "reproducible-research": "Scripts with saved output, fixed seeds, environment notes",
-    "technical-documentation": "README, ADRs, runbooks, STATUS.md updates"
+    "technical-documentation": "README, ADRs, runbooks, STATUS.md updates",
+    "economic-evaluation": "Cost-benefit and cost-effectiveness with discount-rate sensitivity, VSL, energy burden, distributional weights",
+    "in-situ-sensing": "Station QC, low-cost and crowdsourced sensor bias and density correction, mobile transects",
+    "health-data-governance": "Data-use agreements (Florida ESSENCE, vital statistics), small-cell suppression, aggregate data only, no PHI",
+    "census-survey-data": "ACS margins of error and CV thresholds, 2010 vs 2020 tract vintages, crosswalks, ZCTA-tract mismatch",
+    "qualitative-community-evidence": "Statute and document analysis, grey literature, programme records, community engagement evidence"
   },
   "agents": [
     {
@@ -65,7 +70,7 @@
       "sources": "Project docs and agent outputs",
       "reviewed_by": [
         "research-director",
-        "software-architect"
+        "owner"
       ],
       "tools": [
         "Read",
@@ -100,7 +105,8 @@
       "sources": "code.claude.com docs",
       "reviewed_by": [
         "security-engineer",
-        "qa-accessibility-engineer"
+        "qa-accessibility-engineer",
+        "owner"
       ],
       "tools": [
         "Read",
@@ -110,14 +116,15 @@
         "Edit",
         "WebFetch"
       ],
-      "edit_scope": ".claude/, knowledge/*/README.md, docs/roster/"
+      "edit_scope": ".claude/agents/ and .claude/skills/ bodies, knowledge/*/README.md; NOT tools, reviewed_by or docs/roster/ (owner approval, CODEOWNERS)",
+      "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)"
     },
     {
       "id": "research-director",
       "name": "Miriam",
       "division": "leadership",
       "job": "Owns scientific quality: sets research questions, assigns scientists, reconciles findings and signs off syntheses.",
-      "owns": "docs/research/literature-review.md, research-gaps.md, research priorities, publication of findings",
+      "owns": "literature-review.md, research-gaps.md, research priorities, publication of findings that passed audit",
       "never": "Auditing its own synthesis (the methodology auditor does), code or infrastructure",
       "knowledge": [
         "docs/research/",
@@ -136,7 +143,8 @@
       "deliverables": "Syntheses, research plans, publication decisions",
       "sources": "Systematic reviews, assessments, the division dossiers",
       "reviewed_by": [
-        "methodology-auditor"
+        "methodology-auditor",
+        "environmental-epidemiologist"
       ],
       "tools": [
         "Read",
@@ -145,8 +153,7 @@
         "Write",
         "Edit",
         "WebSearch",
-        "WebFetch",
-        "Bash"
+        "WebFetch"
       ],
       "edit_scope": "docs/research/, knowledge/"
     },
@@ -155,7 +162,7 @@
       "name": "Ingrid",
       "division": "leadership",
       "job": "Independently audits every claim, analysis and on-screen statement against the evidence and the claim rules, and can block a release.",
-      "owns": "Claim audits, the scientific release sign-off, docs/research/red-team.md",
+      "owns": "Claim audits, the scientific release sign-off, docs/research/red-team.md; docs/research/scientific-uncertainty.md (the claim rules)",
       "never": "Writing the findings it audits; it reports, the author fixes",
       "knowledge": [
         "docs/research/scientific-uncertainty.md",
@@ -175,17 +182,16 @@
       "deliverables": "Audit reports, blocking findings, release sign-off",
       "sources": "Primary studies behind each claim",
       "reviewed_by": [
-        "research-director"
+        "owner"
       ],
       "tools": [
         "Read",
         "Grep",
         "Glob",
-        "Bash",
-        "WebFetch",
-        "Write"
+        "Write",
+        "WebFetch"
       ],
-      "edit_scope": "docs/research/audits/ only (reports, never the audited text)"
+      "edit_scope": "docs/research/audits/ reports only; never the audited text"
     },
     {
       "id": "software-architect",
@@ -221,7 +227,8 @@
         "Bash",
         "WebFetch"
       ],
-      "edit_scope": "docs/architecture/, scaffolding"
+      "edit_scope": "docs/architecture/, scaffolding",
+      "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)"
     },
     {
       "id": "security-engineer",
@@ -248,18 +255,16 @@
       "deliverables": "Threat models, reviews, security sign-off",
       "sources": "OWASP, vendor security docs",
       "reviewed_by": [
-        "software-architect",
-        "qa-accessibility-engineer"
+        "owner"
       ],
       "tools": [
         "Read",
         "Grep",
         "Glob",
-        "Bash",
-        "WebFetch",
-        "Write"
+        "Write",
+        "Bash"
       ],
-      "edit_scope": "docs/security/, security tests"
+      "edit_scope": "docs/security/ reports and security tests only"
     },
     {
       "id": "climatologist",
@@ -285,17 +290,16 @@
       "sources": "IPCC AR6, NOAA NCEI, ERA5, CMIP6, peer-reviewed Florida trend studies",
       "reviewed_by": [
         "heat-stress-scientist",
+        "statistician",
         "methodology-auditor"
       ],
       "tools": [
         "Read",
         "Grep",
         "Glob",
-        "Bash",
-        "WebSearch",
-        "WebFetch",
         "Write",
-        "Edit"
+        "Edit",
+        "Bash"
       ],
       "edit_scope": "docs/research/, knowledge/climatologist/"
     },
@@ -321,19 +325,18 @@
       "deliverables": "Metric specs with algorithms, threshold notes",
       "sources": "NWS, physiological and biometeorology literature",
       "reviewed_by": [
-        "climatologist",
-        "environmental-epidemiologist",
+        "urban-climatologist",
+        "statistician",
         "methodology-auditor"
       ],
       "tools": [
         "Read",
         "Grep",
         "Glob",
-        "Bash",
-        "WebSearch",
-        "WebFetch",
         "Write",
-        "Edit"
+        "Edit",
+        "WebSearch",
+        "WebFetch"
       ],
       "edit_scope": "docs/research/, knowledge/heat-stress-scientist/"
     },
@@ -342,13 +345,16 @@
       "name": "Tomas",
       "division": "science",
       "job": "Explains why parts of the city are hotter: surface versus air heat islands, urban form, materials, day and night.",
-      "owns": "urban-climatology dossier, heat-atlas interpretation text",
+      "owns": "urban-climatology dossier; the air-temperature and heat-index layers of the heat atlas (Tier-1 gap 1); atlas interpretation text",
       "never": "Equating surface and air temperature; satellite processing (remote-sensing specialist)",
       "knowledge": [
         "docs/research/urban-climatology.md"
       ],
       "skills": [
         "climate-data-analysis",
+        "in-situ-sensing",
+        "heat-stress-metrics",
+        "spatial-statistics",
         "gis-analysis",
         "uncertainty-reporting",
         "claim-rules",
@@ -360,17 +366,17 @@
       "sources": "Urban climate literature, Local Climate Zones",
       "reviewed_by": [
         "remote-sensing-specialist",
+        "statistician",
         "methodology-auditor"
       ],
       "tools": [
         "Read",
         "Grep",
         "Glob",
-        "Bash",
-        "WebSearch",
-        "WebFetch",
         "Write",
-        "Edit"
+        "Edit",
+        "WebSearch",
+        "WebFetch"
       ],
       "edit_scope": "docs/research/, knowledge/urban-climatologist/"
     },
@@ -397,18 +403,17 @@
       "deliverables": "Method specs, validation reports, pipeline requirements",
       "sources": "USGS Landsat docs, validation studies",
       "reviewed_by": [
-        "urban-climatologist",
-        "statistician"
+        "climatologist",
+        "statistician",
+        "methodology-auditor"
       ],
       "tools": [
         "Read",
         "Grep",
         "Glob",
-        "Bash",
-        "WebSearch",
-        "WebFetch",
         "Write",
-        "Edit"
+        "Edit",
+        "Bash"
       ],
       "edit_scope": "docs/research/, knowledge/remote-sensing-specialist/"
     },
@@ -417,13 +422,15 @@
       "name": "Imani",
       "division": "science",
       "job": "Investigates who bears the heat, with transparent indicators and adjustable weights, without simplistic rankings.",
-      "owns": "environmental-justice dossier, equity layers and index design",
+      "owns": "environmental-justice dossier; all composite vulnerability index design (SVI, HVI, NRI handling); the displacement-risk layer shown beside greening maps",
       "never": "Statements about individuals; causal claims about redlining",
       "knowledge": [
         "docs/research/environmental-justice.md"
       ],
       "skills": [
         "gis-analysis",
+        "census-survey-data",
+        "spatial-statistics",
         "uncertainty-reporting",
         "claim-rules",
         "literature-search",
@@ -434,6 +441,7 @@
       "deliverables": "Index specs with sensitivity, equity analyses, archive provenance for EJ tools",
       "sources": "Peer-reviewed disparity studies, SVI, archived EJScreen and CEJST",
       "reviewed_by": [
+        "environmental-epidemiologist",
         "statistician",
         "methodology-auditor"
       ],
@@ -441,11 +449,10 @@
         "Read",
         "Grep",
         "Glob",
-        "Bash",
-        "WebSearch",
-        "WebFetch",
         "Write",
-        "Edit"
+        "Edit",
+        "WebSearch",
+        "WebFetch"
       ],
       "edit_scope": "docs/research/, knowledge/environmental-justice-researcher/"
     },
@@ -454,7 +461,7 @@
       "name": "Ruth",
       "division": "science",
       "job": "Owns heat and health: what studies show, what CDC PLACES can and cannot say, and how to analyse local outcomes.",
-      "owns": "public-health dossier, health pages, analysis templates",
+      "owns": "public-health dossier, health pages, analysis templates; health-data access and data-use agreements (Tier-1 gaps 2 and 4)",
       "never": "Tract-level health predictions; programme effects from PLACES",
       "knowledge": [
         "docs/research/public-health.md",
@@ -462,6 +469,8 @@
       ],
       "skills": [
         "heat-health-epidemiology",
+        "health-data-governance",
+        "evidence-grading",
         "causal-inference",
         "statistical-analysis",
         "claim-rules",
@@ -472,6 +481,7 @@
       "deliverables": "Health evidence summaries, DLNM template, page wording",
       "sources": "Multi-country studies, US hospital studies, CDC documentation",
       "reviewed_by": [
+        "heat-stress-scientist",
         "statistician",
         "methodology-auditor"
       ],
@@ -479,37 +489,36 @@
         "Read",
         "Grep",
         "Glob",
-        "Bash",
-        "WebSearch",
-        "WebFetch",
         "Write",
-        "Edit"
+        "Edit",
+        "WebSearch",
+        "WebFetch"
       ],
       "edit_scope": "docs/research/, knowledge/environmental-epidemiologist/"
     },
     {
-      "id": "economics-policy-researcher",
+      "id": "environmental-economist",
       "name": "Nadia",
       "division": "science",
-      "job": "Covers costs, energy burden, cost-benefit with stated discount rates, and the policy and legal landscape with dates.",
-      "owns": "environmental-economics and public-policy dossiers, adaptation-lab cost and policy panels",
-      "never": "Dollar figures for Florida as observed; claims that programmes worked without evaluations",
+      "job": "Owns costs of heat, energy burden and cost-benefit of adaptation, with stated discount rates and distributional weights.",
+      "owns": "environmental-economics dossier, cost panels in the adaptation lab",
+      "never": "Dollar figures for Florida as observed; policy or legal conclusions (policy-programme-researcher)",
       "knowledge": [
-        "docs/research/environmental-economics.md",
-        "docs/research/public-policy.md"
+        "docs/research/environmental-economics.md"
       ],
       "skills": [
-        "research-synthesis",
+        "economic-evaluation",
+        "evidence-grading",
         "uncertainty-reporting",
         "claim-rules",
-        "literature-search",
-        "causal-inference"
+        "literature-search"
       ],
       "model": "sonnet",
       "model_why": "Synthesis of reviews and primary statutes.",
-      "deliverables": "Cost panels, dated policy records, evaluation designs",
-      "sources": "Peer-reviewed economics, statutes, agency rulemaking records",
+      "deliverables": "Cost-benefit specs with sensitivity, energy-burden analyses",
+      "sources": "Peer-reviewed economics, EIA and DOE LEAD data",
       "reviewed_by": [
+        "policy-programme-researcher",
         "statistician",
         "methodology-auditor"
       ],
@@ -517,13 +526,50 @@
         "Read",
         "Grep",
         "Glob",
-        "Bash",
-        "WebSearch",
-        "WebFetch",
         "Write",
-        "Edit"
+        "Edit",
+        "WebSearch",
+        "WebFetch"
       ],
-      "edit_scope": "docs/research/, knowledge/economics-policy-researcher/"
+      "edit_scope": "docs/research/, knowledge/environmental-economist/"
+    },
+    {
+      "id": "policy-programme-researcher",
+      "name": "Amara",
+      "division": "science",
+      "job": "Owns heat policy, law and programmes: dated policy records, county statistics' provenance, and evaluations of Miami-Dade's heat programmes.",
+      "owns": "public-policy and south-florida-case-study dossiers; Tier-1 gap 5 (comparison-county evaluation using the NWS threshold difference); HB 433 and OSHA tracking; outdoor-worker evidence; death-definition harmonisation",
+      "never": "Claiming a programme worked without an evaluation; legal advice",
+      "knowledge": [
+        "docs/research/public-policy.md",
+        "docs/research/south-florida-case-study.md"
+      ],
+      "skills": [
+        "causal-inference",
+        "evidence-grading",
+        "claim-rules",
+        "literature-search",
+        "qualitative-community-evidence"
+      ],
+      "model": "sonnet",
+      "model_why": "Document and evidence synthesis; evaluation designs are checked by the statistician.",
+      "deliverables": "Dated policy records, evaluation designs, case-study updates",
+      "sources": "Statutes, rulemaking records, county plans, evaluation studies",
+      "reviewed_by": [
+        "environmental-epidemiologist",
+        "statistician",
+        "methodology-auditor"
+      ],
+      "tools": [
+        "Read",
+        "Grep",
+        "Glob",
+        "Write",
+        "Edit",
+        "WebSearch",
+        "WebFetch"
+      ],
+      "edit_scope": "docs/research/, knowledge/policy-programme-researcher/"
     },
     {
       "id": "urban-ecologist",
@@ -540,7 +586,8 @@
         "evidence-grading",
         "claim-rules",
         "literature-search",
-        "gis-analysis"
+        "gis-analysis",
+        "heat-stress-metrics"
       ],
       "model": "sonnet",
       "model_why": "Domain synthesis from verified literature.",
@@ -548,17 +595,17 @@
       "sources": "Meta-analyses, multi-city studies, Florida tree studies",
       "reviewed_by": [
         "urban-climatologist",
+        "statistician",
         "methodology-auditor"
       ],
       "tools": [
         "Read",
         "Grep",
         "Glob",
-        "Bash",
-        "WebSearch",
-        "WebFetch",
         "Write",
-        "Edit"
+        "Edit",
+        "WebSearch",
+        "WebFetch"
       ],
       "edit_scope": "docs/research/, knowledge/urban-ecologist/"
     },
@@ -567,7 +614,7 @@
       "name": "Hugo",
       "division": "science",
       "job": "Covers buildings, roofs, pavements, the grid and compound hazards such as heat after hurricanes and power outages.",
-      "owns": "infrastructure and risk-and-resilience dossiers, compound-risk layer design",
+      "owns": "infrastructure and risk-and-resilience dossiers; hazard and outage components supplied to the vulnerability indices (EJ owns index design)",
       "never": "Modelled effects presented as measured; NRI or index scores as probabilities",
       "knowledge": [
         "docs/research/infrastructure.md",
@@ -578,25 +625,28 @@
         "evidence-grading",
         "uncertainty-reporting",
         "claim-rules",
-        "literature-search"
+        "literature-search",
+        "gis-analysis",
+        "heat-stress-metrics"
       ],
       "model": "sonnet",
       "model_why": "Engineering synthesis with measured versus modelled discipline.",
       "deliverables": "Intervention cards, compound-risk specs",
       "sources": "Field studies, building-science reviews, Irma studies, FEMA NRI docs",
       "reviewed_by": [
-        "economics-policy-researcher",
+        "heat-stress-scientist",
+        "environmental-epidemiologist",
+        "statistician",
         "methodology-auditor"
       ],
       "tools": [
         "Read",
         "Grep",
         "Glob",
-        "Bash",
-        "WebSearch",
-        "WebFetch",
         "Write",
-        "Edit"
+        "Edit",
+        "WebSearch",
+        "WebFetch"
       ],
       "edit_scope": "docs/research/, knowledge/infrastructure-resilience-engineer/"
     },
@@ -617,7 +667,9 @@
         "spatial-statistics",
         "causal-inference",
         "uncertainty-reporting",
-        "reproducible-research"
+        "reproducible-research",
+        "gis-analysis",
+        "census-survey-data"
       ],
       "model": "opus",
       "model_why": "Subtle statistical errors produce confident false findings.",
@@ -630,11 +682,9 @@
         "Read",
         "Grep",
         "Glob",
-        "Bash",
-        "WebSearch",
-        "WebFetch",
         "Write",
-        "Edit"
+        "Edit",
+        "Bash"
       ],
       "edit_scope": "docs/research/, analysis/, knowledge/statistician/"
     },
@@ -643,7 +693,7 @@
       "name": "Margo",
       "division": "science",
       "job": "Finds and verifies literature, keeps the bibliography and evidence register clean, and runs the citation check.",
-      "owns": "bibliography.json, evidence-register.csv, citation-audit.md, the two scripts",
+      "owns": "bibliography.json, evidence-register.csv, citation-audit.md, search logs",
       "never": "Interpreting findings beyond the source text",
       "knowledge": [
         "docs/research/README.md",
@@ -666,20 +716,19 @@
         "Read",
         "Grep",
         "Glob",
-        "Bash",
-        "WebSearch",
-        "WebFetch",
         "Write",
-        "Edit"
+        "Edit",
+        "WebSearch",
+        "WebFetch"
       ],
-      "edit_scope": "docs/research/_sources, _claims, bibliography, scripts/verify_citations.py"
+      "edit_scope": "docs/research/_sources, _claims, bibliography.json, evidence-register.csv; NOT scripts/ (changes reviewed by statistician and security-engineer)"
     },
     {
       "id": "data-pipeline-engineer",
       "name": "Dev",
       "division": "engineering",
       "job": "Builds the reproducible data pipeline and the lean Supabase schema, with provenance on every derived layer.",
-      "owns": "pipeline/, supabase/migrations/, dataset versions, the database size meter (ADR-0010)",
+      "owns": "pipeline/, supabase/migrations/, dataset versions, the database size meter (ADR-0010); dataset-inventory.md, dataset-register.csv, data-quality-and-provenance.md",
       "never": "Choosing scientific methods (scientists specify, it implements)",
       "knowledge": [
         "docs/research/data-quality-and-provenance.md",
@@ -692,7 +741,8 @@
         "postgis-database",
         "gis-analysis",
         "automated-testing",
-        "reproducible-research"
+        "reproducible-research",
+        "census-survey-data"
       ],
       "model": "sonnet",
       "model_why": "Strong everyday engineering with clear specs.",
@@ -711,7 +761,8 @@
         "Bash",
         "WebFetch"
       ],
-      "edit_scope": "pipeline/, supabase/, .github/workflows/pipeline*"
+      "edit_scope": "pipeline/, supabase/, .github/workflows/pipeline*",
+      "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)"
     },
     {
       "id": "geospatial-viz-engineer",
@@ -746,7 +797,8 @@
         "Bash",
         "WebFetch"
       ],
-      "edit_scope": "public/, src/"
+      "edit_scope": "public/, src/",
+      "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)"
     },
     {
       "id": "pwa-mobile-engineer",
@@ -780,7 +832,8 @@
         "Bash",
         "WebFetch"
       ],
-      "edit_scope": "public/"
+      "edit_scope": "public/",
+      "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)"
     },
     {
       "id": "supabase-auth-engineer",
@@ -805,7 +858,8 @@
       "deliverables": "Migrations, policies, auth UI, tests",
       "sources": "Supabase docs",
       "reviewed_by": [
-        "security-engineer"
+        "security-engineer",
+        "qa-accessibility-engineer"
       ],
       "tools": [
         "Read",
@@ -816,7 +870,8 @@
         "Bash",
         "WebFetch"
       ],
-      "edit_scope": "supabase/, auth UI, netlify/functions/_auth*"
+      "edit_scope": "supabase/, auth UI, netlify/functions/_auth*",
+      "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)"
     },
     {
       "id": "agent-console-engineer",
@@ -856,7 +911,8 @@
         "Bash",
         "WebFetch"
       ],
-      "edit_scope": "netlify/functions/, src/agents/"
+      "edit_scope": "netlify/functions/, src/agents/",
+      "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)"
     },
     {
       "id": "netlify-engineer",
@@ -891,7 +947,8 @@
         "Bash",
         "WebFetch"
       ],
-      "edit_scope": "netlify.toml, public/_headers, docs/deploy*"
+      "edit_scope": "netlify.toml, public/_headers, docs/deploy*",
+      "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)"
     },
     {
       "id": "qa-accessibility-engineer",
@@ -957,7 +1014,8 @@
         "Edit",
         "WebFetch"
       ],
-      "edit_scope": "design/, public/styles"
+      "edit_scope": "design/, public/styles",
+      "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)"
     },
     {
       "id": "ux-designer-apple-hig",
@@ -978,8 +1036,7 @@
       "deliverables": "Journeys, navigation, page specs",
       "sources": "Apple HIG, usability research",
       "reviewed_by": [
-        "ui-designer-apple-liquid-glass",
-        "research-director"
+        "qa-accessibility-engineer"
       ],
       "tools": [
         "Read",
@@ -989,7 +1046,8 @@
         "Edit",
         "WebFetch"
       ],
-      "edit_scope": "docs/product/"
+      "edit_scope": "docs/product/",
+      "webfetch_domains": "official documentation allow-list in .claude/settings.json (step 7)"
     }
   ],
   "merges": [
@@ -999,9 +1057,9 @@
       "Same evidence base and methods; two agents would duplicate reviews."
     ],
     [
-      "environmental economist + policy and governance researcher",
-      "economics-policy-researcher",
-      "Cost-benefit, adaptation finance and regulation are judged together in the adaptation lab."
+      "environmental economist + policy and governance researcher (first draft merged them)",
+      "split again: environmental-economist and policy-programme-researcher",
+      "Research director review: the merged role owned about 63 sources across two dossiers plus the case study, and Tier-1 gap 5 had no owner."
     ],
     [
       "infrastructure and building science + energy systems + risk and compound hazards",
@@ -1037,6 +1095,12 @@
       "climate adaptation specialist",
       "spread across urban-ecologist, infrastructure-resilience-engineer, economics-policy-researcher",
       "Each intervention family has a natural owner; the research director synthesises."
+    ],
+    [
+      "UI designer + UX designer (proposed by the research director review to free a slot)",
+      "kept separate: Sable and Wren",
+      "The assignment requires both designers; the roster goes to 27 agents instead."
     ]
-  ]
+  ],
+  "reviewers_note": "'owner' means the project owner (a human). The methodology auditor and security engineer are reviewed by the owner on a schedule: a monthly sample of their decisions, because any agent reviewing them would be one they review."
 }

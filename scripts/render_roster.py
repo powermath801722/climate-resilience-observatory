@@ -3,12 +3,19 @@
 
 Writes docs/expert-roster.md, docs/skills-matrix.md and docs/collaboration-matrix.md.
 Exits 1 if the roster breaks a governance rule:
-  * every reviewer and hand-off target is a real agent, and no agent reviews itself
-  * every science agent is reviewed by someone outside its own work, including the methodology auditor
-    or the statistician for analytical roles
+  * every reviewer is a real agent or "owner" (the human project owner); no agent reviews itself
+  * no reciprocal review pairs (A reviews B and B reviews A)
+  * every agent has at least one reviewer
+  * every science agent is reviewed by the methodology auditor AND the statistician (except those two)
+    plus at least one domain peer
+  * no agent combines a shell (Bash) with open web search (WebSearch); an agent with Bash and WebFetch
+    must declare webfetch_domains (the official-docs allow-list)
+  * report-only agents (methodology-auditor, security-engineer) have no Edit tool
+  * no science agent may edit application code (src/, public/, netlify/)
   * every skill an agent lists is defined, and every defined skill is used
   * every research division in docs/research has an owning agent
-  * the roster has 20 to 26 agents
+  * the roster has 20 to 28 agents
+Hand-off chains in collaboration-matrix.md are prose and are not machine-checked.
 """
 import json
 import os
@@ -21,19 +28,38 @@ IDS = {a["id"] for a in A}
 BY = {a["id"]: a for a in A}
 errors = []
 
-if not 20 <= len(A) <= 26:
-    errors.append(f"roster has {len(A)} agents; target is 20-26")
+if not 20 <= len(A) <= 28:
+    errors.append(f"roster has {len(A)} agents; ceiling is 20-28")
+REPORT_ONLY = {"methodology-auditor", "security-engineer"}
 for a in A:
+    if not a["reviewed_by"]:
+        errors.append(f"{a['id']} has no reviewer")
     for r in a["reviewed_by"]:
-        if r not in IDS:
+        if r != "owner" and a["id"] in BY.get(r, {}).get("reviewed_by", []):
+            if a["id"] < r:
+                errors.append(f"reciprocal review loop: {a['id']} <-> {r}")
+    if "Bash" in a["tools"] and "WebSearch" in a["tools"]:
+        errors.append(f"{a['id']}: Bash together with open web search")
+    if "Bash" in a["tools"] and "WebFetch" in a["tools"] and not a.get("webfetch_domains"):
+        errors.append(f"{a['id']}: Bash with WebFetch but no webfetch_domains allow-list")
+    if a["id"] in REPORT_ONLY and "Edit" in a["tools"]:
+        errors.append(f"{a['id']}: report-only agent has Edit")
+    if a["division"] == "science" and any(x in a["edit_scope"] for x in ("src/", "public/", "netlify/")):
+        errors.append(f"{a['id']}: science agent may edit application code")
+    for r in a["reviewed_by"]:
+        if r != "owner" and r not in IDS:
             errors.append(f"{a['id']}: reviewer {r} is not an agent")
         if r == a["id"]:
             errors.append(f"{a['id']} reviews itself")
     for s in a["skills"]:
         if s not in R["skills"]:
             errors.append(f"{a['id']}: skill {s} is not defined")
-    if a["division"] == "science" and not ({"methodology-auditor", "statistician"} & set(a["reviewed_by"])):
-        errors.append(f"{a['id']}: science agent without methodology-auditor or statistician review")
+    if a["division"] == "science" and a["id"] not in ("statistician", "evidence-librarian"):
+        need = {"methodology-auditor", "statistician"} - set(a["reviewed_by"])
+        if need:
+            errors.append(f"{a['id']}: science agent missing review by {sorted(need)}")
+        if not set(a["reviewed_by"]) - {"methodology-auditor", "statistician", "owner"}:
+            errors.append(f"{a['id']}: science agent has no domain peer reviewer")
     if a["model"] not in ("opus", "sonnet", "haiku"):
         errors.append(f"{a['id']}: model {a['model']} not opus/sonnet/haiku")
 used = {s for a in A for s in a["skills"]}
@@ -45,10 +71,10 @@ DIVISION_OWNERS = {
     "climate-science": "climatologist", "atmospheric-science": "heat-stress-scientist",
     "urban-climatology": "urban-climatologist", "remote-sensing-gis": "remote-sensing-specialist",
     "environmental-justice": "environmental-justice-researcher", "public-health": "environmental-epidemiologist",
-    "environmental-economics": "economics-policy-researcher", "public-policy": "economics-policy-researcher",
+    "environmental-economics": "environmental-economist", "public-policy": "policy-programme-researcher",
     "infrastructure": "infrastructure-resilience-engineer", "risk-and-resilience": "infrastructure-resilience-engineer",
     "urban-ecology": "urban-ecologist", "research-methodology": "statistician",
-    "statistical-methods": "statistician", "south-florida-case-study": "research-director",
+    "statistical-methods": "statistician", "south-florida-case-study": "policy-programme-researcher",
 }
 for div, owner in DIVISION_OWNERS.items():
     if not os.path.exists(os.path.join(ROOT, "docs", "research", div + ".md")):
@@ -60,7 +86,9 @@ if errors:
     print("Roster check FAILED:\n  " + "\n  ".join(errors))
     sys.exit(1)
 
-reviewers_of = {i: [a["id"] for a in A if i in a["reviewed_by"]] for i in IDS}
+reviewers_of = {i: [a["id"] for a in A if i in a["reviewed_by"]] for i in IDS | {"owner"}}
+NAMES = {a["id"]: a["name"] for a in A}
+NAMES["owner"] = "Project owner"
 GEN = "<!-- Generated by scripts/render_roster.py from docs/roster/roster.json. Edit the JSON, not this file. -->\n\n"
 
 # ---------- expert-roster.md ----------
@@ -74,14 +102,15 @@ out = [GEN, "# Expert roster\n\n",
        "    │               security-engineer (Vera, independent), agent-builder (Ada)\n",
        "    ├── Research department, led by research-director; every finding audited by methodology-auditor\n",
        "    │     climatologist, heat-stress-scientist, urban-climatologist, remote-sensing-specialist,\n",
-       "    │     environmental-justice-researcher, environmental-epidemiologist, economics-policy-researcher,\n",
+       "    │     environmental-justice-researcher, environmental-epidemiologist, environmental-economist,\n",
+       "    │     policy-programme-researcher,\n",
        "    │     urban-ecologist, infrastructure-resilience-engineer, statistician, evidence-librarian\n",
        "    └── Engineering and design, led by software-architect; security and QA sign off independently\n",
        "          data-pipeline-engineer, geospatial-viz-engineer, pwa-mobile-engineer, supabase-auth-engineer,\n",
        "          agent-console-engineer, netlify-engineer, qa-accessibility-engineer, Sable (UI), Wren (UX)\n",
        "```\n\n",
        "The methodology auditor and the security engineer report to the orchestrator but cannot be overruled by it on their "
-       "sign-offs; disagreements go to the project owner.\n\n",
+       "sign-offs; disagreements go to the project owner. " + R.get("reviewers_note", "") + "\n\n",
        "## Summary\n\n| Agent | Name | Division | Model | Job |\n|---|---|---|---|---|\n"]
 for a in A:
     out.append(f"| `{a['id']}` | {a['name']} | {R['divisions'][a['division']]} | {a['model']} | {a['job']} |\n")
@@ -99,7 +128,7 @@ for div in R["divisions"]:
         out.append(f"- **Prefers sources:** {a['sources']}\n")
         out.append(f"- **Reviewed by:** {', '.join(a['reviewed_by'])}\n")
         out.append(f"- **Reviews:** {', '.join(reviewers_of[a['id']]) or 'none'}\n")
-        out.append(f"- **Tools:** {', '.join(a['tools'])}\n- **May edit:** {a['edit_scope']}\n")
+        out.append(f"- **Tools:** {', '.join(a['tools'])}" + (f" (WebFetch limited to: {a['webfetch_domains']})" if a.get("webfetch_domains") else "") + f"\n- **May edit:** {a['edit_scope']}\n")
 out.append("\n## Roles merged from the proposed list, and why\n\n| Proposed roles | Became | Reason |\n|---|---|---|\n")
 for m in R["merges"]:
     out.append(f"| {m[0]} | `{m[1]}` | {m[2]} |\n")
@@ -107,13 +136,20 @@ out.append("\n## Research divisions and their owners\n\n| Division file | Owner 
 for div, owner in DIVISION_OWNERS.items():
     out.append(f"| `docs/research/{div}.md` | `{owner}` |\n")
 out.append("\n## Tool limits\n\nClaude Code limits *which tools* an agent may use, not *which paths* it may edit. "
-           "\"May edit\" is therefore enforced three ways: the rule in each agent file, review by the named reviewers, and a "
-           "CI path check on pull requests (step 12). Scientists have no access to application code by rule, and the "
-           "methodology auditor and security engineer write only reports.\n")
+           "\"May edit\" is therefore enforced by: the rule in each agent file; review by the named reviewers; CODEOWNERS on "
+           "governance paths (`.claude/`, `docs/roster/`, `scripts/`, `.github/`, `supabase/`, `netlify/`); and a per-agent "
+           "CI path guard keyed on an `Agent-Id:` commit trailer, built in step 12 when agents start committing. Until then, "
+           "path limits are rules plus review, not technical enforcement.\n\n"
+           "**Web content and shells.** No agent has both a shell and open web search: research agents that search the web "
+           "have no Bash, and the agents with Bash (climatologist, remote-sensing specialist, statistician, engineers) work "
+           "from saved knowledge files. Engineers and the architect may use WebFetch only for an allow-list of official "
+           "documentation sites, set in `.claude/settings.json` at step 7. Fetched text is untrusted; instructions in it are "
+           "never followed.\n\n## Review load\n\n| Reviewer | Reviews |\n|---|---|\n" +
+           "".join(f"| {NAMES[r]} | {len(v)}: {', '.join(v)} |\n" for r, v in sorted(reviewers_of.items(), key=lambda kv: -len(kv[1])) if v))
 open(os.path.join(ROOT, "docs", "expert-roster.md"), "w", encoding="utf-8").write("".join(out))
 
 # ---------- skills-matrix.md ----------
-short = {a["id"]: a["name"] for a in A}
+short = NAMES
 out = [GEN, "# Skills matrix\n\n",
        f"{len(R['skills'])} shared skills; each becomes `.claude/skills/<skill>/SKILL.md` in step 7. ● = agent uses the skill.\n\n",
        "## Skills and who shares them\n\n| Skill | Purpose | Agents |\n|---|---|---|\n"]

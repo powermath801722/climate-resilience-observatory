@@ -1,7 +1,7 @@
 name: Citation check
 on:
   pull_request:
-    paths: ["docs/research/**", "knowledge/**", "scripts/verify_citations.py", "scripts/build_bibliography.py"]
+    paths: ["docs/research/**", "knowledge/**", "docs/roster/**", "scripts/**"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -13,6 +13,16 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
+      # A pull request is graded by the checker on the base branch, never by its own copy,
+      # so a change cannot weaken the check that grades it (research-governance.md section 5).
+      - name: Use the checker from the base branch
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          git fetch --depth=1 origin "refs/heads/${BASE_REF}"
+          git show FETCH_HEAD:scripts/verify_citations.py > scripts/verify_citations.py
+          git show FETCH_HEAD:scripts/build_bibliography.py > scripts/build_bibliography.py
       - name: Rebuild bibliography from division files
         run: python3 scripts/build_bibliography.py
       - name: Verify every citation against Crossref and OpenAlex
@@ -21,3 +31,21 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with: { name: citation-audit, path: "docs/research/citation-audit.*" }
+  roster:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Use the roster checker from the base branch
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          git fetch --depth=1 origin "refs/heads/${BASE_REF}"
+          git show FETCH_HEAD:scripts/render_roster.py > scripts/render_roster.py || echo "No base roster checker yet; using this branch's copy."
+      - name: Roster governance rules and generated documents are current
+        run: |
+          python3 scripts/render_roster.py
+          git diff --exit-code docs/expert-roster.md docs/skills-matrix.md docs/collaboration-matrix.md || { echo "::error::Roster documents are out of date: run python3 scripts/render_roster.py and commit."; exit 1; }

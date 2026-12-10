@@ -61,10 +61,16 @@ sections of every division dossier. The methodology auditor enforces it; a viola
 
 ## 5. Evidence grading
 
-The Observatory uses **GRADE-style certainty** (high, moderate, low, very low), starting observational evidence at *low* and
-rating up only for large effects, dose-response or bias towards the null; risk of bias is assessed with ROBINS-E. Because the
-Navigation Guide starts observational studies at *moderate*, grades are not comparable with sources that use it; the app says
-which framework produced each grade.
+Same rule as `docs/research-governance.md` §2:
+
+- GRADE-style certainty: high, moderate, low, very low. Risk of bias assessed with ROBINS-E.
+- Randomised evidence starts at **high**. All non-randomised evidence starts at **low**; a well-designed quasi-experiment
+  (difference-in-differences, interrupted time series with a control, regression discontinuity, synthetic control) may be
+  rated up to **moderate**, with the reason recorded.
+- **Modelled or simulated effects are never graded above low** as evidence of a real-world outcome, and always carry the tag
+  "modelled" with the place modelled.
+- Because the Navigation Guide starts observational studies at moderate, grades from sources that use it are not comparable;
+  the app says which framework produced each grade.
 
 ## 6. Communicating uncertainty
 

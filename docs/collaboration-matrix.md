@@ -8,32 +8,33 @@ Every hand-off goes through the orchestrator: an expert returns its output to Ka
 
 | Agent | Reviewed by | Reviews |
 |---|---|---|
-| Kai `orchestrator` | Miriam, Rowan | Rowan |
-| Ada `agent-builder` | Vera, Quinn | - |
-| Miriam `research-director` | Ingrid | Kai, Ingrid, Wren |
-| Ingrid `methodology-auditor` | Miriam | Miriam, Cyrus, Leila, Tomas, Imani, Ruth, Nadia, Oren, Hugo, Theo, Margo |
-| Rowan `software-architect` | Vera, Kai | Kai, Vera, Nico |
-| Vera `security-engineer` | Rowan, Quinn | Ada, Rowan, Dev, Pip, Sol, Ezra, Nico, Quinn |
-| Cyrus `climatologist` | Leila, Ingrid | Leila |
-| Leila `heat-stress-scientist` | Cyrus, Ruth, Ingrid | Cyrus |
-| Tomas `urban-climatologist` | Priya, Ingrid | Priya, Oren |
-| Priya `remote-sensing-specialist` | Tomas, Theo | Tomas, Dev |
-| Imani `environmental-justice-researcher` | Theo, Ingrid | - |
-| Ruth `environmental-epidemiologist` | Theo, Ingrid | Leila |
-| Nadia `economics-policy-researcher` | Theo, Ingrid | Hugo |
-| Oren `urban-ecologist` | Tomas, Ingrid | - |
-| Hugo `infrastructure-resilience-engineer` | Nadia, Ingrid | - |
-| Theo `statistician` | Ingrid | Priya, Imani, Ruth, Nadia |
+| Kai `orchestrator` | Miriam, Project owner | Rowan |
+| Ada `agent-builder` | Vera, Quinn, Project owner | - |
+| Miriam `research-director` | Ingrid, Ruth | Kai |
+| Ingrid `methodology-auditor` | Project owner | Miriam, Cyrus, Leila, Tomas, Priya, Imani, Ruth, Nadia, Amara, Oren, Hugo, Theo, Margo |
+| Rowan `software-architect` | Vera, Kai | Nico |
+| Vera `security-engineer` | Project owner | Ada, Rowan, Dev, Pip, Sol, Ezra, Nico, Quinn |
+| Cyrus `climatologist` | Leila, Theo, Ingrid | Priya |
+| Leila `heat-stress-scientist` | Tomas, Theo, Ingrid | Cyrus, Ruth, Hugo |
+| Tomas `urban-climatologist` | Priya, Theo, Ingrid | Leila, Oren |
+| Priya `remote-sensing-specialist` | Cyrus, Theo, Ingrid | Tomas, Dev |
+| Imani `environmental-justice-researcher` | Ruth, Theo, Ingrid | - |
+| Ruth `environmental-epidemiologist` | Leila, Theo, Ingrid | Miriam, Imani, Amara, Hugo |
+| Nadia `environmental-economist` | Amara, Theo, Ingrid | - |
+| Amara `policy-programme-researcher` | Ruth, Theo, Ingrid | Nadia |
+| Oren `urban-ecologist` | Tomas, Theo, Ingrid | - |
+| Hugo `infrastructure-resilience-engineer` | Leila, Ruth, Theo, Ingrid | - |
+| Theo `statistician` | Ingrid | Cyrus, Leila, Tomas, Priya, Imani, Ruth, Nadia, Amara, Oren, Hugo |
 | Margo `evidence-librarian` | Ingrid | - |
 | Dev `data-pipeline-engineer` | Priya, Vera | - |
 | Juno `geospatial-viz-engineer` | Sable, Quinn | - |
 | Pip `pwa-mobile-engineer` | Vera, Quinn | - |
-| Sol `supabase-auth-engineer` | Vera | - |
+| Sol `supabase-auth-engineer` | Vera, Quinn | - |
 | Ezra `agent-console-engineer` | Vera, Quinn | - |
 | Nico `netlify-engineer` | Vera, Rowan | - |
-| Quinn `qa-accessibility-engineer` | Vera | Ada, Vera, Juno, Pip, Ezra, Sable |
-| Sable `ui-designer-apple-liquid-glass` | Wren, Quinn | Juno, Wren |
-| Wren `ux-designer-apple-hig` | Sable, Miriam | Sable |
+| Quinn `qa-accessibility-engineer` | Vera | Ada, Juno, Pip, Sol, Ezra, Sable, Wren |
+| Sable `ui-designer-apple-liquid-glass` | Wren, Quinn | Juno |
+| Wren `ux-designer-apple-hig` | Quinn | Sable |
 
 ## Standard hand-off chains
 

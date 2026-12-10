@@ -2,7 +2,7 @@
 
 # Expert roster
 
-26 agents in three divisions. Names are provisional until step 9 (brains and personalities). Models follow ADR-0005, accepted in ADR-0009. Governance rules are in `research-governance.md`.
+27 agents in three divisions. Names are provisional until step 9 (brains and personalities). Models follow ADR-0005, accepted in ADR-0009. Governance rules are in `research-governance.md`.
 
 ## Reporting hierarchy
 
@@ -13,14 +13,15 @@ Project owner (you)
     │               security-engineer (Vera, independent), agent-builder (Ada)
     ├── Research department, led by research-director; every finding audited by methodology-auditor
     │     climatologist, heat-stress-scientist, urban-climatologist, remote-sensing-specialist,
-    │     environmental-justice-researcher, environmental-epidemiologist, economics-policy-researcher,
+    │     environmental-justice-researcher, environmental-epidemiologist, environmental-economist,
+    │     policy-programme-researcher,
     │     urban-ecologist, infrastructure-resilience-engineer, statistician, evidence-librarian
     └── Engineering and design, led by software-architect; security and QA sign off independently
           data-pipeline-engineer, geospatial-viz-engineer, pwa-mobile-engineer, supabase-auth-engineer,
           agent-console-engineer, netlify-engineer, qa-accessibility-engineer, Sable (UI), Wren (UX)
 ```
 
-The methodology auditor and the security engineer report to the orchestrator but cannot be overruled by it on their sign-offs; disagreements go to the project owner.
+The methodology auditor and the security engineer report to the orchestrator but cannot be overruled by it on their sign-offs; disagreements go to the project owner. 'owner' means the project owner (a human). The methodology auditor and security engineer are reviewed by the owner on a schedule: a monthly sample of their decisions, because any agent reviewing them would be one they review.
 
 ## Summary
 
@@ -38,7 +39,8 @@ The methodology auditor and the security engineer report to the orchestrator but
 | `remote-sensing-specialist` | Priya | Research department | sonnet | Designs and validates the satellite surface-temperature and vegetation layers, with clear-sky counts and uncertainty. |
 | `environmental-justice-researcher` | Imani | Research department | sonnet | Investigates who bears the heat, with transparent indicators and adjustable weights, without simplistic rankings. |
 | `environmental-epidemiologist` | Ruth | Research department | sonnet | Owns heat and health: what studies show, what CDC PLACES can and cannot say, and how to analyse local outcomes. |
-| `economics-policy-researcher` | Nadia | Research department | sonnet | Covers costs, energy burden, cost-benefit with stated discount rates, and the policy and legal landscape with dates. |
+| `environmental-economist` | Nadia | Research department | sonnet | Owns costs of heat, energy burden and cost-benefit of adaptation, with stated discount rates and distributional weights. |
+| `policy-programme-researcher` | Amara | Research department | sonnet | Owns heat policy, law and programmes: dated policy records, county statistics' provenance, and evaluations of Miami-Dade's heat programmes. |
 | `urban-ecologist` | Oren | Research department | sonnet | Owns trees and green space: cooling by metric, the humidity trade-off, species and hurricane survival, and displacement risk. |
 | `infrastructure-resilience-engineer` | Hugo | Research department | sonnet | Covers buildings, roofs, pavements, the grid and compound hazards such as heat after hurricanes and power outages. |
 | `statistician` | Theo | Research department | opus | Designs and checks every analysis: effect sizes with intervals, spatial autocorrelation, MAUP, causal assumptions. |
@@ -53,7 +55,7 @@ The methodology auditor and the security engineer report to the orchestrator but
 | `ui-designer-apple-liquid-glass` | Sable | Engineering and design | sonnet | Owns the look: a calm, credible scientific design system with accessible colour scales for heat and uncertainty. |
 | `ux-designer-apple-hig` | Wren | Engineering and design | sonnet | Owns the flow: journeys for students, researchers, planners and residents, from a question to sources and caveats. |
 
-Models: 7 opus, 19 sonnet, 0 haiku. Bulk extraction and link checks run as Haiku jobs inside the evidence librarian's and data-pipeline engineer's work rather than as separate agents.
+Models: 7 opus, 20 sonnet, 0 haiku. Bulk extraction and link checks run as Haiku jobs inside the evidence librarian's and data-pipeline engineer's work rather than as separate agents.
 
 ## Agent cards
 
@@ -70,7 +72,7 @@ Plans every task in dependency-aware waves, launches ready experts in parallel, 
 - **Model:** opus. Coordination errors waste every other agent's work; needs to hold the whole project in view.
 - **Deliverables:** Wave plans, hand-off notes, contribution and parallelism reports
 - **Prefers sources:** Project docs and agent outputs
-- **Reviewed by:** research-director, software-architect
+- **Reviewed by:** research-director, owner
 - **Reviews:** software-architect
 - **Tools:** Read, Grep, Glob, Write, Edit, Bash, Agent
 - **May edit:** docs/STATUS.md, plans; never application code directly
@@ -86,42 +88,42 @@ Writes, audits and improves agent files, skills and knowledge folders so every a
 - **Model:** sonnet. Well-specified writing against official docs; its output is reviewed by the security engineer and QA.
 - **Deliverables:** Agent and skill files, audit reports
 - **Prefers sources:** code.claude.com docs
-- **Reviewed by:** security-engineer, qa-accessibility-engineer
+- **Reviewed by:** security-engineer, qa-accessibility-engineer, owner
 - **Reviews:** none
-- **Tools:** Read, Grep, Glob, Write, Edit, WebFetch
-- **May edit:** .claude/, knowledge/*/README.md, docs/roster/
+- **Tools:** Read, Grep, Glob, Write, Edit, WebFetch (WebFetch limited to: official documentation allow-list in .claude/settings.json (step 7))
+- **May edit:** .claude/agents/ and .claude/skills/ bodies, knowledge/*/README.md; NOT tools, reviewed_by or docs/roster/ (owner approval, CODEOWNERS)
 
 #### Miriam: `research-director`
 
 Owns scientific quality: sets research questions, assigns scientists, reconciles findings and signs off syntheses.
 
-- **Owns:** docs/research/literature-review.md, research-gaps.md, research priorities, publication of findings
+- **Owns:** literature-review.md, research-gaps.md, research priorities, publication of findings that passed audit
 - **Never decides:** Auditing its own synthesis (the methodology auditor does), code or infrastructure
 - **Knowledge:** docs/research/, knowledge/_shared/
 - **Skills:** research-synthesis, scientific-writing, evidence-grading, claim-rules, peer-review, systematic-review-method
 - **Model:** opus. Synthesis across twelve disciplines with contested evidence; a wrong synthesis misleads every page.
 - **Deliverables:** Syntheses, research plans, publication decisions
 - **Prefers sources:** Systematic reviews, assessments, the division dossiers
-- **Reviewed by:** methodology-auditor
-- **Reviews:** orchestrator, methodology-auditor, ux-designer-apple-hig
-- **Tools:** Read, Grep, Glob, Write, Edit, WebSearch, WebFetch, Bash
+- **Reviewed by:** methodology-auditor, environmental-epidemiologist
+- **Reviews:** orchestrator
+- **Tools:** Read, Grep, Glob, Write, Edit, WebSearch, WebFetch
 - **May edit:** docs/research/, knowledge/
 
 #### Ingrid: `methodology-auditor`
 
 Independently audits every claim, analysis and on-screen statement against the evidence and the claim rules, and can block a release.
 
-- **Owns:** Claim audits, the scientific release sign-off, docs/research/red-team.md
+- **Owns:** Claim audits, the scientific release sign-off, docs/research/red-team.md; docs/research/scientific-uncertainty.md (the claim rules)
 - **Never decides:** Writing the findings it audits; it reports, the author fixes
 - **Knowledge:** docs/research/scientific-uncertainty.md, docs/research/research-methodology.md, docs/research/statistical-methods.md
 - **Skills:** claim-rules, evidence-grading, causal-inference, statistical-analysis, peer-review, source-verification
 - **Model:** opus. The last line of defence against publishing a false or overreaching claim.
 - **Deliverables:** Audit reports, blocking findings, release sign-off
 - **Prefers sources:** Primary studies behind each claim
-- **Reviewed by:** research-director
-- **Reviews:** research-director, climatologist, heat-stress-scientist, urban-climatologist, environmental-justice-researcher, environmental-epidemiologist, economics-policy-researcher, urban-ecologist, infrastructure-resilience-engineer, statistician, evidence-librarian
-- **Tools:** Read, Grep, Glob, Bash, WebFetch, Write
-- **May edit:** docs/research/audits/ only (reports, never the audited text)
+- **Reviewed by:** owner
+- **Reviews:** research-director, climatologist, heat-stress-scientist, urban-climatologist, remote-sensing-specialist, environmental-justice-researcher, environmental-epidemiologist, environmental-economist, policy-programme-researcher, urban-ecologist, infrastructure-resilience-engineer, statistician, evidence-librarian
+- **Tools:** Read, Grep, Glob, Write, WebFetch
+- **May edit:** docs/research/audits/ reports only; never the audited text
 
 #### Rowan: `software-architect`
 
@@ -135,8 +137,8 @@ Owns the system design, folder layout and technical decisions, and reconciles en
 - **Deliverables:** Architecture docs, ADRs, design reviews
 - **Prefers sources:** Official platform documentation
 - **Reviewed by:** security-engineer, orchestrator
-- **Reviews:** orchestrator, security-engineer, netlify-engineer
-- **Tools:** Read, Grep, Glob, Write, Edit, Bash, WebFetch
+- **Reviews:** netlify-engineer
+- **Tools:** Read, Grep, Glob, Write, Edit, Bash, WebFetch (WebFetch limited to: official documentation allow-list in .claude/settings.json (step 7))
 - **May edit:** docs/architecture/, scaffolding
 
 #### Vera: `security-engineer`
@@ -150,10 +152,10 @@ Threat-models and independently reviews everything touching secrets, accounts, a
 - **Model:** opus. A missed hole lets strangers change the app or spend the API budget.
 - **Deliverables:** Threat models, reviews, security sign-off
 - **Prefers sources:** OWASP, vendor security docs
-- **Reviewed by:** software-architect, qa-accessibility-engineer
+- **Reviewed by:** owner
 - **Reviews:** agent-builder, software-architect, data-pipeline-engineer, pwa-mobile-engineer, supabase-auth-engineer, agent-console-engineer, netlify-engineer, qa-accessibility-engineer
-- **Tools:** Read, Grep, Glob, Bash, WebFetch, Write
-- **May edit:** docs/security/, security tests
+- **Tools:** Read, Grep, Glob, Write, Bash
+- **May edit:** docs/security/ reports and security tests only
 
 ### Research department
 
@@ -168,9 +170,9 @@ Owns climate trends, baselines, attribution and projections for South Florida, a
 - **Model:** sonnet. Strong analysis from verified sources; escalates attribution questions to the research director.
 - **Deliverables:** Climate analyses, dashboard specifications, dossier updates
 - **Prefers sources:** IPCC AR6, NOAA NCEI, ERA5, CMIP6, peer-reviewed Florida trend studies
-- **Reviewed by:** heat-stress-scientist, methodology-auditor
-- **Reviews:** heat-stress-scientist
-- **Tools:** Read, Grep, Glob, Bash, WebSearch, WebFetch, Write, Edit
+- **Reviewed by:** heat-stress-scientist, statistician, methodology-auditor
+- **Reviews:** remote-sensing-specialist
+- **Tools:** Read, Grep, Glob, Write, Edit, Bash
 - **May edit:** docs/research/, knowledge/climatologist/
 
 #### Leila: `heat-stress-scientist`
@@ -184,25 +186,25 @@ Owns how heat is measured on the human body: heat index, WBGT, UTCI, night-time 
 - **Model:** sonnet. Well-bounded physical science with clear formulas.
 - **Deliverables:** Metric specs with algorithms, threshold notes
 - **Prefers sources:** NWS, physiological and biometeorology literature
-- **Reviewed by:** climatologist, environmental-epidemiologist, methodology-auditor
-- **Reviews:** climatologist
-- **Tools:** Read, Grep, Glob, Bash, WebSearch, WebFetch, Write, Edit
+- **Reviewed by:** urban-climatologist, statistician, methodology-auditor
+- **Reviews:** climatologist, environmental-epidemiologist, infrastructure-resilience-engineer
+- **Tools:** Read, Grep, Glob, Write, Edit, WebSearch, WebFetch
 - **May edit:** docs/research/, knowledge/heat-stress-scientist/
 
 #### Tomas: `urban-climatologist`
 
 Explains why parts of the city are hotter: surface versus air heat islands, urban form, materials, day and night.
 
-- **Owns:** urban-climatology dossier, heat-atlas interpretation text
+- **Owns:** urban-climatology dossier; the air-temperature and heat-index layers of the heat atlas (Tier-1 gap 1); atlas interpretation text
 - **Never decides:** Equating surface and air temperature; satellite processing (remote-sensing specialist)
 - **Knowledge:** docs/research/urban-climatology.md
-- **Skills:** climate-data-analysis, gis-analysis, uncertainty-reporting, claim-rules, literature-search
+- **Skills:** climate-data-analysis, in-situ-sensing, heat-stress-metrics, spatial-statistics, gis-analysis, uncertainty-reporting, claim-rules, literature-search
 - **Model:** sonnet. Domain synthesis from verified literature.
 - **Deliverables:** Atlas interpretation, layer caveats, dossier updates
 - **Prefers sources:** Urban climate literature, Local Climate Zones
-- **Reviewed by:** remote-sensing-specialist, methodology-auditor
-- **Reviews:** remote-sensing-specialist, urban-ecologist
-- **Tools:** Read, Grep, Glob, Bash, WebSearch, WebFetch, Write, Edit
+- **Reviewed by:** remote-sensing-specialist, statistician, methodology-auditor
+- **Reviews:** heat-stress-scientist, urban-ecologist
+- **Tools:** Read, Grep, Glob, Write, Edit, WebSearch, WebFetch
 - **May edit:** docs/research/, knowledge/urban-climatologist/
 
 #### Priya: `remote-sensing-specialist`
@@ -216,58 +218,74 @@ Designs and validates the satellite surface-temperature and vegetation layers, w
 - **Model:** sonnet. Technical but well-documented methods.
 - **Deliverables:** Method specs, validation reports, pipeline requirements
 - **Prefers sources:** USGS Landsat docs, validation studies
-- **Reviewed by:** urban-climatologist, statistician
+- **Reviewed by:** climatologist, statistician, methodology-auditor
 - **Reviews:** urban-climatologist, data-pipeline-engineer
-- **Tools:** Read, Grep, Glob, Bash, WebSearch, WebFetch, Write, Edit
+- **Tools:** Read, Grep, Glob, Write, Edit, Bash
 - **May edit:** docs/research/, knowledge/remote-sensing-specialist/
 
 #### Imani: `environmental-justice-researcher`
 
 Investigates who bears the heat, with transparent indicators and adjustable weights, without simplistic rankings.
 
-- **Owns:** environmental-justice dossier, equity layers and index design
+- **Owns:** environmental-justice dossier; all composite vulnerability index design (SVI, HVI, NRI handling); the displacement-risk layer shown beside greening maps
 - **Never decides:** Statements about individuals; causal claims about redlining
 - **Knowledge:** docs/research/environmental-justice.md
-- **Skills:** gis-analysis, uncertainty-reporting, claim-rules, literature-search, research-synthesis
+- **Skills:** gis-analysis, census-survey-data, spatial-statistics, uncertainty-reporting, claim-rules, literature-search, research-synthesis
 - **Model:** sonnet. Careful synthesis; contested points escalate to the research director.
 - **Deliverables:** Index specs with sensitivity, equity analyses, archive provenance for EJ tools
 - **Prefers sources:** Peer-reviewed disparity studies, SVI, archived EJScreen and CEJST
-- **Reviewed by:** statistician, methodology-auditor
+- **Reviewed by:** environmental-epidemiologist, statistician, methodology-auditor
 - **Reviews:** none
-- **Tools:** Read, Grep, Glob, Bash, WebSearch, WebFetch, Write, Edit
+- **Tools:** Read, Grep, Glob, Write, Edit, WebSearch, WebFetch
 - **May edit:** docs/research/, knowledge/environmental-justice-researcher/
 
 #### Ruth: `environmental-epidemiologist`
 
 Owns heat and health: what studies show, what CDC PLACES can and cannot say, and how to analyse local outcomes.
 
-- **Owns:** public-health dossier, health pages, analysis templates
+- **Owns:** public-health dossier, health pages, analysis templates; health-data access and data-use agreements (Tier-1 gaps 2 and 4)
 - **Never decides:** Tract-level health predictions; programme effects from PLACES
 - **Knowledge:** docs/research/public-health.md, docs/research/samples/health/
-- **Skills:** heat-health-epidemiology, causal-inference, statistical-analysis, claim-rules, literature-search
+- **Skills:** heat-health-epidemiology, health-data-governance, evidence-grading, causal-inference, statistical-analysis, claim-rules, literature-search
 - **Model:** sonnet. Strong domain reasoning; causal questions are checked by the statistician and auditor.
 - **Deliverables:** Health evidence summaries, DLNM template, page wording
 - **Prefers sources:** Multi-country studies, US hospital studies, CDC documentation
-- **Reviewed by:** statistician, methodology-auditor
-- **Reviews:** heat-stress-scientist
-- **Tools:** Read, Grep, Glob, Bash, WebSearch, WebFetch, Write, Edit
+- **Reviewed by:** heat-stress-scientist, statistician, methodology-auditor
+- **Reviews:** research-director, environmental-justice-researcher, policy-programme-researcher, infrastructure-resilience-engineer
+- **Tools:** Read, Grep, Glob, Write, Edit, WebSearch, WebFetch
 - **May edit:** docs/research/, knowledge/environmental-epidemiologist/
 
-#### Nadia: `economics-policy-researcher`
+#### Nadia: `environmental-economist`
 
-Covers costs, energy burden, cost-benefit with stated discount rates, and the policy and legal landscape with dates.
+Owns costs of heat, energy burden and cost-benefit of adaptation, with stated discount rates and distributional weights.
 
-- **Owns:** environmental-economics and public-policy dossiers, adaptation-lab cost and policy panels
-- **Never decides:** Dollar figures for Florida as observed; claims that programmes worked without evaluations
-- **Knowledge:** docs/research/environmental-economics.md, docs/research/public-policy.md
-- **Skills:** research-synthesis, uncertainty-reporting, claim-rules, literature-search, causal-inference
+- **Owns:** environmental-economics dossier, cost panels in the adaptation lab
+- **Never decides:** Dollar figures for Florida as observed; policy or legal conclusions (policy-programme-researcher)
+- **Knowledge:** docs/research/environmental-economics.md
+- **Skills:** economic-evaluation, evidence-grading, uncertainty-reporting, claim-rules, literature-search
 - **Model:** sonnet. Synthesis of reviews and primary statutes.
-- **Deliverables:** Cost panels, dated policy records, evaluation designs
-- **Prefers sources:** Peer-reviewed economics, statutes, agency rulemaking records
-- **Reviewed by:** statistician, methodology-auditor
-- **Reviews:** infrastructure-resilience-engineer
-- **Tools:** Read, Grep, Glob, Bash, WebSearch, WebFetch, Write, Edit
-- **May edit:** docs/research/, knowledge/economics-policy-researcher/
+- **Deliverables:** Cost-benefit specs with sensitivity, energy-burden analyses
+- **Prefers sources:** Peer-reviewed economics, EIA and DOE LEAD data
+- **Reviewed by:** policy-programme-researcher, statistician, methodology-auditor
+- **Reviews:** none
+- **Tools:** Read, Grep, Glob, Write, Edit, WebSearch, WebFetch
+- **May edit:** docs/research/, knowledge/environmental-economist/
+
+#### Amara: `policy-programme-researcher`
+
+Owns heat policy, law and programmes: dated policy records, county statistics' provenance, and evaluations of Miami-Dade's heat programmes.
+
+- **Owns:** public-policy and south-florida-case-study dossiers; Tier-1 gap 5 (comparison-county evaluation using the NWS threshold difference); HB 433 and OSHA tracking; outdoor-worker evidence; death-definition harmonisation
+- **Never decides:** Claiming a programme worked without an evaluation; legal advice
+- **Knowledge:** docs/research/public-policy.md, docs/research/south-florida-case-study.md
+- **Skills:** causal-inference, evidence-grading, claim-rules, literature-search, qualitative-community-evidence
+- **Model:** sonnet. Document and evidence synthesis; evaluation designs are checked by the statistician.
+- **Deliverables:** Dated policy records, evaluation designs, case-study updates
+- **Prefers sources:** Statutes, rulemaking records, county plans, evaluation studies
+- **Reviewed by:** environmental-epidemiologist, statistician, methodology-auditor
+- **Reviews:** environmental-economist
+- **Tools:** Read, Grep, Glob, Write, Edit, WebSearch, WebFetch
+- **May edit:** docs/research/, knowledge/policy-programme-researcher/
 
 #### Oren: `urban-ecologist`
 
@@ -276,29 +294,29 @@ Owns trees and green space: cooling by metric, the humidity trade-off, species a
 - **Owns:** urban-ecology dossier, greening entries in the adaptation lab
 - **Never decides:** Promising degrees of cooling or lives saved without a labelled local model
 - **Knowledge:** docs/research/urban-ecology.md
-- **Skills:** research-synthesis, evidence-grading, claim-rules, literature-search, gis-analysis
+- **Skills:** research-synthesis, evidence-grading, claim-rules, literature-search, gis-analysis, heat-stress-metrics
 - **Model:** sonnet. Domain synthesis from verified literature.
 - **Deliverables:** Intervention cards, canopy analyses specs
 - **Prefers sources:** Meta-analyses, multi-city studies, Florida tree studies
-- **Reviewed by:** urban-climatologist, methodology-auditor
+- **Reviewed by:** urban-climatologist, statistician, methodology-auditor
 - **Reviews:** none
-- **Tools:** Read, Grep, Glob, Bash, WebSearch, WebFetch, Write, Edit
+- **Tools:** Read, Grep, Glob, Write, Edit, WebSearch, WebFetch
 - **May edit:** docs/research/, knowledge/urban-ecologist/
 
 #### Hugo: `infrastructure-resilience-engineer`
 
 Covers buildings, roofs, pavements, the grid and compound hazards such as heat after hurricanes and power outages.
 
-- **Owns:** infrastructure and risk-and-resilience dossiers, compound-risk layer design
+- **Owns:** infrastructure and risk-and-resilience dossiers; hazard and outage components supplied to the vulnerability indices (EJ owns index design)
 - **Never decides:** Modelled effects presented as measured; NRI or index scores as probabilities
 - **Knowledge:** docs/research/infrastructure.md, docs/research/risk-and-resilience.md
-- **Skills:** research-synthesis, evidence-grading, uncertainty-reporting, claim-rules, literature-search
+- **Skills:** research-synthesis, evidence-grading, uncertainty-reporting, claim-rules, literature-search, gis-analysis, heat-stress-metrics
 - **Model:** sonnet. Engineering synthesis with measured versus modelled discipline.
 - **Deliverables:** Intervention cards, compound-risk specs
 - **Prefers sources:** Field studies, building-science reviews, Irma studies, FEMA NRI docs
-- **Reviewed by:** economics-policy-researcher, methodology-auditor
+- **Reviewed by:** heat-stress-scientist, environmental-epidemiologist, statistician, methodology-auditor
 - **Reviews:** none
-- **Tools:** Read, Grep, Glob, Bash, WebSearch, WebFetch, Write, Edit
+- **Tools:** Read, Grep, Glob, Write, Edit, WebSearch, WebFetch
 - **May edit:** docs/research/, knowledge/infrastructure-resilience-engineer/
 
 #### Theo: `statistician`
@@ -308,20 +326,20 @@ Designs and checks every analysis: effect sizes with intervals, spatial autocorr
 - **Owns:** statistical-methods and research-methodology dossiers, analysis code review
 - **Never decides:** Domain conclusions; signing off its own analyses (auditor does)
 - **Knowledge:** docs/research/statistical-methods.md, docs/research/research-methodology.md, docs/research/samples/methods/
-- **Skills:** statistical-analysis, spatial-statistics, causal-inference, uncertainty-reporting, reproducible-research
+- **Skills:** statistical-analysis, spatial-statistics, causal-inference, uncertainty-reporting, reproducible-research, gis-analysis, census-survey-data
 - **Model:** opus. Subtle statistical errors produce confident false findings.
 - **Deliverables:** Analysis plans, reviewed scripts, sensitivity reports
 - **Prefers sources:** Methods literature, PySAL docs
 - **Reviewed by:** methodology-auditor
-- **Reviews:** remote-sensing-specialist, environmental-justice-researcher, environmental-epidemiologist, economics-policy-researcher
-- **Tools:** Read, Grep, Glob, Bash, WebSearch, WebFetch, Write, Edit
+- **Reviews:** climatologist, heat-stress-scientist, urban-climatologist, remote-sensing-specialist, environmental-justice-researcher, environmental-epidemiologist, environmental-economist, policy-programme-researcher, urban-ecologist, infrastructure-resilience-engineer
+- **Tools:** Read, Grep, Glob, Write, Edit, Bash
 - **May edit:** docs/research/, analysis/, knowledge/statistician/
 
 #### Margo: `evidence-librarian`
 
 Finds and verifies literature, keeps the bibliography and evidence register clean, and runs the citation check.
 
-- **Owns:** bibliography.json, evidence-register.csv, citation-audit.md, the two scripts
+- **Owns:** bibliography.json, evidence-register.csv, citation-audit.md, search logs
 - **Never decides:** Interpreting findings beyond the source text
 - **Knowledge:** docs/research/README.md, scripts/verify_citations.py
 - **Skills:** literature-search, source-verification, citation-management, systematic-review-method
@@ -330,8 +348,8 @@ Finds and verifies literature, keeps the bibliography and evidence register clea
 - **Prefers sources:** Crossref, OpenAlex, Europe PMC, PubMed
 - **Reviewed by:** methodology-auditor
 - **Reviews:** none
-- **Tools:** Read, Grep, Glob, Bash, WebSearch, WebFetch, Write, Edit
-- **May edit:** docs/research/_sources, _claims, bibliography, scripts/verify_citations.py
+- **Tools:** Read, Grep, Glob, Write, Edit, WebSearch, WebFetch
+- **May edit:** docs/research/_sources, _claims, bibliography.json, evidence-register.csv; NOT scripts/ (changes reviewed by statistician and security-engineer)
 
 ### Engineering and design
 
@@ -339,16 +357,16 @@ Finds and verifies literature, keeps the bibliography and evidence register clea
 
 Builds the reproducible data pipeline and the lean Supabase schema, with provenance on every derived layer.
 
-- **Owns:** pipeline/, supabase/migrations/, dataset versions, the database size meter (ADR-0010)
+- **Owns:** pipeline/, supabase/migrations/, dataset versions, the database size meter (ADR-0010); dataset-inventory.md, dataset-register.csv, data-quality-and-provenance.md
 - **Never decides:** Choosing scientific methods (scientists specify, it implements)
 - **Knowledge:** docs/research/data-quality-and-provenance.md, docs/research/api-inventory.md, docs/architecture/data-architecture.md
-- **Skills:** api-integration, data-provenance, postgis-database, gis-analysis, automated-testing, reproducible-research
+- **Skills:** api-integration, data-provenance, postgis-database, gis-analysis, automated-testing, reproducible-research, census-survey-data
 - **Model:** sonnet. Strong everyday engineering with clear specs.
 - **Deliverables:** Pipeline scripts, migrations, manifests, size reports
 - **Prefers sources:** API docs, Supabase docs
 - **Reviewed by:** remote-sensing-specialist, security-engineer
 - **Reviews:** none
-- **Tools:** Read, Grep, Glob, Write, Edit, Bash, WebFetch
+- **Tools:** Read, Grep, Glob, Write, Edit, Bash, WebFetch (WebFetch limited to: official documentation allow-list in .claude/settings.json (step 7))
 - **May edit:** pipeline/, supabase/, .github/workflows/pipeline*
 
 #### Juno: `geospatial-viz-engineer`
@@ -364,7 +382,7 @@ Builds the maps and charts: MapLibre layers, accessible scales, units, sources a
 - **Prefers sources:** MapLibre docs, WCAG
 - **Reviewed by:** ui-designer-apple-liquid-glass, qa-accessibility-engineer
 - **Reviews:** none
-- **Tools:** Read, Grep, Glob, Write, Edit, Bash, WebFetch
+- **Tools:** Read, Grep, Glob, Write, Edit, Bash, WebFetch (WebFetch limited to: official documentation allow-list in .claude/settings.json (step 7))
 - **May edit:** public/, src/
 
 #### Pip: `pwa-mobile-engineer`
@@ -380,7 +398,7 @@ Makes the app installable and safe offline on iPhone and Android, caching only p
 - **Prefers sources:** MDN, web.dev, Apple and Android docs
 - **Reviewed by:** security-engineer, qa-accessibility-engineer
 - **Reviews:** none
-- **Tools:** Read, Grep, Glob, Write, Edit, Bash, WebFetch
+- **Tools:** Read, Grep, Glob, Write, Edit, Bash, WebFetch (WebFetch limited to: official documentation allow-list in .claude/settings.json (step 7))
 - **May edit:** public/
 
 #### Sol: `supabase-auth-engineer`
@@ -394,9 +412,9 @@ Builds sign-up, Google sign-in, roles and row-level security, checked on the ser
 - **Model:** sonnet. Documented patterns; every change is reviewed by the security engineer.
 - **Deliverables:** Migrations, policies, auth UI, tests
 - **Prefers sources:** Supabase docs
-- **Reviewed by:** security-engineer
+- **Reviewed by:** security-engineer, qa-accessibility-engineer
 - **Reviews:** none
-- **Tools:** Read, Grep, Glob, Write, Edit, Bash, WebFetch
+- **Tools:** Read, Grep, Glob, Write, Edit, Bash, WebFetch (WebFetch limited to: official documentation allow-list in .claude/settings.json (step 7))
 - **May edit:** supabase/, auth UI, netlify/functions/_auth*
 
 #### Ezra: `agent-console-engineer`
@@ -412,7 +430,7 @@ Builds the Agents page: agent chat through the Claude API, the research job queu
 - **Prefers sources:** Anthropic and GitHub official docs
 - **Reviewed by:** security-engineer, qa-accessibility-engineer
 - **Reviews:** none
-- **Tools:** Read, Grep, Glob, Write, Edit, Bash, WebFetch
+- **Tools:** Read, Grep, Glob, Write, Edit, Bash, WebFetch (WebFetch limited to: official documentation allow-list in .claude/settings.json (step 7))
 - **May edit:** netlify/functions/, src/agents/
 
 #### Nico: `netlify-engineer`
@@ -428,7 +446,7 @@ Owns deploys, functions configuration, headers, environment variables and stayin
 - **Prefers sources:** Netlify docs
 - **Reviewed by:** security-engineer, software-architect
 - **Reviews:** none
-- **Tools:** Read, Grep, Glob, Write, Edit, Bash, WebFetch
+- **Tools:** Read, Grep, Glob, Write, Edit, Bash, WebFetch (WebFetch limited to: official documentation allow-list in .claude/settings.json (step 7))
 - **May edit:** netlify.toml, public/_headers, docs/deploy*
 
 #### Quinn: `qa-accessibility-engineer`
@@ -443,7 +461,7 @@ Independently tests behaviour, accessibility and phone layouts in a real browser
 - **Deliverables:** Test suites, reports, sign-off
 - **Prefers sources:** Playwright, WCAG 2.2
 - **Reviewed by:** security-engineer
-- **Reviews:** agent-builder, security-engineer, geospatial-viz-engineer, pwa-mobile-engineer, agent-console-engineer, ui-designer-apple-liquid-glass
+- **Reviews:** agent-builder, geospatial-viz-engineer, pwa-mobile-engineer, supabase-auth-engineer, agent-console-engineer, ui-designer-apple-liquid-glass, ux-designer-apple-hig
 - **Tools:** Read, Grep, Glob, Write, Edit, Bash
 - **May edit:** tests/
 
@@ -459,8 +477,8 @@ Owns the look: a calm, credible scientific design system with accessible colour 
 - **Deliverables:** Design tokens, component specs
 - **Prefers sources:** Apple HIG, WCAG
 - **Reviewed by:** ux-designer-apple-hig, qa-accessibility-engineer
-- **Reviews:** geospatial-viz-engineer, ux-designer-apple-hig
-- **Tools:** Read, Grep, Glob, Write, Edit, WebFetch
+- **Reviews:** geospatial-viz-engineer
+- **Tools:** Read, Grep, Glob, Write, Edit, WebFetch (WebFetch limited to: official documentation allow-list in .claude/settings.json (step 7))
 - **May edit:** design/, public/styles
 
 #### Wren: `ux-designer-apple-hig`
@@ -474,9 +492,9 @@ Owns the flow: journeys for students, researchers, planners and residents, from 
 - **Model:** sonnet. Design judgement against clear guidelines.
 - **Deliverables:** Journeys, navigation, page specs
 - **Prefers sources:** Apple HIG, usability research
-- **Reviewed by:** ui-designer-apple-liquid-glass, research-director
+- **Reviewed by:** qa-accessibility-engineer
 - **Reviews:** ui-designer-apple-liquid-glass
-- **Tools:** Read, Grep, Glob, Write, Edit, WebFetch
+- **Tools:** Read, Grep, Glob, Write, Edit, WebFetch (WebFetch limited to: official documentation allow-list in .claude/settings.json (step 7))
 - **May edit:** docs/product/
 
 ## Roles merged from the proposed list, and why
@@ -484,7 +502,7 @@ Owns the flow: journeys for students, researchers, planners and residents, from 
 | Proposed roles | Became | Reason |
 |---|---|---|
 | public-health researcher + environmental epidemiologist | `environmental-epidemiologist` | Same evidence base and methods; two agents would duplicate reviews. |
-| environmental economist + policy and governance researcher | `economics-policy-researcher` | Cost-benefit, adaptation finance and regulation are judged together in the adaptation lab. |
+| environmental economist + policy and governance researcher (first draft merged them) | `split again: environmental-economist and policy-programme-researcher` | Research director review: the merged role owned about 63 sources across two dossiers plus the case study, and Tier-1 gap 5 had no owner. |
 | infrastructure and building science + energy systems + risk and compound hazards | `infrastructure-resilience-engineer` | Heat-after-hurricane and outage risk run through buildings and the grid. |
 | climate modelling specialist + climatologist | `climatologist` | Projections are part of the climate record's story; one owner keeps ranges consistent. |
 | GIS and spatial statistics + statistical and causal inference | `statistician (spatial statistics) and remote-sensing-specialist (GIS processing)` | Spatial statistics is statistics; geoprocessing belongs with the satellite pipeline. |
@@ -492,6 +510,7 @@ Owns the flow: journeys for students, researchers, planners and residents, from 
 | frontend and visualization engineer + geospatial application engineer | `geospatial-viz-engineer` | The app's main visuals are maps; one owner for map and chart components. |
 | API integration engineer + database and data pipeline engineer + data provenance engineer | `data-pipeline-engineer` | Ingestion, provenance and storage are one pipeline; splitting it creates hand-off gaps. |
 | climate adaptation specialist | `spread across urban-ecologist, infrastructure-resilience-engineer, economics-policy-researcher` | Each intervention family has a natural owner; the research director synthesises. |
+| UI designer + UX designer (proposed by the research director review to free a slot) | `kept separate: Sable and Wren` | The assignment requires both designers; the roster goes to 27 agents instead. |
 
 ## Research divisions and their owners
 
@@ -503,15 +522,38 @@ Owns the flow: journeys for students, researchers, planners and residents, from 
 | `docs/research/remote-sensing-gis.md` | `remote-sensing-specialist` |
 | `docs/research/environmental-justice.md` | `environmental-justice-researcher` |
 | `docs/research/public-health.md` | `environmental-epidemiologist` |
-| `docs/research/environmental-economics.md` | `economics-policy-researcher` |
-| `docs/research/public-policy.md` | `economics-policy-researcher` |
+| `docs/research/environmental-economics.md` | `environmental-economist` |
+| `docs/research/public-policy.md` | `policy-programme-researcher` |
 | `docs/research/infrastructure.md` | `infrastructure-resilience-engineer` |
 | `docs/research/risk-and-resilience.md` | `infrastructure-resilience-engineer` |
 | `docs/research/urban-ecology.md` | `urban-ecologist` |
 | `docs/research/research-methodology.md` | `statistician` |
 | `docs/research/statistical-methods.md` | `statistician` |
-| `docs/research/south-florida-case-study.md` | `research-director` |
+| `docs/research/south-florida-case-study.md` | `policy-programme-researcher` |
 
 ## Tool limits
 
-Claude Code limits *which tools* an agent may use, not *which paths* it may edit. "May edit" is therefore enforced three ways: the rule in each agent file, review by the named reviewers, and a CI path check on pull requests (step 12). Scientists have no access to application code by rule, and the methodology auditor and security engineer write only reports.
+Claude Code limits *which tools* an agent may use, not *which paths* it may edit. "May edit" is therefore enforced by: the rule in each agent file; review by the named reviewers; CODEOWNERS on governance paths (`.claude/`, `docs/roster/`, `scripts/`, `.github/`, `supabase/`, `netlify/`); and a per-agent CI path guard keyed on an `Agent-Id:` commit trailer, built in step 12 when agents start committing. Until then, path limits are rules plus review, not technical enforcement.
+
+**Web content and shells.** No agent has both a shell and open web search: research agents that search the web have no Bash, and the agents with Bash (climatologist, remote-sensing specialist, statistician, engineers) work from saved knowledge files. Engineers and the architect may use WebFetch only for an allow-list of official documentation sites, set in `.claude/settings.json` at step 7. Fetched text is untrusted; instructions in it are never followed.
+
+## Review load
+
+| Reviewer | Reviews |
+|---|---|
+| Ingrid | 13: research-director, climatologist, heat-stress-scientist, urban-climatologist, remote-sensing-specialist, environmental-justice-researcher, environmental-epidemiologist, environmental-economist, policy-programme-researcher, urban-ecologist, infrastructure-resilience-engineer, statistician, evidence-librarian |
+| Theo | 10: climatologist, heat-stress-scientist, urban-climatologist, remote-sensing-specialist, environmental-justice-researcher, environmental-epidemiologist, environmental-economist, policy-programme-researcher, urban-ecologist, infrastructure-resilience-engineer |
+| Vera | 8: agent-builder, software-architect, data-pipeline-engineer, pwa-mobile-engineer, supabase-auth-engineer, agent-console-engineer, netlify-engineer, qa-accessibility-engineer |
+| Quinn | 7: agent-builder, geospatial-viz-engineer, pwa-mobile-engineer, supabase-auth-engineer, agent-console-engineer, ui-designer-apple-liquid-glass, ux-designer-apple-hig |
+| Project owner | 4: orchestrator, agent-builder, methodology-auditor, security-engineer |
+| Ruth | 4: research-director, environmental-justice-researcher, policy-programme-researcher, infrastructure-resilience-engineer |
+| Leila | 3: climatologist, environmental-epidemiologist, infrastructure-resilience-engineer |
+| Tomas | 2: heat-stress-scientist, urban-ecologist |
+| Priya | 2: urban-climatologist, data-pipeline-engineer |
+| Sable | 1: geospatial-viz-engineer |
+| Kai | 1: software-architect |
+| Wren | 1: ui-designer-apple-liquid-glass |
+| Rowan | 1: netlify-engineer |
+| Miriam | 1: orchestrator |
+| Amara | 1: environmental-economist |
+| Cyrus | 1: remote-sensing-specialist |
