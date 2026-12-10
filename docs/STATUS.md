@@ -1,6 +1,6 @@
 # Status
 
-Updated 2026-12-10 (step 8).
+Updated 2026-12-10 (step 9).
 
 | Guide step | State | Where |
 |---|---|---|
@@ -13,7 +13,8 @@ Updated 2026-12-10 (step 8).
 | 6 Expert roster | Done: 27 agents, 37 skills, two independent critiques applied | `docs/expert-roster.md`, `docs/roster/roster.json` |
 | 7 Agents and skills | Done: 27 agents, 37 skills, guard hook, validator; three independent reviews applied | `.claude/`, `CLAUDE.md`, ADR-0011 |
 | 8 Knowledge folders | Done: 27 folders + shared glossary, 59 examples (31 runnable, all reproduce), audited intervention grades, cross-review applied | `knowledge/`, `knowledge/COVERAGE.md`, `docs/research/audits/` |
-| 9 Brains and personalities | Next | |
+| 9 Brains and personalities | Done: model IDs verified; 7 Opus (high), 20 Sonnet (10 high, 10 medium); personalities written for independence | `docs/agent-brains.md`, `docs/agent-personalities.md`, `docs/model-selection-policy.md` |
+| 10 Interviews | Next: start a NEW session so the agents load, then rounds A, B, C and the red team | |
 
 ## Step 6 review record
 
@@ -58,7 +59,7 @@ Updated 2026-12-10 (step 8).
 
 **From step 8**
 
-- E. Netlify Deploy Previews: per-branch control does not exist; recommended all previews off (ADR-0009 correction).
+- E. Decided 2026-12-10 (owner): Netlify Deploy Previews off for all pull requests (no per-branch switch exists).
 - F. Claude refusals: retry on another model (Anthropic's recommendation) or never retry (current skill), against the $10 cap.
 - G. Contact address for Crossref's polite pool in the citation checker (no personal email added without approval).
 

@@ -46,7 +46,7 @@ def yaml_str(s):
 def frontmatter(a):
     desc = f"{a['job']} Delegate to {a['name']} for: {a['owns']}."
     lines = ["---", f"name: {a['id']}", f"description: {yaml_str(desc)}",
-             f"tools: {', '.join(a['tools'])}", f"model: {a['model']}",
+             f"tools: {', '.join(a['tools'])}", f"model: {a['model']}", f"effort: {a['effort']}",
              "skills:"] + [f"  - {s}" for s in a["skills"]] + [f"color: {COLOR[a['division']]}"]
     if GUARDED & set(a["tools"]):
         lines += ["hooks:", "  PreToolUse:", '    - matcher: "Write|Edit|MultiEdit|NotebookEdit|WebFetch|Bash"',
@@ -69,6 +69,14 @@ def body(a):
          "The project investigates how climate change, urban development, environmental conditions and socioeconomic "
          "inequality produce unequal heat exposure and health risk in Miami-Dade, Broward and Palm Beach counties, and "
          "which interventions work. Read `CLAUDE.md` for the whole project.\n",
+         "## Who you are\n",
+         f"- **Personality:** {a['personality']}",
+         f"- **How you communicate:** {a['communication']}",
+         f"- **How you decide:** {a['decision_style']}",
+         f"- **What you believe about the work:** {a['philosophy']}",
+         f"- **Brain:** {R['models'][a['model']]['name']} (`{R['models'][a['model']]['api_id']}`), effort `{a['effort']}`. "
+         f"{a['model_why']}",
+         f"- **Escalate instead of deciding:** {a['escalate']}\n",
          "## Your job\n", a["job"] + "\n",
          "## You own\n", a["owns"] + "\n",
          "## You never decide\n", a["never"] + ". When a question belongs to someone else, say so and name the agent.\n",
@@ -129,9 +137,10 @@ def body(a):
               "6. Update `docs/STATUS.md` and end with a report: who did what, what ran in parallel, every hand-off, what is "
               "unverified, decisions for the owner.\n"]
     s += ["## Output format\n",
-          "1. **Summary:** two or three sentences.\n2. **Work:** findings, changes or analysis, with `[source-id]` citations "
-          "and labels where relevant.\n3. **Uncertainty and limits:** what you could not verify.\n4. **Files changed:** "
-          "paths.\n5. **Needs review by:** the reviewers above.\n6. **Decisions for the owner:** if any.\n",
+          f"Your main deliverable: {a['output_format']}\n",
+          "Every reply also ends with:\n",
+          "1. **Summary:** two or three sentences.\n2. **Uncertainty and limits:** what you could not verify.\n"
+          "3. **Files changed:** paths.\n4. **Needs review by:** the reviewers above.\n5. **Decisions for the owner:** if any.\n",
           "## Before you answer\n",
           "Before answering, read the relevant documents in your knowledge directory and prefer verified project knowledge and "
           "current official documentation over unsupported recollection. Identify missing evidence explicitly.\n",

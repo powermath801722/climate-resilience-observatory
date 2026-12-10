@@ -7,7 +7,7 @@ Status: proposed (2026-12-10). Limits and prices: [platform-limits.md](platform-
 | Environment | Front end + functions | Database | Trigger |
 |---|---|---|---|
 | Local | `netlify dev` | Supabase local (CLI) or a dev project | developer |
-| Preview | Netlify deploy preview per PR (**disabled for `agent/*` branches until secrets can be scoped per context**) | dev Supabase project, publishable key only | PR opened |
+| Preview | Netlify deploy preview per PR (**disabled for all pull requests until secrets can be scoped per context; decided 2026-12-10, ADR-0009**) | dev Supabase project, publishable key only | PR opened |
 | Production | Netlify production deploy of `main` | production Supabase project | merge to `main` |
 
 Supabase Free allows 2 active projects, which covers dev + prod during the build phase; Free projects pause after a week of

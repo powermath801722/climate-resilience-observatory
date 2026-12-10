@@ -19,7 +19,7 @@ Last updated 2026-12-10. Do not paper over these; each names who can resolve it.
 7. **MFA for `super_admin`** (optional per T1). Needs a restrictive `aal2` policy and UI. Resolve: owner and security-engineer.
 8. **Auditing denials.** Should 401/403 on admin routes be written to `audit_log` (tamper-evident) or only counted
    (cheaper, ADR-0010)? Resolve: security-engineer.
-9. **Redirect allow list** for local development port and any future preview contexts (previews are off for `agent/*`).
+9. **Redirect allow list** for local development port and any future preview contexts (Deploy Previews are off for all pull requests, ADR-0009 correction).
    Resolve: netlify-engineer with supabase-auth-engineer.
 
 ## Sources to add (for the evidence librarian)

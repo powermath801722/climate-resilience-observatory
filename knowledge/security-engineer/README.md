@@ -24,7 +24,7 @@ Last updated: 2026-12-10 (step 8).
 | Is this agent over-privileged? | owasp-llm-top10-2025.md (LLM06), permission-audit.md |
 | What may the agent-PR token do? | github-fine-grained-pats.md |
 | Can the browser see this key? What does RLS cover? | supabase-keys-and-rls.md |
-| Why are previews off for agent branches? How do secrets reach functions? | netlify-env-vars.md |
+| Why are Deploy Previews off for all pull requests? How do secrets reach functions? | netlify-env-vars.md |
 | What must the security release sign-off cover? | security-review.md |
 
 Run the guard cases from the repository root:

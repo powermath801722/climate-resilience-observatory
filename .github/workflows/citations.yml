@@ -58,7 +58,8 @@ jobs:
       - name: Roster governance rules and generated documents are current
         run: |
           python3 -I scripts/render_roster.py
-          git diff --exit-code docs/expert-roster.md docs/skills-matrix.md docs/collaboration-matrix.md || { echo "::error::Roster documents are out of date: run python3 scripts/render_roster.py and commit."; exit 1; }
+          python3 -I scripts/build_agents.py
+          git diff --exit-code docs/expert-roster.md docs/skills-matrix.md docs/collaboration-matrix.md docs/agent-brains.md docs/agent-personalities.md .claude/agents/ || { echo "::error::Roster documents are out of date: run python3 scripts/render_roster.py and commit."; exit 1; }
       - name: Agents, skills and guard hook are valid
         run: |
           pip install pyyaml==6.0.2 numpy==2.3.5 pandas==2.3.3

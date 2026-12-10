@@ -70,6 +70,11 @@ for f in files:
         errors.append(f"agent {aid}: unknown tools {sorted(set(tools) - KNOWN_TOOLS)}")
     if fm.get("model") not in ("opus", "sonnet", "haiku", "fable", "inherit") or fm.get("model") != a["model"]:
         errors.append(f"agent {aid}: model {fm.get('model')} invalid or differs from roster")
+    if fm.get("effort") not in ("low", "medium", "high", "xhigh", "max") or fm.get("effort") != a.get("effort"):
+        errors.append(f"agent {aid}: effort {fm.get('effort')!r} invalid or differs from roster")
+    for k in ("personality", "communication", "decision_style", "philosophy", "escalate", "output_format"):
+        if not a.get(k):
+            errors.append(f"agent {aid}: roster has no {k}")
     if fm.get("skills") != a["skills"]:
         errors.append(f"agent {aid}: skills differ from roster")
     if "Agent" in tools and aid != "orchestrator":

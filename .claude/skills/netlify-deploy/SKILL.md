@@ -32,8 +32,8 @@ ADR-0006, ADR-0009.
 4. Rate limits: `config.rateLimit` on `agents-chat` and `jobs` (e.g. `windowSize: 60, windowLimit: 20,
    aggregateBy: ['ip','domain']`).
 5. Secrets: set in the Netlify UI or CLI, never in `netlify.toml` (functions cannot read those). Free and Personal cannot
-   scope variables per deploy context, so **deploy previews stay off for `agent/*` branches** (ADR-0009). Verify after any
-   build-setting change that an `agent/*` PR gets no preview.
+   scope variables per deploy context, so **Deploy Previews stay off for all pull requests** (ADR-0009 correction; Netlify
+   has no per-branch switch). Verify after any build-setting change that no PR gets a preview.
 6. Headers: strict CSP with `connect-src` limited to the Supabase project (Anthropic is never called from the browser),
    `X-Frame-Options: DENY`, `Referrer-Policy: strict-origin-when-cross-origin`. Never cache `/api/*` agent output.
 7. Credits: 20 production deploys use the whole month, so batch small changes into fewer merges. One 15-min background run at

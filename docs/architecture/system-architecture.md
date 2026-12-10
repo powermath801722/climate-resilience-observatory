@@ -161,6 +161,8 @@ climate-resilience-observatory/
    preview of an agent-authored branch runs functions with production secrets. Choose: (a) disable deploy previews for `agent/*`
    branches, (b) move to Pro and scope secrets to production, or (c) keep previews but hold no secrets in functions on previews.
    Recommended: (a) now, (b) later. (security-architecture.md §6)
+   **Decided 2026-12-10 (owner, decision E):** Netlify cannot disable previews per branch, so Deploy Previews are off for all
+   pull requests until secrets can be scoped per context (ADR-0009 correction).
 4. **Supabase plan timing.** Free pauses after a week of inactivity; decide when to move to Pro.
 5. **SMTP provider** for Supabase Auth email.
 6. **Spend ceilings**: Anthropic monthly limit, per-day job budget, max concurrent jobs (defaults proposed in ADR-0006).

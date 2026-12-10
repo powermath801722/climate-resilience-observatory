@@ -21,7 +21,7 @@ related: [knowledge/software-architect/docs/interfaces.md, knowledge/software-ar
 | 0006 | Job queue = Postgres table with leases; bounded Netlify background steps; scheduled dispatcher | Steps <= about 11-12 min, idempotent (`job_id + step`); at-least-once execution |
 | 0007 | Supabase Auth (email via custom SMTP, Google), publishable/secret keys, roles in `user_roles` | Browser gets only the publishable key; every function re-checks the role from the DB; pgTAP RLS tests |
 | 0008 | CI gate: build, unit, pgTAP, Playwright on Chromium and WebKit, axe (WCAG 2.0/2.1 A/AA tags), manifest test, allow-list diff, bundle secret scan | Every PR, agent-authored or not, passes all checks; charts paired with tables |
-| 0009 | Owner decisions: PAT for now, public repo, no previews for `agent/*`, email deferred, $10 Anthropic cap, model tiers | Required reviews cannot be met by the PAT owner; CI is the enforced gate |
+| 0009 | Owner decisions: PAT for now, public repo, Deploy Previews off for all PRs (corrected 2026-12-10), email deferred, $10 Anthropic cap, model tiers | Required reviews cannot be met by the PAT owner; CI is the enforced gate |
 | 0010 | Supabase stays on Free: one project, small relational data only, no tables before step 11 | 500 MB DB, 1 GB storage, 50 MB/file; size checked after each load; alert at 250 MB |
 | 0011 | Agent files generated from the roster; per-agent guard hook; validator with guard tests; amendment adds best-effort shell checks | Never hand-edit `.claude/agents/`; guard covers subagents only, not a plain main session |
 
@@ -38,7 +38,7 @@ related: [knowledge/software-architect/docs/interfaces.md, knowledge/software-ar
    research-governance.md §3 says a human with `reviewer` or `super_admin`. Role names must match before step 11.
 7. **Claims schema vs register:** data-architecture.md `claims` has `confidence` but no `grade`, `grade_framework`,
    `grade_reason`, which the register gained in step 8.
-8. ADR-0001's preview concern was decided in ADR-0009 (no previews for `agent/*`); system-architecture.md §8 still lists it
+8. ADR-0001's preview concern was decided in ADR-0009 (Deploy Previews off for all PRs (corrected 2026-12-10)); system-architecture.md §8 still lists it
    as open. Several §8 items were decided or deferred by ADR-0009.
 
 ## How to change a decision

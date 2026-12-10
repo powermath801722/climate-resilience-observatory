@@ -545,15 +545,15 @@ Claude Code limits *which tools* an agent may use, not *which paths* it may edit
 | Theo | 10: climatologist, heat-stress-scientist, urban-climatologist, remote-sensing-specialist, environmental-justice-researcher, environmental-epidemiologist, environmental-economist, policy-programme-researcher, urban-ecologist, infrastructure-resilience-engineer |
 | Vera | 8: agent-builder, software-architect, data-pipeline-engineer, pwa-mobile-engineer, supabase-auth-engineer, agent-console-engineer, netlify-engineer, qa-accessibility-engineer |
 | Quinn | 7: agent-builder, geospatial-viz-engineer, pwa-mobile-engineer, supabase-auth-engineer, agent-console-engineer, ui-designer-apple-liquid-glass, ux-designer-apple-hig |
-| Ruth | 4: research-director, environmental-justice-researcher, policy-programme-researcher, infrastructure-resilience-engineer |
 | Project owner | 4: orchestrator, agent-builder, methodology-auditor, security-engineer |
+| Ruth | 4: research-director, environmental-justice-researcher, policy-programme-researcher, infrastructure-resilience-engineer |
 | Leila | 3: climatologist, environmental-epidemiologist, infrastructure-resilience-engineer |
-| Priya | 2: urban-climatologist, data-pipeline-engineer |
 | Tomas | 2: heat-stress-scientist, urban-ecologist |
+| Priya | 2: urban-climatologist, data-pipeline-engineer |
+| Cyrus | 1: remote-sensing-specialist |
 | Wren | 1: ui-designer-apple-liquid-glass |
+| Miriam | 1: orchestrator |
 | Amara | 1: environmental-economist |
+| Sable | 1: geospatial-viz-engineer |
 | Rowan | 1: netlify-engineer |
 | Kai | 1: software-architect |
-| Miriam | 1: orchestrator |
-| Sable | 1: geospatial-viz-engineer |
-| Cyrus | 1: remote-sensing-specialist |

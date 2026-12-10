@@ -15,11 +15,12 @@ The standard: answer hard questions accurately, transparently and reproducibly, 
 | `docs/architecture/` | System design, threat model, platform limits, ADRs in `decisions/` |
 | `docs/expert-roster.md`, `docs/skills-matrix.md`, `docs/collaboration-matrix.md` | The team (generated from `docs/roster/roster.json`) |
 | `docs/research-governance.md` | Evidence grading, claim lifecycle, contested findings, release gates |
+| `docs/agent-brains.md`, `docs/agent-personalities.md`, `docs/model-selection-policy.md` | Each agent's model, effort and temperament, and the rules for choosing them |
 | `.claude/agents/` | 27 subagents (generated; do not edit by hand) |
 | `.claude/skills/` | 37 shared skills, preloaded into the agents that list them (owner-only; the agent-builder proposes changes) |
 | `.claude/hooks/agent_guard.py` | Per-agent guard: write paths and web policy from the roster |
 | `knowledge/` | Per-agent knowledge libraries (step 8) |
-| `scripts/` | `build_bibliography.py`, `verify_citations.py`, `render_roster.py`, `build_agents.py`, `validate_agents.py` |
+| `scripts/` | `build_bibliography.py`, `verify_citations.py`, `render_roster.py`, `build_agents.py`, `validate_agents.py`, `validate_knowledge.py` |
 
 ## The team
 

@@ -30,4 +30,4 @@ related: [knowledge/security-engineer/docs/owasp-top10-2025.md, knowledge/securi
 Signed independently of QA and the methodology auditor. Covers: keys (only publishable key in the bundle; secret scan
 clean; legacy keys disabled), roles (server re-check on every privileged route), RLS (enabled + grants + tests on every
 exposed table), agent permissions (permission audit current), approval flow (guarded transition, allow-list, CI, ruleset,
-no `agent/*` previews). Any unverified platform setting is listed in the sign-off.
+Deploy Previews off for all pull requests). Any unverified platform setting is listed in the sign-off.

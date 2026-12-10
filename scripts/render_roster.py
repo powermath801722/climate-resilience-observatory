@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Validate docs/roster/roster.json and render the roster documents.
 
-Writes docs/expert-roster.md, docs/skills-matrix.md and docs/collaboration-matrix.md.
+Writes docs/expert-roster.md, docs/skills-matrix.md, docs/collaboration-matrix.md, docs/agent-brains.md and
+docs/agent-personalities.md.
 Exits 1 if the roster breaks a governance rule:
   * every reviewer is a real agent or "owner" (the human project owner); no agent reviews itself
   * no reciprocal review pairs (A reviews B and B reviews A)
@@ -200,4 +201,42 @@ dependencies listed above.
    until then.
 """)
 open(os.path.join(ROOT, "docs", "collaboration-matrix.md"), "w", encoding="utf-8").write("".join(out))
-print(f"Roster OK: {len(A)} agents, {len(R['skills'])} skills, {len(DIVISION_OWNERS)} divisions owned. Rendered 3 documents.")
+# ---------- agent-brains.md ----------
+M = R.get("models", {})
+out = [GEN, "# Agent brains\n\n",
+       "Which model each agent runs on, at what effort, and why. Policy: `docs/model-selection-policy.md`. Model IDs and prices "
+       f"verified at {R.get('models_verified', 'the Claude models overview')}.\n\n",
+       "In Claude Code the agent file's `model:` alias selects the model; on the Observatory's Agents page the same agent calls "
+       "the Claude API with the matching API ID below.\n\n",
+       "| Model alias | Model | API ID | Price per MTok (in / out) | Default effort |\n|---|---|---|---|---|\n"]
+for k, v in M.items():
+    out.append(f"| `{k}` | {v['name']} | `{v['api_id']}` | {v['price_in_out_per_mtok']} | {v['default_effort']} |\n")
+out.append("\n| Agent | Name | Model | API ID | Effort | Why this model | Personality | Knowledge folder |\n"
+           "|---|---|---|---|---|---|---|---|\n")
+for a in A:
+    out.append(f"| `{a['id']}` | {a['name']} | {a['model']} | `{M.get(a['model'], {}).get('api_id', '?')}` | {a.get('effort', '')} | "
+               f"{a['model_why']} | {a.get('personality', '')} | `knowledge/{a['id']}/` |\n")
+cnt = {}
+for a in A:
+    cnt[(a["model"], a.get("effort"))] = cnt.get((a["model"], a.get("effort")), 0) + 1
+out.append("\n## Distribution\n\n| Model | Effort | Agents |\n|---|---|---:|\n")
+for (m, e), n in sorted(cnt.items()):
+    out.append(f"| {m} | {e} | {n} |\n")
+out.append("\nHaiku 5.5 runs no standing agent. It is used inside Agents-page jobs for bulk extraction, link checks and "
+           "formatting with strict JSON schemas (ADR-0005), where an agent escalates the result to its own model for judgement.\n")
+open(os.path.join(ROOT, "docs", "agent-brains.md"), "w", encoding="utf-8").write("".join(out))
+
+# ---------- agent-personalities.md ----------
+out = [GEN, "# Agent personalities\n\n",
+       "Each agent has a temperament chosen to protect independent judgement: what it is sceptical of, how it decides, and "
+       "when it must escalate instead of agreeing. Agreement for its own sake is a defect.\n"]
+for div in R["divisions"]:
+    out.append(f"\n## {R['divisions'][div]}\n")
+    for a in [x for x in A if x["division"] == div]:
+        out.append(f"\n### {a['name']} (`{a['id']}`)\n\n")
+        out.append(f"- **Personality:** {a.get('personality', '')}\n- **Communication:** {a.get('communication', '')}\n")
+        out.append(f"- **Decisions:** {a.get('decision_style', '')}\n- **Philosophy:** {a.get('philosophy', '')}\n")
+        out.append(f"- **Escalates:** {a.get('escalate', '')}\n- **Output:** {a.get('output_format', '')}\n")
+open(os.path.join(ROOT, "docs", "agent-personalities.md"), "w", encoding="utf-8").write("".join(out))
+
+print(f"Roster OK: {len(A)} agents, {len(R['skills'])} skills, {len(DIVISION_OWNERS)} divisions owned. Rendered 5 documents.")
