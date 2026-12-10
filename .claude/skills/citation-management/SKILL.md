@@ -45,7 +45,7 @@ claim points at a verified source. Edit the per-division inputs; never hand-edit
 - EJScreen and CEJST records point at documented archives and say "frozen copy".
 
 ## Common failure modes
-- Same id, different work across divisions: the merge renames the second to `id-DIVISION`, so the dossier's [id] silently
+- Same id, different work across divisions: `scripts/build_bibliography.py` stops with an error listing the collision; rename one id in its _sources file and its claims, so no dossier [id]
   points at the first work. Choose distinctive ids and check for collisions before merging.
 - A DOI with a `https://doi.org/` prefix in one file and bare in another; the script normalises, but fix the input anyway.
 - Comma-separated source ids inside an unquoted CSV field breaking columns; quote the field or use ";".

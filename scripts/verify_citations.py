@@ -42,7 +42,8 @@ def get_json(url):
             if e.code == 404:
                 return None
             if e.code in (429, 500, 502, 503, 504):
-                time.sleep(2 ** attempt)
+                wait = e.headers.get("Retry-After") if e.headers else None
+                time.sleep(min(float(wait), 60) if wait and wait.replace(".", "", 1).isdigit() else 2 ** attempt)
                 continue
             raise
         except (urllib.error.URLError, TimeoutError):
@@ -134,12 +135,27 @@ def check_doi(it):
         res["problems"].append(f"first author '{fam}' vs registry {families}")
     if any("retract" in f for f in res["flags"]):
         res["status"] = "retracted"
-    elif res["problems"] and it.get("x-audit-note"):
+    elif res["problems"] and it.get("x-audit-note") and set(res["problems"]) <= set(it.get("x-audit-accepts") or []):
+        # A reviewed exception covers only the exact problems a person accepted, never new ones.
         res["status"] = "mismatch_reviewed"
         res["flags"].append("reviewed: " + it["x-audit-note"])
     elif res["problems"]:
         res["status"] = "mismatch"
     return res
+
+
+def check_one(it):
+    if it.get("DOI"):
+        return check_doi(it)
+    if it.get("URL"):
+        code = url_status(it["URL"])
+        ok = isinstance(code, int) and code < 400
+        status = "url_ok" if ok else ("url_unreachable" if not isinstance(code, int) else "url_failed")
+        r = {"id": it["id"], "url": it["URL"], "status": status, "http": code,
+             "problems": [] if ok else [f"URL returned {code}"], "flags": []}
+        time.sleep(PAUSE)
+        return r
+    return {"id": it["id"], "status": "no_identifier", "problems": ["no DOI or URL"], "flags": []}
 
 
 def load_sources(files):
@@ -162,19 +178,12 @@ def main():
     items = load_sources(files)
     results = []
     for i, it in enumerate(items, 1):
-        if it.get("DOI"):
-            r = check_doi(it)
-        elif it.get("URL"):
-            code = url_status(it["URL"])
-            ok = isinstance(code, int) and code < 400
-            status = "url_ok" if ok else ("url_unreachable" if not isinstance(code, int) else "url_failed")
-            r = {"id": it["id"], "url": it["URL"], "status": status,
-                 "http": code, "problems": [] if ok else [f"URL returned {code}"], "flags": []}
-            time.sleep(PAUSE)
-        else:
-            r = {"id": it["id"], "status": "no_identifier", "problems": ["no DOI or URL"], "flags": []}
+        try:
+            r = check_one(it)
+        except Exception as e:  # noqa: BLE001 - one bad source must not abort the audit
+            r = {"id": it.get("id", "?"), "status": "check_error", "problems": [f"{type(e).__name__}: {e}"], "flags": []}
         results.append(r)
-        print(f"[{i}/{len(items)}] {r['status']:<13} {it['id']}", file=sys.stderr)
+        print(f"[{i}/{len(items)}] {r['status']:<13} {it.get('id', '?')}", file=sys.stderr)
 
     ids = {it["id"] for it in items}
     orphans = []
@@ -201,7 +210,7 @@ def main():
         f.write(f"| total sources | {len(results)} |\n| claims pointing at missing sources | {len(orphans)} |\n\n")
         f.write("Status meanings: verified = DOI found and title, year, first author agree; mismatch = DOI found but "
                 "our metadata disagrees; not_found = DOI on neither registry; retracted = retraction notice found; "
-                "mismatch_reviewed = disagreement checked by a person and explained in x-audit-note; url_ok / url_failed = no DOI, URL checked and loaded / returned an HTTP error; url_unreachable = network blocked or timed out from where the script ran (re-checked in CI); no_identifier = cannot be checked.\n\n")
+                "mismatch_reviewed = disagreement checked by a person and explained in x-audit-note; url_ok / url_failed = no DOI, URL checked and loaded / returned an HTTP error; url_unreachable = network blocked or timed out from where the script ran (re-checked in CI); check_error = the check itself failed (fails --strict, so nothing passes unchecked); no_identifier = cannot be checked.\n\n")
         bad = [r for r in results if r["status"] not in ("verified", "url_ok") or r["flags"]]
         if bad:
             f.write("## Needs attention\n\n| Source | Status | Problems and flags |\n|---|---|---|\n")
@@ -212,7 +221,7 @@ def main():
             for c, s in orphans:
                 f.write(f"- {c} cites `{s}`\n")
     print(json.dumps(counts), f"orphans={len(orphans)}")
-    hard = [r for r in results if r["status"] in ("not_found", "mismatch", "retracted", "no_identifier")]
+    hard = [r for r in results if r["status"] in ("not_found", "mismatch", "retracted", "no_identifier", "check_error")]
     soft = [r for r in results if r["status"] in ("url_failed", "url_unreachable")]
     for r in soft:  # GitHub Actions shows these as annotations without failing the run
         print(f"::warning title=Citation URL not reachable::{r['id']} {r.get('url', '')} ({r.get('http', '')})")

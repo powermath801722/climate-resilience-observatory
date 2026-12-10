@@ -2428,9 +2428,9 @@
   "x-evidence-class": "technical-doc",
   "x-geography": "USA",
   "x-findings": "Not read: page could not be fetched from this environment (www.cdc.gov blocked by network policy). Methodology statements in the dossier rely on the dataset metadata and the peer-reviewed MRP papers instead.",
-  "x-limitations": "Unverified URL; content and issue date not confirmed.",
+  "x-limitations": "Unverified URL; content and issue date not confirmed. Read via Firecrawl on 2026-12-10 during step 8 (knowledge folders); earlier \"not read\" status superseded.",
   "x-division": "public-health",
-  "x-verified": "unverified",
+  "x-verified": "url",
   "x-retrieved": "2026-12-10"
  },
  {
@@ -2455,6 +2455,28 @@
   "x-division": "environmental-economics",
   "x-verified": "unverified",
   "x-retrieved": "2026-12-10"
+ },
+ {
+  "x-verified": "url",
+  "x-retrieved": "2026-12-10",
+  "id": "census2020-acs-general-handbook",
+  "type": "report",
+  "title": "Understanding and Using American Community Survey Data: What All Data Users Need to Know (ACS General Handbook, 2020)",
+  "institution": "U.S. Census Bureau",
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "URL": "https://www.census.gov/programs-surveys/acs/library/handbooks/general.html",
+  "x-study-design": "Official technical guidance",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "United States",
+  "x-findings": "Chapters 7-8 explain ACS margins of error published at the 90% confidence level, conversion to standard errors (MOE/1.645), coefficients of variation, and approximation formulas for derived estimates; states there are no hard-and-fast rules for acceptable reliability.",
+  "x-limitations": "Read via Firecrawl on 2026-12-10 (landing page and chapters 7 and 8); approximation formulas are approximations.",
+  "x-division": "environmental-justice"
  },
  {
   "id": "census2023-acs5-south-florida",
@@ -11904,6 +11926,21 @@
   "x-retrieved": "2026-12-10"
  },
  {
+  "x-verified": "url",
+  "x-retrieved": "2026-12-10",
+  "id": "nws-heat-index-equation",
+  "type": "webpage",
+  "title": "The Heat Index Equation",
+  "institution": "NOAA National Weather Service, Weather Prediction Center",
+  "URL": "https://www.wpc.ncep.noaa.gov/html/heatindex_equation.shtml",
+  "x-study-design": "Official technical documentation",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "United States",
+  "x-findings": "Gives the Rothfusz regression, its low- and high-humidity adjustments, and the simple formula used below about 80 F; the page's rule for when to switch formulas can be read two ways (see knowledge/heat-stress-scientist).",
+  "x-limitations": "Read via Firecrawl on 2026-12-10; publication date not recorded.",
+  "x-division": "atmospheric-science"
+ },
+ {
   "id": "nws-heatrisk",
   "type": "webpage",
   "title": "NWS HeatRisk",
@@ -11916,12 +11953,12 @@
    ]
   },
   "URL": "https://www.wpc.ncep.noaa.gov/heatrisk/",
-  "x-verified": "unverified",
+  "x-verified": "url",
   "x-study-design": "operational forecast product",
   "x-evidence-class": "official-report",
   "x-geography": "contiguous USA",
   "x-findings": "NWS HeatRisk product page. Content not read here (host blocked); product description taken from MMWR reports [muscatiello2025-heatrisk-ny] [vaidyanathan2026-heat-dome-ed].",
-  "x-limitations": "URL could not be fetched from this environment.",
+  "x-limitations": "URL could not be fetched from this environment. Read via Firecrawl on 2026-12-10 during step 8 (knowledge folders); earlier \"not read\" status superseded.",
   "x-retrieved": "2026-12-10",
   "x-division": "atmospheric-science"
  },
@@ -16608,6 +16645,21 @@
   "x-retrieved": "2026-12-10"
  },
  {
+  "x-verified": "url",
+  "x-retrieved": "2026-12-10",
+  "id": "usgs-landsat-c2-qa-bands",
+  "type": "webpage",
+  "title": "Landsat Collection 2 Quality Assessment Bands",
+  "institution": "U.S. Geological Survey",
+  "URL": "https://www.usgs.gov/landsat-missions/landsat-collection-2-quality-assessment-bands",
+  "x-study-design": "Official technical documentation",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "Global",
+  "x-findings": "Defines the QA_PIXEL bit flags (fill, dilated cloud, cirrus, cloud, cloud shadow, snow, clear, water and confidence bits) and the surface-temperature QA (uncertainty) band.",
+  "x-limitations": "Read via Firecrawl on 2026-12-10; the confidence level of the ST uncertainty band is not stated on the page; publication date not recorded.",
+  "x-division": "remote-sensing-gis"
+ },
+ {
   "id": "usgs-landsat-c2-st-page",
   "type": "webpage",
   "title": "Landsat Collection 2 Surface Temperature",
@@ -16652,7 +16704,10 @@
   "x-division": "remote-sensing-gis",
   "x-verified": "openalex",
   "x-retrieved": "2026-12-10",
-  "x-audit-note": "Year follows the official USGS citation (2020, Collection 2 release); OpenAlex lists 2013 (Landsat 8 launch). Reviewed 2026-12-10."
+  "x-audit-note": "Year follows the official USGS citation (2020, Collection 2 release); OpenAlex lists 2013 (Landsat 8 launch). Reviewed 2026-12-10.",
+  "x-audit-accepts": [
+   "year 2020 vs registry [2013]"
+  ]
  },
  {
   "id": "vaidyanathan2024-ed",

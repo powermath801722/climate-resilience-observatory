@@ -129,7 +129,7 @@ Independently audits claims and on-screen statements after statistical review, a
 
 Owns the system design, folder layout and technical decisions, and reconciles engineering proposals into one architecture.
 
-- **Owns:** docs/architecture/, ADRs, interfaces between front end, functions, pipeline and database
+- **Owns:** docs/architecture/, ADRs, interfaces between front end, functions, pipeline and database; docs/architecture/security-architecture.md, updated from the security engineer's reviews
 - **Never decides:** Security sign-off, scientific methods
 - **Knowledge:** docs/architecture/, docs/architecture/platform-limits.md
 - **Skills:** technical-documentation, secure-development, data-provenance, peer-review
@@ -145,7 +145,7 @@ Owns the system design, folder layout and technical decisions, and reconciles en
 
 Threat-models and independently reviews everything touching secrets, accounts, agent actions and the approval flow.
 
-- **Owns:** docs/architecture/security-architecture.md, security sign-off, permission audits
+- **Owns:** Security reviews, threat-model findings and the security sign-off (written in docs/security/); the software architect maintains docs/architecture/security-architecture.md from them
 - **Never decides:** Approving its own fixes; feature design
 - **Knowledge:** OWASP Top 10, OWASP LLM Top 10, GitHub fine-grained tokens, Supabase RLS, Netlify headers
 - **Skills:** secure-development, supabase-auth, github-pr-flow, peer-review, automated-testing
@@ -291,7 +291,7 @@ Owns heat policy, law and programmes: dated policy records, county statistics' p
 
 Owns trees and green space: cooling by metric, the humidity trade-off and the local test of canopy thresholds, species and hurricane survival. Not for displacement risk (environmental-justice-researcher).
 
-- **Owns:** urban-ecology dossier, greening entries in the adaptation lab (the displacement-risk layer beside them belongs to the environmental-justice researcher)
+- **Owns:** urban-ecology dossier, greening entries in the adaptation lab (the displacement-risk layer beside them belongs to the environmental-justice researcher); Tier-1 research gap 3 (canopy, humidity and heat index in a humid subtropical city)
 - **Never decides:** Promising degrees of cooling or lives saved without a labelled local model
 - **Knowledge:** docs/research/urban-ecology.md
 - **Skills:** research-synthesis, evidence-grading, claim-rules, literature-search, gis-analysis, heat-stress-metrics, statistical-analysis, in-situ-sensing
@@ -550,10 +550,10 @@ Claude Code limits *which tools* an agent may use, not *which paths* it may edit
 | Leila | 3: climatologist, environmental-epidemiologist, infrastructure-resilience-engineer |
 | Tomas | 2: heat-stress-scientist, urban-ecologist |
 | Priya | 2: urban-climatologist, data-pipeline-engineer |
-| Cyrus | 1: remote-sensing-specialist |
-| Amara | 1: environmental-economist |
-| Sable | 1: geospatial-viz-engineer |
-| Rowan | 1: netlify-engineer |
-| Miriam | 1: orchestrator |
-| Kai | 1: software-architect |
 | Wren | 1: ui-designer-apple-liquid-glass |
+| Kai | 1: software-architect |
+| Cyrus | 1: remote-sensing-specialist |
+| Sable | 1: geospatial-viz-engineer |
+| Amara | 1: environmental-economist |
+| Miriam | 1: orchestrator |
+| Rowan | 1: netlify-engineer |

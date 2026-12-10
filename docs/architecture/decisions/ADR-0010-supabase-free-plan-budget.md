@@ -26,3 +26,10 @@ projects, and pausing after a week without activity (see `platform-limits.md`). 
 - Estimated footprint at Release 2: well under 50 MB, leaving headroom for growth to more regions.
 - Free projects pause after inactivity; the deployment runbook must include "restore project" and a weekly keep-alive is not
   added (it would hide real inactivity).
+
+## Amendment (2026-12-10, step 8)
+Additional Free-plan rules found while building the data-pipeline knowledge folder (supabase.com/docs/guides/platform/database-size,
+read 2026-12-10; see `knowledge/data-pipeline-engineer/docs/03-*`): the database disk is a fixed 2 GB and the database
+becomes read-only at 95% disk use (write-ahead log and indexes count toward disk, not only table data); the 500 MB quota is
+measured per organisation on average daily size, and exceeding fair use can return HTTP 402 to requests. The 250 MB alert in
+rule 7 stays; the size check also records disk use.

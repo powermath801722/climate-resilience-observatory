@@ -29,7 +29,8 @@ docs/research/data-quality-and-provenance.md).
 3. Label the period as "ACS 2020-2024 5-year", never "2024". Dollar values are in vintage-year dollars; CPI-adjust with a
    recorded base year before comparing vintages.
 4. Compute CV = (MOE/1.645)/estimate (ACS MOEs are published at the 90% level; this is standard Census Bureau guidance,
-   not yet cited in the repo: the evidence librarian adds the official ACS handbook as a verified source in step 8). Suppress estimates with CV above 40%; show 30-40% with a warning (data-quality §5).
+   source [census2020-acs-general-handbook]). Suppress estimates with CV above 40%; show 30-40% with a warning (data-quality §5). These cut-offs are a project
+   convention: the Census handbook gives no hard-and-fast rule for acceptable error.
 5. Derived ratios and sums: propagate MOE with the Census Bureau approximation formulas (same source, step 8) and store
    `moe` in `tract_metrics`.
 5a. Composite indices (owner: environmental-justice researcher): document each indicator, direction, transformation and

@@ -147,6 +147,9 @@ climate-resilience-observatory/
 | [0006](decisions/ADR-0006-job-queue-postgres-leases.md) | Postgres job table with leases + bounded background steps + scheduled dispatcher |
 | [0007](decisions/ADR-0007-supabase-auth-keys-and-roles.md) | Supabase Auth (email via custom SMTP, Google), new key types, DB-held roles |
 | [0008](decisions/ADR-0008-testing-and-accessibility-gate.md) | CI gate: Playwright + axe, RLS tests, allow-list and secret scans; accessible charts |
+| [0009](decisions/ADR-0009-owner-decisions-2026-12-10.md) | Owner decisions: token identity, public repo, previews, spending cap, model tiers |
+| [0010](decisions/ADR-0010-supabase-free-plan-budget.md) | Keep Supabase within the Free plan |
+| [0011](decisions/ADR-0011-agent-files-and-enforcement.md) | Agent files generated from the roster; per-agent guard hook |
 
 ## 8. Open decisions for the human
 

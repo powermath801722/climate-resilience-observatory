@@ -10,8 +10,8 @@ sections of every division dossier. The methodology auditor enforces it; a viola
 | Metric | air temperature, land surface temperature (LST), heat index, WBGT, UTCI, wet-bulb, apparent temperature, count, rate, index score | "Land surface temperature" |
 | Data type | station observation, reanalysis, satellite retrieval, forecast, projection, model estimate, survey estimate, official statistic | "Satellite retrieval (Landsat 8/9 C2 L2)" |
 | Place and scale | point, grid cell (size), tract, county; population-weighted or not | "Mean over tract 12086000107" |
-| Time | date or period, time of day, local or UTC | "Clear-sky scenes, Jun-Aug 2024, ~10:30 local overpass" |
-| Uncertainty | interval, model spread, MOE, retrieval error, or "not quantified" | "±1-2 K retrieval error" |
+| Time | date or period, time of day, local or UTC | "Clear-sky scenes, Jun-Aug 2024, late-morning overpass (about 11:45 EDT in the 2024 sample)" |
+| Uncertainty | interval, model spread, MOE, retrieval error, or "not quantified" | "RMSE about 2.2-2.3 K at non-urban land validation sites (Landsat 5/7) [malakar2018-landsat-lst]; urban error not quantified" |
 
 ## 2. Distinctions that must never blur
 

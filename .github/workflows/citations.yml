@@ -48,7 +48,7 @@ jobs:
           BASE_REF: ${{ github.base_ref }}
         run: |
           git fetch --depth=1 origin "refs/heads/${BASE_REF}"
-          for f in scripts/render_roster.py scripts/build_agents.py scripts/validate_agents.py .claude/hooks/agent_guard.py; do
+          for f in scripts/render_roster.py scripts/build_agents.py scripts/validate_agents.py scripts/validate_knowledge.py .claude/hooks/agent_guard.py; do
             if git cat-file -e "FETCH_HEAD:$f" 2>/dev/null; then
               git show "FETCH_HEAD:$f" > "$RUNNER_TEMP/base_copy" && mv "$RUNNER_TEMP/base_copy" "$f"
             else
@@ -61,5 +61,7 @@ jobs:
           git diff --exit-code docs/expert-roster.md docs/skills-matrix.md docs/collaboration-matrix.md || { echo "::error::Roster documents are out of date: run python3 scripts/render_roster.py and commit."; exit 1; }
       - name: Agents, skills and guard hook are valid
         run: |
-          pip install pyyaml==6.0.2
+          pip install pyyaml==6.0.2 numpy==2.3.5 pandas==2.3.3
           python3 -I scripts/validate_agents.py
+      - name: Knowledge folders are valid and every example reproduces its saved output
+        run: python3 -I scripts/validate_knowledge.py --run

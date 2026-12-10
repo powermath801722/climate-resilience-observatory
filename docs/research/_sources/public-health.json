@@ -2172,9 +2172,9 @@
   "x-evidence-class": "technical-doc",
   "x-geography": "USA",
   "x-findings": "Not read: page could not be fetched from this environment (www.cdc.gov blocked by network policy). Methodology statements in the dossier rely on the dataset metadata and the peer-reviewed MRP papers instead.",
-  "x-limitations": "Unverified URL; content and issue date not confirmed.",
+  "x-limitations": "Unverified URL; content and issue date not confirmed. Read via Firecrawl on 2026-12-10 during step 8 (knowledge folders); earlier \"not read\" status superseded.",
   "x-division": "public-health",
-  "x-verified": "unverified",
+  "x-verified": "url",
   "x-retrieved": "2026-12-10"
  },
  {

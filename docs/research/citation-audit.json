@@ -1,8 +1,8 @@
 {
- "run": "2026-12-10 03:18 UTC",
+ "run": "2026-12-10 05:05 UTC",
  "counts": {
   "verified": 369,
-  "url_unreachable": 26,
+  "url_unreachable": 29,
   "url_ok": 5,
   "mismatch_reviewed": 1
  },
@@ -474,6 +474,16 @@
   {
    "id": "census-ahs",
    "url": "https://www.census.gov/programs-surveys/ahs.html",
+   "status": "url_unreachable",
+   "http": "error: URLError",
+   "problems": [
+    "URL returned error: URLError"
+   ],
+   "flags": []
+  },
+  {
+   "id": "census2020-acs-general-handbook",
+   "url": "https://www.census.gov/programs-surveys/acs/library/handbooks/general.html",
    "status": "url_unreachable",
    "http": "error: URLError",
    "problems": [
@@ -2054,6 +2064,16 @@
    "title_similarity": 1.0
   },
   {
+   "id": "nws-heat-index-equation",
+   "url": "https://www.wpc.ncep.noaa.gov/html/heatindex_equation.shtml",
+   "status": "url_unreachable",
+   "http": "error: URLError",
+   "problems": [
+    "URL returned error: URLError"
+   ],
+   "flags": []
+  },
+  {
    "id": "nws-heatrisk",
    "url": "https://www.wpc.ncep.noaa.gov/heatrisk/",
    "status": "url_unreachable",
@@ -2904,6 +2924,16 @@
    "problems": [],
    "flags": [],
    "title_similarity": 1.0
+  },
+  {
+   "id": "usgs-landsat-c2-qa-bands",
+   "url": "https://www.usgs.gov/landsat-missions/landsat-collection-2-quality-assessment-bands",
+   "status": "url_unreachable",
+   "http": "error: URLError",
+   "problems": [
+    "URL returned error: URLError"
+   ],
+   "flags": []
   },
   {
    "id": "usgs-landsat-c2-st-page",

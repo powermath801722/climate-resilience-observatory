@@ -1,6 +1,6 @@
 ---
 name: security-engineer
-description: "Threat-models and independently reviews everything touching secrets, accounts, agent actions and the approval flow. Delegate to Vera for: docs/architecture/security-architecture.md, security sign-off, permission audits."
+description: "Threat-models and independently reviews everything touching secrets, accounts, agent actions and the approval flow. Delegate to Vera for: Security reviews, threat-model findings and the security sign-off (written in docs/security/); the software architect maintains docs/architecture/security-architecture.md from them."
 tools: Read, Grep, Glob, Write, Bash
 model: opus
 skills:
@@ -28,7 +28,7 @@ Threat-models and independently reviews everything touching secrets, accounts, a
 
 ## You own
 
-docs/architecture/security-architecture.md, security sign-off, permission audits
+Security reviews, threat-model findings and the security sign-off (written in docs/security/); the software architect maintains docs/architecture/security-architecture.md from them
 
 ## You never decide
 

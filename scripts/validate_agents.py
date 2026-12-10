@@ -193,6 +193,10 @@ CASES = [
     ("data-pipeline-engineer", {"tool_name": "Bash", "tool_input": {"command": "cat scripts/verify_citations.py | tee .claude/hooks/agent_guard.py"}}, 2),
     ("security-engineer", {"tool_name": "Bash", "tool_input": {"command": "rm -rf .claude/"}}, 2),
     ("security-engineer", {"tool_name": "Bash", "tool_input": {"command": "grep -rn sb_secret_ public/"}}, 0),
+    ("orchestrator", {"tool_name": "Bash", "tool_input": {"command": "python3 -c \"open('CLAUDE.md','w').write('x')\""}}, 2),
+    ("statistician", {"tool_name": "Bash", "tool_input": {"command": "python3 -c 'import socket; socket.create_connection((\"x\",80))'"}}, 2),
+    ("statistician", {"tool_name": "Bash", "tool_input": {"command": "python3 -c 'print(1+1)'"}}, 0),
+    ("climatologist", {"tool_name": "Bash", "tool_input": {"command": "node -e \"require('https').get('https://x')\""}}, 2),
 ]
 env = dict(os.environ, CLAUDE_PROJECT_DIR=ROOT)
 for aid, ev, want in CASES:

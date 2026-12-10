@@ -22,7 +22,7 @@ retrieval dates, runbooks that work during an incident, and a current docs/STATU
 - The owner decisions in ADR-0009 and the open items in docs/STATUS.md.
 
 ## Procedure
-1. ADRs: next number is ADR-0011. Use the existing sections: title as a decision sentence; Status (proposed or accepted, date,
+1. ADRs: next number is the highest in `docs/architecture/decisions/` plus one (ADR-0012 as of 2026-12-10). Use the existing sections: title as a decision sentence; Status (proposed or accepted, date,
    who); Context; Decision; Consequences; Alternatives; Sources (retrieved date). Never edit an accepted decision silently;
    write a new ADR that supersedes it and mark the old one.
 2. Limits and prices: add or update rows in platform-limits.md only from an official page you read, with URL and date. If

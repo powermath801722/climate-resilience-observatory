@@ -71,7 +71,9 @@ def check_url(url, allowed):
 
 
 NET_TOOLS = re.compile(r"(^|[\s;&|(`$])(curl|wget|nc|ncat|netcat|telnet|ssh|scp|sftp|rsync|ftp|aria2c)(\s|$)")
-INLINE_HTTP = re.compile(r"(urllib\.request|requests\.(get|post)|http\.client|urlopen|fetch\(|axios|httpx|Invoke-WebRequest)")
+INLINE_HTTP = re.compile(r"(urllib\.request|requests\.(get|post)|http\.client|urlopen|fetch\(|axios|httpx|"
+                         r"Invoke-WebRequest|\bimport socket\b|socket\.|require\(['\"](node:)?(net|http|https)['\"]\))")
+INLINE_CODE = re.compile(r"(^|[\s;&|(])(python3?|node|perl|ruby)\s+(-[a-zA-Z]*[ce]\b|<<)")
 WRITE_CMDS = {"tee", "rm", "truncate", "chmod", "chown", "unlink", "shred"}
 DEST_CMDS = {"cp", "mv", "ln", "install", "rsync"}
 
@@ -93,6 +95,12 @@ def check_bash(agent, cmd, roster, root):
     if agent.get("web_policy") != "open" and (NET_TOOLS.search(cmd) or INLINE_HTTP.search(cmd)):
         raise Block(f"{agent['id']} may not reach the web from the shell. Data pulls are run by the pipeline.")
     root_real = os.path.realpath(root)
+    if INLINE_CODE.search(cmd):
+        for d in roster.get("always_denied_paths", []):
+            name = d.rstrip("/")
+            if name and re.search(r"(?<![\w./-])" + re.escape(name) + r"(?![\w-])", cmd):
+                raise Block(f"inline code mentions {d}, which only the project owner changes. Write a script in your own "
+                            "paths and run it instead, so the change can be reviewed.")
     for m in re.finditer(r">>?\s*([^\s;&|]+)", cmd):
         hit = denied_target(m.group(1), roster, root_real)
         if hit:

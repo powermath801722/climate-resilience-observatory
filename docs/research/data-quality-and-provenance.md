@@ -24,7 +24,7 @@ Store these fields in a sidecar `provenance.json` (or as GeoParquet/COG metadata
 | `crs` | `EPSG:4326` (storage) / native CRS recorded | |
 | `geography_vintage` | `TIGER 2024 tracts` | must match the attribute vintage |
 | `temporal_coverage` | `2024-06-01/2024-08-31` | ISO interval |
-| `temporal_aggregation` | `median of cloud-free scenes, ~10:30 local overpass` | |
+| `temporal_aggregation` | `median of cloud-free scenes, late-morning overpass (about 11:45 EDT in 2024)` | |
 | `time_zone` | `UTC` or `America/New_York` | |
 | `processing_steps[]` | ordered list with code commit hash | e.g. scale factor, QA mask, zonal mean |
 | `uncertainty` | MOE, CI, model spread, n scenes | required for ACS, PLACES, CMIP6 |
@@ -96,7 +96,7 @@ Rules:
   - Open-Meteo `null`
   - NCEI: absent element
 - **Landsat:** mask cloud, cloud shadow, snow and water with `qa_pixel` bits. Require at least N clear observations per pixel (proposed N ≥ 3 per season) before a composite value is shown. Report the count per pixel or tract.
-- **Tract summaries:** suppress, and show "insufficient data", when fewer than 50% of a tract's land pixels are valid. Suppress ACS estimates whose coefficient of variation exceeds 40% (show them with a warning between 30% and 40%).
+- **Tract summaries:** suppress, and show "insufficient data", when fewer than 50% of a tract's land pixels are valid. Suppress ACS estimates whose coefficient of variation exceeds 40% (show them with a warning between 30% and 40%). These cut-offs are a project convention; the Census Bureau handbook states no hard-and-fast rule [census2020-acs-general-handbook].
 - **Station series:** compute annual heat-day counts only when at least 90% of days in the season are present, and record completeness.
 - **Model outputs:** if a CMIP6 model lacks a variable (e.g. relative humidity in MPI_ESM1_2_XR), drop that model for that variable and report the reduced ensemble size. Do not substitute values.
 - **Discontinued sources** (EJScreen, CEJST): keep them as frozen, flagged layers with checksums. Never mark them as current.

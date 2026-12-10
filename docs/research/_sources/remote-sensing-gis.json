@@ -2218,7 +2218,10 @@
   "x-division": "remote-sensing-gis",
   "x-verified": "openalex",
   "x-retrieved": "2026-12-10",
-  "x-audit-note": "Year follows the official USGS citation (2020, Collection 2 release); OpenAlex lists 2013 (Landsat 8 launch). Reviewed 2026-12-10."
+  "x-audit-note": "Year follows the official USGS citation (2020, Collection 2 release); OpenAlex lists 2013 (Landsat 8 launch). Reviewed 2026-12-10.",
+  "x-audit-accepts": [
+   "year 2020 vs registry [2013]"
+  ]
  },
  {
   "id": "usgs-landsat-c2-st-page",
@@ -2285,5 +2288,20 @@
   "x-division": "remote-sensing-gis",
   "x-verified": "url",
   "x-retrieved": "2026-12-10"
+ },
+ {
+  "x-verified": "url",
+  "x-retrieved": "2026-12-10",
+  "id": "usgs-landsat-c2-qa-bands",
+  "type": "webpage",
+  "title": "Landsat Collection 2 Quality Assessment Bands",
+  "institution": "U.S. Geological Survey",
+  "URL": "https://www.usgs.gov/landsat-missions/landsat-collection-2-quality-assessment-bands",
+  "x-study-design": "Official technical documentation",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "Global",
+  "x-findings": "Defines the QA_PIXEL bit flags (fill, dilated cloud, cirrus, cloud, cloud shadow, snow, clear, water and confidence bits) and the surface-temperature QA (uncertainty) band.",
+  "x-limitations": "Read via Firecrawl on 2026-12-10; the confidence level of the ST uncertainty band is not stated on the page; publication date not recorded.",
+  "x-division": "remote-sensing-gis"
  }
 ]

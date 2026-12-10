@@ -12,7 +12,7 @@ checked).
 
 ## Decision
 - Required checks on `main`: build + typecheck, unit tests, pgTAP RLS tests, Playwright e2e on Chromium and WebKit, axe scan of
-  every route with tags `wcag2a, wcag2aa, wcag21a, wcag21aa` (zero violations, explicit documented exclusions only), manifest
+  every route with tags `wcag2a, wcag2aa, wcag21a, wcag21aa, wcag22aa` (axe tags are listed one by one and do not include lower levels; there is no `wcag22a` tag, so WCAG 2.2 Level A criteria need manual checks) (zero violations, explicit documented exclusions only), manifest
   validation test (fields + icon sizes), allow-list diff check, bundle secret scan.
 - Charts: Observable Plot by default, always paired with a data table and text summary; Highcharts only if the human accepts its
   licence.

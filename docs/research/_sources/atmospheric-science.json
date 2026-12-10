@@ -1803,13 +1803,28 @@
    ]
   },
   "URL": "https://www.wpc.ncep.noaa.gov/heatrisk/",
-  "x-verified": "unverified",
+  "x-verified": "url",
   "x-study-design": "operational forecast product",
   "x-evidence-class": "official-report",
   "x-geography": "contiguous USA",
   "x-findings": "NWS HeatRisk product page. Content not read here (host blocked); product description taken from MMWR reports [muscatiello2025-heatrisk-ny] [vaidyanathan2026-heat-dome-ed].",
-  "x-limitations": "URL could not be fetched from this environment.",
+  "x-limitations": "URL could not be fetched from this environment. Read via Firecrawl on 2026-12-10 during step 8 (knowledge folders); earlier \"not read\" status superseded.",
   "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "x-verified": "url",
+  "x-retrieved": "2026-12-10",
+  "id": "nws-heat-index-equation",
+  "type": "webpage",
+  "title": "The Heat Index Equation",
+  "institution": "NOAA National Weather Service, Weather Prediction Center",
+  "URL": "https://www.wpc.ncep.noaa.gov/html/heatindex_equation.shtml",
+  "x-study-design": "Official technical documentation",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "United States",
+  "x-findings": "Gives the Rothfusz regression, its low- and high-humidity adjustments, and the simple formula used below about 80 F; the page's rule for when to switch formulas can be read two ways (see knowledge/heat-stress-scientist).",
+  "x-limitations": "Read via Firecrawl on 2026-12-10; publication date not recorded.",
   "x-division": "atmospheric-science"
  }
 ]

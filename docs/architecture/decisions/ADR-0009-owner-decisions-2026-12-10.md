@@ -23,3 +23,9 @@ agent transcript retention (step 12B).
 - Agent pull requests are authored by the owner's identity, so GitHub "required reviews" cannot be satisfied by the same person;
   CI checks are the enforced gate instead.
 - The $10 cap bounds Agents-page experiments; raise it deliberately, not reactively.
+
+## Correction (2026-12-10, step 8)
+Decision 3 ("previews off for `agent/*` branches") cannot be configured as written: Netlify's documented setting turns Deploy
+Previews off for all pull requests, not per branch (`knowledge/netlify-engineer/docs/03-*`). To keep the intent (no preview
+build ever runs agent code with production keys), the setting is: **Deploy Previews off for all pull requests**. Revisit if
+Netlify adds per-branch control or the project moves to a plan with deploy-context-scoped secrets.

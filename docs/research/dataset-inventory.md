@@ -149,7 +149,7 @@ Nothing below says a request worked unless it ran.
 - **SAS token:** an anonymous `GET /api/sas/v1/token/landsat-c2-l2` returned 200. Asset hrefs point to `landsateuwest.blob.core.windows.net`, which is Azure **West Europe** storage. Expect transatlantic latency and egress for every pixel read.
 - **Licence field:** the collection metadata reports `license: proprietary`. USGS Landsat data is public domain, and Planetary Computer terms cover the hosting.
 - **Surface temperature scaling:** Kelvin = DN x 0.00341802 + 149.0; fill value 0 (https://www.usgs.gov/faqs/how-do-i-use-a-scale-factor-landsat-level-2-science-products).
-- **What it measures:** land **surface** temperature (LST) at about 10:30-11:00 local overpass. LST is not air temperature and cannot stand in for human heat exposure without an explicit model.
+- **What it measures:** land **surface** temperature (LST) at a late-morning overpass (about 11:45 EDT in the summer 2024 scenes; [muse2024-miami-lst-sat] gives 11:00-12:00). LST is not air temperature and cannot stand in for human heat exposure without an explicit model.
 - **Gaps:** summer convective cloud in South Florida removes many scenes. Mask cloud and shadow with `qa_pixel`.
 - **Other relevant Planetary Computer collections:** `modis-11A1-061` and `modis-21A2-061` (daily LST, 1 km, day and night), `sentinel-2-l2a`, `naip`, `noaa-nclimgrid-daily-*`, `gridmet`, `daymet-daily-na`, `nasa-nex-gddp-cmip6`, `ms-buildings`, `noaa-c-cap` and `3dep-lidar-*`. There is **no NLCD collection** on Planetary Computer now.
 

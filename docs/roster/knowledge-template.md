@@ -25,8 +25,8 @@ knowledge/AGENT-ID/
 title: ...
 agent: AGENT-ID
 sources:
-  - id: bibliography id in [brackets] if in docs/research/bibliography.json, or
-  - url: official documentation URL, retrieved: 2026-12-10, institution: ...
+  - {id: "bibliography-id"}                      # a record in docs/research/bibliography.json, or
+  - {url: "https://...", retrieved: "2026-12-10", institution: "..."}   # one mapping per source; quote values
 summary: one or two sentences
 related: [other knowledge files or repo docs]
 ---

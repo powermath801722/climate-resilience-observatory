@@ -30,6 +30,14 @@ RUN = "--run" in sys.argv
 errors, stats = [], {}
 
 
+META = re.compile(r"^#\s*(command|run|exit code|node|python)\b.*:", re.I)
+
+
+def strip_meta(text):
+    """Drop run-metadata lines (command, timestamp, exit code) that writers add to saved outputs."""
+    return "\n".join(l for l in text.strip().splitlines() if not META.match(l)).strip()
+
+
 def header(path):
     t = open(path, encoding="utf-8").read()
     m = re.match(r"^---\n(.*?)\n---\n", t, re.S)
@@ -92,7 +100,7 @@ for a in R["agents"]:
                 continue
             if r.returncode != 0:
                 errors.append(f"{rel}: exited {r.returncode}: {r.stderr.strip()[-200:]}")
-            elif r.stdout.strip() != open(out, encoding="utf-8").read().strip():
+            elif strip_meta(r.stdout) != strip_meta(open(out, encoding="utf-8").read()):
                 errors.append(f"{rel}: output differs from {os.path.basename(out)}")
             ran += 1
     stats[i] = (len(notes), len(examples), ran)

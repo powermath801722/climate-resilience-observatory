@@ -9,7 +9,7 @@ and synthesised. **Start with `literature-review.md`, then `scientific-uncertain
 - **369 sources verified** by DOI against Crossref and OpenAlex (title, first author and year all agree);
   1 year disagreement reviewed and explained; 5 web pages loaded; 26 official pages could not be reached from the
   research session's network and are re-checked by CI. **0 invalid DOIs, 0 retractions, 0 claims citing missing sources.**
-  See `citation-audit.md`. Eleven sources carry a published correction or erratum, flagged in the audit.
+  See `citation-audit.md`. Nine sources carry a published correction or erratum, flagged in the audit (one more flag is a reviewed metadata note). Corrections that publishers do not link in Crossref are invisible to the audit (example: the 2020 corrigendum to bernal2016-its-tutorial).
 - Evidence classes: 193 primary studies, 30 systematic reviews, 15 meta-analyses, 28 assessments, 21 official reports,
   18 datasets, 74 technical documents, 22 commentaries.
 
