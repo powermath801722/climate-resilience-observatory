@@ -43,3 +43,11 @@ Step 6 produced a 27-agent roster with tool limits, write paths and web policies
 - Reviews (2026-12-10): agent-builder audit, research-director review and security review; all MUST findings applied
   except two that change the main session's own permissions, which await the owner (`docs/STATUS.md`).
 - Changing an agent means editing the roster, then running `render_roster.py`, `build_agents.py` and `validate_agents.py`.
+
+## Amendment (2026-12-10, owner decisions A-C)
+- The guard also matches `Bash` for every agent with a shell: best-effort blocking of network tools and inline HTTP clients
+  (unless the web policy is `open`), and of write-style commands targeting owner-only paths. `git` is allowed.
+- The orchestrator's frontmatter hook applies when it runs as the main session (`claude --agent orchestrator`); plain build
+  sessions are deliberately unguarded.
+- `.claude/settings.json` denies `.env` reads and edits anywhere, `curl`, `wget` and force-pushes for every session.
+- 42 guard tests in `scripts/validate_agents.py`, including that `git push origin main` is allowed.

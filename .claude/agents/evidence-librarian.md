@@ -11,7 +11,7 @@ skills:
 color: green
 hooks:
   PreToolUse:
-    - matcher: "Write|Edit|MultiEdit|NotebookEdit|WebFetch"
+    - matcher: "Write|Edit|MultiEdit|NotebookEdit|WebFetch|Bash"
       hooks:
         - type: command
           command: python3 "$CLAUDE_PROJECT_DIR/.claude/hooks/agent_guard.py" evidence-librarian

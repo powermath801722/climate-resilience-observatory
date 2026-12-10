@@ -47,10 +47,12 @@ Updated 2026-12-10 (step 6).
 
 **From step 7 (security review)**
 
-A. Guard the main session with a project-wide hook (would also restrict the build session unless scoped).
-B. Stricter `.claude/settings.json` deny rules or the Claude Code sandbox (a blanket `git push` deny would stop build-step pushes).
-C. Correct three overstated lines in `CLAUDE.md` about what the guard enforces.
-D. Enable a `main` ruleset on GitHub: require the CI checks and code-owner review, block force-pushes.
+- A. Decided 2026-12-10 (owner): scoped. The orchestrator's guard now also checks shell commands, and applies when the main
+  session is started with `claude --agent orchestrator`. Plain build sessions stay unguarded so they can push to `main`.
+- B. Decided 2026-12-10 (owner): `.claude/settings.json` denies `.env` access, `curl`/`wget` and force-pushes; ordinary
+  pushes to `main` stay allowed.
+- C. Decided 2026-12-10 (owner): `CLAUDE.md` corrected about what the guard does and does not enforce.
+- D. Open: enable a `main` ruleset on GitHub (require CI checks and code-owner review, block force-pushes).
 
 **From earlier steps**
 

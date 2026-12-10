@@ -182,6 +182,17 @@ CASES = [
     ("agent-builder", {"tool_name": "WebFetch", "tool_input": {"url": "https://docs.github.com./"}}, 2),
     ("agent-builder", {"tool_name": "WebFetch", "tool_input": {"url": "https://docs.github.com/en/rest"}}, 0),
     ("urban-ecologist", {"tool_name": "Write", "tool_input": {"file_path": ["docs/research/a.md"]}}, 2),
+    ("statistician", {"tool_name": "Bash", "tool_input": {"command": "python3 analysis/moran.py > analysis/out.txt"}}, 0),
+    ("statistician", {"tool_name": "Bash", "tool_input": {"command": "python3 scripts/validate_agents.py > /tmp/x"}}, 0),
+    ("orchestrator", {"tool_name": "Bash", "tool_input": {"command": "git add -A && git commit -m x && git push origin main"}}, 0),
+    ("statistician", {"tool_name": "Bash", "tool_input": {"command": "curl -s https://example.com"}}, 2),
+    ("climatologist", {"tool_name": "Bash", "tool_input": {"command": "python3 -c 'import urllib.request; urllib.request.urlopen(\"https://x\")'"}}, 2),
+    ("orchestrator", {"tool_name": "Bash", "tool_input": {"command": "echo hi > CLAUDE.md"}}, 2),
+    ("orchestrator", {"tool_name": "Bash", "tool_input": {"command": "sed -i s/a/b/ docs/roster/roster.json"}}, 2),
+    ("data-pipeline-engineer", {"tool_name": "Bash", "tool_input": {"command": "cp evil.yml .github/workflows/ci.yml"}}, 2),
+    ("data-pipeline-engineer", {"tool_name": "Bash", "tool_input": {"command": "cat scripts/verify_citations.py | tee .claude/hooks/agent_guard.py"}}, 2),
+    ("security-engineer", {"tool_name": "Bash", "tool_input": {"command": "rm -rf .claude/"}}, 2),
+    ("security-engineer", {"tool_name": "Bash", "tool_input": {"command": "grep -rn sb_secret_ public/"}}, 0),
 ]
 env = dict(os.environ, CLAUDE_PROJECT_DIR=ROOT)
 for aid, ev, want in CASES:

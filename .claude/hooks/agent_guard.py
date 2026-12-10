@@ -20,12 +20,18 @@ Exit 0 allows; exit 2 blocks with a reason on stderr. Every unexpected condition
 exits 2 (fail closed). A missing python3 would exit 127, which Claude Code does not treat as a block; the
 validator checks that python3 resolves.
 
-Limits: this hook sees only these tools. An agent that also has Bash could write files or fetch URLs through the
-shell; those agents are bound by the same rules in their instructions and are covered by review and CI.
+  * Bash (best effort): blocks network tools (curl, wget, nc, ssh, scp, rsync, ftp, telnet) and inline HTTP clients for
+    agents without an "open" web policy, and blocks write-style commands (redirection, tee, cp/mv/ln destination, rm,
+    sed -i, truncate, chmod) whose target is an always_denied path. git is allowed: build-step pushes to main are permitted.
+
+Limits: shell parsing is heuristic; a determined agent could still evade it (for example through a script it wrote).
+Shell use remains covered by review and CI.
 """
 import ipaddress
 import json
 import os
+import re
+import shlex
 import sys
 from urllib.parse import urlsplit
 
@@ -64,6 +70,56 @@ def check_url(url, allowed):
         raise Block(f"{host} is not on the official-documentation allow-list in docs/roster/roster.json.")
 
 
+NET_TOOLS = re.compile(r"(^|[\s;&|(`$])(curl|wget|nc|ncat|netcat|telnet|ssh|scp|sftp|rsync|ftp|aria2c)(\s|$)")
+INLINE_HTTP = re.compile(r"(urllib\.request|requests\.(get|post)|http\.client|urlopen|fetch\(|axios|httpx|Invoke-WebRequest)")
+WRITE_CMDS = {"tee", "rm", "truncate", "chmod", "chown", "unlink", "shred"}
+DEST_CMDS = {"cp", "mv", "ln", "install", "rsync"}
+
+
+def denied_target(token, roster, root_real):
+    token = token.strip("'\"")
+    if not token or token.startswith("-"):
+        return None
+    full = os.path.realpath(token if os.path.isabs(token) else os.path.join(root_real, token))
+    if not full.startswith(root_real + os.sep):
+        return None
+    rel = os.path.relpath(full, root_real).replace(os.sep, "/")
+    return rel if any(matches(rel, d) for d in roster.get("always_denied_paths", [])) else None
+
+
+def check_bash(agent, cmd, roster, root):
+    if not isinstance(cmd, str):
+        raise Block("no command in the request.")
+    if agent.get("web_policy") != "open" and (NET_TOOLS.search(cmd) or INLINE_HTTP.search(cmd)):
+        raise Block(f"{agent['id']} may not reach the web from the shell. Data pulls are run by the pipeline.")
+    root_real = os.path.realpath(root)
+    for m in re.finditer(r">>?\s*([^\s;&|]+)", cmd):
+        hit = denied_target(m.group(1), roster, root_real)
+        if hit:
+            raise Block(f"the command writes to {hit}, which only the project owner changes.")
+    for seg in re.split(r"&&|\|\||[;|\n]", cmd):
+        try:
+            toks = shlex.split(seg)
+        except ValueError:
+            raise Block("could not parse the shell command.")
+        if not toks:
+            continue
+        prog = os.path.basename(toks[0])
+        args = [t for t in toks[1:] if not t.startswith("-")]
+        if prog == "sed" and any(t.startswith("-i") or t == "--in-place" for t in toks[1:]):
+            targets = args[1:]
+        elif prog in WRITE_CMDS:
+            targets = args
+        elif prog in DEST_CMDS:
+            targets = args[-1:]
+        else:
+            continue
+        for t in targets:
+            hit = denied_target(t, roster, root_real)
+            if hit:
+                raise Block(f"the command changes {hit}, which only the project owner changes.")
+
+
 def decide(agent_id, event, roster, root):
     if not isinstance(event, dict):
         raise Block("hook input is not an object.")
@@ -91,6 +147,10 @@ def decide(agent_id, event, roster, root):
         if not any(matches(rel, p) for p in agent["edit_paths"]):
             raise Block(f"{agent_id} may only write under: {', '.join(agent['edit_paths'])}. Target was {rel}. "
                         "Hand the change to the owning agent through the orchestrator.")
+        return
+
+    if tool == "Bash":
+        check_bash(agent, inp.get("command"), roster, root)
         return
 
     if tool == "WebFetch":
