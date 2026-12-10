@@ -1,6 +1,7 @@
 # ADR-0002: Satellite processing and tract aggregation run as a reproducible Python pipeline in GitHub Actions
 
 - Status: accepted (proposed 2026-12-10; human to confirm repository visibility)
+- Superseded in part by: [ADR-0013](ADR-0013-release-bundle-hosting.md) (proposed 2026-12-10, owner to approve: bundles not uploaded to Supabase Storage) and [ADR-0014](ADR-0014-data-release-contract.md) (proposed: database load only after merge). Until approved, ADR-0010 governs where bundles live.
 
 ## Context
 Raster processing (e.g. land surface temperature composites), zonal statistics to census tracts and joins with ACS estimates need

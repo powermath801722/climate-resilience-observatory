@@ -1,6 +1,7 @@
 # ADR-0010: Keep Supabase within the Free plan
 
 - Status: accepted (project owner instruction, 2026-12-10)
+- Related: [ADR-0014](ADR-0014-data-release-contract.md) (proposed 2026-12-10) quantifies rule 2 for `tract_metrics` (25 MB budget) without changing it; [ADR-0013](ADR-0013-release-bundle-hosting.md) resolves its conflict with ADR-0002.
 
 ## Context
 The Supabase organization `climate-observatory` is on the Free plan: 500 MB database, 1 GB Storage, 50 MB per file, 2 active

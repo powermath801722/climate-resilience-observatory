@@ -1,6 +1,7 @@
 # ADR-0007: Supabase Auth with email and Google, publishable/secret keys, DB-held roles
 
 - Status: accepted (proposed 2026-12-10)
+- Amended by: [ADR-0017](ADR-0017-role-to-route-deny-by-default.md) (proposed 2026-12-10: role-to-route table, unknown roles denied). Until accepted, this ADR stands unchanged.
 
 ## Context
 Users sign in by email or Google. Supabase now issues publishable keys (`sb_publishable_...`, safe in clients, limited by RLS) and

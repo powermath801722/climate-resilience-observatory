@@ -1,6 +1,7 @@
 # ADR-0003: Map stack is MapLibre GL JS over static, versioned tract files (PMTiles when scale requires)
 
 - Status: accepted (proposed 2026-12-10)
+- Amended by: [ADR-0014](ADR-0014-data-release-contract.md) (proposed 2026-12-10: display geometry versioned per geography vintage, not per release). Until accepted, this ADR stands unchanged.
 
 ## Context
 The app shows tract-level choropleths for three counties now and other regions later, must work offline-ish as a PWA, must be

@@ -4,6 +4,11 @@ Status: proposed (2026-12-10). Decision record: [ADR-0002](decisions/ADR-0002-he
 Scientific choices (which satellite products, which ACS variables, which heat metrics) belong to the research divisions; this
 document fixes **where and how** the computation runs so that results are reproducible and provenance-complete.
 
+> Pending changes from the 2026-12-10 design review ([design-review.md](design-review.md)): step 10(a) no longer uploads
+> to Supabase Storage (ADR-0013, owner to approve); step 10(b) moves to a `db-sync.yml` job that runs only after the
+> release PR is merged, so the pipeline job holds no database key (ADR-0014); §5 reads `data/releases/CURRENT`, not
+> `app_settings.current_data_release`; citations in agent reports are pre-checked in the worker (ADR-0019).
+
 ## 1. Two pipelines
 
 | Pipeline | What | Where | Duration ceiling |

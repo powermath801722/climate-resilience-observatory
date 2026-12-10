@@ -4,6 +4,22 @@ Status: proposed (2026-12-10). Database: Supabase Postgres with RLS on every tab
 `extensions` ([ADR-0004](decisions/ADR-0004-postgis-yes-limited.md)). Free-tier database cap is 500 MB, so large rasters and
 documents live in Storage or static release bundles, never in Postgres (see [platform-limits.md](platform-limits.md)).
 
+> Pending changes from the 2026-12-10 design review ([design-review.md](design-review.md)), not yet applied below:
+> `dataset_versions` becomes one row per layer with `release_version`, `source_version`, `source_last_modified`, `licence`,
+> `attribution`, `variable_kind`, `quantity_kind`, `spatial_support`, `geography_vintage`, `status_flags[]`, and stores
+> `manifest_path` + `manifest_sha256` instead of full manifests; `retrieval_method` gains pipeline values;
+> `app_settings.current_data_release` is dropped, and `agents_resumed_at`, `dispatcher_last_run_at` are added;
+> `agent_jobs.requeued_at` is added; `change_proposals` gains `diff_sha256` and becomes immutable; `geographies.geom` holds
+> lookup-grade geometry with `simplify_tolerance_m`; `tract_metrics` holds only published metrics for two releases;
+> release files live in the repo and GitHub Release assets, not Storage (ADR-0013 to ADR-0018, proposed).
+> Wave 4 additions (2026-12-10): `dataset_versions.uncertainty_text` (required) and `variable_kind` as a controlled
+> vocabulary (`observation`, `satellite_retrieval`, `reanalysis_model_estimate`, `projection`, `survey_estimate`,
+> `model_based_estimate`); LST loads into `tract_metrics` as long-format rows `lst_mean_degC`, `lst_p90_degC`, `clear_frac`,
+> `st_unc_mean_K`, `n_valid_px`, and no LST row loads without its `clear_frac` and `n_valid_px` rows (ADR-0014 items 4,
+> 6); `change_proposals.files` holds full new content only, never a patch, and `diff_text` is computed by the server
+> (ADR-0016 item 0); a trigger on `app_settings` sets `agents_resumed_at` and cancels jobs on every flag change
+> (ADR-0015 item 3); RPC EXECUTE grants per ADR-0017 item 6.
+
 ## 1. Principles
 
 1. **Every number has provenance.** Any metric shown on the map or in a claim traces to a `dataset_version` (inputs, code commit,

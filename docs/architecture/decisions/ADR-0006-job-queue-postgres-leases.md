@@ -1,6 +1,7 @@
 # ADR-0006: Agent job queue is a Postgres table with leases, executed in bounded Netlify background steps
 
 - Status: accepted (proposed 2026-12-10)
+- Amended by: [ADR-0012](ADR-0012-kill-switch-env-before-auth.md) (security decision 2026-12-10: switches checked before `claim_job`) and [ADR-0015](ADR-0015-job-execution-amendments.md) (proposed 2026-12-10: HMAC invocation token, 15-minute dispatcher, no automatic resume). The claim-first order below is replaced by ADR-0012.
 
 ## Context
 Research jobs can run for hours of wall time (many API calls, many model turns). Netlify sync functions stop at 60 s (streaming at

@@ -1,6 +1,12 @@
 # System architecture
 
-Status: proposed (2026-12-10). Owner: platform and architecture research agent. All platform limits cited here are in
+Status: proposed (2026-12-10). Owner: platform and architecture research agent.
+
+> Pending changes from the 2026-12-10 design review ([design-review.md](design-review.md)): release files are not uploaded
+> to Supabase Storage (ADR-0013, owner to approve); the current release is `data/releases/CURRENT`, not
+> `app_settings.current_data_release` (ADR-0014, flow 4 below); the dispatcher runs every 15 minutes (ADR-0015); the kill
+> switch is the environment variable plus the database flags, in the order of ADR-0012 (flow 1 below). The text below is
+> unchanged until those ADRs are accepted. All platform limits cited here are in
 [platform-limits.md](platform-limits.md) with source URLs; decisions are in [decisions/](decisions/).
 
 ## 1. Goals and hard constraints
@@ -143,15 +149,27 @@ climate-resilience-observatory/
 | [0002](decisions/ADR-0002-heavy-processing-in-github-actions.md) | Satellite processing and tract aggregation in a reproducible Python pipeline on GitHub Actions |
 | [0003](decisions/ADR-0003-map-stack-maplibre-static-tiles.md) | MapLibre GL JS over static versioned tract files; PMTiles when scale requires |
 | [0004](decisions/ADR-0004-postgis-yes-limited.md) | PostGIS yes, in `extensions` schema, vector geometry and light queries only |
-| [0005](decisions/ADR-0005-model-per-agent-tier.md) | Opus 5.5 lead / Sonnet 5.5 synthesis / Haiku 5.5 extraction (proposed) |
+| [0005](decisions/ADR-0005-model-per-agent-tier.md) | Opus 5.5 lead / Sonnet 5.5 synthesis / Haiku 5.5 extraction (accepted, ADR-0009) |
 | [0006](decisions/ADR-0006-job-queue-postgres-leases.md) | Postgres job table with leases + bounded background steps + scheduled dispatcher |
 | [0007](decisions/ADR-0007-supabase-auth-keys-and-roles.md) | Supabase Auth (email via custom SMTP, Google), new key types, DB-held roles |
 | [0008](decisions/ADR-0008-testing-and-accessibility-gate.md) | CI gate: Playwright + axe, RLS tests, allow-list and secret scans; accessible charts |
 | [0009](decisions/ADR-0009-owner-decisions-2026-12-10.md) | Owner decisions: token identity, public repo, previews, spending cap, model tiers |
 | [0010](decisions/ADR-0010-supabase-free-plan-budget.md) | Keep Supabase within the Free plan |
 | [0011](decisions/ADR-0011-agent-files-and-enforcement.md) | Agent files generated from the roster; per-agent guard hook |
+| [0012](decisions/ADR-0012-kill-switch-env-before-auth.md) | Kill switch: `AGENTS_ENABLED` before authentication, fail-closed, AND `app_settings` flags (security engineer's decision) |
+| [0013](decisions/ADR-0013-release-bundle-hosting.md) | Release files served from the repo via Netlify, archived as GitHub Release assets; Storage opt-in (proposed, owner to approve) |
+| [0014](decisions/ADR-0014-data-release-contract.md) | `data/releases/CURRENT` is the pointer; geometry per vintage; split pipeline jobs; DB loaded after merge on `main` only; `tract_metrics` budget with LST uncertainty rows; LST layer contract (proposed, revised Wave 4) |
+| [0015](decisions/ADR-0015-job-execution-amendments.md) | Switches before `claim_job`; HMAC invocation tokens; no automatic resume (with an `app_settings` trigger); dispatcher every 15 min; RPC grants (proposed, revised Wave 4) |
+| [0016](decisions/ADR-0016-proposal-integrity.md) | Immutable full-content proposals; server-computed diff; approval bound to `diff_sha256`; allow-list by extension; prompts denied (proposed, revised Wave 4) |
+| [0017](decisions/ADR-0017-role-to-route-deny-by-default.md) | Agent and approval routes `super_admin` only; unknown roles denied; `public` scope; PR-status route; RPC grants (proposed, revised Wave 4) |
+| [0018](decisions/ADR-0018-postgis-lookup-geometry.md) | PostGIS lookup-grade geometry; `near_boundary` on lookups (proposed) |
+| [0019](decisions/ADR-0019-report-citation-precheck.md) | Report citation pre-check in the worker; CI authoritative; no `workflow_dispatch` from the app (proposed) |
 
 ## 8. Open decisions for the human
+
+Note (2026-12-10): items 1, 2, 3, 6 and 7 were decided in [ADR-0009](decisions/ADR-0009-owner-decisions-2026-12-10.md) (item 3
+corrected to Deploy Previews off for all PRs). The current owner list, including D, F and G, is
+[design-review.md §10](design-review.md). The list below is kept as the original record.
 
 1. **GitHub identity for agent PRs.** A fine-grained PAT acts as *you*, so you would be the author of the PR you also approve; if you
    want "required approvals" in the ruleset, use a GitHub App or a separate machine account. (ADR-0001)

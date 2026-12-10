@@ -1,6 +1,7 @@
 # ADR-0004: Enable PostGIS in Supabase, limited to vector geometry and light queries
 
 - Status: accepted (proposed 2026-12-10)
+- Amended by: [ADR-0018](ADR-0018-postgis-lookup-geometry.md) (proposed 2026-12-10: lookup-grade geometry and `near_boundary`). Until accepted, this ADR stands unchanged.
 
 ## Context
 We need tract geometries for spatial joins (e.g. locating case studies or interventions in tracts, bounding-box queries, region

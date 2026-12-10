@@ -1,6 +1,7 @@
 # ADR-0001: Agent code changes are approved in-app and delivered only as GitHub pull requests
 
 - Status: accepted (proposed by architecture agent, 2026-12-10; human to confirm)
+- Amended by: [ADR-0016](ADR-0016-proposal-integrity.md) (proposed 2026-12-10: immutable proposals, `diff_sha256` bound approval) and [ADR-0012](ADR-0012-kill-switch-env-before-auth.md) (kill-switch checks before ref and PR). Until ADR-0016 is accepted, this ADR stands unchanged.
 - Deciders: super_admin
 
 ## Context

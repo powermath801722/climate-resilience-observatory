@@ -10,6 +10,10 @@ Status: proposed (2026-12-10). Limits and prices: [platform-limits.md](platform-
 | Preview | Netlify deploy preview per PR (**disabled for all pull requests until secrets can be scoped per context; decided 2026-12-10, ADR-0009**) | dev Supabase project, publishable key only | PR opened |
 | Production | Netlify production deploy of `main` | production Supabase project | merge to `main` |
 
+Branch deploys are a separate Netlify setting from Deploy Previews. They must be **production branch only**, so a push to
+`agent/*` never builds with production secrets (threat model TM-F2). The default is not verified; the owner confirms the
+setting in the Netlify UI (design-review.md §10 item 6).
+
 Supabase Free allows 2 active projects, which covers dev + prod during the build phase; Free projects pause after a week of
 inactivity, so the dev project will pause between sessions.
 
@@ -39,13 +43,30 @@ reviewer) using the Supabase CLI, never by the app and never by agents (`supabas
 
 ## 3. Secrets inventory
 
-| Secret | Stored in | Used by | Rotation |
-|---|---|---|---|
-| `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY` | Netlify env (build) | browser | not secret |
-| `SUPABASE_SECRET_KEY` (`sb_secret_...`) | Netlify env (functions), GitHub Actions secret (pipeline, migrations) | server only | on incident; quarterly |
-| `ANTHROPIC_API_KEY` | Netlify env (functions) | agent functions | quarterly; Console spend limit set |
-| `GITHUB_TOKEN_AGENT` (fine-grained PAT, 1 repo, expiry) or GitHub App id + private key | Netlify env (functions) | PR creator | at expiry |
-| SMTP credentials | Supabase Auth settings | Auth emails | provider policy |
+**Scope on Netlify Free (corrected 2026-12-10, Vera S1).** Netlify environment variables can be given specific scopes only
+on Pro and above (`knowledge/security-engineer/docs/netlify-env-vars.md`, Netlify page read 2026-12-10: "On the Pro plan
+and above, you can set specific scopes."). On Free every variable below is **available to builds and functions**; the
+front-end bundler exposes only variables with its public prefix, but any code that runs during the production build can
+read every value. Controls: the extension allow-list for proposals (ADR-0016 item 7), the in-build secret scan (§4) and
+human review of every merged diff. Moving to Pro for scopes is an owner spending decision (design-review.md §10).
+
+| Secret | Stored in | Used by | Rotation | Expiry (TM-K8: record the date when set) |
+|---|---|---|---|---|
+| `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY` | Netlify env (builds and functions; inlined into the bundle by design) | browser | not secret | n/a |
+| `SUPABASE_SECRET_KEY` (`sb_secret_...`) | Netlify env (builds and functions on Free); GitHub Actions secrets in the `db-sync` and `migrate` Environments only, deployment branches `main` only (ADR-0014 item 3, Vera S2). Never in `pipeline.yml` | server only | on incident; quarterly | no provider expiry known (not verified); record rotation date |
+| `ANTHROPIC_API_KEY` | Netlify env (builds and functions on Free) | agent functions | quarterly; Console spend limit set | record rotation date |
+| `GITHUB_TOKEN_AGENT` (fine-grained PAT, 1 repo, Contents + Pull requests only, no Workflows/Actions/Administration) or GitHub App id + private key | Netlify env (builds and functions on Free) | `proposal-pr-background` (writes), PR-status route (one `GET pulls/{n}`, ADR-0017 item 5) | at expiry, and on incident | **at most 90 days** (TM-K3); date to be recorded here when the token is created (not created yet) |
+| `INVOCATION_HMAC_KEY` (signs 5-minute invocation tokens for background functions, ADR-0015) | Netlify env (builds and functions on Free) | `jobs`, `proposals-approve`, `job-dispatcher` (sign); background functions (verify) | quarterly and on incident; needs a redeploy | record rotation date |
+| `CENSUS_API_KEY` | GitHub Actions secret, `pipeline` Environment only (deployment branches `main` only), `build` job only (ADR-0014 item 3) | `pipeline.yml` `build` job | on leak; never in a URL that is logged (`key=REDACTED`) | record rotation date |
+| `CROSSREF_MAILTO` (config, not secret; empty until decision G) | Netlify env; Actions variable | worker citation pre-check (ADR-0019), citation checker | n/a | n/a |
+| `AGENTS_ENABLED` (config, not secret; kill switch, ADR-0012) | Netlify env; never in `netlify.toml` or front-end code | every `agents`/`proposals`-scoped function | n/a; a change needs a redeploy (15 credits) | n/a |
+| SMTP credentials | Supabase Auth settings | Auth emails | provider policy | record when set |
+
+Keep the variable set small: the Lambda-compatibility limit of 4 KB across all variables applies (ADR-0012, K13).
+Rotation order (TM-K8): create the new key, set it, redeploy, verify, then revoke the old one.
+
+Rotation takes effect only after a new production deploy (each deploy keeps the values set when it was built). Rotate all
+changed keys, then redeploy once; never roll back past a rotation without re-checking (rollback behaviour not verified).
 
 Legacy `anon`/`service_role` keys must not be used; Supabase is deprecating them in early 2027.
 
@@ -56,8 +77,16 @@ Legacy `anon`/`service_role` keys must not be used; Supabase is deprecating them
 - Region: default `cmh` (US East, Ohio) is close to Supabase US-East regions; choose the Supabase region accordingly (open item).
 - Headers: strict CSP (`connect-src` limited to the Supabase project, Anthropic not needed client-side), `X-Frame-Options: DENY`,
   `Referrer-Policy: strict-origin-when-cross-origin`.
-- Service worker: cache app shell and the current data release; network-first for API calls; never cache `/api/*` responses
-  containing agent output.
+- Service worker: default-deny allow-list (design-review.md §7): cache the app shell, the current release and its geometry;
+  `/api/*`, auth, the Supabase origin, basemap tiles and `Range` requests are network-only and never stored.
+- Function responses set `Cache-Control: no-store`, `X-Content-Type-Options: nosniff` and a JSON content type in code;
+  `_headers` rules do not reach function responses.
+- **In-build secret scan** (Vera S1 fix 2; gate: before the first production build that has secrets set, step 12A/13):
+  a post-build step inside the Netlify production build fails the deploy if the published output contains `sb_secret_`,
+  `sk-ant-`, `github_pat_`, a JWT pattern, or the exact value of any secret variable (compared in-process, never
+  printed). The CI bundle scan stays, but it builds with no secrets and so cannot detect inlining (ADR-0008).
+- `tests/**` is never imported by the Netlify build (Vera S1 fix 4).
+- Dispatcher schedule `*/15 * * * *` with an early exit (ADR-0015, proposed; was every 5 minutes in ADR-0006).
 
 ## 5. Plan sizing
 
@@ -70,10 +99,41 @@ Legacy `anon`/`service_role` keys must not be used; Supabase is deprecating them
 
 ## 6. Incident runbook (kill switch)
 
-1. Set `app_settings.agents_enabled=false` and `proposals_enabled=false` (Supabase SQL editor if the app is unavailable).
-2. Close open `agent/*` PRs; delete their branches.
-3. Revoke GitHub token / suspend App installation.
-4. Disable or rotate the Anthropic key; lower the spend limit.
-5. If production is affected: Netlify one-click rollback to the last known-good deploy; lock auto-publishing.
-6. Rotate the Supabase secret key if any function may have leaked it.
-7. Review `audit_log`, `agent_messages`, `fetched_documents` for the triggering content; add it to the injection test set.
+Order decided by the security engineer (ADR-0012, `docs/security/kill-switch-decision-2026-12-10.md` §5). Every step works
+while the app is down. "Owner" means the project owner signed in to the named console.
+
+**Stop**
+
+1. **Turn the database flags off and cancel unfinished work (seconds).** Owner, Supabase SQL editor (or the `/agents`
+   admin page if it loads): `select admin_stop_agents('incident');` (planned RPC, ADR-0015: both flags off, every
+   unfinished job `cancelled`, approved proposals without a PR `failed`, audit rows). Until that RPC exists, run
+   `update app_settings set agents_enabled = false, proposals_enabled = false;` and then cancel non-terminal rows in
+   `agent_jobs`. Once the step-11 trigger exists (ADR-0015 item 3, Vera S9), a raw `UPDATE` that turns
+   `agents_enabled` off also cancels non-terminal jobs. Confirm: `select agents_enabled, proposals_enabled from app_settings;` returns `false, false`. Always do
+   this step, even when step 2 is also done: a stop made only with the variable does not cancel queued jobs.
+2. **Set `AGENTS_ENABLED=false` and redeploy (minutes, 15 credits).** Owner, Netlify UI: change the variable (in the UI or
+   CLI, never `netlify.toml`; on Free it cannot be scoped), then Deploys, Trigger deploy. The variable does nothing until the new deploy is published.
+   If the account is paused for credits, this may be impossible (inferred); step 1 still holds.
+3. **Confirm both layers.** Owner, signed in as `super_admin`: `GET /api/admin/kill-switch` must show `env: "off"`,
+   both database flags `false`, effective states `false`, and the **new** `deploy_id`. Anonymous calls to agent routes
+   now return `503 {"error":"unavailable"}`.
+4. **After any rollback, confirm again.** Owner: a one-click rollback may republish a deploy built with `true` (not
+   verified). Repeat step 3 after every rollback or publish lock.
+5. **Revoke keys if compromise is suspected.** Owner: revoke the GitHub token at GitHub; disable the Anthropic key or lower
+   the spend limit in the Console; rotate the Supabase secret key and `INVOCATION_HMAC_KEY`. Provider-side revocation
+   takes effect at once; new values reach functions only after one redeploy (rotate all, then redeploy once). Confirm: the
+   provider shows the key revoked; the status endpoint still works after the redeploy.
+6. **Clean up GitHub.** Owner: close open `agent/*` PRs and delete their branches, including any stray `agent/<id>` ref
+   left by a PR worker stopped between ref and PR. Confirm: no open `agent/*` PR remains.
+7. **If production content is affected:** Netlify one-click rollback (0 credits) to the last known-good deploy and lock
+   auto-publishing; then repeat step 3.
+8. **Investigate.** Review `audit_log`, `agent_messages` and `fetched_documents` for the triggering content; add it to the
+   injection test set. Netlify function logs are kept only 24 hours on Free.
+
+**Resume (never automatic)**
+
+1. Owner sets `AGENTS_ENABLED=true` and redeploys; confirms `env: "ok"` and the new `deploy_id`.
+2. Owner, with a recent sign-in (MFA recommended), calls `admin_resume_agents()` **even if the flags were never turned
+   off** (Vera S9): it turns the flags on and records `agents_resumed_at`, so jobs created before that time are not
+   claimed, including after a stop made only with the variable. Confirm: the status endpoint shows both flags `true`.
+3. Owner re-queues, one by one, only the jobs that should run again.
