@@ -15,7 +15,7 @@ Updated 2026-12-10 (step 10).
 | 8 Knowledge folders | Done: 27 folders + shared glossary, 59 examples (31 runnable, all reproduce), audited intervention grades, cross-review applied | `knowledge/`, `knowledge/COVERAGE.md`, `docs/research/audits/` |
 | 9 Brains and personalities | Done: model IDs verified; 7 Opus (high), 20 Sonnet (10 high, 10 medium); personalities written for independence | `docs/agent-brains.md`, `docs/agent-personalities.md`, `docs/model-selection-policy.md` |
 | 10 Interviews | Done: rounds A, B, C and red team; every output independently reviewed, one revision each, all blocks cleared on re-check. Nothing built | `docs/research/interviews/round-a/`, `docs/research/scientific-design-review.md`, `docs/architecture/design-review.md`, ADR-0012..0019, `docs/product/`, `docs/qa/`, `design/`, `docs/research/audits/red-team.md` |
-| 11 Login and roles | Next: waits for the owner's go and the step-11 decisions below | `docs/BUILD-PLAN.md` |
+| 11 Login and roles | Next: owner said go on 2026-12-10; started in a fresh session (context hand-over per BUILD-PLAN instruction 2) | `docs/BUILD-PLAN.md` |
 
 ## Step 6 review record
 
