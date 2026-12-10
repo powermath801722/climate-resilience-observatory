@@ -1,0 +1,31 @@
+claim_id,division,claim,source_id,location,evidence_class,confidence
+remote-sensing-gis-001,remote-sensing-gis,Landsat operational LST retrievals had mean bias 0.7-0.9 K and RMSE 2.2-2.3 K at SURFRAD sites (Landsat 5/7),malakar2018-landsat-lst,abstract,technical-doc,high
+remote-sensing-gis-002,remote-sensing-gis,Landsat ST uses radiative-transfer atmospheric correction with reanalysis and ASTER GED emissivity adjusted with Landsat vegetation information,malakar2018-landsat-lst,abstract,technical-doc,high
+remote-sensing-gis-003,remote-sensing-gis,Landsat C2 ST is scaled as ST(K) = DN*0.00341802 + 149.0,usgs-landsat-c2-st-page,Scaling Factor,technical-doc,high
+remote-sensing-gis-004,remote-sensing-gis,Since 1 Jan 2024 Landsat ST atmospheric inputs come from GEOS-IT,usgs-landsat-c2-st-page,Landsat Level-2 Surface Temperature,technical-doc,high
+remote-sensing-gis-005,remote-sensing-gis,Collection 2 provides the first global inventory of Landsat Level-2 surface temperature products,crawford2023-landsat-c2,abstract,technical-doc,high
+remote-sensing-gis-006,remote-sensing-gis,Landsat thermal archive native resolution is 60-120 m,cook2014-landsat-thermal-calibration,abstract,technical-doc,high
+remote-sensing-gis-007,remote-sensing-gis,ASTER GED v3 emissivity had ~1% average absolute band error at desert sites,hulley2015-aster-ged,abstract,technical-doc,moderate
+remote-sensing-gis-008,remote-sensing-gis,"Landsat 8 TIRS stray light adds up to ~8% signal in band 11, about twice band 10",montanaro2014-tirs-stray-light,abstract,technical-doc,high
+remote-sensing-gis-009,remote-sensing-gis,Operational stray-light correction reduced TIRS absolute radiometric error to ~0.5%,gerace2017-stray-light-correction,abstract,technical-doc,high
+remote-sensing-gis-010,remote-sensing-gis,Fmask 4.0 overall accuracy for Landsat 8 is 94.59% and reduces commission over bright urban surfaces,qiu2019-fmask4,abstract,technical-doc,high
+remote-sensing-gis-011,remote-sensing-gis,MODIS C6 LST errors are within about +/-0.6 K in most validation sets after refinements,wan2014-modis-c6-lst,abstract,technical-doc,moderate
+remote-sensing-gis-012,remote-sensing-gis,ECOSTRESS L2 LST validated with RMSE 1.07 K and a ~0.75 K cold bias below 295 K,hulley2022-ecostress-validation,abstract,technical-doc,high
+remote-sensing-gis-013,remote-sensing-gis,ECOSTRESS provides ~70 m LST at varying times of day from the ISS,fisher2020-ecostress,abstract,technical-doc,high
+remote-sensing-gis-014,remote-sensing-gis,ECOSTRESS LCZ LST differences were large by day but insignificant at night in Xi'an,chang2021-ecostress-lcz,abstract,primary,moderate
+remote-sensing-gis-015,remote-sensing-gis,Satellite SUHI literature is skewed to China and summer daytime; Landsat and MODIS account for ~78% of studies,zhou2018-suhi-review,abstract,systematic-review,high
+remote-sensing-gis-016,remote-sensing-gis,LST shows greater seasonal and intra-urban variability than air temperature and dense built areas show insignificant or negative LST-Ta relationships in summer (Sydney),naserikia2023-lst-air-temp,abstract,primary,moderate
+remote-sensing-gis-017,remote-sensing-gis,In Miami-Dade the summer LST-air temperature relationship is statistically insignificant,muse2024-miami-lst-sat,abstract,primary,moderate
+remote-sensing-gis-018,remote-sensing-gis,Satellites overestimate air-temperature UHI about sixfold in Europe,venter2021-crowdsourced-cuhi,abstract,primary,high
+remote-sensing-gis-019,remote-sensing-gis,The average person of colour lives in a tract with higher SUHI than non-Hispanic whites in 169 of 175 US urbanized areas,hsu2021-suhi-exposure,abstract,primary,high
+remote-sensing-gis-020,remote-sensing-gis,"Poorest tracts are significantly hotter (LST) than richest in 76% of 1,056 US counties; racial disparities persist after income adjustment in 71%",benz2021-heat-disparities,abstract,primary,high
+remote-sensing-gis-021,remote-sensing-gis,In 72% of 25 cities poorer neighbourhoods had higher surface UHI; vegetation density was the strongest physical contributor,chakraborty2019-income-uhi,abstract,primary,moderate
+remote-sensing-gis-022,remote-sensing-gis,Urban tree LST is 0-4 K (southern Europe) to 8-12 K (central Europe) lower than continuous urban fabric; treeless green space cools 2-4 times less,schwaab2021-urban-trees-lst,abstract,primary,high
+remote-sensing-gis-023,remote-sensing-gis,NLCD 2016 land cover overall accuracy is ~83% for the 2011 epoch,homer2020-nlcd2016,abstract,technical-doc,high
+remote-sensing-gis-024,remote-sensing-gis,Random forests outperformed beta regression for modelling percent tree canopy cover in the USFS pilot,coulston2012-tree-canopy,abstract,technical-doc,moderate
+remote-sensing-gis-025,remote-sensing-gis,"~1 m canopy height maps can be produced from very-high-resolution imagery, improving on 10 m global products",tolan2024-canopy-height,abstract,primary,moderate
+remote-sensing-gis-026,remote-sensing-gis,The MAUP is unpredictable in intensity and effect in multivariate analysis of areal data,fotheringham1991-maup,abstract,primary,high
+remote-sensing-gis-027,remote-sensing-gis,Area-based exposure effects depend on how contextual units are delineated relative to true exposure (UGCoP),kwan2012-ugcop,abstract,assessment,high
+remote-sensing-gis-028,remote-sensing-gis,Planetary Computer STAC metadata needs no token but all blob data assets require a SAS token,mpc-sas-docs,When a token is needed,technical-doc,high
+remote-sensing-gis-029,remote-sensing-gis,"A summer 2024 query (eo:cloud_cover<20) returns 19 Landsat 8/9 C2 L2 items over the South Florida pilot bbox, each with lwir11 (ST_B10) and qa_pixel assets",mpc-stac-landsat-c2-l2,samples/remote-sensing/landsat_c2l2_southflorida_summer2024.json,dataset,high
+remote-sensing-gis-030,remote-sensing-gis,ECOSTRESS-based heat vulnerability index identified day-and-night persistent high-vulnerability communities in Los Angeles,hulley2019-ecostress-la-hvi,abstract,primary,low

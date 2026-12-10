@@ -1,0 +1,2289 @@
+[
+ {
+  "id": "voogt2003-thermal-rs",
+  "type": "article-journal",
+  "title": "Thermal remote sensing of urban climates",
+  "author": [
+   {
+    "family": "Voogt",
+    "given": "J.A"
+   },
+   {
+    "family": "Oke",
+    "given": "T.R"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2003
+    ]
+   ]
+  },
+  "container-title": "Remote Sensing of Environment",
+  "DOI": "10.1016/s0034-4257(03)00079-8",
+  "URL": "https://doi.org/10.1016/s0034-4257(03)00079-8",
+  "x-study-design": "Narrative review",
+  "x-evidence-class": "assessment",
+  "x-geography": "Global",
+  "x-findings": "Findings not reviewed: no abstract was retrievable via OpenAlex, Crossref or Europe PMC and the full text was not read; cited only for its stated topic (title). Foundational review of thermal remote sensing of urban climates (surface vs air UHI, anisotropy).",
+  "x-limitations": "Abstract not reviewed.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "li2013-lst-review",
+  "type": "article-journal",
+  "title": "Satellite-derived land surface temperature: Current status and perspectives",
+  "author": [
+   {
+    "family": "Li",
+    "given": "Zhao-Liang"
+   },
+   {
+    "family": "Tang",
+    "given": "Bo-Hui"
+   },
+   {
+    "family": "Wu",
+    "given": "Hua"
+   },
+   {
+    "family": "Ren",
+    "given": "Huazhong"
+   },
+   {
+    "family": "Yan",
+    "given": "Guangjian"
+   },
+   {
+    "family": "Wan",
+    "given": "Zhengming"
+   },
+   {
+    "family": "Trigo",
+    "given": "Isabel F."
+   },
+   {
+    "family": "Sobrino",
+    "given": "José A."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "container-title": "Remote Sensing of Environment",
+  "DOI": "10.1016/j.rse.2012.12.008",
+  "URL": "https://doi.org/10.1016/j.rse.2012.12.008",
+  "x-study-design": "Narrative review",
+  "x-evidence-class": "assessment",
+  "x-geography": "Global",
+  "x-findings": "LST retrieval from TIR is ill-posed; reviews single-channel, split-window and other algorithms, emissivity handling, and T-based/R-based validation methods for polar-orbiting sensors.",
+  "x-limitations": "General review; pre-dates Landsat Collection 2 and ECOSTRESS.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "malakar2018-landsat-lst",
+  "type": "article-journal",
+  "title": "An Operational Land Surface Temperature Product for Landsat Thermal Data: Methodology and Validation",
+  "author": [
+   {
+    "family": "Malakar",
+    "given": "Nabin K."
+   },
+   {
+    "family": "Hulley",
+    "given": "Glynn C."
+   },
+   {
+    "family": "Hook",
+    "given": "Simon J."
+   },
+   {
+    "family": "Laraby",
+    "given": "Kelly"
+   },
+   {
+    "family": "Cook",
+    "given": "Monica"
+   },
+   {
+    "family": "Schott",
+    "given": "John R."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "container-title": "IEEE Transactions on Geoscience and Remote Sensing",
+  "DOI": "10.1109/tgrs.2018.2824828",
+  "URL": "https://doi.org/10.1109/tgrs.2018.2824828",
+  "x-study-design": "Algorithm development and validation",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "USA validation sites (SURFRAD, Salton Sea, Lake Tahoe)",
+  "x-findings": "Operational Landsat LST algorithm (basis of USGS Collection 2 ST): radiative-transfer atmospheric correction with reanalysis, ASTER GED emissivity adjusted with Landsat-derived vegetation/snow information, lookup-table inversion. Validation: Landsat 5/7 mean bias (RMSE) 0.7 K (2.2 K) and 0.9 K (2.3 K) at SURFRAD sites; -0.3 K (0.6 K) and 0.4 K (0.7 K) over inland water.",
+  "x-limitations": "Validation sites are not urban; urban emissivity heterogeneity and humid atmospheres raise error; single-channel retrieval sensitive to water vapour.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "cook2014-landsat-thermal-calibration",
+  "type": "article-journal",
+  "title": "Development of an Operational Calibration Methodology for the Landsat Thermal Data Archive and Initial Testing of the Atmospheric Compensation Component of a Land Surface Temperature (LST) Product from the Archive",
+  "author": [
+   {
+    "family": "Cook",
+    "given": "Monica"
+   },
+   {
+    "family": "Schott",
+    "given": "John"
+   },
+   {
+    "family": "Mandel",
+    "given": "John"
+   },
+   {
+    "family": "Raqueno",
+    "given": "Nina"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "container-title": "Remote Sensing",
+  "DOI": "10.3390/rs61111244",
+  "URL": "https://doi.org/10.3390/rs61111244",
+  "x-study-design": "Methods (calibration and atmospheric compensation)",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "Landsat archive (global)",
+  "x-findings": "Describes autonomous vicarious calibration screening and per-pixel atmospheric compensation that underpin a Landsat LST product from the 30-year thermal archive (60-120 m native resolution).",
+  "x-limitations": "Methods paper; accuracy figures for urban areas not given in abstract.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "crawford2023-landsat-c2",
+  "type": "article-journal",
+  "title": "The 50-year Landsat collection 2 archive",
+  "author": [
+   {
+    "family": "Crawford",
+    "given": "Christopher J."
+   },
+   {
+    "family": "Roy",
+    "given": "David P."
+   },
+   {
+    "family": "Arab",
+    "given": "Saeed"
+   },
+   {
+    "family": "Barnes",
+    "given": "Christopher"
+   },
+   {
+    "family": "Vermote",
+    "given": "Eric"
+   },
+   {
+    "family": "Hulley",
+    "given": "Glynn"
+   },
+   {
+    "family": "Gerace",
+    "given": "Aaron"
+   },
+   {
+    "family": "Choate",
+    "given": "Mike"
+   },
+   {
+    "family": "Engebretson",
+    "given": "Christopher"
+   },
+   {
+    "family": "Micijevic",
+    "given": "Esad"
+   },
+   {
+    "family": "Schmidt",
+    "given": "Gail"
+   },
+   {
+    "family": "Anderson",
+    "given": "Cody"
+   },
+   {
+    "family": "Anderson",
+    "given": "Martha"
+   },
+   {
+    "family": "Bouchard",
+    "given": "Michelle"
+   },
+   {
+    "family": "Cook",
+    "given": "Bruce"
+   },
+   {
+    "family": "Dittmeier",
+    "given": "Ray"
+   },
+   {
+    "family": "Howard",
+    "given": "Danny"
+   },
+   {
+    "family": "Jenkerson",
+    "given": "Calli"
+   },
+   {
+    "family": "Kim",
+    "given": "Minsu"
+   },
+   {
+    "family": "Kleyians",
+    "given": "Tania"
+   },
+   {
+    "family": "Maiersperger",
+    "given": "Thomas"
+   },
+   {
+    "family": "Mueller",
+    "given": "Chase"
+   },
+   {
+    "family": "Neigh",
+    "given": "Christopher"
+   },
+   {
+    "family": "Owen",
+    "given": "Linda"
+   },
+   {
+    "family": "Page",
+    "given": "Benjamin"
+   },
+   {
+    "family": "Pahlevan",
+    "given": "Nima"
+   },
+   {
+    "family": "Rengarajan",
+    "given": "Rajagopalan"
+   },
+   {
+    "family": "Roger",
+    "given": "Jean-Claude"
+   },
+   {
+    "family": "Sayler",
+    "given": "Kristi"
+   },
+   {
+    "family": "Scaramuzza",
+    "given": "Pat"
+   },
+   {
+    "family": "Skakun",
+    "given": "Sergii"
+   },
+   {
+    "family": "Yan",
+    "given": "Lin"
+   },
+   {
+    "family": "Zhang",
+    "given": "Hankui K."
+   },
+   {
+    "family": "Zhu",
+    "given": "Zhe"
+   },
+   {
+    "family": "Zahn",
+    "given": "Steve"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "Science of Remote Sensing",
+  "DOI": "10.1016/j.srs.2023.100103",
+  "URL": "https://doi.org/10.1016/j.srs.2023.100103",
+  "x-study-design": "Data product description",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "Global",
+  "x-findings": "USGS reprocessed the Landsat archive as Collection 2 (2020) with improved geolocation and, for the first time, a global inventory of Level-2 surface reflectance and surface temperature products, processed and served from commercial cloud.",
+  "x-limitations": "Product description; not an independent validation.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "hulley2015-aster-ged",
+  "type": "article-journal",
+  "title": "The ASTER Global Emissivity Dataset (ASTER GED): Mapping Earth's emissivity at 100 meter spatial scale",
+  "author": [
+   {
+    "family": "Hulley",
+    "given": "Glynn C."
+   },
+   {
+    "family": "Hook",
+    "given": "Simon J."
+   },
+   {
+    "family": "Abbott",
+    "given": "Elsa"
+   },
+   {
+    "family": "Malakar",
+    "given": "Nabin"
+   },
+   {
+    "family": "Islam",
+    "given": "Tanvir"
+   },
+   {
+    "family": "Abrams",
+    "given": "Michael"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "container-title": "Geophysical Research Letters",
+  "DOI": "10.1002/2015gl065564",
+  "URL": "https://doi.org/10.1002/2015gl065564",
+  "x-study-design": "Dataset description and validation",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "Global",
+  "x-findings": "ASTER GED v3 gives mean emissivity at ~100 m and ~1 km (2000-2008 scenes); v4 monthly at ~5 km; validation against lab spectra at desert sites gave ~1% average absolute band error vs 2.4-4.6% for heritage MODIS products.",
+  "x-limitations": "Emissivity is a 2000-2008 climatology; urban change since then is not captured except via the vegetation adjustment in Landsat ST.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "wan2014-modis-c6-lst",
+  "type": "article-journal",
+  "title": "New refinements and validation of the collection-6 MODIS land-surface temperature/emissivity product",
+  "author": [
+   {
+    "family": "Wan",
+    "given": "Zhengming"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "container-title": "Remote Sensing of Environment",
+  "DOI": "10.1016/j.rse.2013.08.027",
+  "URL": "https://doi.org/10.1016/j.rse.2013.08.027",
+  "x-study-design": "Algorithm refinement and radiance-based validation",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "42 validation sites, global",
+  "x-findings": "C5 MODIS LST errors within +/-2 K (mostly +/-1 K) except bare-soil sites; C6 refinements reduced bare-soil errors to within +/-0.6 K in most validation sets.",
+  "x-limitations": "1 km pixels; validation sites not urban; view-angle effects on urban LST not addressed here.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "fisher2020-ecostress",
+  "type": "article-journal",
+  "title": "ECOSTRESS: NASA's Next Generation Mission to Measure Evapotranspiration From the International Space Station",
+  "author": [
+   {
+    "family": "Fisher",
+    "given": "Joshua B."
+   },
+   {
+    "family": "Lee",
+    "given": "Brian"
+   },
+   {
+    "family": "Purdy",
+    "given": "Adam J."
+   },
+   {
+    "family": "Halverson",
+    "given": "Gregory H."
+   },
+   {
+    "family": "Dohlen",
+    "given": "Matthew B."
+   },
+   {
+    "family": "Cawse‐Nicholson",
+    "given": "Kerry"
+   },
+   {
+    "family": "Wang",
+    "given": "Audrey"
+   },
+   {
+    "family": "Anderson",
+    "given": "Ray G."
+   },
+   {
+    "family": "Aragon",
+    "given": "Bruno"
+   },
+   {
+    "family": "Arain",
+    "given": "M. Altaf"
+   },
+   {
+    "family": "Baldocchi",
+    "given": "Dennis D."
+   },
+   {
+    "family": "Baker",
+    "given": "John M."
+   },
+   {
+    "family": "Barral",
+    "given": "Hélène"
+   },
+   {
+    "family": "Bernacchi",
+    "given": "Carl J."
+   },
+   {
+    "family": "Bernhofer",
+    "given": "Christian"
+   },
+   {
+    "family": "Biraud",
+    "given": "Sébastien C."
+   },
+   {
+    "family": "Bohrer",
+    "given": "Gil"
+   },
+   {
+    "family": "Brunsell",
+    "given": "Nathaniel"
+   },
+   {
+    "family": "Cappelaere",
+    "given": "Bernard"
+   },
+   {
+    "family": "Castro‐Contreras",
+    "given": "Saulo"
+   },
+   {
+    "family": "Chun",
+    "given": "Junghwa"
+   },
+   {
+    "family": "Conrad",
+    "given": "Bryan J."
+   },
+   {
+    "family": "Cremonese",
+    "given": "Edoardo"
+   },
+   {
+    "family": "Demarty",
+    "given": "Jérôme"
+   },
+   {
+    "family": "Desai",
+    "given": "Ankur R."
+   },
+   {
+    "family": "De Ligne",
+    "given": "Anne"
+   },
+   {
+    "family": "Foltýnová",
+    "given": "Lenka"
+   },
+   {
+    "family": "Goulden",
+    "given": "Michael L."
+   },
+   {
+    "family": "Griffis",
+    "given": "Timothy J."
+   },
+   {
+    "family": "Grünwald",
+    "given": "Thomas"
+   },
+   {
+    "family": "Johnson",
+    "given": "Mark S."
+   },
+   {
+    "family": "Kang",
+    "given": "Minseok"
+   },
+   {
+    "family": "Kelbe",
+    "given": "Dave"
+   },
+   {
+    "family": "Kowalska",
+    "given": "Natalia"
+   },
+   {
+    "family": "Lim",
+    "given": "Jong‐Hwan"
+   },
+   {
+    "family": "Maïnassara",
+    "given": "Ibrahim"
+   },
+   {
+    "family": "McCabe",
+    "given": "Matthew F."
+   },
+   {
+    "family": "Missik",
+    "given": "Justine E.C."
+   },
+   {
+    "family": "Mohanty",
+    "given": "Binayak P."
+   },
+   {
+    "family": "Moore",
+    "given": "Caitlin E."
+   },
+   {
+    "family": "Morillas",
+    "given": "Laura"
+   },
+   {
+    "family": "Morrison",
+    "given": "Ross"
+   },
+   {
+    "family": "Munger",
+    "given": "J. William"
+   },
+   {
+    "family": "Posse",
+    "given": "Gabriela"
+   },
+   {
+    "family": "Richardson",
+    "given": "Andrew D."
+   },
+   {
+    "family": "Russell",
+    "given": "Eric S."
+   },
+   {
+    "family": "Ryu",
+    "given": "Youngryel"
+   },
+   {
+    "family": "Sanchez‐Azofeifa",
+    "given": "Arturo"
+   },
+   {
+    "family": "Schmidt",
+    "given": "Marius"
+   },
+   {
+    "family": "Schwartz",
+    "given": "Efrat"
+   },
+   {
+    "family": "Sharp",
+    "given": "Iain"
+   },
+   {
+    "family": "Šigut",
+    "given": "Ladislav"
+   },
+   {
+    "family": "Tang",
+    "given": "Yao"
+   },
+   {
+    "family": "Hulley",
+    "given": "Glynn"
+   },
+   {
+    "family": "Anderson",
+    "given": "Martha"
+   },
+   {
+    "family": "Hain",
+    "given": "Christopher"
+   },
+   {
+    "family": "French",
+    "given": "Andrew"
+   },
+   {
+    "family": "Wood",
+    "given": "Eric"
+   },
+   {
+    "family": "Hook",
+    "given": "Simon"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "Water Resources Research",
+  "DOI": "10.1029/2019wr026058",
+  "URL": "https://doi.org/10.1029/2019wr026058",
+  "x-study-design": "Mission description and Stage-1 ET validation",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "82 eddy covariance sites, global",
+  "x-findings": "ECOSTRESS (ISS, launched June 2018) produces L2 LST/emissivity at ~70 m sampled at varying times of day; L3 ET validated against 82 flux sites (r^2=0.88, bias 8%).",
+  "x-limitations": "ET validation, not urban LST; ISS orbit gives irregular revisit.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "hulley2022-ecostress-validation",
+  "type": "article-journal",
+  "title": "Validation and Quality Assessment of the ECOSTRESS Level-2 Land Surface Temperature and Emissivity Product",
+  "author": [
+   {
+    "family": "Hulley",
+    "given": "Glynn C."
+   },
+   {
+    "family": "Gottsche",
+    "given": "Frank M."
+   },
+   {
+    "family": "Rivera",
+    "given": "Gerardo"
+   },
+   {
+    "family": "Hook",
+    "given": "Simon J."
+   },
+   {
+    "family": "Freepartner",
+    "given": "Robert J."
+   },
+   {
+    "family": "Martin",
+    "given": "Maria Anna"
+   },
+   {
+    "family": "Cawse-Nicholson",
+    "given": "Kerry"
+   },
+   {
+    "family": "Johnson",
+    "given": "William R."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "container-title": "IEEE Transactions on Geoscience and Remote Sensing",
+  "DOI": "10.1109/tgrs.2021.3079879",
+  "URL": "https://doi.org/10.1109/tgrs.2021.3079879",
+  "x-study-design": "Validation (T-based and R-based) at 14 sites",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "14 global sites",
+  "x-findings": "ECOSTRESS L2 LST validated on 1,139 clear-sky observations: RMSE 1.07 K, MAE 0.40 K, r^2 > 0.988; cold bias ~0.75 K below 295 K; emissivity RMSE 0.023. Native resolution 38 x 69 m.",
+  "x-limitations": "Validation sites are homogeneous, not urban canyons.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "hulley2019-ecostress-la-hvi",
+  "type": "article-journal",
+  "title": "New ECOSTRESS and MODIS Land Surface Temperature Data Reveal Fine-Scale Heat Vulnerability in Cities: A Case Study for Los Angeles County, California",
+  "author": [
+   {
+    "family": "Hulley",
+    "given": "Glynn"
+   },
+   {
+    "family": "Shivers",
+    "given": "Sarah"
+   },
+   {
+    "family": "Wetherley",
+    "given": "Erin"
+   },
+   {
+    "family": "Cudd",
+    "given": "Robert"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": "Remote Sensing",
+  "DOI": "10.3390/rs11182136",
+  "URL": "https://doi.org/10.3390/rs11182136",
+  "x-study-design": "Case study: heat vulnerability index from ECOSTRESS + MODIS + census",
+  "x-evidence-class": "primary",
+  "x-geography": "Los Angeles, California",
+  "x-findings": "Built a heat vulnerability index using ECOSTRESS 70 m LST at multiple times of day, MODIS historical heatwave LST, vegetation and socio-demographics; identified five most vulnerable communities during July 2018 heat, with high HVI persisting day and night.",
+  "x-limitations": "Index weights are analyst choices; LST not air temperature; vulnerability is area-level.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "chang2021-ecostress-lcz",
+  "type": "article-journal",
+  "title": "Exploring diurnal thermal variations in urban local climate zones with ECOSTRESS land surface temperature data",
+  "author": [
+   {
+    "family": "Chang",
+    "given": "Yue"
+   },
+   {
+    "family": "Xiao",
+    "given": "Jingfeng"
+   },
+   {
+    "family": "Li",
+    "given": "Xuxiang"
+   },
+   {
+    "family": "Middel",
+    "given": "Ariane"
+   },
+   {
+    "family": "Zhang",
+    "given": "Yunwei"
+   },
+   {
+    "family": "Gu",
+    "given": "Zhaolin"
+   },
+   {
+    "family": "Wu",
+    "given": "Yiping"
+   },
+   {
+    "family": "He",
+    "given": "Shan"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "Remote Sensing of Environment",
+  "DOI": "10.1016/j.rse.2021.112544",
+  "URL": "https://doi.org/10.1016/j.rse.2021.112544",
+  "x-study-design": "Observational: ECOSTRESS diurnal LST by LCZ",
+  "x-evidence-class": "primary",
+  "x-geography": "Xi'an, China",
+  "x-findings": "ECOSTRESS revealed diurnal LST differences among LCZs: by day compact and low-rise zones were hotter; at night compact zones were slightly hotter but differences were insignificant and building height had little effect.",
+  "x-limitations": "Single city, semi-arid climate; ISS overpass times vary across dates.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "zhou2018-suhi-review",
+  "type": "article-journal",
+  "title": "Satellite Remote Sensing of Surface Urban Heat Islands: Progress, Challenges, and Perspectives",
+  "author": [
+   {
+    "family": "Zhou",
+    "given": "Decheng"
+   },
+   {
+    "family": "Xiao",
+    "given": "Jingfeng"
+   },
+   {
+    "family": "Bonafoni",
+    "given": "Stefania"
+   },
+   {
+    "family": "Berger",
+    "given": "Christian"
+   },
+   {
+    "family": "Deilami",
+    "given": "Kaveh"
+   },
+   {
+    "family": "Zhou",
+    "given": "Yuyu"
+   },
+   {
+    "family": "Frolking",
+    "given": "Steve"
+   },
+   {
+    "family": "Yao",
+    "given": "Rui"
+   },
+   {
+    "family": "Qiao",
+    "given": "Zhi"
+   },
+   {
+    "family": "Sobrino",
+    "given": "José A."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "container-title": "Remote Sensing",
+  "DOI": "10.3390/rs11010048",
+  "URL": "https://doi.org/10.3390/rs11010048",
+  "x-study-design": "Systematic review of satellite SUHI studies (1972-present)",
+  "x-evidence-class": "systematic-review",
+  "x-geography": "Global",
+  "x-findings": "SUHI research grew exponentially since 2005, biased to China and summer daytime; Landsat and MODIS account for ~78% of studies; SUHI varies with impervious surface, vegetation, landscape structure, albedo and climate; applications impeded by data and methodological limitations.",
+  "x-limitations": "Bibliometric emphasis; no pooled effect sizes.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "phan2018-modis-lst-review",
+  "type": "article-journal",
+  "title": "Application of MODIS land surface temperature data: a systematic literature review and analysis",
+  "author": [
+   {
+    "family": "Phan",
+    "given": "Thanh Noi"
+   },
+   {
+    "family": "Kappas",
+    "given": "Martin"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "container-title": "Journal of Applied Remote Sensing",
+  "DOI": "10.1117/1.jrs.12.041501",
+  "URL": "https://doi.org/10.1117/1.jrs.12.041501",
+  "x-study-design": "Systematic literature review / bibliometric (529 articles)",
+  "x-evidence-class": "systematic-review",
+  "x-geography": "Global",
+  "x-findings": "UHI, air-temperature estimation, soil moisture, ET and drought are the most common MODIS LST applications; discusses strengths and limitations.",
+  "x-limitations": "Bibliometric; does not evaluate accuracy.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "weng2004-lst-ndvi",
+  "type": "article-journal",
+  "title": "Estimation of land surface temperature–vegetation abundance relationship for urban heat island studies",
+  "author": [
+   {
+    "family": "Weng",
+    "given": "Qihao"
+   },
+   {
+    "family": "Lu",
+    "given": "Dengsheng"
+   },
+   {
+    "family": "Schubring",
+    "given": "Jacquelyn"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2004
+    ]
+   ]
+  },
+  "container-title": "Remote Sensing of Environment",
+  "DOI": "10.1016/j.rse.2003.11.005",
+  "URL": "https://doi.org/10.1016/j.rse.2003.11.005",
+  "x-study-design": "Remote sensing analysis",
+  "x-evidence-class": "primary",
+  "x-geography": "Indianapolis, USA",
+  "x-findings": "Findings not reviewed: no abstract was retrievable via OpenAlex, Crossref or Europe PMC and the full text was not read; cited only for its stated topic (title). Widely cited study of the LST-vegetation abundance relationship for UHI studies.",
+  "x-limitations": "Abstract not reviewed.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "imhoff2010-biomes",
+  "type": "article-journal",
+  "title": "Remote sensing of the urban heat island effect across biomes in the continental USA",
+  "author": [
+   {
+    "family": "Imhoff",
+    "given": "Marc L."
+   },
+   {
+    "family": "Zhang",
+    "given": "Ping"
+   },
+   {
+    "family": "Wolfe",
+    "given": "Robert E."
+   },
+   {
+    "family": "Bounoua",
+    "given": "Lahouari"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "container-title": "Remote Sensing of Environment",
+  "DOI": "10.1016/j.rse.2009.10.008",
+  "URL": "https://doi.org/10.1016/j.rse.2009.10.008",
+  "x-study-design": "Remote sensing analysis across US biomes",
+  "x-evidence-class": "primary",
+  "x-geography": "Continental USA",
+  "x-findings": "Findings not reviewed: no abstract was retrievable via OpenAlex, Crossref or Europe PMC and the full text was not read; cited only for its stated topic (title). Cited for biome dependence of surface UHI across the continental USA.",
+  "x-limitations": "Abstract not reviewed.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "qiu2019-fmask4",
+  "type": "article-journal",
+  "title": "Fmask 4.0: Improved cloud and cloud shadow detection in Landsats 4–8 and Sentinel-2 imagery",
+  "author": [
+   {
+    "family": "Qiu",
+    "given": "Shi"
+   },
+   {
+    "family": "Zhu",
+    "given": "Zhe"
+   },
+   {
+    "family": "He",
+    "given": "Binbin"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": "Remote Sensing of Environment",
+  "DOI": "10.1016/j.rse.2019.05.024",
+  "URL": "https://doi.org/10.1016/j.rse.2019.05.024",
+  "x-study-design": "Algorithm development and accuracy assessment",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "Global",
+  "x-findings": "Fmask 4.0 improves cloud/cloud-shadow detection for Landsat 4-8 and Sentinel-2 using auxiliary water and DEM data and contextual features, including reducing commission error over bright urban surfaces; overall accuracy 94.59% for Landsat 8 (vs 93.30% for v3.3).",
+  "x-limitations": "~5% error remains; thin cirrus, shadow and cloud edges contaminate LST, particularly in humid convective summers.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "yang2018-nlcd",
+  "type": "article-journal",
+  "title": "A new generation of the United States National Land Cover Database: Requirements, research priorities, design, and implementation strategies",
+  "author": [
+   {
+    "family": "Yang",
+    "given": "Limin"
+   },
+   {
+    "family": "Jin",
+    "given": "Suming"
+   },
+   {
+    "family": "Danielson",
+    "given": "Patrick"
+   },
+   {
+    "family": "Homer",
+    "given": "Collin"
+   },
+   {
+    "family": "Gass",
+    "given": "Leila"
+   },
+   {
+    "family": "Bender",
+    "given": "Stacie M."
+   },
+   {
+    "family": "Case",
+    "given": "Adam"
+   },
+   {
+    "family": "Costello",
+    "given": "Catherine"
+   },
+   {
+    "family": "Dewitz",
+    "given": "Jon"
+   },
+   {
+    "family": "Fry",
+    "given": "Joyce"
+   },
+   {
+    "family": "Funk",
+    "given": "Michelle"
+   },
+   {
+    "family": "Granneman",
+    "given": "Brian"
+   },
+   {
+    "family": "Liknes",
+    "given": "Greg C."
+   },
+   {
+    "family": "Rigge",
+    "given": "Matthew"
+   },
+   {
+    "family": "Xian",
+    "given": "George"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "container-title": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "DOI": "10.1016/j.isprsjprs.2018.09.006",
+  "URL": "https://doi.org/10.1016/j.isprsjprs.2018.09.006",
+  "x-study-design": "Product design paper",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "Conterminous USA",
+  "x-findings": "Findings not reviewed: no abstract was retrievable via OpenAlex, Crossref or Europe PMC and the full text was not read; cited only for its stated topic (title). Describes requirements and design of the new-generation National Land Cover Database.",
+  "x-limitations": "Abstract not reviewed.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "homer2020-nlcd2016",
+  "type": "article-journal",
+  "title": "Conterminous United States land cover change patterns 2001–2016 from the 2016 National Land Cover Database",
+  "author": [
+   {
+    "family": "Homer",
+    "given": "Collin"
+   },
+   {
+    "family": "Dewitz",
+    "given": "Jon"
+   },
+   {
+    "family": "Jin",
+    "given": "Suming"
+   },
+   {
+    "family": "Xian",
+    "given": "George"
+   },
+   {
+    "family": "Costello",
+    "given": "Catherine"
+   },
+   {
+    "family": "Danielson",
+    "given": "Patrick"
+   },
+   {
+    "family": "Gass",
+    "given": "Leila"
+   },
+   {
+    "family": "Funk",
+    "given": "Michelle"
+   },
+   {
+    "family": "Wickham",
+    "given": "James"
+   },
+   {
+    "family": "Stehman",
+    "given": "Stephen"
+   },
+   {
+    "family": "Auch",
+    "given": "Roger"
+   },
+   {
+    "family": "Riitters",
+    "given": "Kurt"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "DOI": "10.1016/j.isprsjprs.2020.02.019",
+  "URL": "https://doi.org/10.1016/j.isprsjprs.2020.02.019",
+  "x-study-design": "Product description and accuracy assessment",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "Conterminous USA",
+  "x-findings": "NLCD 2016 provides 30 m land cover, urban imperviousness and fractional tree/shrub/herbaceous/bare products for 2001-2016 epochs; legacy and new NLCD 2011 overall land-cover accuracy 82% and 83%.",
+  "x-limitations": "30 m pixels miss street trees and small impervious features; class-level accuracy varies; product later superseded by newer NLCD releases (not verified here).",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "coulston2012-tree-canopy",
+  "type": "article-journal",
+  "title": "Modeling Percent Tree Canopy Cover",
+  "author": [
+   {
+    "family": "Coulston",
+    "given": "John W."
+   },
+   {
+    "family": "Moisen",
+    "given": "Gretchen G."
+   },
+   {
+    "family": "Wilson",
+    "given": "Barry T."
+   },
+   {
+    "family": "Finco",
+    "given": "Mark V."
+   },
+   {
+    "family": "Cohen",
+    "given": "Warren B."
+   },
+   {
+    "family": "Brewer",
+    "given": "C. Kenneth"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "container-title": "Photogrammetric Engineering & Remote Sensing",
+  "DOI": "10.14358/pers.78.7.715",
+  "URL": "https://doi.org/10.14358/pers.78.7.715",
+  "x-study-design": "Pilot modelling study",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "Five US pilot areas",
+  "x-findings": "Pilot for the 2011 national percent tree canopy cover product: random forests outperformed beta regression; normalization choice made little difference.",
+  "x-limitations": "Pilot; 30 m Landsat-scale; known to underestimate fine urban canopy (not shown in this abstract).",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "tolan2024-canopy-height",
+  "type": "article-journal",
+  "title": "Very high resolution canopy height maps from RGB imagery using self-supervised vision transformer and convolutional decoder trained on aerial lidar",
+  "author": [
+   {
+    "family": "Tolan",
+    "given": "Jamie"
+   },
+   {
+    "family": "Yang",
+    "given": "Hung-I"
+   },
+   {
+    "family": "Nosarzewski",
+    "given": "Benjamin"
+   },
+   {
+    "family": "Couairon",
+    "given": "Guillaume"
+   },
+   {
+    "family": "Vo",
+    "given": "Huy V."
+   },
+   {
+    "family": "Brandt",
+    "given": "John"
+   },
+   {
+    "family": "Spore",
+    "given": "Justine"
+   },
+   {
+    "family": "Majumdar",
+    "given": "Sayantan"
+   },
+   {
+    "family": "Haziza",
+    "given": "Daniel"
+   },
+   {
+    "family": "Vamaraju",
+    "given": "Janaki"
+   },
+   {
+    "family": "Moutakanni",
+    "given": "Theo"
+   },
+   {
+    "family": "Bojanowski",
+    "given": "Piotr"
+   },
+   {
+    "family": "Johns",
+    "given": "Tracy"
+   },
+   {
+    "family": "White",
+    "given": "Brian"
+   },
+   {
+    "family": "Tiecke",
+    "given": "Tobias"
+   },
+   {
+    "family": "Couprie",
+    "given": "Camille"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "Remote Sensing of Environment",
+  "DOI": "10.1016/j.rse.2023.113888",
+  "URL": "https://doi.org/10.1016/j.rse.2023.113888",
+  "x-study-design": "Model development (self-supervised ViT on Maxar imagery, lidar-trained decoder)",
+  "x-evidence-class": "primary",
+  "x-geography": "California (USA) and Sao Paulo (Brazil)",
+  "x-findings": "Produced ~1 m canopy height maps for California and Sao Paulo from very-high-resolution imagery, a large improvement over 10 m Sentinel/GEDI-based global canopy height maps; evaluated against held-out lidar and field data.",
+  "x-limitations": "Imagery dates 2017-2020; error structure in dense urban areas and Florida not shown.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "fotheringham1991-maup",
+  "type": "article-journal",
+  "title": "The Modifiable Areal Unit Problem in Multivariate Statistical Analysis",
+  "author": [
+   {
+    "family": "Fotheringham",
+    "given": "A S"
+   },
+   {
+    "family": "Wong",
+    "given": "D W S"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1991
+    ]
+   ]
+  },
+  "container-title": "Environment and Planning A: Economy and Space",
+  "DOI": "10.1068/a231025",
+  "URL": "https://doi.org/10.1068/a231025",
+  "x-study-design": "Methodological simulation",
+  "x-evidence-class": "primary",
+  "x-geography": "Conceptual (census data)",
+  "x-findings": "The modifiable areal unit problem is essentially unpredictable in intensity and effect in multivariate regression; parameter estimates are sensitive to scale and zoning, making multivariate analyses of areal data unreliable.",
+  "x-limitations": "Classic methodological paper; does not prescribe a fix.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "kwan2012-ugcop",
+  "type": "article-journal",
+  "title": "The Uncertain Geographic Context Problem",
+  "author": [
+   {
+    "family": "Kwan",
+    "given": "Mei-Po"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "container-title": "Annals of the Association of American Geographers",
+  "DOI": "10.1080/00045608.2012.687349",
+  "URL": "https://doi.org/10.1080/00045608.2012.687349",
+  "x-study-design": "Conceptual / review",
+  "x-evidence-class": "assessment",
+  "x-geography": "Conceptual",
+  "x-findings": "Defines the uncertain geographic context problem: effects of area-based attributes on individuals depend on how contextual units are delineated relative to true exposure areas and timing; as fundamental as, but distinct from, the MAUP.",
+  "x-limitations": "Conceptual.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "benz2021-heat-disparities",
+  "type": "article-journal",
+  "title": "Widespread Race and Class Disparities in Surface Urban Heat Extremes Across the United States",
+  "author": [
+   {
+    "family": "Benz",
+    "given": "Susanne Amelie"
+   },
+   {
+    "family": "Burney",
+    "given": "Jennifer Anne"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "Earth's Future",
+  "DOI": "10.1029/2021ef002016",
+  "URL": "https://doi.org/10.1029/2021ef002016",
+  "x-study-design": "Cross-sectional LST analysis by census tract",
+  "x-evidence-class": "primary",
+  "x-geography": "1,056 US counties",
+  "x-findings": "Within counties, the poorest tracts were significantly hotter (LST anomaly during extreme surface heat events) than the richest in 76% of counties; tracts with higher Black, Hispanic and Asian shares were hotter; racial disparities persisted after adjusting for income in 71% of counties; drivers were built-up cover, less vegetation and density.",
+  "x-limitations": "Surface temperature, not air temperature or individual exposure; area-level association.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "hsu2021-suhi-exposure",
+  "type": "article-journal",
+  "title": "Disproportionate exposure to urban heat island intensity across major US cities",
+  "author": [
+   {
+    "family": "Hsu",
+    "given": "Angel"
+   },
+   {
+    "family": "Sheriff",
+    "given": "Glenn"
+   },
+   {
+    "family": "Chakraborty",
+    "given": "Tirthankar"
+   },
+   {
+    "family": "Manya",
+    "given": "Diego"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "Nature Communications",
+  "DOI": "10.1038/s41467-021-22799-5",
+  "URL": "https://doi.org/10.1038/s41467-021-22799-5",
+  "x-study-design": "Cross-sectional: SUHI data + census tract demographics",
+  "x-evidence-class": "primary",
+  "x-geography": "175 largest US urbanized areas",
+  "x-findings": "The average person of colour lives in a census tract with higher summer daytime SUHI intensity than non-Hispanic whites in all but 6 of 175 urbanized areas; similar pattern by poverty.",
+  "x-limitations": "SUHI (surface); a Publisher Correction exists (doi 10.1038/s41467-021-23972-6, found via OpenAlex; content not reviewed).",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "chakraborty2019-income-uhi",
+  "type": "article-journal",
+  "title": "Disproportionately higher exposure to urban heat in lower-income neighborhoods: a multi-city perspective",
+  "author": [
+   {
+    "family": "Chakraborty",
+    "given": "T"
+   },
+   {
+    "family": "Hsu",
+    "given": "A"
+   },
+   {
+    "family": "Manya",
+    "given": "D"
+   },
+   {
+    "family": "Sheriff",
+    "given": "G"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": "Environmental Research Letters",
+  "DOI": "10.1088/1748-9326/ab3b99",
+  "URL": "https://doi.org/10.1088/1748-9326/ab3b99",
+  "x-study-design": "Cross-sectional satellite + census, 25 cities",
+  "x-evidence-class": "primary",
+  "x-geography": "25 cities worldwide",
+  "x-findings": "In 72% of cases poorer neighbourhoods had elevated (surface) UHI exposure; vegetation density was the strongest physical contributor to intra-urban variability.",
+  "x-limitations": "Surface UHI; ecological design.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "chakraborty2020-suhi-database",
+  "type": "article-journal",
+  "title": "A spatially explicit surface urban heat island database for the United States: Characterization, uncertainties, and possible applications",
+  "author": [
+   {
+    "family": "Chakraborty",
+    "given": "T."
+   },
+   {
+    "family": "Hsu",
+    "given": "A."
+   },
+   {
+    "family": "Manya",
+    "given": "D."
+   },
+   {
+    "family": "Sheriff",
+    "given": "G."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "DOI": "10.1016/j.isprsjprs.2020.07.021",
+  "URL": "https://doi.org/10.1016/j.isprsjprs.2020.07.021",
+  "x-study-design": "Dataset paper",
+  "x-evidence-class": "dataset",
+  "x-geography": "United States",
+  "x-findings": "Findings not reviewed: no abstract was retrievable via OpenAlex, Crossref or Europe PMC and the full text was not read; cited only for its stated topic (title). Describes a spatially explicit US surface UHI database (used by Hsu 2021).",
+  "x-limitations": "Abstract not reviewed.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "naserikia2023-lst-air-temp",
+  "type": "article-journal",
+  "title": "Land surface and air temperature dynamics: The role of urban form and seasonality",
+  "author": [
+   {
+    "family": "Naserikia",
+    "given": "Marzie"
+   },
+   {
+    "family": "Hart",
+    "given": "Melissa A."
+   },
+   {
+    "family": "Nazarian",
+    "given": "Negin"
+   },
+   {
+    "family": "Bechtel",
+    "given": "Benjamin"
+   },
+   {
+    "family": "Lipson",
+    "given": "Mathew"
+   },
+   {
+    "family": "Nice",
+    "given": "Kerry A."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "Science of The Total Environment",
+  "DOI": "10.1016/j.scitotenv.2023.167306",
+  "URL": "https://doi.org/10.1016/j.scitotenv.2023.167306",
+  "x-study-design": "Observational: crowdsourced air temperature vs LST with LCZ and ML",
+  "x-evidence-class": "primary",
+  "x-geography": "Sydney, Australia",
+  "x-findings": "LST and air temperature have distinct spatiotemporal patterns; LST shows more seasonal and intra-urban variability; LST-air temperature difference larger in built than natural LCZs; dense built areas show insignificant or negative LST-air temperature relationships in summer; hot spots for the two do not always overlap; distance from ocean matters.",
+  "x-limitations": "One coastal city; crowdsourced station biases.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "schwaab2021-urban-trees-lst",
+  "type": "article-journal",
+  "title": "The role of urban trees in reducing land surface temperatures in European cities",
+  "author": [
+   {
+    "family": "Schwaab",
+    "given": "Jonas"
+   },
+   {
+    "family": "Meier",
+    "given": "Ronny"
+   },
+   {
+    "family": "Mussetti",
+    "given": "Gianluca"
+   },
+   {
+    "family": "Seneviratne",
+    "given": "Sonia"
+   },
+   {
+    "family": "Bürgi",
+    "given": "Christine"
+   },
+   {
+    "family": "Davin",
+    "given": "Edouard L."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "Nature Communications",
+  "DOI": "10.1038/s41467-021-26768-w",
+  "URL": "https://doi.org/10.1038/s41467-021-26768-w",
+  "x-study-design": "Cross-sectional satellite LST + land cover, 293 cities",
+  "x-evidence-class": "primary",
+  "x-geography": "Europe",
+  "x-findings": "Urban trees show LSTs 0-4 K lower than continuous urban fabric in Southern Europe and 8-12 K lower in Central Europe; treeless green spaces cool ~2-4 times less than trees.",
+  "x-limitations": "Surface temperature; canopy LST is leaf temperature, not air under canopy.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "montanaro2014-tirs-stray-light",
+  "type": "article-journal",
+  "title": "Stray Light Artifacts in Imagery from the Landsat 8 Thermal Infrared Sensor",
+  "author": [
+   {
+    "family": "Montanaro",
+    "given": "Matthew"
+   },
+   {
+    "family": "Gerace",
+    "given": "Aaron"
+   },
+   {
+    "family": "Lunsford",
+    "given": "Allen"
+   },
+   {
+    "family": "Reuter",
+    "given": "Dennis"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "container-title": "Remote Sensing",
+  "DOI": "10.3390/rs61110435",
+  "URL": "https://doi.org/10.3390/rs61110435",
+  "x-study-design": "Instrument characterisation",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "Landsat 8 TIRS",
+  "x-findings": "Landsat 8 TIRS suffers stray light (out-of-field radiance) causing banding and absolute calibration errors; extra signal ~8% or more in band 11, about twice band 10.",
+  "x-limitations": "Motivates use of band 10 only for ST; pre-correction analysis.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "gerace2017-stray-light-correction",
+  "type": "article-journal",
+  "title": "Derivation and validation of the stray light correction algorithm for the thermal infrared sensor onboard Landsat 8",
+  "author": [
+   {
+    "family": "Gerace",
+    "given": "Aaron"
+   },
+   {
+    "family": "Montanaro",
+    "given": "Matthew"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "container-title": "Remote Sensing of Environment",
+  "DOI": "10.1016/j.rse.2017.01.029",
+  "URL": "https://doi.org/10.1016/j.rse.2017.01.029",
+  "x-study-design": "Algorithm and validation",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "Landsat 8 TIRS",
+  "x-findings": "Operational stray-light correction (2017) halves banding on average and reduces absolute radiometric error to ~0.5% in both TIRS bands.",
+  "x-limitations": "Residual errors remain scene-dependent.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "yu2018-tampa-vegetation-height",
+  "type": "article-journal",
+  "title": "Assessing effects of urban vegetation height on land surface temperature in the City of Tampa, Florida, USA",
+  "author": [
+   {
+    "family": "Yu",
+    "given": "Qiuyan"
+   },
+   {
+    "family": "Acheampong",
+    "given": "Michael"
+   },
+   {
+    "family": "Pu",
+    "given": "Ruiliang"
+   },
+   {
+    "family": "Landry",
+    "given": "Shawn M."
+   },
+   {
+    "family": "Ji",
+    "given": "Wenjie"
+   },
+   {
+    "family": "Dahigamuwa",
+    "given": "Thilanki"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "container-title": "International Journal of Applied Earth Observation and Geoinformation",
+  "DOI": "10.1016/j.jag.2018.08.016",
+  "URL": "https://doi.org/10.1016/j.jag.2018.08.016",
+  "x-study-design": "Remote sensing analysis",
+  "x-evidence-class": "primary",
+  "x-geography": "Tampa, Florida",
+  "x-findings": "Findings not reviewed: no abstract was retrievable via OpenAlex, Crossref or Europe PMC and the full text was not read; cited only for its stated topic (title). Assesses effects of urban vegetation height on LST in a Florida city; relevant analogue for the pilot region.",
+  "x-limitations": "Abstract not reviewed.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "hu2022-ecostress-evaluation",
+  "type": "article-journal",
+  "title": "Continental-scale evaluation of three ECOSTRESS land surface temperature products over Europe and Africa: Temperature-based validation and cross-satellite comparison",
+  "author": [
+   {
+    "family": "Hu",
+    "given": "Tian"
+   },
+   {
+    "family": "Mallick",
+    "given": "Kaniska"
+   },
+   {
+    "family": "Hulley",
+    "given": "Glynn C."
+   },
+   {
+    "family": "Planells",
+    "given": "Lluís Perez"
+   },
+   {
+    "family": "Göttsche",
+    "given": "Frank M."
+   },
+   {
+    "family": "Schlerf",
+    "given": "Martin"
+   },
+   {
+    "family": "Hitzelberger",
+    "given": "Patrik"
+   },
+   {
+    "family": "Didry",
+    "given": "Yoanne"
+   },
+   {
+    "family": "Szantoi",
+    "given": "Zoltan"
+   },
+   {
+    "family": "Alonso",
+    "given": "Itziar"
+   },
+   {
+    "family": "Sobrino",
+    "given": "José A."
+   },
+   {
+    "family": "Skoković",
+    "given": "Dražen"
+   },
+   {
+    "family": "Roujean",
+    "given": "Jean-Louis"
+   },
+   {
+    "family": "Boulet",
+    "given": "Gilles"
+   },
+   {
+    "family": "Gamet",
+    "given": "Philippe"
+   },
+   {
+    "family": "Hook",
+    "given": "Simon"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "container-title": "Remote Sensing of Environment",
+  "DOI": "10.1016/j.rse.2022.113296",
+  "URL": "https://doi.org/10.1016/j.rse.2022.113296",
+  "x-study-design": "Continental-scale product evaluation",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "Continental (not confirmed)",
+  "x-findings": "Findings not reviewed: no abstract was retrievable via OpenAlex, Crossref or Europe PMC and the full text was not read; cited only for its stated topic (title). Evaluates three ECOSTRESS LST products at continental scale.",
+  "x-limitations": "Abstract not reviewed.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "he2024-modis-lst-anisotropy",
+  "type": "article-journal",
+  "title": "The anisotropy of MODIS LST in urban areas: A perspective from different time scales using model simulations",
+  "author": [
+   {
+    "family": "He",
+    "given": "Xiaoyu"
+   },
+   {
+    "family": "Wang",
+    "given": "Dandan"
+   },
+   {
+    "family": "Gao",
+    "given": "Si"
+   },
+   {
+    "family": "Li",
+    "given": "Xue"
+   },
+   {
+    "family": "Chang",
+    "given": "Gaijing"
+   },
+   {
+    "family": "Jia",
+    "given": "Xiaodong"
+   },
+   {
+    "family": "Chen",
+    "given": "Qiang"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "DOI": "10.1016/j.isprsjprs.2024.02.012",
+  "URL": "https://doi.org/10.1016/j.isprsjprs.2024.02.012",
+  "x-study-design": "Methods/analysis of view-angle effects",
+  "x-evidence-class": "primary",
+  "x-geography": "Urban areas (not confirmed)",
+  "x-findings": "Findings not reviewed: no abstract was retrievable via OpenAlex, Crossref or Europe PMC and the full text was not read; cited only for its stated topic (title). Examines directional anisotropy of MODIS LST in urban areas across time scales.",
+  "x-limitations": "Abstract not reviewed.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "venter2021-crowdsourced-cuhi",
+  "type": "article-journal",
+  "title": "Crowdsourced air temperatures contrast satellite measures of the urban heat island and its mechanisms",
+  "author": [
+   {
+    "family": "Venter",
+    "given": "Zander S."
+   },
+   {
+    "family": "Chakraborty",
+    "given": "Tirthankar"
+   },
+   {
+    "family": "Lee",
+    "given": "Xuhui"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "Science Advances",
+  "DOI": "10.1126/sciadv.abb9569",
+  "URL": "https://doi.org/10.1126/sciadv.abb9569",
+  "x-study-design": "Observational comparison: >50,000 citizen weather stations vs satellite LST",
+  "x-evidence-class": "primary",
+  "x-geography": "Europe (342 urban clusters), 2019 heatwave",
+  "x-findings": "Satellites produced a sixfold overestimate of UHI relative to station air temperature (mean surface UHI 1.45 C vs canopy UHI 0.26 C); SUHI exceeded CUHI in 96% of cities by day and 80% at night. Evaporative cooling had a stronger overall effect than roughness in this period. Authors caution against relying on satellite data for heat-risk assessment.",
+  "x-limitations": "Citizen stations have siting/radiation biases (quality-controlled); one heatwave; European climates, not humid subtropical.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "chakraborty2022-urban-humidity",
+  "type": "article-journal",
+  "title": "Lower Urban Humidity Moderates Outdoor Heat Stress",
+  "author": [
+   {
+    "family": "Chakraborty",
+    "given": "T."
+   },
+   {
+    "family": "Venter",
+    "given": "Z. S."
+   },
+   {
+    "family": "Qian",
+    "given": "Y."
+   },
+   {
+    "family": "Lee",
+    "given": "X."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "container-title": "AGU Advances",
+  "DOI": "10.1029/2022av000729",
+  "URL": "https://doi.org/10.1029/2022av000729",
+  "x-study-design": "Observational: >40,000 crowdsourced stations, ~600 urban clusters",
+  "x-evidence-class": "primary",
+  "x-geography": "Europe, 2019 heatwave",
+  "x-findings": "Urban humidity reduction moderates outdoor heat stress: daytime urban-rural heat-index differences are weak; surface temperature is a poor proxy for intra-urban heat-index distribution in daytime; vegetation associations with heat index are ~1/6 as strong as with surface temperature.",
+  "x-limitations": "European climates; shaded-condition indices (no radiant load/mean radiant temperature).",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "muse2024-miami-lst-sat",
+  "type": "article-journal",
+  "title": "Daytime land surface temperature and its limits as a proxy for surface air temperature in a subtropical, seasonally wet region",
+  "author": [
+   {
+    "family": "Muse",
+    "given": "Nkosi"
+   },
+   {
+    "family": "Clement",
+    "given": "Amy"
+   },
+   {
+    "family": "Mach",
+    "given": "Katharine J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "PLOS Climate",
+  "DOI": "10.1371/journal.pclm.0000278",
+  "URL": "https://doi.org/10.1371/journal.pclm.0000278",
+  "x-study-design": "Observational: Landsat 8 LST vs weather-station air temperature, 2013-2022",
+  "x-evidence-class": "primary",
+  "x-geography": "Miami-Dade County, Florida",
+  "x-findings": "Surface UHI clearly present (mean SUHII 3.43 C), strongest in spring (4.09 C); LST peaks May/June while air temperature peaks in August. LST-air temperature correlation is strongest in winter (R=0.91), weaker in spring (0.59) and fall (0.40), and not significant in summer. LST has limits as a proxy for outdoor heat exposure in this seasonally wet subtropical region.",
+  "x-limitations": "Few weather stations; daytime (~11:00-12:00 local) overpass only; cloud-free scenes bias toward drier conditions.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "alonzo2025-trees-cooling-review",
+  "type": "article-journal",
+  "title": "Urban Trees and Cooling: A Review of the Recent Literature (2018 to 2024)",
+  "author": [
+   {
+    "family": "Alonzo",
+    "given": "Michael"
+   },
+   {
+    "family": "Ibsen",
+    "given": "Peter C."
+   },
+   {
+    "family": "Locke",
+    "given": "Dexter H."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "container-title": "Arboriculture & Urban Forestry",
+  "DOI": "10.48044/jauf.2025.023",
+  "URL": "https://doi.org/10.48044/jauf.2025.023",
+  "x-study-design": "Systematic mapping review (ROSES), 115 studies 2018-2024",
+  "x-evidence-class": "systematic-review",
+  "x-geography": "Global (skewed to North America and Asia)",
+  "x-findings": "Urban trees consistently outperform other vegetation types in cooling, especially in hot dry climates with water; conflicting conclusions arise from LST vs air temperature metrics; tropical and arid zones underrepresented; tree performance during extreme heat is a gap.",
+  "x-limitations": "Mapping review, not meta-analysis; no pooled effect size.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "schinasi2018-microclimate-meta",
+  "type": "article-journal",
+  "title": "Modification of the association between high ambient temperature and health by urban microclimate indicators: A systematic review and meta-analysis",
+  "author": [
+   {
+    "family": "Schinasi",
+    "given": "Leah H."
+   },
+   {
+    "family": "Benmarhnia",
+    "given": "Tarik"
+   },
+   {
+    "family": "De Roos",
+    "given": "Anneclaire J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "container-title": "Environmental Research",
+  "DOI": "10.1016/j.envres.2017.11.004",
+  "URL": "https://doi.org/10.1016/j.envres.2017.11.004",
+  "x-study-design": "Systematic review and random-effects meta-analysis (11 papers)",
+  "x-evidence-class": "meta-analysis",
+  "x-geography": "Multiple (mostly high-income countries)",
+  "x-findings": "People in hotter areas within cities (by LST or modelled air temperature) had 6% higher risk of heat-related mortality/morbidity than those in cooler areas (RRR 1.06, 95% CI 1.03-1.09); less-vegetated areas 5% higher (1.00-1.11).",
+  "x-limitations": "Only 11 studies; heterogeneous exposure metrics; area-level effect modification, not individual exposure.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "hoffman2020-redlining-heat",
+  "type": "article-journal",
+  "title": "The Effects of Historical Housing Policies on Resident Exposure to Intra-Urban Heat: A Study of 108 US Urban Areas",
+  "author": [
+   {
+    "family": "Hoffman",
+    "given": "Jeremy S."
+   },
+   {
+    "family": "Shandas",
+    "given": "Vivek"
+   },
+   {
+    "family": "Pendleton",
+    "given": "Nicholas"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "Climate",
+  "DOI": "10.3390/cli8010012",
+  "URL": "https://doi.org/10.3390/cli8010012",
+  "x-study-design": "Cross-sectional spatial analysis (Landsat LST)",
+  "x-evidence-class": "primary",
+  "x-geography": "108 US urban areas",
+  "x-findings": "In 94% of 108 urban areas, formerly redlined areas had elevated summertime LST relative to non-redlined neighbours (up to 7 C; ~2.6 C nationally), partly attributable to more impervious cover and less tree canopy; Southeast and Western cities show largest differences.",
+  "x-limitations": "Single-date-style LST snapshots; surface not air temperature; ecological (area-level) design; causal language in abstract exceeds design.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "ziter2019-canopy-impervious",
+  "type": "article-journal",
+  "title": "Scale-dependent interactions between tree canopy cover and impervious surfaces reduce daytime urban heat during summer",
+  "author": [
+   {
+    "family": "Ziter",
+    "given": "Carly D."
+   },
+   {
+    "family": "Pedersen",
+    "given": "Eric J."
+   },
+   {
+    "family": "Kucharik",
+    "given": "Christopher J."
+   },
+   {
+    "family": "Turner",
+    "given": "Monica G."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": "Proceedings of the National Academy of Sciences",
+  "DOI": "10.1073/pnas.1817561116",
+  "URL": "https://doi.org/10.1073/pnas.1817561116",
+  "x-study-design": "Bicycle mobile traverses (every 5 m, 10 transects)",
+  "x-evidence-class": "primary",
+  "x-geography": "Madison, Wisconsin, USA",
+  "x-findings": "Daytime air temperature varied 3.5 C within the city; it decreased nonlinearly with canopy cover with greatest cooling above ~40% canopy, strongest at city-block scale (60-90 m). Impervious cover warmed linearly. Night variation 2.1 C, driven by impervious surface; canopy effects limited at night.",
+  "x-limitations": "One temperate mid-sized city, one summer; mobile sampling confounds time and space unless detrended.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "usgs2020-landsat89-c2l2",
+  "type": "dataset",
+  "title": "Landsat 8-9 Operational Land Imager / Thermal Infrared Sensor Level-2, Collection 2",
+  "institution": "U.S. Geological Survey, Earth Resources Observation and Science (EROS) Center",
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "U.S. Geological Survey",
+  "DOI": "10.5066/p9ogbgm6",
+  "URL": "https://doi.org/10.5066/P9OGBGM6",
+  "x-study-design": "Dataset",
+  "x-evidence-class": "dataset",
+  "x-geography": "Global",
+  "x-findings": "Citation DOI for Landsat 8-9 C2 Level-2 (surface reflectance and surface temperature) as given on the USGS ST page; DOI resolved via OpenAlex (OpenAlex lists year 2013, USGS citation gives 2020).",
+  "x-limitations": "See product page for ST limitations.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "openalex",
+  "x-retrieved": "2026-12-10",
+  "x-audit-note": "Year follows the official USGS citation (2020, Collection 2 release); OpenAlex lists 2013 (Landsat 8 launch). Reviewed 2026-12-10."
+ },
+ {
+  "id": "usgs-landsat-c2-st-page",
+  "type": "webpage",
+  "title": "Landsat Collection 2 Surface Temperature",
+  "institution": "U.S. Geological Survey, Landsat Missions",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "URL": "https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature",
+  "x-study-design": "Official product documentation",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "Global",
+  "x-findings": "ST is produced from C2 Level-1 thermal bands, TOA reflectance and brightness temperature, ASTER GED emissivity, ASTER NDVI and reanalysis atmospheric profiles (GEOS-IT from 1 Jan 2024; FP-IT 2000-2023; MERRA-2 1982-1999). Scale: ST(K) = DN*0.00341802 + 149.0. Landsat 9 from Feb 2022, Landsat 8 from Apr 2013. CEOS ARD compliant.",
+  "x-limitations": "Page read via Firecrawl scrape (direct fetch of usgs.gov blocked by this environment's network policy).",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "url",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "mpc-sas-docs",
+  "type": "webpage",
+  "title": "Using Tokens for Data Access (Planetary Computer documentation)",
+  "institution": "Microsoft Planetary Computer",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "URL": "https://planetarycomputer.microsoft.com/docs/concepts/sas/",
+  "x-study-design": "Official technical documentation",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "n/a",
+  "x-findings": "STAC metadata API needs no account or token; all data assets on Azure Blob Storage require a SAS token, obtainable anonymously from /api/sas/v1/token/{collection} or via /api/sas/v1/sign?href=; public tokens are moving to a 24-hour lifetime and expiry must be checked via msft:expiry.",
+  "x-limitations": "Page is JavaScript-rendered; read via Firecrawl scrape. Policy text may change.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "url",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "mpc-stac-landsat-c2-l2",
+  "type": "dataset",
+  "title": "Landsat Collection 2 Level-2 (STAC collection landsat-c2-l2)",
+  "institution": "Microsoft Planetary Computer",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "URL": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2",
+  "x-study-design": "Live STAC API query (this project)",
+  "x-evidence-class": "dataset",
+  "x-geography": "South Florida pilot bbox [-80.9,25.1,-80.0,26.98]",
+  "x-findings": "Query on 2026-12-10 for 2024-06-01..2024-08-31 with eo:cloud_cover<20 returned 19 items (11 Landsat 9, 8 Landsat 8) across WRS-2 paths 014-016, rows 041-043; each item exposes 25 assets incl. lwir11 (ST_B10, kelvin, scale 0.00341802, offset 149, 30 m), qa_pixel, qa (ST uncertainty), emis, emsd, trad, urad, drad, atran, cdist. Saved at docs/research/samples/remote-sensing/.",
+  "x-limitations": "Scene-level cloud cover, not AOI cloud cover; one item is Tier 2; assets are on blob storage that requires SAS signing.",
+  "x-division": "remote-sensing-gis",
+  "x-verified": "url",
+  "x-retrieved": "2026-12-10"
+ }
+]

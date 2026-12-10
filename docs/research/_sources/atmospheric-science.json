@@ -1,0 +1,1815 @@
+[
+ {
+  "id": "steadman1979-sultriness",
+  "type": "article-journal",
+  "title": "The Assessment of Sultriness. Part I: A Temperature-Humidity Index Based on Human Physiology and Clothing Science",
+  "author": [
+   {
+    "family": "Steadman",
+    "given": "R. G."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1979
+    ]
+   ]
+  },
+  "container-title": "Journal of Applied Meteorology",
+  "DOI": "10.1175/1520-0450(1979)018<0861:taospi>2.0.co;2",
+  "URL": "https://doi.org/10.1175/1520-0450(1979)018<0861:taospi>2.0.co;2",
+  "x-verified": "crossref",
+  "x-study-design": "biophysical model (clothing/skin resistance)",
+  "x-evidence-class": "primary",
+  "x-geography": "n/a (theoretical)",
+  "x-findings": "Derives apparent temperature (basis of the NWS heat index) from the clothing needed for thermal comfort and the reduction in skin resistance needed for thermal equilibrium, referenced to 1.6 kPa vapour pressure.",
+  "x-limitations": "Idealised adult walking in shade; undefined at extreme heat/humidity (see Lu & Romps 2022).",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "lu2022-extended-heat-index",
+  "type": "article-journal",
+  "title": "Extending the Heat Index",
+  "author": [
+   {
+    "family": "Lu",
+    "given": "Yi-Chuan"
+   },
+   {
+    "family": "Romps",
+    "given": "David M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "container-title": "Journal of Applied Meteorology and Climatology",
+  "DOI": "10.1175/jamc-d-22-0021.1",
+  "URL": "https://doi.org/10.1175/jamc-d-22-0021.1",
+  "x-verified": "crossref",
+  "x-study-design": "biophysical model extension",
+  "x-evidence-class": "primary",
+  "x-geography": "n/a (theoretical)",
+  "x-findings": "Steadman's model gives unphysical results at very hot-humid conditions (e.g. at 80% RH heat index defined only for 59-88 F); the extended heat index defines it for all temperature-humidity combinations and maps values to physiological states up to heat stroke/death.",
+  "x-limitations": "Idealised human; shade; not validated against epidemiological outcomes in this paper.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "romps2022-heatwaves-underestimated",
+  "type": "article-journal",
+  "title": "Chronically underestimated: a reassessment of US heat waves using the extended heat index",
+  "author": [
+   {
+    "family": "Romps",
+    "given": "David M"
+   },
+   {
+    "family": "Lu",
+    "given": "Yi-Chuan"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "container-title": "Environmental Research Letters",
+  "DOI": "10.1088/1748-9326/ac8945",
+  "URL": "https://doi.org/10.1088/1748-9326/ac8945",
+  "x-verified": "crossref",
+  "x-study-design": "reanalysis-style 3-hourly analysis 1984-2020 with extended heat index",
+  "x-evidence-class": "primary",
+  "x-geography": "contiguous USA",
+  "x-findings": "The NWS polynomial (Rothfusz-type) extrapolation underestimates the heat index by as much as 10 C (20 F) during severe heat waves; the most extreme heat waves (Midwest 1995, 2011) approach physiological limits of skin blood flow.",
+  "x-limitations": "Gridded meteorological input; idealised physiology.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "lu2023-heat-index-fatal",
+  "type": "article-journal",
+  "title": "Predicting fatal heat and humidity using the heat index model",
+  "author": [
+   {
+    "family": "Lu",
+    "given": "Yi-Chuan"
+   },
+   {
+    "family": "Romps",
+    "given": "David M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "Journal of Applied Physiology",
+  "DOI": "10.1152/japplphysiol.00417.2022",
+  "URL": "https://doi.org/10.1152/japplphysiol.00417.2022",
+  "x-verified": "crossref",
+  "x-study-design": "model validation against laboratory heat-stress experiments",
+  "x-evidence-class": "primary",
+  "x-geography": "n/a (laboratory)",
+  "x-findings": "The heat-index model explains 95% of variance in observed critical wet-bulb temperatures from laboratory experiments; for light/moderate exertion indoors, critical Tw ranges 20-32 C and fatal Tw 24-37 C depending on relative humidity.",
+  "x-limitations": "Laboratory data from young healthy adults; indoor, low wind.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "lu2023-35c-threshold",
+  "type": "article-journal",
+  "title": "Is a wet-bulb temperature of 35 ∘C the correct threshold for human survivability?",
+  "author": [
+   {
+    "family": "Lu",
+    "given": "Yi-Chuan"
+   },
+   {
+    "family": "Romps",
+    "given": "David M"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "Environmental Research Letters",
+  "DOI": "10.1088/1748-9326/ace83c",
+  "URL": "https://doi.org/10.1088/1748-9326/ace83c",
+  "x-verified": "crossref",
+  "x-study-design": "modelling comparison (wet-bulb vs heat index)",
+  "x-evidence-class": "primary",
+  "x-geography": "global",
+  "x-findings": "Tw = 35 C lies between the heat index's critical (core temperature maintainable) and survivable values; in a +10 C world ~30% of people would see Tw > 35 C yearly, but heat index suggests <2% exposed to fatal and >60% to hyperthermia-inducing conditions.",
+  "x-limitations": "Shade, idealised person; far-future scenario illustration.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "sherwood2010-adaptability-limit",
+  "type": "article-journal",
+  "title": "An adaptability limit to climate change due to heat stress",
+  "author": [
+   {
+    "family": "Sherwood",
+    "given": "Steven C."
+   },
+   {
+    "family": "Huber",
+    "given": "Matthew"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "container-title": "Proceedings of the National Academy of Sciences",
+  "DOI": "10.1073/pnas.0913352107",
+  "URL": "https://doi.org/10.1073/pnas.0913352107",
+  "x-verified": "crossref",
+  "x-study-design": "theoretical/climate-model analysis",
+  "x-evidence-class": "primary",
+  "x-geography": "global",
+  "x-findings": "Proposes Tw of 35 C sustained as an upper limit beyond which metabolic heat cannot be dissipated; observed peak Tw then never exceeded 31 C; exceedance would begin with ~7 C global warming.",
+  "x-limitations": "Theoretical limit for idealised person (fully wet, ventilated, shade, at rest); later empirical work found lower limits.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "vecellio2022-psu-heat",
+  "type": "article-journal",
+  "title": "Evaluating the 35°C wet-bulb temperature adaptability threshold for young, healthy subjects (PSU HEAT Project)",
+  "author": [
+   {
+    "family": "Vecellio",
+    "given": "Daniel J."
+   },
+   {
+    "family": "Wolf",
+    "given": "S. Tony"
+   },
+   {
+    "family": "Cottle",
+    "given": "Rachel M."
+   },
+   {
+    "family": "Kenney",
+    "given": "W. Larry"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "container-title": "Journal of Applied Physiology",
+  "DOI": "10.1152/japplphysiol.00738.2021",
+  "URL": "https://doi.org/10.1152/japplphysiol.00738.2021",
+  "x-verified": "crossref",
+  "x-study-design": "laboratory physiology experiment (young healthy adults, low metabolic rate)",
+  "x-evidence-class": "primary",
+  "x-geography": "USA (laboratory)",
+  "x-findings": "No subject's critical wet-bulb temperature reached 35 C; mean ~30.55 +/- 0.98 C in warm-humid conditions, lower in hot-dry conditions; a single Tw threshold cannot represent human limits across climates.",
+  "x-limitations": "Small sample of young healthy volunteers; marks onset of uncompensable heat stress (core temperature rise), not death.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "vecellio2023-lower-tolerance",
+  "type": "article-journal",
+  "title": "Greatly enhanced risk to humans as a consequence of empirically determined lower moist heat stress tolerance",
+  "author": [
+   {
+    "family": "Vecellio",
+    "given": "Daniel J."
+   },
+   {
+    "family": "Kong",
+    "given": "Qinqin"
+   },
+   {
+    "family": "Kenney",
+    "given": "W. Larry"
+   },
+   {
+    "family": "Huber",
+    "given": "Matthew"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "Proceedings of the National Academy of Sciences",
+  "DOI": "10.1073/pnas.2305427120",
+  "URL": "https://doi.org/10.1073/pnas.2305427120",
+  "x-verified": "crossref",
+  "x-study-design": "climate-model exposure projection using empirical limits",
+  "x-evidence-class": "primary",
+  "x-geography": "global",
+  "x-findings": "Using empirically lower thermal limits, humanity is more exposed to moist heat stress than previously estimated; limiting warming to <2 C nearly eliminates widespread uncompensable moist heat; sharp rise at 3 C; US Midwest emerges as a hotspot at +3 C.",
+  "x-limitations": "Empirical limits from young adults; climate-model humidity biases.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "raymond2020-humid-heat-emergence",
+  "type": "article-journal",
+  "title": "The emergence of heat and humidity too severe for human tolerance",
+  "author": [
+   {
+    "family": "Raymond",
+    "given": "Colin"
+   },
+   {
+    "family": "Matthews",
+    "given": "Tom"
+   },
+   {
+    "family": "Horton",
+    "given": "Radley M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "Science Advances",
+  "DOI": "10.1126/sciadv.aaw1838",
+  "URL": "https://doi.org/10.1126/sciadv.aaw1838",
+  "x-verified": "crossref",
+  "x-study-design": "observational analysis of global weather-station humid heat (wet-bulb) plus reanalysis comparison",
+  "x-evidence-class": "primary",
+  "x-geography": "global (coastal subtropics highlighted)",
+  "x-findings": "Some coastal subtropical stations have already reported wet-bulb temperatures of 35 C; extreme humid heat more than doubled in frequency since 1979; the most extreme humid heat is highly localized in space and time and is substantially underestimated in reanalysis products.",
+  "x-limitations": "Station humidity data quality and very short-duration peaks; 35 C threshold itself contested (see Vecellio 2022, Lu & Romps 2023).",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "vanos2023-survivability-liveability",
+  "type": "article-journal",
+  "title": "A physiological approach for assessing human survivability and liveability to heat in a changing climate",
+  "author": [
+   {
+    "family": "Vanos",
+    "given": "Jennifer"
+   },
+   {
+    "family": "Guzman-Echavarria",
+    "given": "Gisel"
+   },
+   {
+    "family": "Baldwin",
+    "given": "Jane W."
+   },
+   {
+    "family": "Bongers",
+    "given": "Coen"
+   },
+   {
+    "family": "Ebi",
+    "given": "Kristie L."
+   },
+   {
+    "family": "Jay",
+    "given": "Ollie"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "Nature Communications",
+  "DOI": "10.1038/s41467-023-43121-5",
+  "URL": "https://doi.org/10.1038/s41467-023-43121-5",
+  "x-verified": "crossref",
+  "x-study-design": "physiological/biophysical modelling",
+  "x-evidence-class": "primary",
+  "x-geography": "global",
+  "x-findings": "Physiology-based survival limits correspond to Tw ~25.8-34.1 C (young) and ~21.9-33.7 C (older), 0.9-13.1 C below 35 C; the 35 C model greatly underestimates risk in hot-dry conditions; liveability (safe sustained activity) falls with sun, humidity and especially age.",
+  "x-limitations": "Model-based; assumptions about clothing, sun exposure, hydration.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "sherwood2023-closer-limits",
+  "type": "article-journal",
+  "title": "Closer limits to human tolerance of global heat",
+  "author": [
+   {
+    "family": "Sherwood",
+    "given": "Steven C."
+   },
+   {
+    "family": "Ramsay",
+    "given": "Emma E."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "Proceedings of the National Academy of Sciences",
+  "DOI": "10.1073/pnas.2316003120",
+  "URL": "https://doi.org/10.1073/pnas.2316003120",
+  "x-verified": "crossref",
+  "x-study-design": "commentary",
+  "x-evidence-class": "commentary",
+  "x-geography": "global",
+  "x-findings": "Findings not reviewed: no abstract available via OpenAlex/Crossref/Europe PMC and publisher page not reachable from this environment; cited only for its existence/title.",
+  "x-limitations": "Not read.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "filingeri2025-heat-tolerance-review",
+  "type": "article-journal",
+  "title": "How hot is too hot for people? A review of empirical models of perceptual, physiological and functional limits of human heat tolerance",
+  "author": [
+   {
+    "family": "Filingeri",
+    "given": "Davide"
+   },
+   {
+    "family": "Koch Esteves",
+    "given": "Nuno"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "container-title": "Experimental Physiology",
+  "DOI": "10.1113/ep092242",
+  "URL": "https://doi.org/10.1113/ep092242",
+  "x-verified": "crossref",
+  "x-study-design": "narrative review",
+  "x-evidence-class": "systematic-review",
+  "x-geography": "n/a",
+  "x-findings": "Reviews empirical models of perceptual, physiological and functional heat-tolerance limits; no model has evaluated all domains in one cohort; proposes a holistic framework; tolerance varies widely across domains.",
+  "x-limitations": "Narrative review mostly of healthy young adult data; evidence-class label approximate.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "baldwin2023-humidity-debate",
+  "type": "article-journal",
+  "title": "Humidity’s Role in Heat-Related Health Outcomes: A Heated Debate",
+  "author": [
+   {
+    "family": "Baldwin",
+    "given": "Jane W."
+   },
+   {
+    "family": "Benmarhnia",
+    "given": "Tarik"
+   },
+   {
+    "family": "Ebi",
+    "given": "Kristie L."
+   },
+   {
+    "family": "Jay",
+    "given": "Ollie"
+   },
+   {
+    "family": "Lutsko",
+    "given": "Nicholas J."
+   },
+   {
+    "family": "Vanos",
+    "given": "Jennifer K."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "Environmental Health Perspectives",
+  "DOI": "10.1289/ehp11807",
+  "URL": "https://doi.org/10.1289/ehp11807",
+  "x-verified": "crossref",
+  "x-study-design": "multidisciplinary commentary/hypothesis paper",
+  "x-evidence-class": "commentary",
+  "x-geography": "global",
+  "x-findings": "Physiology predicts humidity worsens heat stress, but epidemiology often finds little humidity effect; proposes six reasons (cardiovascular pathways dominating, extratropical high-income data bias, older populations with impaired sweating, need for very extreme conditions, improper handling of T-humidity correlation, sub-daily phenomena such as rain).",
+  "x-limitations": "Hypotheses, not tested results.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "armstrong2019-humidity-mortality",
+  "type": "article-journal",
+  "title": "The Role of Humidity in Associations of High Temperature with Mortality: A Multicountry, Multicity Study",
+  "author": [
+   {
+    "family": "Armstrong",
+    "given": "Ben"
+   },
+   {
+    "family": "Sera",
+    "given": "Francesco"
+   },
+   {
+    "family": "Vicedo-Cabrera",
+    "given": "Ana Maria"
+   },
+   {
+    "family": "Abrutzky",
+    "given": "Rosana"
+   },
+   {
+    "family": "Åström",
+    "given": "Daniel Oudin"
+   },
+   {
+    "family": "Bell",
+    "given": "Michelle L."
+   },
+   {
+    "family": "Chen",
+    "given": "Bing-Yu"
+   },
+   {
+    "family": "de Sousa Zanotti Stagliorio Coelho",
+    "given": "Micheline"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": "Environmental Health Perspectives",
+  "DOI": "10.1289/ehp5430",
+  "URL": "https://doi.org/10.1289/ehp5430",
+  "x-verified": "crossref",
+  "x-study-design": "multi-country multi-city time-series (DLNM, 445 cities, 24 countries)",
+  "x-evidence-class": "primary",
+  "x-geography": "multi-country",
+  "x-findings": "Adding relative humidity to temperature improved fit only slightly, with a small negative association (1.1% lower mortality per 23% RH anomaly); replacing temperature with apparent temperature slightly reduced fit.",
+  "x-limitations": "Few tropical/humid cities; daily averages; ecological time-series.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "lo2023-optimal-heat-metric",
+  "type": "article-journal",
+  "title": "Optimal heat stress metric for modelling heat‐related mortality varies from country to country",
+  "author": [
+   {
+    "family": "Lo",
+    "given": "Y. T. Eunice"
+   },
+   {
+    "family": "Mitchell",
+    "given": "Dann M."
+   },
+   {
+    "family": "Buzan",
+    "given": "Jonathan R."
+   },
+   {
+    "family": "Zscheischler",
+    "given": "Jakob"
+   },
+   {
+    "family": "Schneider",
+    "given": "Rochelle"
+   },
+   {
+    "family": "Mistry",
+    "given": "Malcolm N."
+   },
+   {
+    "family": "Kyselý",
+    "given": "Jan"
+   },
+   {
+    "family": "Lavigne",
+    "given": "Éric"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "International Journal of Climatology",
+  "DOI": "10.1002/joc.8160",
+  "URL": "https://doi.org/10.1002/joc.8160",
+  "x-verified": "crossref",
+  "x-study-design": "multi-country comparison of 8 heat metrics vs mortality (604 locations, 39 countries)",
+  "x-evidence-class": "primary",
+  "x-geography": "multi-country",
+  "x-findings": "Optimal metric varies by country: temperature with little/no humidity best in ~40% of countries, apparent temperature in ~40%; dry-bulb temperature performs similarly to humidity-based metrics in present-day climate.",
+  "x-limitations": "Station/reanalysis exposures at city level; present-day climate only.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "simpson2023-indices-disagree",
+  "type": "article-journal",
+  "title": "Commonly used indices disagree about the effect of moisture on heat stress",
+  "author": [
+   {
+    "family": "Simpson",
+    "given": "Charles H."
+   },
+   {
+    "family": "Brousse",
+    "given": "Oscar"
+   },
+   {
+    "family": "Ebi",
+    "given": "Kristie L."
+   },
+   {
+    "family": "Heaviside",
+    "given": "Clare"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "npj Climate and Atmospheric Science",
+  "DOI": "10.1038/s41612-023-00408-0",
+  "URL": "https://doi.org/10.1038/s41612-023-00408-0",
+  "x-verified": "crossref",
+  "x-study-design": "mathematical sensitivity analysis of heat stress indices",
+  "x-evidence-class": "primary",
+  "x-geography": "n/a",
+  "x-findings": "Heat stress indices differ in their relative sensitivity to temperature vs humidity and can lead to opposite conclusions about whether irrigation/urban greening (which add humidity) reduce heat stress.",
+  "x-limitations": "Analytical; does not test health outcomes.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "anderson2013-heat-index-methods",
+  "type": "article-journal",
+  "title": "Methods to Calculate the Heat Index as an Exposure Metric in Environmental Health Research",
+  "author": [
+   {
+    "family": "Anderson",
+    "given": "G. Brooke"
+   },
+   {
+    "family": "Bell",
+    "given": "Michelle L."
+   },
+   {
+    "family": "Peng",
+    "given": "Roger D."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "container-title": "Environmental Health Perspectives",
+  "DOI": "10.1289/ehp.1206273",
+  "URL": "https://doi.org/10.1289/ehp.1206273",
+  "x-verified": "crossref",
+  "x-study-design": "comparison of 21 heat index algorithms",
+  "x-evidence-class": "primary",
+  "x-geography": "n/a",
+  "x-findings": "Most heat index algorithms produce values consistent with apparent temperature and closely correlated, but some are problematic in certain conditions; provides open-source R implementation of the NWS algorithm.",
+  "x-limitations": "Pre-dates extended heat index; does not address extreme hot-humid regime.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "davis2016-humidity-primer",
+  "type": "article-journal",
+  "title": "Humidity: A review and primer on atmospheric moisture and human health",
+  "author": [
+   {
+    "family": "Davis",
+    "given": "Robert E."
+   },
+   {
+    "family": "McGregor",
+    "given": "Glenn R."
+   },
+   {
+    "family": "Enfield",
+    "given": "Kyle B."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "container-title": "Environmental Research",
+  "DOI": "10.1016/j.envres.2015.10.014",
+  "URL": "https://doi.org/10.1016/j.envres.2015.10.014",
+  "x-verified": "crossref",
+  "x-study-design": "review and primer",
+  "x-evidence-class": "systematic-review",
+  "x-geography": "n/a",
+  "x-findings": "Humidity variable choice must follow the research question; relative humidity should be used sparingly because of strong diurnal/seasonal dependence on temperature; mass-based variables (dew point, specific humidity) behave similarly.",
+  "x-limitations": "Narrative review; example from Singapore RSV data.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "budd2008-wbgt-history",
+  "type": "article-journal",
+  "title": "Wet-bulb globe temperature (WBGT)—its history and its limitations",
+  "author": [
+   {
+    "family": "Budd",
+    "given": "Grahame M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2008
+    ]
+   ]
+  },
+  "container-title": "Journal of Science and Medicine in Sport",
+  "DOI": "10.1016/j.jsams.2007.07.003",
+  "URL": "https://doi.org/10.1016/j.jsams.2007.07.003",
+  "x-verified": "crossref",
+  "x-study-design": "historical/methodological review",
+  "x-evidence-class": "systematic-review",
+  "x-geography": "USA military origin",
+  "x-findings": "WBGT originated in 1950s US military training to control heat illness; its most serious limitation is that at a given WBGT, environments are more stressful when sweat evaporation is restricted (high humidity, low air movement).",
+  "x-limitations": "Narrative review; evidence-class label approximate.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "brode2012-utci",
+  "type": "article-journal",
+  "title": "Deriving the operational procedure for the Universal Thermal Climate Index (UTCI)",
+  "author": [
+   {
+    "family": "Bröde",
+    "given": "Peter"
+   },
+   {
+    "family": "Fiala",
+    "given": "Dusan"
+   },
+   {
+    "family": "Błażejczyk",
+    "given": "Krzysztof"
+   },
+   {
+    "family": "Holmér",
+    "given": "Ingvar"
+   },
+   {
+    "family": "Jendritzky",
+    "given": "Gerd"
+   },
+   {
+    "family": "Kampmann",
+    "given": "Bernhard"
+   },
+   {
+    "family": "Tinz",
+    "given": "Birger"
+   },
+   {
+    "family": "Havenith",
+    "given": "George"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2011
+    ]
+   ]
+  },
+  "container-title": "International Journal of Biometeorology",
+  "DOI": "10.1007/s00484-011-0454-1",
+  "URL": "https://doi.org/10.1007/s00484-011-0454-1",
+  "x-verified": "crossref",
+  "x-study-design": "model development (UTCI-Fiala multi-node thermoregulation model)",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "n/a",
+  "x-findings": "UTCI defined as the air temperature of a reference environment (50% RH capped at 20 hPa, calm, radiant = air temperature) producing an equivalent dynamic physiological response; categorised stress scale.",
+  "x-limitations": "Reference person/clothing model; requires mean radiant temperature and wind, hard to obtain at street scale.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "brimicombe2023-wbgt-global",
+  "type": "article-journal",
+  "title": "Wet Bulb Globe Temperature: Indicating Extreme Heat Risk on a Global Grid",
+  "author": [
+   {
+    "family": "Brimicombe",
+    "given": "Chloe"
+   },
+   {
+    "family": "Lo",
+    "given": "Chun Hay Brian"
+   },
+   {
+    "family": "Pappenberger",
+    "given": "Florian"
+   },
+   {
+    "family": "Di Napoli",
+    "given": "Claudia"
+   },
+   {
+    "family": "Maciel",
+    "given": "Pedro"
+   },
+   {
+    "family": "Quintino",
+    "given": "Tiago"
+   },
+   {
+    "family": "Cornforth",
+    "given": "Rosalind"
+   },
+   {
+    "family": "Cloke",
+    "given": "Hannah L."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "GeoHealth",
+  "DOI": "10.1029/2022gh000701",
+  "URL": "https://doi.org/10.1029/2022gh000701",
+  "x-verified": "crossref",
+  "x-study-design": "method development and evaluation using ERA5",
+  "x-evidence-class": "primary",
+  "x-geography": "global",
+  "x-findings": "Builds a global ERA5-based WBGT using globe temperature from mean radiant temperature; accurate vs Liljegren method across three heatwave case studies; the ACSM87 approximation is not adequate.",
+  "x-limitations": "Reanalysis resolution; evaluated against another model rather than direct measurements.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "dinapoli2020-era5-heat",
+  "type": "article-journal",
+  "title": "ERA5‐HEAT: A global gridded historical dataset of human thermal comfort indices from climate reanalysis",
+  "author": [
+   {
+    "family": "Di Napoli",
+    "given": "Claudia"
+   },
+   {
+    "family": "Barnard",
+    "given": "Christopher"
+   },
+   {
+    "family": "Prudhomme",
+    "given": "Christel"
+   },
+   {
+    "family": "Cloke",
+    "given": "Hannah L."
+   },
+   {
+    "family": "Pappenberger",
+    "given": "Florian"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "Geoscience Data Journal",
+  "DOI": "10.1002/gdj3.102",
+  "URL": "https://doi.org/10.1002/gdj3.102",
+  "x-verified": "crossref",
+  "x-study-design": "dataset description",
+  "x-evidence-class": "dataset",
+  "x-geography": "global (0.25 deg)",
+  "x-findings": "ERA5-HEAT provides hourly gridded mean radiant temperature and UTCI at 0.25 deg from 1979, freely available via the Copernicus Climate Data Store.",
+  "x-limitations": "Grid scale cannot capture street-level radiation/shade.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "spangler2022-county-heat-metrics",
+  "type": "article-journal",
+  "title": "Wet-Bulb Globe Temperature, Universal Thermal Climate Index, and Other Heat Metrics for US Counties, 2000–2020",
+  "author": [
+   {
+    "family": "Spangler",
+    "given": "Keith R."
+   },
+   {
+    "family": "Liang",
+    "given": "Shixin"
+   },
+   {
+    "family": "Wellenius",
+    "given": "Gregory A."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "container-title": "Scientific Data",
+  "DOI": "10.1038/s41597-022-01405-3",
+  "URL": "https://doi.org/10.1038/s41597-022-01405-3",
+  "x-verified": "crossref",
+  "x-study-design": "dataset (ERA5-Land derived, population-weighted)",
+  "x-evidence-class": "dataset",
+  "x-geography": "contiguous USA counties, 2000-2020",
+  "x-findings": "Population-weighted daily WBGT, UTCI, heat index, dew point, net effective temperature and humidex for US counties from ERA5-Land, with R package.",
+  "x-limitations": "County averages (ecological); ERA5-Land does not represent urban heat islands.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "thompson2026-wbgt-southeast",
+  "type": "article-journal",
+  "title": "A Climatology of Gridded Wet-Bulb Globe Temperature for the Southeastern United States",
+  "author": [
+   {
+    "family": "Thompson",
+    "given": "Derek T."
+   },
+   {
+    "family": "Brown",
+    "given": "Vincent M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "container-title": "Journal of Applied Meteorology and Climatology",
+  "DOI": "10.1175/jamc-d-25-0125.1",
+  "URL": "https://doi.org/10.1175/jamc-d-25-0125.1",
+  "x-verified": "crossref",
+  "x-study-design": "gridded climatology (ERA5-Land) validated against USCRN 1991-2020",
+  "x-evidence-class": "primary",
+  "x-geography": "Southeastern USA",
+  "x-findings": "ERA5-Land WBGT broadly commensurate with in-situ estimates despite a night-time warm bias; locations with most activity-restriction days shift from southern Texas and southern Florida in May to Louisiana/Arkansas/east Texas by August.",
+  "x-limitations": "Reanalysis; USCRN sites are rural so urban effects are not validated.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "mcallister2022-florida-summer-heat-stress",
+  "type": "article-journal",
+  "title": "The Heat Is On: Observations and Trends of Heat Stress Metrics during Florida Summers",
+  "author": [
+   {
+    "family": "McAllister",
+    "given": "Caitlyn"
+   },
+   {
+    "family": "Stephens",
+    "given": "Aaron"
+   },
+   {
+    "family": "Milrad",
+    "given": "Shawn M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "container-title": "Journal of Applied Meteorology and Climatology",
+  "DOI": "10.1175/jamc-d-21-0113.1",
+  "URL": "https://doi.org/10.1175/jamc-d-21-0113.1",
+  "x-verified": "crossref",
+  "x-study-design": "observational trend analysis; 8 Florida stations, summers 1950-2020; heat index and WBGT",
+  "x-evidence-class": "primary",
+  "x-geography": "Florida, USA (8 cities incl. Miami, Key West)",
+  "x-findings": "Increases in summer daily max/mean/min heat index and WBGT at most stations; daily minimum HI and WBGT increased significantly at all eight stations (night-time heat stress); largest increases at coastal central/southern Florida stations; 'danger' HI and high WBGT days now exceed 20% of summer days at coastal Peninsula/Keys sites, especially since 2000; no conclusive relationship with urbanization change.",
+  "x-limitations": "Airport station records (station moves/instrument changes possible); WBGT estimated from standard meteorological variables, not measured; trend attribution not performed.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "ennis2024-florida-autumn-heat-stress",
+  "type": "article-journal",
+  "title": "Man, it's a hot one: Trends and extremes in Florida autumn heat stress",
+  "author": [
+   {
+    "family": "Ennis",
+    "given": "Kelsey E."
+   },
+   {
+    "family": "Milrad",
+    "given": "Shawn M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "International Journal of Climatology",
+  "DOI": "10.1002/joc.8415",
+  "URL": "https://doi.org/10.1002/joc.8415",
+  "x-verified": "crossref",
+  "x-study-design": "observational trend analysis; WBGT at 8 Florida cities, autumn 1950s-2022",
+  "x-evidence-class": "primary",
+  "x-geography": "Florida, USA",
+  "x-findings": "Average autumn heat stress (WBGT) increased significantly across much of Florida, especially coastal Peninsula sites; night-time increases exceeded daytime increases in central/southern Florida; Peninsula and Keys sites gained >1.5 extreme autumn heat-stress days per decade; largest trends in urban coastal settings, suggesting links to urbanization and early-autumn SST warming.",
+  "x-limitations": "Station-based; WBGT estimated; links to urbanization/SST are associations, not formal attribution.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "obradovich2017-night-sleep",
+  "type": "article-journal",
+  "title": "Nighttime temperature and human sleep loss in a changing climate",
+  "author": [
+   {
+    "family": "Obradovich",
+    "given": "Nick"
+   },
+   {
+    "family": "Migliorini",
+    "given": "Robyn"
+   },
+   {
+    "family": "Mednick",
+    "given": "Sara C."
+   },
+   {
+    "family": "Fowler",
+    "given": "James H."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "container-title": "Science Advances",
+  "DOI": "10.1126/sciadv.1601555",
+  "URL": "https://doi.org/10.1126/sciadv.1601555",
+  "x-verified": "crossref",
+  "x-study-design": "observational survey linkage (765,000 US respondents, 2002-2011)",
+  "x-evidence-class": "primary",
+  "x-geography": "USA",
+  "x-findings": "Increases in night-time temperature anomalies amplify self-reported insufficient sleep, with largest effects in summer and among lower-income and elderly respondents.",
+  "x-limitations": "Self-reported sleep; area-level temperature assigned to individuals.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "roye2025-hot-nights-mortality",
+  "type": "article-journal",
+  "title": "Short-term association between hot nights and mortality: a multicountry analysis in 178 locations considering hourly ambient temperature",
+  "author": [
+   {
+    "family": "Royé",
+    "given": "Dominic"
+   },
+   {
+    "family": "Sera",
+    "given": "Francesco"
+   },
+   {
+    "family": "Tobías",
+    "given": "Aurelio"
+   },
+   {
+    "family": "Hashizume",
+    "given": "Masahiro"
+   },
+   {
+    "family": "Honda",
+    "given": "Yasushi"
+   },
+   {
+    "family": "Kim",
+    "given": "Ho"
+   },
+   {
+    "family": "Vicedo-Cabrera",
+    "given": "Ana Maria"
+   },
+   {
+    "family": "Tong",
+    "given": "Shilu"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "container-title": "Environment International",
+  "DOI": "10.1016/j.envint.2025.109719",
+  "URL": "https://doi.org/10.1016/j.envint.2025.109719",
+  "x-verified": "crossref",
+  "x-study-design": "multi-country time-series (178 locations, 44 countries, hourly temperature)",
+  "x-evidence-class": "primary",
+  "x-geography": "multi-country",
+  "x-findings": "Hot-night excess and duration were associated with increased mortality independent of daily maximum temperature (RR ~1.026 at 90th percentile); attributable fractions ~0.6%.",
+  "x-limitations": "Ecological time-series; city-level exposure; few subtropical US locations likely.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "guo2024-hongkong-hot-nights",
+  "type": "article-journal",
+  "title": "The risk of hospitalization associated with hot nights and excess nighttime heat in a subtropical metropolis: a time-series study in Hong Kong, 2000–2019",
+  "author": [
+   {
+    "family": "Guo",
+    "given": "Yi Tong"
+   },
+   {
+    "family": "Chan",
+    "given": "Ka Hung"
+   },
+   {
+    "family": "Qiu",
+    "given": "Hong"
+   },
+   {
+    "family": "Wong",
+    "given": "Eliza Lai-yi"
+   },
+   {
+    "family": "Ho",
+    "given": "Kin Fai"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "The Lancet Regional Health - Western Pacific",
+  "DOI": "10.1016/j.lanwpc.2024.101168",
+  "URL": "https://doi.org/10.1016/j.lanwpc.2024.101168",
+  "x-verified": "crossref",
+  "x-study-design": "time-series study 2000-2019",
+  "x-evidence-class": "primary",
+  "x-geography": "Hong Kong (subtropical)",
+  "x-findings": "Extreme hot-night excess (hourly heat above 28 C at night) was associated with 3.1% more non-cancer hospitalizations over lag 0-4, higher in the elderly and low-SES groups; a percentile-based hot-night definition identified hazardous nights better than Tmin >= 28 C.",
+  "x-limitations": "Single city; observational; exposure from fixed stations.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "thomas2020-day-night-heatwaves",
+  "type": "article-journal",
+  "title": "Mechanisms Associated with Daytime and Nighttime Heat Waves over the Contiguous United States",
+  "author": [
+   {
+    "family": "Thomas",
+    "given": "Natalie P."
+   },
+   {
+    "family": "Bosilovich",
+    "given": "Michael G."
+   },
+   {
+    "family": "Marquardt Collow",
+    "given": "Allison B."
+   },
+   {
+    "family": "Koster",
+    "given": "Randal D."
+   },
+   {
+    "family": "Schubert",
+    "given": "Siegfried D."
+   },
+   {
+    "family": "Dezfuli",
+    "given": "Amin"
+   },
+   {
+    "family": "Mahanama",
+    "given": "Sarith P."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "Journal of Applied Meteorology and Climatology",
+  "DOI": "10.1175/jamc-d-20-0053.1",
+  "URL": "https://doi.org/10.1175/jamc-d-20-0053.1",
+  "x-verified": "crossref",
+  "x-study-design": "reanalysis-based composite analysis (MERRA-2), 1980-2018",
+  "x-evidence-class": "primary",
+  "x-geography": "contiguous USA",
+  "x-findings": "Increase in heat-wave days per summer was generally stronger for night-time than daytime heat waves; night-time heat waves typically associated with increased clouds, humidity and/or low-level warm advection, daytime ones with dry conditions and sensible heating.",
+  "x-limitations": "Reanalysis (MERRA-2) not station data; definitions of heat waves vary; regional mechanisms differ.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "dinapoli2025-sea-breeze-heat-stress",
+  "type": "article-journal",
+  "title": "Relief or Aggravation? A 31-Year study of sea-Land Breezes and Their Impacts on Coastal Heat Stress",
+  "author": [
+   {
+    "family": "Di Napoli",
+    "given": "Claudia"
+   },
+   {
+    "family": "Lavers",
+    "given": "David A."
+   },
+   {
+    "family": "Bechtold",
+    "given": "Peter"
+   },
+   {
+    "family": "Pappenberger",
+    "given": "Florian"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "container-title": "Earth Systems and Environment",
+  "DOI": "10.1007/s41748-025-00917-3",
+  "URL": "https://doi.org/10.1007/s41748-025-00917-3",
+  "x-verified": "crossref",
+  "x-study-design": "31-year station analysis of sea-land breeze events",
+  "x-evidence-class": "primary",
+  "x-geography": "Nice, France (coastal Mediterranean)",
+  "x-findings": "Sea breezes occurred on 54% of summer days; most (423 of 590) brought heat relief at onset, but 167 aggravated heat stress, characterised by increased humidity and weaker winds.",
+  "x-limitations": "Single station in a different climate; transferability to subtropical Florida unknown.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "marshall2004-florida-sea-breeze",
+  "type": "article-journal",
+  "title": "The Impact of Anthropogenic Land-Cover Change on the Florida Peninsula Sea Breezes and Warm Season Sensible Weather",
+  "author": [
+   {
+    "family": "Marshall",
+    "given": "Curtis H."
+   },
+   {
+    "family": "Pielke",
+    "given": "Roger A."
+   },
+   {
+    "family": "Steyaert",
+    "given": "Louis T."
+   },
+   {
+    "family": "Willard",
+    "given": "Debra A."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2004
+    ]
+   ]
+  },
+  "container-title": "Monthly Weather Review",
+  "DOI": "10.1175/1520-0493(2004)132<0028:tioalc>2.0.co;2",
+  "URL": "https://doi.org/10.1175/1520-0493(2004)132<0028:tioalc>2.0.co;2",
+  "x-verified": "crossref",
+  "x-study-design": "regional model sensitivity experiments (RAMS)",
+  "x-evidence-class": "primary",
+  "x-geography": "Florida peninsula",
+  "x-findings": "Replacing pre-1900 land cover with 1993 land use altered surface heat fluxes and the structure/strength of afternoon sea-breeze fronts, redistributing convective rainfall and reducing domain-average precipitation.",
+  "x-limitations": "Model experiments for three summers; land-cover datasets uncertain.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "bauer2020-nyc-sea-breeze",
+  "type": "article-journal",
+  "title": "Interaction of Urban Heat Island Effects and Land–Sea Breezes during a New York City Heat Event",
+  "author": [
+   {
+    "family": "Bauer",
+    "given": "Timothy J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "Journal of Applied Meteorology and Climatology",
+  "DOI": "10.1175/jamc-d-19-0061.1",
+  "URL": "https://doi.org/10.1175/jamc-d-19-0061.1",
+  "x-verified": "crossref",
+  "x-study-design": "WRF modelling plus observations of a heat event",
+  "x-evidence-class": "primary",
+  "x-geography": "New York City",
+  "x-findings": "Urban air temperatures 1-2 C above rural in daytime and 3-5 C at night; sea breeze reduced daytime skin temperatures on one day but was suppressed by stronger winds on the next.",
+  "x-limitations": "Single event in a mid-latitude city.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "chakraborty2022-urban-humidity",
+  "type": "article-journal",
+  "title": "Lower Urban Humidity Moderates Outdoor Heat Stress",
+  "author": [
+   {
+    "family": "Chakraborty",
+    "given": "T."
+   },
+   {
+    "family": "Venter",
+    "given": "Z. S."
+   },
+   {
+    "family": "Qian",
+    "given": "Y."
+   },
+   {
+    "family": "Lee",
+    "given": "X."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "container-title": "AGU Advances",
+  "DOI": "10.1029/2022av000729",
+  "URL": "https://doi.org/10.1029/2022av000729",
+  "x-verified": "crossref",
+  "x-study-design": "crowdsourced station analysis (~40,000 stations, ~600 urban clusters)",
+  "x-evidence-class": "primary",
+  "x-geography": "Europe",
+  "x-findings": "Lower urban humidity moderates outdoor heat stress: daytime urban-rural heat-index differences are weak; surface temperature is a poor proxy for intra-urban heat index; vegetation's association with heat index is ~1/6 as strong as with surface temperature.",
+  "x-limitations": "European cities in a 2019 heatwave; crowdsourced sensor quality; may differ in humid subtropics.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "rastogi2020-humid-heatwaves",
+  "type": "article-journal",
+  "title": "Revisiting Recent U.S. Heat Waves in a Warmer and More Humid Climate",
+  "author": [
+   {
+    "family": "Rastogi",
+    "given": "Deeksha"
+   },
+   {
+    "family": "Lehner",
+    "given": "Flavio"
+   },
+   {
+    "family": "Ashfaq",
+    "given": "Moetasim"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "Geophysical Research Letters",
+  "DOI": "10.1029/2019gl086736",
+  "URL": "https://doi.org/10.1029/2019gl086736",
+  "x-verified": "crossref",
+  "x-study-design": "high-resolution model experiments with constrained circulation",
+  "x-evidence-class": "primary",
+  "x-geography": "USA",
+  "x-findings": "Humid and dry heat waves differ in intensity, duration and frequency over the Southeast, Northeast and Midwest; in a warmer climate RH remains unchanged during humid heat waves while rising Tmax intensifies heat stress everywhere.",
+  "x-limitations": "Model simulations; circulation held fixed.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "jia2024-seus-humid-heat-prediction",
+  "type": "article-journal",
+  "title": "Seasonal predictions of summer compound humid heat extremes in the southeastern United States driven by sea surface temperatures",
+  "author": [
+   {
+    "family": "Jia",
+    "given": "Liwei"
+   },
+   {
+    "family": "Delworth",
+    "given": "Thomas L."
+   },
+   {
+    "family": "Yang",
+    "given": "Xiaosong"
+   },
+   {
+    "family": "Cooke",
+    "given": "William"
+   },
+   {
+    "family": "Johnson",
+    "given": "Nathaniel C."
+   },
+   {
+    "family": "Zhang",
+    "given": "Liping"
+   },
+   {
+    "family": "Joh",
+    "given": "Youngji"
+   },
+   {
+    "family": "Lu",
+    "given": "Feiyu"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "npj Climate and Atmospheric Science",
+  "DOI": "10.1038/s41612-024-00723-0",
+  "URL": "https://doi.org/10.1038/s41612-024-00723-0",
+  "x-verified": "crossref",
+  "x-study-design": "seasonal forecast system analysis (SPEAR)",
+  "x-evidence-class": "primary",
+  "x-geography": "Southeastern USA",
+  "x-findings": "Summer humid heat extreme frequency in the Southeast can be skilfully predicted 0-1 months ahead, mainly via tropical North Atlantic SSTs that favour heat and moisture transport from the Gulf of Mexico.",
+  "x-limitations": "Single forecast system; regional-scale skill.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "clement2023-miami-hyperlocal",
+  "type": "article-journal",
+  "title": "Hyperlocal Observations Reveal Persistent Extreme Urban Heat in Southeast Florida",
+  "author": [
+   {
+    "family": "Clement",
+    "given": "Amy"
+   },
+   {
+    "family": "Troxler",
+    "given": "Tiffany"
+   },
+   {
+    "family": "Keefe",
+    "given": "Oaklin"
+   },
+   {
+    "family": "Arcodia",
+    "given": "Marybeth"
+   },
+   {
+    "family": "Cruz",
+    "given": "Mayra"
+   },
+   {
+    "family": "Hernandez",
+    "given": "Alyssa"
+   },
+   {
+    "family": "Moanga",
+    "given": "Diana"
+   },
+   {
+    "family": "Adefris",
+    "given": "Zelalem"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "Journal of Applied Meteorology and Climatology",
+  "DOI": "10.1175/jamc-d-22-0165.1",
+  "URL": "https://doi.org/10.1175/jamc-d-22-0165.1",
+  "x-verified": "crossref",
+  "x-study-design": "observational; low-cost sensor network vs NWS airport station, 2018-2021",
+  "x-evidence-class": "primary",
+  "x-geography": "Miami-Dade County, Florida, USA",
+  "x-findings": "Max temperatures at county sensor sites averaged 6 F (3.3 C) higher and max heat index 11 F (6.1 C) higher than at the Miami International Airport NWS station; many sites frequently exceeded the local heat-advisory heat-index threshold while few advisories were issued.",
+  "x-limitations": "Low-cost sensors (siting, radiation shielding and calibration uncertainty); non-random site selection; short record; airport station is not designed to represent residential exposure.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "hondula2022-nws-heat-alerts",
+  "type": "article-journal",
+  "title": "Spatial Analysis of United States National Weather Service Excessive Heat Warnings and Heat Advisories",
+  "author": [
+   {
+    "family": "Hondula",
+    "given": "David M."
+   },
+   {
+    "family": "Meltzer",
+    "given": "Samuel"
+   },
+   {
+    "family": "Balling",
+    "given": "Robert C."
+   },
+   {
+    "family": "Iñiguez",
+    "given": "Paul"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "container-title": "Bulletin of the American Meteorological Society",
+  "DOI": "10.1175/bams-d-21-0069.1",
+  "URL": "https://doi.org/10.1175/bams-d-21-0069.1",
+  "x-verified": "crossref",
+  "x-study-design": "national analysis of NWS heat alerts 2010-2019",
+  "x-evidence-class": "primary",
+  "x-geography": "USA",
+  "x-findings": "Heat alert frequency correlated most with 95th-percentile daily max heat index (r = 0.71); southern Florida and southern Texas issued alerts less often than climatology would suggest, despite multiple cities with high heat-attributable mortality.",
+  "x-limitations": "Pre-dates 2024 HeatRisk and alert-criteria changes.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "muscatiello2025-heatrisk-ny",
+  "type": "article-journal",
+  "title": "Notes from the Field: HeatRisk Forecasts and Emergency Department Visits for Heat-Related Illness — New York, May–September 2024",
+  "author": [
+   {
+    "family": "Muscatiello",
+    "given": "Neil A."
+   },
+   {
+    "family": "Hsu",
+    "given": "Wanhsiang"
+   },
+   {
+    "family": "Aydin-Ghormoz",
+    "given": "Heather"
+   },
+   {
+    "family": "Weng",
+    "given": "Charlene"
+   },
+   {
+    "family": "Dorabawila",
+    "given": "Vajeera"
+   },
+   {
+    "family": "Bush",
+    "given": "Kathleen F."
+   },
+   {
+    "family": "Vaidyanathan",
+    "given": "Ambarish"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "container-title": "MMWR. Morbidity and Mortality Weekly Report",
+  "DOI": "10.15585/mmwr.mm7418a2",
+  "URL": "https://doi.org/10.15585/mmwr.mm7418a2",
+  "x-verified": "crossref",
+  "x-study-design": "ecological analysis, county-day HeatRisk forecasts vs ED visits",
+  "x-evidence-class": "primary",
+  "x-geography": "New York State (outside NYC), May-Sep 2024",
+  "x-findings": "HeatRisk (NWS with CDC, released for CONUS in spring 2024; 5-level 0-4 scale accounting for local/seasonal risk and duration incl. night-time temperatures) forecasts of higher risk were associated with higher heat-related illness ED visit rates in 6 of 7 regions.",
+  "x-limitations": "Ecological; one state, one season; full text read via Europe PMC.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "vaidyanathan2026-heat-dome-ed",
+  "type": "article-journal",
+  "title": "Notes from the Field: Heat-Related Emergency Department Visits — June 28–July 7, 2026",
+  "author": [
+   {
+    "family": "Vaidyanathan",
+    "given": "Ambarish"
+   },
+   {
+    "family": "Gates",
+    "given": "Abigail"
+   },
+   {
+    "family": "Iniguez",
+    "given": "Paul"
+   },
+   {
+    "family": "Lee",
+    "given": "Jessica"
+   },
+   {
+    "family": "Bernstein",
+    "given": "Aaron"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "container-title": "MMWR. Morbidity and Mortality Weekly Report",
+  "DOI": "10.15585/mmwr.mm7536a2",
+  "URL": "https://doi.org/10.15585/mmwr.mm7536a2",
+  "x-verified": "crossref",
+  "x-study-design": "syndromic surveillance report",
+  "x-evidence-class": "official-report",
+  "x-geography": "USA",
+  "x-findings": "During a 28 June-7 July 2026 heat dome, ~65% of the US population experienced >=1 day of major/extreme HeatRisk and HRI ED visit rates exceeded 2018-2025 levels; HeatRisk computed from observed Tmax/Tmin from the 2.5 km NOAA Unrestricted Mesoanalysis.",
+  "x-limitations": "Descriptive surveillance; facility reporting changes; read via Europe PMC full text.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "hiscox2026-heatrisk-limitations",
+  "type": "article-journal",
+  "title": "Forecasted Heat and Vulnerable Populations: Understanding Limitations Associated with New Tools",
+  "author": [
+   {
+    "family": "Hiscox",
+    "given": "April L."
+   },
+   {
+    "family": "Carbone",
+    "given": "Gregory"
+   },
+   {
+    "family": "Nordberg",
+    "given": "Madison"
+   },
+   {
+    "family": "Salinas",
+    "given": "Julie"
+   },
+   {
+    "family": "Dow",
+    "given": "Kirstin"
+   },
+   {
+    "family": "Robertson",
+    "given": "Brett"
+   },
+   {
+    "family": "Cutter",
+    "given": "Susan L."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "container-title": "Bulletin of the American Meteorological Society",
+  "DOI": "10.1175/bams-d-25-0052.1",
+  "URL": "https://doi.org/10.1175/bams-d-25-0052.1",
+  "x-verified": "crossref",
+  "x-study-design": "comparison of HeatRisk, heat index and perceived comfort over two summers",
+  "x-evidence-class": "primary",
+  "x-geography": "central South Carolina, USA",
+  "x-findings": "HeatRisk categories may underestimate risk on several summer days relative to heat index and perceived comfort among vulnerable people; authors suggest HeatRisk suits planning while heat index remains the more effective communication tool in humid regions.",
+  "x-limitations": "Single region; perceived comfort is subjective; small sample likely.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "olson2026-nws-heat-terminology",
+  "type": "report",
+  "title": "Improving public understanding of heat terminology : Findings and recommendations for the National Weather Service",
+  "author": [
+   {
+    "family": "Olson",
+    "given": "Michele K."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "container-title": "NOAA Institutional Repository",
+  "DOI": "10.25923/nkn2-vt59",
+  "URL": "https://doi.org/10.25923/nkn2-vt59",
+  "x-verified": "openalex",
+  "x-study-design": "public-understanding study (NOAA report)",
+  "x-evidence-class": "official-report",
+  "x-geography": "contiguous USA",
+  "x-findings": "Examines how the public understands NWS heat terminology (Heat Advisories, Extreme Heat Warnings, heat index, HeatRisk) and opportunities to improve clarity.",
+  "x-limitations": "Only the summary abstract was read; detailed findings not reviewed. No Crossref record (verified via OpenAlex).",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "harduarmorano2016-florida-hri",
+  "type": "article-journal",
+  "title": "A Comprehensive Evaluation of the Burden of Heat-Related Illness and Death within the Florida Population",
+  "author": [
+   {
+    "family": "Harduar Morano",
+    "given": "Laurel"
+   },
+   {
+    "family": "Watkins",
+    "given": "Sharon"
+   },
+   {
+    "family": "Kintziger",
+    "given": "Kristina"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "container-title": "International Journal of Environmental Research and Public Health",
+  "DOI": "10.3390/ijerph13060551",
+  "URL": "https://doi.org/10.3390/ijerph13060551",
+  "x-verified": "crossref",
+  "x-study-design": "population surveillance analysis 2005-2012",
+  "x-evidence-class": "primary",
+  "x-geography": "Florida, USA",
+  "x-findings": "Age-adjusted non-work HRI rates per 100,000 person-years: 33.1 ED visits, 5.9 hospitalizations, 0.2 deaths; highest relative rates among males, minorities and rural residents; highest rates in the panhandle and south-central Florida.",
+  "x-limitations": "Administrative coding undercounts heat illness; pre-2013 data.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "nws-heatrisk",
+  "type": "webpage",
+  "title": "NWS HeatRisk",
+  "institution": "NOAA National Weather Service",
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://www.wpc.ncep.noaa.gov/heatrisk/",
+  "x-verified": "unverified",
+  "x-study-design": "operational forecast product",
+  "x-evidence-class": "official-report",
+  "x-geography": "contiguous USA",
+  "x-findings": "NWS HeatRisk product page. Content not read here (host blocked); product description taken from MMWR reports [muscatiello2025-heatrisk-ny] [vaidyanathan2026-heat-dome-ed].",
+  "x-limitations": "URL could not be fetched from this environment.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "atmospheric-science"
+ }
+]

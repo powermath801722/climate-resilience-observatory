@@ -1,0 +1,3294 @@
+{
+ "run": "2026-12-10 03:18 UTC",
+ "counts": {
+  "verified": 369,
+  "url_unreachable": 26,
+  "url_ok": 5,
+  "mismatch_reviewed": 1
+ },
+ "results": [
+  {
+   "id": "aaronson2021-holc-maps-effects",
+   "doi": "10.1257/pol.20190414",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "abadie2010-synthetic-control",
+   "doi": "10.1198/jasa.2009.ap08746",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "adger2006-vulnerability",
+   "doi": "10.1016/j.gloenvcha.2006.02.006",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "akbari2005-california-cool-roofs",
+   "doi": "10.1016/j.enbuild.2004.11.013",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "alonzo2025-trees-cooling-review",
+   "doi": "10.48044/jauf.2025.023",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "anderson2013-heat-index-methods",
+   "doi": "10.1289/ehp.1206273",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "anguelovski2019-green-climate-gentrification",
+   "doi": "10.1073/pnas.1920490117",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "anselin1995-lisa",
+   "doi": "10.1111/j.1538-4632.1995.tb00338.x",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "anselin1996-lm-diagnostics",
+   "doi": "10.1016/0166-0462(95)02111-6",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "anselin2010-thirty-years-spatial-econometrics",
+   "doi": "10.1111/j.1435-5957.2010.00279.x",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "arguez2011-wmo-normals",
+   "doi": "10.1175/2010bams2955.1",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "armas2026-south-florida-heat-hospitalizations",
+   "doi": "10.3390/ijerph23091135",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "armstrong2019-humidity-mortality",
+   "doi": "10.1289/ehp5430",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "arnfield2003-review",
+   "doi": "10.1002/joc.859",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "aronson2014-urban-bird-plant-diversity",
+   "doi": "10.1098/rspb.2013.3330",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "atsdr2024-svi",
+   "url": "https://www.atsdr.cdc.gov/place-health/php/svi/index.html",
+   "status": "url_unreachable",
+   "http": "error: URLError",
+   "problems": [
+    "URL returned error: URLError"
+   ],
+   "flags": []
+  },
+  {
+   "id": "auffhammer2017-peak-demand",
+   "doi": "10.1073/pnas.1613193114",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "baldwin2023-humidity-debate",
+   "doi": "10.1289/ehp11807",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "bamdad2023-cool-roofs-climate-zones",
+   "doi": "10.1016/j.buildenv.2023.110271",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "baniassadi2019-passive-survivability",
+   "doi": "10.1088/1748-9326/ab28ba",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "bao2015-hvi",
+   "doi": "10.3390/ijerph120707220",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "barreca2016-ac-mortality-decline",
+   "doi": "10.1086/684582",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "barriopedro2023-heatwaves-review",
+   "doi": "10.1029/2022rg000780",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "battles2019-miami-anoles",
+   "doi": "10.1111/gcb.14509",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "bauer2020-nyc-sea-breeze",
+   "doi": "10.1175/jamc-d-19-0061.1",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "beccari2016-indicators",
+   "doi": "10.1371/currents.dis.453df025e34b682e9737f95070f9b970",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "beninde2015-urban-biodiversity-meta",
+   "doi": "10.1111/ele.12427",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "benjamini1995-fdr",
+   "doi": "10.1111/j.2517-6161.1995.tb02031.x",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "benmarhnia2016-montreal-hap",
+   "doi": "10.1289/ehp203",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "benz2021-surface-heat-race-class",
+   "doi": "10.1029/2021ef002016",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "berisha2016-maricopa-cooling-centers",
+   "doi": "10.1175/wcas-d-16-0033.1",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "bernal2016-its-tutorial",
+   "doi": "10.1093/ije/dyw098",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "besag1991-bym",
+   "doi": "10.1007/bf00116466",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "bhaskaran2013-timeseries",
+   "doi": "10.1093/ije/dyt092",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "bivand2018-comparing-lisa-implementations",
+   "doi": "10.1007/s11749-018-0599-x",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "bobb2014-adaptation",
+   "doi": "10.1289/ehp.1307392",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "bobb2014-hospital",
+   "doi": "10.1001/jama.2014.15715",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "boeckmann2014-planned-adaptation-sr",
+   "doi": "10.1186/1471-2458-14-1112",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "bor2014-regression-discontinuity-epi",
+   "doi": "10.1097/ede.0000000000000138",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "borg2021-occupational-heat-economic-burden",
+   "doi": "10.1016/j.envres.2021.110781",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "bouchama2007-prognostic",
+   "doi": "10.1001/archinte.167.20.ira70009",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "bowler2010-greening-sr",
+   "doi": "10.1016/j.landurbplan.2010.05.006",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "box1964-transformations",
+   "doi": "10.1111/j.2517-6161.1964.tb00553.x",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "branas2011-vacant-lot-greening-did",
+   "doi": "10.1093/aje/kwr273",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "branas2018-vacant-land-cluster-rct",
+   "doi": "10.1073/pnas.1718503115",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "brimicombe2023-wbgt-global",
+   "doi": "10.1029/2022gh000701",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "brode2012-utci",
+   "doi": "10.1007/s00484-011-0454-1",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "broward-resilience-plan",
+   "url": "https://www.resilientbroward.com/",
+   "status": "url_unreachable",
+   "http": "error: URLError",
+   "problems": [
+    "URL returned error: URLError"
+   ],
+   "flags": []
+  },
+  {
+   "id": "brunner2024-extremes-pitfalls",
+   "doi": "10.1038/s41467-024-46349-x",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "brunsdon2020-reproducible-spatial-data-science",
+   "doi": "10.1007/s10109-020-00334-2",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "budd2008-wbgt-history",
+   "doi": "10.1016/j.jsams.2007.07.003",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "bunker2024-burkina-cool-roof-trial",
+   "doi": "10.1186/s13063-023-07804-0",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "carleton2022-mortality-valuation",
+   "doi": "10.1093/qje/qjac020",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "casey2020-power-outages-review",
+   "doi": "10.1007/s40572-020-00295-0",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "cdc-heat-health-tracker",
+   "url": "https://ephtracking.cdc.gov/Applications/HeatTracker/",
+   "status": "url_unreachable",
+   "http": "error: URLError",
+   "problems": [
+    "URL returned error: URLError"
+   ],
+   "flags": []
+  },
+  {
+   "id": "cdc-places-2025-tract",
+   "url": "https://data.cdc.gov/500-Cities-Places/PLACES-Local-Data-for-Better-Health-Census-Tract-D/cwsq-ngmh",
+   "status": "url_ok",
+   "http": 200,
+   "problems": [],
+   "flags": []
+  },
+  {
+   "id": "cdc-places-methodology",
+   "url": "https://www.cdc.gov/places/methodology/index.html",
+   "status": "url_unreachable",
+   "http": "error: URLError",
+   "problems": [
+    "URL returned error: URLError"
+   ],
+   "flags": []
+  },
+  {
+   "id": "census-ahs",
+   "url": "https://www.census.gov/programs-surveys/ahs.html",
+   "status": "url_unreachable",
+   "http": "error: URLError",
+   "problems": [
+    "URL returned error: URLError"
+   ],
+   "flags": []
+  },
+  {
+   "id": "census2023-acs5-south-florida",
+   "url": "https://api.census.gov/data/2023/acs/acs5",
+   "status": "url_ok",
+   "http": 200,
+   "problems": [],
+   "flags": []
+  },
+  {
+   "id": "chakraborty2019-lower-income-heat",
+   "doi": "10.1088/1748-9326/ab3b99",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "chakraborty2020-suhi-database",
+   "doi": "10.1016/j.isprsjprs.2020.07.021",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "chakraborty2022-urban-humidity",
+   "doi": "10.1029/2022av000729",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "chakraborty2024-nri",
+   "doi": "10.1038/s41598-024-67760-w",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "chang2021-ecostress-lcz",
+   "doi": "10.1016/j.rse.2021.112544",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "chicas2020-cooling-interventions-outdoor",
+   "doi": "10.1002/ajim.23175",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "choi2022-greenness-heat-mortality",
+   "doi": "10.1016/j.ebiom.2022.104251",
+   "status": "verified",
+   "problems": [],
+   "flags": [
+    "erratum (Crossref)"
+   ],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "chow2016-tropical-urban-forest-comfort",
+   "doi": "10.1016/j.ufug.2016.01.010",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "chua2023-ac-net-mortality",
+   "doi": "10.1016/j.envint.2023.108310",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "clement2023-miami-hyperlocal",
+   "doi": "10.1175/jamc-d-22-0165.1",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "cloutierbisbee2019-florida-heatwaves",
+   "doi": "10.1175/jamc-d-18-0165.1",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "conlon2020-hvi-pca-critique",
+   "doi": "10.1289/ehp4030",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "cook2014-landsat-thermal-calibration",
+   "doi": "10.3390/rs61111244",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "coulston2012-tree-canopy",
+   "doi": "10.14358/pers.78.7.715",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "crawford2023-landsat-c2",
+   "doi": "10.1016/j.srs.2023.100103",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "crs2026-osha-heat",
+   "url": "https://www.congress.gov/crs_external_products/IN/HTML/IN11701.html",
+   "status": "url_unreachable",
+   "http": "error: URLError",
+   "problems": [
+    "URL returned error: URLError"
+   ],
+   "flags": []
+  },
+  {
+   "id": "cutter2003-sovi",
+   "doi": "10.1111/1540-6237.8402002",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "cutter2008-drop",
+   "doi": "10.1016/j.gloenvcha.2008.07.013",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "dasgupta2021-labour-productivity-supply",
+   "doi": "10.1016/s2542-5196(21)00170-4",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "davenport2026-climate-gentrification-gwr",
+   "doi": "10.3390/ijgi15110489",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "davis2016-humidity-primer",
+   "doi": "10.1016/j.envres.2015.10.014",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "deilami2018-uhi-sr",
+   "doi": "10.1016/j.jag.2017.12.009",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "delong2024-florida-heat-protection-restrictions",
+   "doi": "10.3389/fpubh.2024.1484975",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "deser2010-internal-variability",
+   "doi": "10.1007/s00382-010-0977-x",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "diem2017-southeast-heat",
+   "doi": "10.1371/journal.pone.0177937",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "diezroux2001-neighborhood-effects",
+   "doi": "10.2105/ajph.91.11.1783",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "dinapoli2020-era5-heat",
+   "doi": "10.1002/gdj3.102",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "dinapoli2025-sea-breeze-heat-stress",
+   "doi": "10.1007/s41748-025-00917-3",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "do2023-power-outages-vulnerability",
+   "doi": "10.1038/s41467-023-38084-6",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "doe-lead-tool",
+   "url": "https://www.energy.gov/scep/slsc/lead-tool",
+   "status": "url_unreachable",
+   "http": "error: URLError",
+   "problems": [
+    "URL returned error: URLError"
+   ],
+   "flags": []
+  },
+  {
+   "id": "dominianni2018-nyc-power-outages",
+   "doi": "10.1289/ehp2154",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "dormann2007-spatial-autocorrelation-methods",
+   "doi": "10.1111/j.2007.0906-7590.05171.x",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "dosa2020-irma",
+   "doi": "10.1001/jamanetworkopen.2020.19460",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "drupp2018-discounting-disentangled",
+   "doi": "10.1257/pol.20160240",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "duryea2007-hurricanes-urban-forest-1",
+   "doi": "10.48044/jauf.2007.010",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "duryea2007-hurricanes-urban-forest-2",
+   "doi": "10.48044/jauf.2007.011",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "dutta2020-ahmedabad-cool-roofs",
+   "doi": "10.4103/ijoem.ijoem_120_19",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "dzyuban2021-phoenix-transit-heat",
+   "doi": "10.1007/s00484-021-02074-4",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "ebi2004-philadelphia-hhws",
+   "doi": "10.1175/bams-85-8-1067",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "ebi2021-heat",
+   "doi": "10.1016/s0140-6736(21)01208-3",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "edgi2025-cejst-removal",
+   "url": "https://envirodatagov.org/trump-removes-access-to-cejst-our-new-coalition-restores-it/",
+   "status": "url_unreachable",
+   "http": "error: URLError",
+   "problems": [
+    "URL returned error: URLError"
+   ],
+   "flags": []
+  },
+  {
+   "id": "edgi2025-ejscreen-removal",
+   "url": "https://envirodatagov.org/epa-removes-ejscreen-from-its-website/",
+   "status": "url_unreachable",
+   "http": "error: URLError",
+   "problems": [
+    "URL returned error: URLError"
+   ],
+   "flags": []
+  },
+  {
+   "id": "eia-recs",
+   "url": "https://www.eia.gov/consumption/residential/",
+   "status": "url_unreachable",
+   "http": "error: URLError",
+   "problems": [
+    "URL returned error: URLError"
+   ],
+   "flags": []
+  },
+  {
+   "id": "ennis2024-florida-autumn-heat-stress",
+   "doi": "10.1002/joc.8415",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "epa2024-ejscreen-dataverse",
+   "doi": "10.7910/dvn/rlr5ax",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "estrada2017-city-policies",
+   "doi": "10.1038/nclimate3301",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "eyring2016-cmip6-design",
+   "doi": "10.5194/gmd-9-1937-2016",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "fatima2021-heat-occupational-injuries",
+   "doi": "10.1016/j.envint.2021.106384",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "fema-nri-dataverse-v1190",
+   "doi": "10.7910/dvn/6kamtn",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "fema-nri-techdoc",
+   "url": "https://hazards.fema.gov/nri/data-resources",
+   "status": "url_unreachable",
+   "http": "error: URLError",
+   "problems": [
+    "URL returned error: URLError"
+   ],
+   "flags": []
+  },
+  {
+   "id": "filingeri2025-heat-tolerance-review",
+   "doi": "10.1113/ep092242",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "fishback2024-fha-redlining",
+   "doi": "10.1016/j.jue.2022.103462",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "fisher2020-ecostress",
+   "doi": "10.1029/2019wr026058",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "flanagan2011-svi",
+   "doi": "10.2202/1547-7355.1792",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "flocks2011-miami-dade-tree-equity",
+   "doi": "10.1089/env.2010.0018",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "flores2022-texas-power-crisis",
+   "doi": "10.1038/s41370-022-00462-5",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "flouris2018-occupational-heat-strain",
+   "doi": "10.1016/s2542-5196(18)30237-7",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "flsenate2024-hb433",
+   "url": "https://www.flsenate.gov/Committees/billsummaries/2024/html/433",
+   "status": "url_unreachable",
+   "http": "error: URLError",
+   "problems": [
+    "URL returned error: URLError"
+   ],
+   "flags": []
+  },
+  {
+   "id": "fotheringham1991-maup",
+   "doi": "10.1068/a231025",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "fotheringham2017-mgwr",
+   "doi": "10.1080/24694452.2017.1352480",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "gasparrini2010-dlnm",
+   "doi": "10.1002/sim.3940",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "gasparrini2014-attributable",
+   "doi": "10.1186/1471-2288-14-55",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "gasparrini2015-multicountry",
+   "doi": "10.1016/s0140-6736(14)62114-0",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "gasparrini2015-temporal",
+   "doi": "10.1289/ehp.1409070",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "gasparrini2017-projections",
+   "doi": "10.1016/s2542-5196(17)30156-0",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "gerace2017-stray-light-correction",
+   "doi": "10.1016/j.rse.2017.01.029",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "getis1992-g-statistics",
+   "doi": "10.1111/j.1538-4632.1992.tb00261.x",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "gettel2025-maricopa-cooling-center-survey",
+   "doi": "10.15585/mmwr.mm7414a4",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "goodmanbacon2021-did-timing",
+   "doi": "10.1016/j.jeconom.2021.03.014",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "graffzivin2014-temperature-time-allocation",
+   "doi": "10.1086/671766",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "grant2022-conversation-climate-gentrification",
+   "doi": "10.64628/aai.ncfaxftud",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "greenland1989-ecological",
+   "doi": "10.1093/ije/18.1.269",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "greenland1999-causal-diagrams",
+   "doi": "10.1097/00001648-199901000-00008",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "greenland2016-p-value-misinterpretations",
+   "doi": "10.1007/s10654-016-0149-3",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "gronlund2014-hospital",
+   "doi": "10.1289/ehp.1206132",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "gunawardena2017-green-bluespace",
+   "doi": "10.1016/j.scitotenv.2017.01.158",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "guo2024-hongkong-hot-nights",
+   "doi": "10.1016/j.lanwpc.2024.101168",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "guyatt2008-grade",
+   "doi": "10.1136/bmj.39489.470347.ad",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "guyatt2011-grade-rating-up",
+   "doi": "10.1016/j.jclinepi.2011.06.004",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "haarsma2016-highresmip",
+   "doi": "10.5194/gmd-9-4185-2016",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "hajat2009-heterogeneity",
+   "doi": "10.1136/jech.2009.087999",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "harduarmorano2016-florida-hri",
+   "doi": "10.3390/ijerph13060551",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "hausfather2022-hot-models",
+   "doi": "10.1038/d41586-022-01192-2",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "hawkins2009-uncertainty",
+   "doi": "10.1175/2009bams2607.1",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "he2024-modis-lst-anisotropy",
+   "doi": "10.1016/j.isprsjprs.2024.02.012",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "heaviside2017-uhi-health",
+   "doi": "10.1007/s40572-017-0150-3",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "hernan2004-selection-bias",
+   "doi": "10.1097/01.ede.0000135174.63482.43",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "hersbach2020-era5",
+   "doi": "10.1002/qj.3803",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "hess2018-ahmedabad-hap",
+   "doi": "10.1155/2018/7973519",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "higgins2024-robins-e",
+   "doi": "10.1016/j.envint.2024.108602",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "hilbert2019-urban-tree-mortality-review",
+   "doi": "10.48044/jauf.2019.015",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "hill1965-association-causation",
+   "doi": "10.1177/003591576505800503",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "hiscox2026-heatrisk-limitations",
+   "doi": "10.1175/bams-d-25-0052.1",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "hodges2010-spatial-confounding",
+   "doi": "10.1198/tast.2010.10052",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "hoffman2020-redlining-heat",
+   "doi": "10.3390/cli8010012",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "hoffman2023-nca5-southeast",
+   "doi": "10.7930/nca5.2023.ch22",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "homer2020-nlcd2016",
+   "doi": "10.1016/j.isprsjprs.2020.02.019",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "hondula2022-nws-heat-alerts",
+   "doi": "10.1175/bams-d-21-0069.1",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "hsu2021-suhi-disparities",
+   "doi": "10.1038/s41467-021-22799-5",
+   "status": "verified",
+   "problems": [],
+   "flags": [
+    "correction (Crossref)"
+   ],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "hu2022-ecostress-evaluation",
+   "doi": "10.1016/j.rse.2022.113296",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "hulley2015-aster-ged",
+   "doi": "10.1002/2015gl065564",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "hulley2019-ecostress-la-hvi",
+   "doi": "10.3390/rs11182136",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "hulley2022-ecostress-validation",
+   "doi": "10.1109/tgrs.2021.3079879",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "hutton2020-emergencypower",
+   "doi": "10.1175/wcas-d-19-0064.1",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "imhoff2010-biomes",
+   "doi": "10.1016/j.rse.2009.10.008",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "ipcc2023-ar6-wg1",
+   "doi": "10.1017/9781009157896",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "ipcc2023-ar6-wg1-ch11",
+   "doi": "10.1017/9781009157896.013",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "ipcc2023-ar6-wg1-ch4",
+   "doi": "10.1017/9781009157896.006",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "ipcc2023-ar6-wg1-spm",
+   "doi": "10.1017/9781009157896.001",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "ipcc2023-ar6-wg2-ch6-cities",
+   "doi": "10.1017/9781009325844.008",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "ipcc2023-wg2-ch1",
+   "doi": "10.1017/9781009325844.003",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "ipcc2023-wg2-glossary",
+   "doi": "10.1017/9781009325844.029",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "issa2018-irma",
+   "doi": "10.15585/mmwr.mm6730a5",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "ito2018-equitable-ac-nyc",
+   "doi": "10.1097/ede.0000000000000912",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "iungman2023-trees-mortality",
+   "doi": "10.1016/s0140-6736(22)02585-5",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "jamei2023-green-roof-energy",
+   "doi": "10.1016/j.heliyon.2023.e15917",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "jane2020-compoundflood",
+   "doi": "10.5194/nhess-20-2681-2020",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "jay2021-lancet-cooling-strategies",
+   "doi": "10.1016/s0140-6736(21)01209-5",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "jia2024-seus-humid-heat-prediction",
+   "doi": "10.1038/s41612-024-00723-0",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "jiang2019-amplified-uhi-heatwave",
+   "doi": "10.1029/2018jd030230",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "jones2023-phoenix-energy-burden",
+   "doi": "10.1016/j.enpol.2023.113811",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "jung2021-florida-ssn-heat",
+   "doi": "10.1016/j.envres.2021.111738",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "kc2025-miami-planet-landsat",
+   "doi": "10.3390/atmos16070880",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "keenan2018-climate-gentrification-miami",
+   "doi": "10.1088/1748-9326/aabb32",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "khan2020-restricted-spatial-regression",
+   "doi": "10.1080/01621459.2020.1788949",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "king2026-phoenix-reflective-pavement",
+   "doi": "10.1016/j.buildenv.2026.114373",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "klinenberg2002-heatwave",
+   "doi": "10.7208/chicago/9780226026718.001.0001",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "knight2021-urban-greening-review",
+   "doi": "10.1186/s13750-021-00226-y",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "kovats2008-heatstress",
+   "doi": "10.1146/annurev.publhealth.29.020907.090843",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "krayenhoff2021-cooling-hot-cities-review",
+   "doi": "10.1088/1748-9326/abdcf1",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "kwan2012-ugcop",
+   "doi": "10.1080/00045608.2012.687349",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "lanza2021-bus-stop-shade",
+   "doi": "10.3390/ijerph18020463",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "lee2022-redlining-meta-analysis",
+   "doi": "10.1016/j.socscimed.2021.114696",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "lehnert2020-svi-heat-georgia",
+   "doi": "10.1016/j.ijdrr.2020.101517",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "li2013-lst-review",
+   "doi": "10.1016/j.rse.2012.12.008",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "li2013-uhi-heatwave-synergy",
+   "doi": "10.1175/jamc-d-13-02.1",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "li2014-cool-green-roofs",
+   "doi": "10.1088/1748-9326/9/5/055002",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "li2020-density-morphology",
+   "doi": "10.1038/s41467-020-16461-9",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "li2021-redlining-heat-ed",
+   "doi": "10.1177/23998083211039854",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "liu2021-kidney",
+   "doi": "10.1016/j.scitotenv.2021.149806",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "liu2021-mentalhealth",
+   "doi": "10.1016/j.envint.2021.106533",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "liu2022-cardiovascular",
+   "doi": "10.1016/s2542-5196(22)00117-6",
+   "status": "verified",
+   "problems": [],
+   "flags": [
+    "erratum (Crossref)"
+   ],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "lo2023-optimal-heat-metric",
+   "doi": "10.1002/joc.8160",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "locke2021-redlining-canopy",
+   "doi": "10.1038/s42949-021-00022-0",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "lu2006-casecrossover",
+   "doi": "10.1093/biostatistics/kxl013",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "lu2022-extended-heat-index",
+   "doi": "10.1175/jamc-d-22-0021.1",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "lu2023-35c-threshold",
+   "doi": "10.1088/1748-9326/ace83c",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "lu2023-heat-index-fatal",
+   "doi": "10.1152/japplphysiol.00417.2022",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "mac2021-florida-agricultural-workers",
+   "doi": "10.1097/jom.0000000000002150",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "macintyre2019-cool-roofs-mortality",
+   "doi": "10.1016/j.envint.2019.02.065",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "malakar2018-landsat-lst",
+   "doi": "10.1109/tgrs.2018.2824828",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "manoli2019-uhi-climate-population",
+   "doi": "10.1038/s41586-019-1512-9",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "manware2022-us-hvi-holc-cejst",
+   "doi": "10.1029/2022gh000695",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "marshall2004-florida-sea-breeze",
+   "doi": "10.1175/1520-0493(2004)132<0028:tioalc>2.0.co;2",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "martilli2020-uhi-relevance",
+   "doi": "10.1016/j.uclim.2019.100541",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "mcallister2022-florida-summer-heat-stress",
+   "doi": "10.1175/jamc-d-21-0113.1",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "mcalpine2018-slr-real-estate-miami",
+   "doi": "10.1007/s11113-018-9473-5",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "mcbrien2026-poweroutage",
+   "doi": "10.1371/journal.pmed.1004923",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "mcdonald2019-tree-cover-value",
+   "doi": "10.1007/s10021-019-00395-5",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "mcdonald2021-tree-cover-income",
+   "doi": "10.1371/journal.pone.0249715",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "mcdonald2024-tree-inequality",
+   "doi": "10.1038/s42949-024-00150-3",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "meade2024-fans-critical-review",
+   "doi": "10.1016/s2542-5196(24)00030-5",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "meade2024-indoor-overheating-rct",
+   "doi": "10.1289/ehp13159",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "meehl2012-warming-hole",
+   "doi": "10.1175/jcli-d-11-00655.1",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "meier2017-citizen-weather-stations",
+   "doi": "10.1016/j.uclim.2017.01.006",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "meili2021-tree-effects-partition",
+   "doi": "10.1016/j.ufug.2020.126970",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "meng2025-helene",
+   "doi": "10.1038/s44304-025-00094-3",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "miamidade-cho-page",
+   "url": "https://www.miamidade.gov/global/environment/heat/chief-heat-officer.page",
+   "status": "url_unreachable",
+   "http": "error: URLError",
+   "problems": [
+    "URL returned error: URLError"
+   ],
+   "flags": []
+  },
+  {
+   "id": "miamidade-extreme-heat-page",
+   "url": "https://www.miamidade.gov/initiative/weather-ready/extreme-heat/home.page",
+   "status": "url_unreachable",
+   "http": "error: URLError",
+   "problems": [
+    "URL returned error: URLError"
+   ],
+   "flags": []
+  },
+  {
+   "id": "miamidade2022-extreme-heat-action-plan",
+   "url": "https://www.miamidade.gov/resources/environment/documents/2022-heat-action-plan.pdf",
+   "status": "url_unreachable",
+   "http": "error: URLError",
+   "problems": [
+    "URL returned error: URLError"
+   ],
+   "flags": []
+  },
+  {
+   "id": "middel2020-reflective-pavement-mrt",
+   "doi": "10.1088/1748-9326/ab87d4",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "milrad2025-southeast-humid-heat",
+   "doi": "10.1002/joc.8837",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "misra2012-southeast-trends",
+   "doi": "10.1175/jcli-d-11-00170.1",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "mistry2022-station-vs-reanalysis",
+   "doi": "10.1038/s41598-022-09049-4",
+   "status": "verified",
+   "problems": [],
+   "flags": [
+    "correction (Crossref)"
+   ],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "mitchell2015-thermal-inequity",
+   "doi": "10.1088/1748-9326/10/11/115005",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "moftakhari2017-nuisance",
+   "doi": "10.1002/2016ef000494",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "montanaro2014-tirs-stray-light",
+   "doi": "10.3390/rs61110435",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "moran1950-continuous-stochastic",
+   "doi": "10.1093/biomet/37.1-2.17",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "morris2020-occupational-heat-umbrella",
+   "doi": "10.1186/s12940-020-00641-7",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "mpc-sas-docs",
+   "url": "https://planetarycomputer.microsoft.com/docs/concepts/sas/",
+   "status": "url_ok",
+   "http": 200,
+   "problems": [],
+   "flags": []
+  },
+  {
+   "id": "mpc-stac-landsat-c2-l2",
+   "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2",
+   "status": "url_ok",
+   "http": 200,
+   "problems": [],
+   "flags": []
+  },
+  {
+   "id": "mullen2023-ejscreen-tribes",
+   "doi": "10.1089/env.2022.0045",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "munozsabater2021-era5land",
+   "doi": "10.5194/essd-13-4349-2021",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "muscatiello2025-heatrisk-ny",
+   "doi": "10.15585/mmwr.mm7418a2",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "muse2024-miami-lst-sat",
+   "doi": "10.1371/journal.pclm.0000278",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "nasem2024-ej-geospatial-tools",
+   "doi": "10.17226/27317",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "naserikia2023-lst-air-temp",
+   "doi": "10.1016/j.scitotenv.2023.167306",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "nayak2019-cooling-center-access",
+   "doi": "10.1016/j.jth.2019.05.002",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "ncei-us-climate-normals-1991-2020",
+   "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals",
+   "status": "url_ok",
+   "http": 200,
+   "problems": [],
+   "flags": []
+  },
+  {
+   "id": "niosh2016-heat-criteria",
+   "doi": "10.26616/nioshpub2016106",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "niu2021-hvi-systematic-review",
+   "doi": "10.1007/s40641-021-00173-3",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "nosek2015-top-guidelines",
+   "doi": "10.1126/science.aab2374",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "nws-heatrisk",
+   "url": "https://www.wpc.ncep.noaa.gov/heatrisk/",
+   "status": "url_unreachable",
+   "http": "error: URLError",
+   "problems": [
+    "URL returned error: URLError"
+   ],
+   "flags": []
+  },
+  {
+   "id": "nws-mfl2024-heat-criteria",
+   "url": "https://www.weather.gov/mfl/HeatCriteriaChangeBroward2024",
+   "status": "url_unreachable",
+   "http": "error: URLError",
+   "problems": [
+    "URL returned error: URLError"
+   ],
+   "flags": []
+  },
+  {
+   "id": "obradovich2017-night-sleep",
+   "doi": "10.1126/sciadv.1601555",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "oke1976-canopy-boundary",
+   "doi": "10.1080/00046973.1976.9648422",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "oke1982-energetic-basis",
+   "doi": "10.1002/qj.49710845502",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "oke2017-urban-climates",
+   "doi": "10.1017/9781139016476",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "olson2026-nws-heat-terminology",
+   "doi": "10.25923/nkn2-vt59",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "oneill2016-scenariomip",
+   "doi": "10.5194/gmd-9-3461-2016",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "openmeteo-climate-api",
+   "url": "https://open-meteo.com/en/docs/climate-api",
+   "status": "url_unreachable",
+   "http": "error: URLError",
+   "problems": [
+    "URL returned error: URLError"
+   ],
+   "flags": []
+  },
+  {
+   "id": "openmeteo-historical-api",
+   "url": "https://open-meteo.com/en/docs/historical-weather-api",
+   "status": "url_unreachable",
+   "http": "error: URLError",
+   "problems": [
+    "URL returned error: URLError"
+   ],
+   "flags": []
+  },
+  {
+   "id": "ord1995-local-gi-star",
+   "doi": "10.1111/j.1538-4632.1995.tb00912.x",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "ornl-eagle-i",
+   "url": "https://eagle-i.doe.gov/",
+   "status": "url_unreachable",
+   "http": "error: URLError",
+   "problems": [
+    "URL returned error: URLError"
+   ],
+   "flags": []
+  },
+  {
+   "id": "osha2025-heat-rulemaking-page",
+   "url": "https://www.osha.gov/heat-exposure/rulemaking",
+   "status": "url_unreachable",
+   "http": "error: URLError",
+   "problems": [
+    "URL returned error: URLError"
+   ],
+   "flags": []
+  },
+  {
+   "id": "oshan2019-mgwr-python",
+   "doi": "10.3390/ijgi8060269",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "otto2023-attribution-review",
+   "doi": "10.1146/annurev-environ-112621-083538",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "page2021-prisma2020",
+   "doi": "10.1136/bmj.n71",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "park2020-heat-and-learning",
+   "doi": "10.1257/pol.20180612",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "park2020-learning-heat-international",
+   "doi": "10.1038/s41562-020-00959-9",
+   "status": "verified",
+   "problems": [],
+   "flags": [
+    "correction (Crossref)"
+   ],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "parker1997-florida-roof-reflectance",
+   "doi": "10.1016/s0378-7788(96)01000-6",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "parsons2021-labor-loss-adaptation",
+   "doi": "10.1038/s41467-021-27328-y",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "parsons2022-humid-heat-labor",
+   "doi": "10.1088/1748-9326/ac3dae",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "pbc2024-climate-vulnerability-assessment",
+   "url": "https://discover.pbc.gov/fdo/BERR/Pages/Climate-Vulnerability-Assessment-and-RAP.aspx",
+   "status": "url_unreachable",
+   "http": "error: URLError",
+   "problems": [
+    "URL returned error: URLError"
+   ],
+   "flags": []
+  },
+  {
+   "id": "pedp2025-cejst-reconstruction",
+   "url": "https://screening-tools.com/climate-economic-justice-screening-tool",
+   "status": "url_unreachable",
+   "http": "error: URLError",
+   "problems": [
+    "URL returned error: URLError"
+   ],
+   "flags": []
+  },
+  {
+   "id": "pedp2025-ejscreen-reconstruction",
+   "url": "https://screening-tools.com/epa-ejscreen",
+   "status": "url_unreachable",
+   "http": "error: URLError",
+   "problems": [
+    "URL returned error: URLError"
+   ],
+   "flags": []
+  },
+  {
+   "id": "perkinskirkpatrick2020-heatwave-trends",
+   "doi": "10.1038/s41467-020-16970-7",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "phan2018-modis-lst-review",
+   "doi": "10.1117/1.jrs.12.041501",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "phelan2015-uhi-remedies",
+   "doi": "10.1146/annurev-environ-102014-021155",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "philip2020-attribution-protocol",
+   "doi": "10.5194/ascmo-6-177-2020",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "powell2015-southeast-extremes",
+   "doi": "10.1175/jcli-d-14-00410.1",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "qiu2019-fmask4",
+   "doi": "10.1016/j.rse.2019.05.024",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "ramos2025-broward-homelessness-heat",
+   "doi": "10.1177/10793739251382599",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "rastogi2020-humid-heatwaves",
+   "doi": "10.1029/2019gl086736",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "rawat2022-cool-roof-review",
+   "doi": "10.1016/j.enbenv.2021.03.001",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "raymond2020-humid-heat-emergence",
+   "doi": "10.1126/sciadv.aaw1838",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "reich2021-spatial-causal-inference-review",
+   "doi": "10.1111/insr.12452",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "reid2009-heat-vulnerability-mapping",
+   "doi": "10.1289/ehp.0900683",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "rey2007-pysal",
+   "doi": "10.52324/001c.8285",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "rey2021-pysal-ecosystem",
+   "doi": "10.1111/gean.12276",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "riahi2017-ssps",
+   "doi": "10.1016/j.gloenvcha.2016.05.009",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "riebler2016-bym2",
+   "doi": "10.1177/0962280216660421",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "rigolon2019-green-gentrification-parks",
+   "doi": "10.1177/0042098019849380",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "robinson1950-ecological-correlations",
+   "doi": "10.2307/2087176",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "rojasrueda2019-greenspace-mortality-meta",
+   "doi": "10.1016/s2542-5196(19)30215-3",
+   "status": "verified",
+   "problems": [],
+   "flags": [
+    "erratum (Crossref)"
+   ],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "roman2011-street-tree-survival-meta",
+   "doi": "10.1016/j.ufug.2011.05.008",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "romitti2022-ac-inequality",
+   "doi": "10.1093/pnasnexus/pgac210",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "romps2022-heatwaves-underestimated",
+   "doi": "10.1088/1748-9326/ac8945",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "roye2025-hot-nights-mortality",
+   "doi": "10.1016/j.envint.2025.109719",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "ruane2022-cid",
+   "doi": "10.1029/2022ef002803",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "rubin1976-missing-data",
+   "doi": "10.1093/biomet/63.3.581",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "rudner2025-florida-agworkers-heat",
+   "doi": "10.1353/hpu.2025.a959115",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "rufat2019-social-vulnerability-validity",
+   "doi": "10.1080/24694452.2018.1535887",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "samano2021-miami-hiv-heat",
+   "doi": "10.3390/ijerph18052442",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "sampson2013-cooling-behaviors",
+   "doi": "10.1016/j.gloenvcha.2012.12.011",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "santamouris2015-uhi-power-demand-review",
+   "doi": "10.1016/j.enbuild.2014.09.052",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "scheier2022-energy-burden-measurement",
+   "doi": "10.1038/s41467-021-27673-y",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "schielzeth2010-centring-standardising",
+   "doi": "10.1111/j.2041-210x.2010.00012.x",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "schinasi2018-microclimate-meta",
+   "doi": "10.1016/j.envres.2017.11.004",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "schmeltz2016-hri-hospitalization-costs",
+   "doi": "10.3390/ijerph13090894",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "schwaab2021-urban-trees-lst",
+   "doi": "10.1038/s41467-021-26768-w",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "schwarz2015-trees-grow-on-money",
+   "doi": "10.1371/journal.pone.0122051",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "sefl-compact-temperature-indicator",
+   "url": "https://southeastfloridaclimatecompact.org/initiative/indicator-temperature/",
+   "status": "url_unreachable",
+   "http": "error: URLError",
+   "problems": [
+    "URL returned error: URLError"
+   ],
+   "flags": []
+  },
+  {
+   "id": "sera2019-urban",
+   "doi": "10.1093/ije/dyz008",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "sera2020-airconditioning",
+   "doi": "10.1097/ede.0000000000001241",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "shandas2019-ground-satellite",
+   "doi": "10.3390/cli7010005",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "sherwood2010-adaptability-limit",
+   "doi": "10.1073/pnas.0913352107",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "sherwood2023-closer-limits",
+   "doi": "10.1073/pnas.2316003120",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "simpson2021-complexrisk",
+   "doi": "10.1016/j.oneear.2021.03.005",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "simpson2023-indices-disagree",
+   "doi": "10.1038/s41612-023-00408-0",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "skarha2021-irma-nursing-homes-power",
+   "doi": "10.1001/jamahealthforum.2021.3900",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "smit2006-adaptive",
+   "doi": "10.1016/j.gloenvcha.2006.03.008",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "somanathan2021-temperature-productivity",
+   "doi": "10.1086/713733",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "south2018-greening-mental-health-rct",
+   "doi": "10.1001/jamanetworkopen.2018.0298",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "spangler2022-county-heat-metrics",
+   "doi": "10.1038/s41597-022-01405-3",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "spielman2020-svi-evaluation",
+   "doi": "10.1007/s11069-019-03820-z",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "staudhammer2009-florida-hurricane-debris",
+   "doi": "10.1093/sjaf/33.4.193",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "steadman1979-sultriness",
+   "doi": "10.1175/1520-0450(1979)018<0861:taospi>2.0.co;2",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "sterne2009-multiple-imputation",
+   "doi": "10.1136/bmj.b2393",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "stevens2026-state-climate-summaries",
+   "doi": "10.52750/153632",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "stewart2012-lcz",
+   "doi": "10.1175/bams-d-11-00019.1",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "stone2021-grid-failure-heat-wave",
+   "doi": "10.1021/acs.est.1c00024",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "stone2021-phoenix-blackout-indoor",
+   "doi": "10.1016/j.uclim.2021.100787",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "stone2023-blackouts-mortality",
+   "doi": "10.1021/acs.est.2c09588",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "stott2004-european-heatwave-2003",
+   "doi": "10.1038/nature03089",
+   "status": "verified",
+   "problems": [],
+   "flags": [
+    "erratum (Crossref)"
+   ],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "sun2021-ed",
+   "doi": "10.1136/bmj-2021-065653",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "swope2022-redlining-scoping-review",
+   "doi": "10.1007/s11524-022-00665-z",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "szantoi2012-miami-tree-cover",
+   "doi": "10.2747/1548-1603.49.3.428",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "taha2024-pacoima-cool-pavement",
+   "doi": "10.1088/2515-7620/ad2a8e",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "tate2012-svi-uncertainty",
+   "doi": "10.1007/s11069-012-0152-2",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "taylor2022-climate-gentrification-risk-rent",
+   "doi": "10.1080/24694452.2021.2000358",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "tedesco2022-climate-gentrification-index",
+   "doi": "10.1016/j.cities.2022.103991",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "tennant2020-dags-review",
+   "doi": "10.1093/ije/dyaa213",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "thomas2020-day-night-heatwaves",
+   "doi": "10.1175/jamc-d-20-0053.1",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "thompson2023-mentalhealth",
+   "doi": "10.1016/s2542-5196(23)00104-3",
+   "status": "verified",
+   "problems": [],
+   "flags": [
+    "erratum (Crossref)"
+   ],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "thompson2026-wbgt-southeast",
+   "doi": "10.1175/jamc-d-25-0125.1",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "thrasher2022-nex-gddp-cmip6",
+   "doi": "10.1038/s41597-022-01393-4",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "tobias2024-casecrossover",
+   "doi": "10.1093/ije/dyae020",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "tolan2024-canopy-height",
+   "doi": "10.1016/j.rse.2023.113888",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "toloo2013-hws-systematic-review",
+   "doi": "10.1007/s00038-013-0465-2",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "turner2022-us-municipal-heat-plans",
+   "doi": "10.1088/1748-9326/ac73a9",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "tustin2018-occupational-heat-limits",
+   "doi": "10.15585/mmwr.mm6726a1",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "twohigbennett2018-greenspace-health-meta",
+   "doi": "10.1016/j.envres.2018.06.030",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "uejio2024-miami-dade-heat-action-plan",
+   "doi": "10.1175/bams-d-23-0055.1",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "unep2023-adaptation-gap",
+   "doi": "10.59117/20.500.11822/43796",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "usgs-landsat-c2-st-page",
+   "url": "https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature",
+   "status": "url_unreachable",
+   "http": "error: URLError",
+   "problems": [
+    "URL returned error: URLError"
+   ],
+   "flags": []
+  },
+  {
+   "id": "usgs2020-landsat89-c2l2",
+   "doi": "10.5066/p9ogbgm6",
+   "status": "mismatch_reviewed",
+   "problems": [
+    "year 2020 vs registry [2013]"
+   ],
+   "flags": [
+    "reviewed: Year follows the official USGS citation (2020, Collection 2 release); OpenAlex lists 2013 (Landsat 8 launch). Reviewed 2026-12-10."
+   ],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "vaidyanathan2024-ed",
+   "doi": "10.15585/mmwr.mm7315a1",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "vaidyanathan2026-heat-dome-ed",
+   "doi": "10.15585/mmwr.mm7536a2",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "vanbuuren2011-mice",
+   "doi": "10.18637/jss.v045.i03",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "vanderbles2019-uncertainty",
+   "doi": "10.1098/rsos.181870",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "vanderbles2020-trust",
+   "doi": "10.1073/pnas.1913678117",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "vanderweele2017-e-value",
+   "doi": "10.7326/m16-2607",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "vanoldenborgh2021-attribution-pitfalls",
+   "doi": "10.1007/s10584-021-03071-7",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "vanos2023-survivability-liveability",
+   "doi": "10.1038/s41467-023-43121-5",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "vautard2023-europe-heat-faster",
+   "doi": "10.1038/s41467-023-42143-3",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "vecellio2022-psu-heat",
+   "doi": "10.1152/japplphysiol.00738.2021",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "vecellio2023-lower-tolerance",
+   "doi": "10.1073/pnas.2305427120",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "venter2021-crowdsourced-cuhi",
+   "doi": "10.1126/sciadv.abb9569",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "vicedocabrera2021-attribution",
+   "doi": "10.1038/s41558-021-01058-x",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "voogt2003-thermal-rs",
+   "doi": "10.1016/s0034-4257(03)00079-8",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "wan2014-modis-c6-lst",
+   "doi": "10.1016/j.rse.2013.08.027",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "wang2018-sae",
+   "doi": "10.5888/pcd15.180313",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "wang2021-cool-pavements-review",
+   "doi": "10.1016/j.rser.2021.111171",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "wasserstein2016-asa-p-values",
+   "doi": "10.1080/00031305.2016.1154108",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "wdowinski2016-miamibeach",
+   "doi": "10.1016/j.ocecoaman.2016.03.002",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "weinberger2020-uscounties",
+   "doi": "10.1097/ee9.0000000000000096",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "weinberger2021-heat-alerts-medicare",
+   "doi": "10.1016/j.envint.2021.106834",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "weng2004-lst-ndvi",
+   "doi": "10.1016/j.rse.2003.11.005",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "werbin2020-boston-tree-planting-tool",
+   "doi": "10.1371/journal.pone.0224959",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "williams2019-cambridge-public-housing",
+   "doi": "10.3390/ijerph16132373",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "wilson2020-redlining-heat-management",
+   "doi": "10.1080/01944363.2020.1759127",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "wolch2014-just-green-enough",
+   "doi": "10.1016/j.landurbplan.2014.01.017",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "wondmagegn2019-healthcare-costs-heat",
+   "doi": "10.1016/j.scitotenv.2018.11.479",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "wong2021-greenery-urban-heat-review",
+   "doi": "10.1038/s43017-020-00129-5",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "woodruff2014-navigation-guide",
+   "doi": "10.1289/ehp.1307175",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "yang2018-nlcd",
+   "doi": "10.1016/j.isprsjprs.2018.09.006",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "yang2022-global-tree-cooling-efficiency",
+   "doi": "10.1088/1748-9326/ac4c1c",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "yu2018-tampa-vegetation-height",
+   "doi": "10.1016/j.jag.2018.08.016",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "yu2020-blue-green-threshold-review",
+   "doi": "10.1016/j.ufug.2020.126630",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "yu2025-tree-cooling-229-cities",
+   "doi": "10.1021/acs.est.4c14275",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "zeger2000-exposure-measurement-error",
+   "doi": "10.1289/ehp.00108419",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "zhang2014-mrp",
+   "doi": "10.1093/aje/kwu018",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "zhang2015-validation",
+   "doi": "10.1093/aje/kwv002",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "zhang2023-urban-humid-heat",
+   "doi": "10.1038/s41586-023-05911-1",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "zhao2014-background-climate",
+   "doi": "10.1038/nature13462",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "zhao2018-uhi-heatwave-interactions",
+   "doi": "10.1088/1748-9326/aa9f73",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "zhou2018-suhi-review",
+   "doi": "10.3390/rs11010048",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "ziter2019-canopy-impervious",
+   "doi": "10.1073/pnas.1817561116",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "zscheischler2018-compound",
+   "doi": "10.1038/s41558-018-0156-3",
+   "status": "verified",
+   "problems": [],
+   "flags": [
+    "correction (Crossref)"
+   ],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "zscheischler2020-typology",
+   "doi": "10.1038/s43017-020-0060-z",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  },
+  {
+   "id": "zuzak2022-nri",
+   "doi": "10.1007/s11069-022-05474-w",
+   "status": "verified",
+   "problems": [],
+   "flags": [],
+   "title_similarity": 1.0
+  }
+ ],
+ "orphan_claims": []
+}

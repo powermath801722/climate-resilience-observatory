@@ -1,0 +1,14 @@
+{
+  "source": "nws-alerts-pilot-zones",
+  "request_url": "https://api.weather.gov/alerts/active?zone=FLZ067,FLZ068,FLZ168,FLZ071,FLZ072,FLZ172,FLZ073,FLZ074,FLZ173,FLZ174,FLC086,FLC011,FLC099",
+  "http_status": 200,
+  "retrieved": "2026-12-10",
+  "user_agent": "climate-observatory-research/0.1",
+  "note": "Pilot public forecast zones (Palm Beach FLZ067/068/168, Broward FLZ071/072/172, Miami-Dade FLZ073/074/173/174) plus county zones FLC099/FLC011/FLC086. An empty FeatureCollection is a valid result (no active alerts).",
+  "sample": {
+    "feature_count": 0,
+    "title": "Current watches, warnings, and advisories",
+    "updated": "2026-12-10T02:43:36+00:00",
+    "features_first2": []
+  }
+}

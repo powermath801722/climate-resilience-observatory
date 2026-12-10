@@ -1,0 +1,53 @@
+{
+ "latitude": 25.800003,
+ "longitude": -80.2,
+ "generationtime_ms": 0.3867149353027344,
+ "utc_offset_seconds": 0,
+ "timezone": "GMT",
+ "timezone_abbreviation": "GMT",
+ "elevation": 10.0,
+ "daily_units": {
+  "time": "iso8601",
+  "temperature_2m_max": "\u00b0C",
+  "temperature_2m_min": "\u00b0C"
+ },
+ "daily": {
+  "time": [
+   "2041-01-01",
+   "2041-01-02",
+   "2041-01-03",
+   "2041-01-04",
+   "2041-01-05",
+   "2041-01-06",
+   "2041-01-07",
+   "2041-01-08",
+   "2041-01-09",
+   "2041-01-10"
+  ],
+  "temperature_2m_max": [
+   25.0,
+   25.2,
+   25.3,
+   26.1,
+   27.3,
+   26.8,
+   27.2,
+   26.3,
+   23.4,
+   25.6
+  ],
+  "temperature_2m_min": [
+   23.3,
+   23.2,
+   23.0,
+   23.9,
+   24.5,
+   23.0,
+   22.4,
+   23.0,
+   18.7,
+   18.8
+  ]
+ },
+ "_note": "trimmed to first 10 days by miami_era5_cmip6.py"
+}

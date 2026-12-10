@@ -1,0 +1,16 @@
+{
+  "source": "pubmed-esearch",
+  "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=urban+heat+island+Florida&retmode=json&retmax=3",
+  "http_status": 200,
+  "retrieved": "2026-12-10",
+  "user_agent": "climate-observatory-research/0.1",
+  "note": "Header x-ratelimit-limit: 3 (no api_key).",
+  "sample": {
+    "count": "25",
+    "idlist": [
+      "42424329",
+      "42240153",
+      "41986973"
+    ]
+  }
+}

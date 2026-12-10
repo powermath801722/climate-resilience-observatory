@@ -1,0 +1,61 @@
+{
+  "source": "open-meteo-historical-era5",
+  "request_url": "https://archive-api.open-meteo.com/v1/archive?latitude=25.7617&longitude=-80.1918&start_date=2024-07-01&end_date=2024-07-07&daily=temperature_2m_max,temperature_2m_min,apparent_temperature_max&timezone=America%2FNew_York",
+  "http_status": 200,
+  "retrieved": "2026-12-10",
+  "user_agent": "climate-observatory-research/0.1",
+  "note": "Default best_match (ERA5/ERA5-Land/IFS blend). Full 7-day response.",
+  "sample": {
+    "latitude": 25.764498,
+    "longitude": -80.196075,
+    "generationtime_ms": 0.15044212341308594,
+    "utc_offset_seconds": -18000,
+    "timezone": "America/New_York",
+    "timezone_abbreviation": "GMT-5",
+    "elevation": 5.0,
+    "daily_units": {
+      "time": "iso8601",
+      "temperature_2m_max": "°C",
+      "temperature_2m_min": "°C",
+      "apparent_temperature_max": "°C"
+    },
+    "daily": {
+      "time": [
+        "2024-07-01",
+        "2024-07-02",
+        "2024-07-03",
+        "2024-07-04",
+        "2024-07-05",
+        "2024-07-06",
+        "2024-07-07"
+      ],
+      "temperature_2m_max": [
+        29.1,
+        30.9,
+        30.4,
+        30.8,
+        31.4,
+        30.8,
+        31.1
+      ],
+      "temperature_2m_min": [
+        24.1,
+        25.2,
+        26.9,
+        26.4,
+        24.9,
+        24.8,
+        26.5
+      ],
+      "apparent_temperature_max": [
+        34.9,
+        38.0,
+        37.2,
+        36.9,
+        39.2,
+        37.6,
+        38.4
+      ]
+    }
+  }
+}

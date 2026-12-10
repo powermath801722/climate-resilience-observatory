@@ -1,0 +1,12 @@
+{
+  "source": "open-meteo-climate-cmip6",
+  "request_url": "https://climate-api.open-meteo.com/v1/climate?latitude=25.7617&longitude=-80.1918&start_date=2050-07-01&end_date=2050-07-07&models=MRI_AGCM3_2_S,EC_Earth3P_HR&daily=temperature_2m_max",
+  "http_status": 429,
+  "retrieved": "2026-12-10",
+  "user_agent": "climate-observatory-research/0.1",
+  "note": "FAILED: two attempts got no connection (proxy), third returned HTTP 429 'Daily API request limit exceeded'. Shared egress IP likely; no data sample obtained.",
+  "sample": {
+    "error": true,
+    "reason": "Daily API request limit exceeded. Please try again tomorrow."
+  }
+}

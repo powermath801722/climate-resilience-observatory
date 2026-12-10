@@ -1,0 +1,11 @@
+{
+  "source": "nws-no-user-agent",
+  "request_url": "https://api.weather.gov/alerts/active?area=FL",
+  "http_status": 403,
+  "retrieved": "2026-12-10",
+  "user_agent": "climate-observatory-research/0.1",
+  "note": "Same request sent with an empty User-Agent header returned HTTP 403 Access Denied.",
+  "sample": {
+    "body_excerpt": "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;api&#46;weather&#46;gov&#47;alerts&#47;active&#63;\" on this ser"
+  }
+}

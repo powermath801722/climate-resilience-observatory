@@ -1,0 +1,1236 @@
+[
+  {
+    "id": "uejio2024-miami-heat-action-plan",
+    "type": "article-journal",
+    "title": "Rapidly Developing a Community- and Evidence-Based Heat Action Plan",
+    "author": [
+      {
+        "family": "Uejio",
+        "given": "Christopher K."
+      },
+      {
+        "family": "Gilbert",
+        "given": "Jane"
+      },
+      {
+        "family": "Ahn",
+        "given": "Yoonjung"
+      },
+      {
+        "family": "Martella",
+        "given": "Ludovica"
+      },
+      {
+        "family": "Hu",
+        "given": "Leiqiu"
+      },
+      {
+        "family": "Marturano",
+        "given": "Julia"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Bulletin of the American Meteorological Society",
+    "DOI": "10.1175/bams-d-23-0055.1",
+    "URL": "https://doi.org/10.1175/bams-d-23-0055.1",
+    "x-verified": "crossref",
+    "x-study-design": "Practice report: statistical vulnerability analysis, time-series analysis of heat-related illness, and community workshops informing a county heat action plan",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Miami-Dade County, FL)",
+    "x-findings": "Places with highest severe heat-related illness rates had hotter LST and/or more outdoor workers, Indigenous residents, poverty, mobile homes and households with children; 'everyday' summer conditions rather than rare heatwaves raise heat-death risk; 298 community members engaged; plan completed in under two years; co-authored by Miami-Dade's Chief Heat Officer.",
+    "x-limitations": "Descriptive/practice paper; co-authored by the implementing official (not independent evaluation); no outcome evaluation of the plan.",
+    "x-division": "public-policy",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "weinberger2021-heat-alerts-medicare",
+    "type": "article-journal",
+    "title": "Heat warnings, mortality, and hospital admissions among older adults in the United States",
+    "author": [
+      {
+        "family": "Weinberger",
+        "given": "Kate R."
+      },
+      {
+        "family": "Wu",
+        "given": "Xiao"
+      },
+      {
+        "family": "Sun",
+        "given": "Shengzhi"
+      },
+      {
+        "family": "Spangler",
+        "given": "Keith R."
+      },
+      {
+        "family": "Nori-Sarma",
+        "given": "Amruta"
+      },
+      {
+        "family": "Schwartz",
+        "given": "Joel"
+      },
+      {
+        "family": "Requia",
+        "given": "Weeberb"
+      },
+      {
+        "family": "Sabath",
+        "given": "Benjamin M."
+      },
+      {
+        "family": "Braun",
+        "given": "Danielle"
+      },
+      {
+        "family": "Zanobetti",
+        "given": "Antonella"
+      },
+      {
+        "family": "Dominici",
+        "given": "Francesca"
+      },
+      {
+        "family": "Wellenius",
+        "given": "Gregory A."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Environment International",
+    "DOI": "10.1016/j.envint.2021.106834",
+    "URL": "https://doi.org/10.1016/j.envint.2021.106834",
+    "x-verified": "crossref",
+    "x-study-design": "Matched-day analysis (conditional Poisson), NWS heat alerts vs Medicare mortality and hospitalisations, 2,817 counties, 2006-2016",
+    "x-evidence-class": "primary",
+    "x-geography": "USA",
+    "x-findings": "Heat alerts not associated with lower mortality (RR 1.005, 95% CI 0.997-1.013); associated with more hospitalisations for fluid/electrolyte disorders (RR 1.040) and heat stroke (RR 1.094), possibly reflecting care-seeking.",
+    "x-limitations": "Only 54.6% of alert days could be matched; adults >=65 only; alerts are bundled with other actions.",
+    "x-division": "public-policy",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "ebi2004-philadelphia-hhws",
+    "type": "article-journal",
+    "title": "Heat Watch/Warning Systems Save Lives: Estimated Costs and Benefits for Philadelphia 1995–98",
+    "author": [
+      {
+        "family": "Ebi",
+        "given": "Kristie L."
+      },
+      {
+        "family": "Teisberg",
+        "given": "Thomas J."
+      },
+      {
+        "family": "Kalkstein",
+        "given": "Laurence S."
+      },
+      {
+        "family": "Robinson",
+        "given": "Lawrence"
+      },
+      {
+        "family": "Weiher",
+        "given": "Rodney F."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "container-title": "Bulletin of the American Meteorological Society",
+    "DOI": "10.1175/bams-85-8-1067",
+    "URL": "https://doi.org/10.1175/bams-85-8-1067",
+    "x-verified": "crossref",
+    "x-study-design": "Regression of excess mortality during heat waves on warning issuance, Philadelphia 1995-1998",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Philadelphia, PA)",
+    "x-findings": "Warning coefficient ~-2.6 deaths per warning day (and 3 days after); estimated 117 lives saved over 3 years; costs small relative to value of life.",
+    "x-limitations": "Short series, single city, historical trend-line counterfactual; susceptible to confounding by heat-wave characteristics.",
+    "x-division": "public-policy",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "toloo2013-hws-systematic-review",
+    "type": "article-journal",
+    "title": "Evaluating the effectiveness of heat warning systems: systematic review of epidemiological evidence",
+    "author": [
+      {
+        "family": "Toloo",
+        "given": "Ghasem"
+      },
+      {
+        "family": "FitzGerald",
+        "given": "Gerard"
+      },
+      {
+        "family": "Aitken",
+        "given": "Peter"
+      },
+      {
+        "family": "Verrall",
+        "given": "Kenneth"
+      },
+      {
+        "family": "Tong",
+        "given": "Shilu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "container-title": "International Journal of Public Health",
+    "DOI": "10.1007/s00038-013-0465-2",
+    "URL": "https://doi.org/10.1007/s00038-013-0465-2",
+    "x-verified": "crossref",
+    "x-study-design": "Systematic review (15 articles)",
+    "x-evidence-class": "systematic-review",
+    "x-geography": "Global",
+    "x-findings": "Six studies asserted fewer deaths after HWS implementation; eight showed mere availability of HWS did not change behaviour; costs of protective actions (e.g. running AC) a concern for the poor; evidence limited.",
+    "x-limitations": "Few, heterogeneous, mostly pre-post studies; dated (2013).",
+    "x-division": "public-policy",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "boeckmann2014-planned-adaptation-sr",
+    "type": "article-journal",
+    "title": "Is planned adaptation to heat reducing heat-related mortality and illness? A systematic review",
+    "author": [
+      {
+        "family": "Boeckmann",
+        "given": "Melanie"
+      },
+      {
+        "family": "Rohn",
+        "given": "Ines"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "container-title": "BMC Public Health",
+    "DOI": "10.1186/1471-2458-14-1112",
+    "URL": "https://doi.org/10.1186/1471-2458-14-1112",
+    "x-verified": "crossref",
+    "x-study-design": "Systematic review (30 articles) with CASP appraisal",
+    "x-evidence-class": "systematic-review",
+    "x-geography": "Global",
+    "x-findings": "Assessments generally report reductions in adverse heat effects where preventive measures were implemented, but methodological challenges hinder rigorous evaluation and what counts as proof is disputed; behaviour studies lacked pre-tests.",
+    "x-limitations": "Dated (2014); heterogeneous designs; no meta-analysis.",
+    "x-division": "public-policy",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "benmarhnia2016-montreal-hap-did",
+    "type": "article-journal",
+    "title": "A Difference-in-Differences Approach to Assess the Effect of a Heat Action Plan on Heat-Related Mortality, and Differences in Effectiveness According to Sex, Age, and Socioeconomic Status (Montreal, Quebec)",
+    "author": [
+      {
+        "family": "Benmarhnia",
+        "given": "Tarik"
+      },
+      {
+        "family": "Bailey",
+        "given": "Zinzi"
+      },
+      {
+        "family": "Kaiser",
+        "given": "David"
+      },
+      {
+        "family": "Auger",
+        "given": "Nathalie"
+      },
+      {
+        "family": "King",
+        "given": "Nicholas"
+      },
+      {
+        "family": "Kaufman",
+        "given": "Jay S."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "container-title": "Environmental Health Perspectives",
+    "DOI": "10.1289/ehp203",
+    "URL": "https://doi.org/10.1289/ehp203",
+    "x-verified": "crossref",
+    "x-study-design": "Quasi-experimental difference-in-differences, Montreal death registry 2000-2007 (HAP introduced 2004)",
+    "x-evidence-class": "primary",
+    "x-geography": "Canada (Montreal)",
+    "x-findings": "HAP contributed to reduced mortality on hot days; reductions larger for older people and residents of low-education neighbourhoods.",
+    "x-limitations": "Single city; relies on parallel-trends assumption; concurrent secular changes (e.g. AC uptake) possible.",
+    "x-division": "public-policy",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "hess2018-ahmedabad-hap",
+    "type": "article-journal",
+    "title": "Building Resilience to Climate Change: Pilot Evaluation of the Impact of India’s First Heat Action Plan on All-Cause Mortality",
+    "author": [
+      {
+        "family": "Hess",
+        "given": "Jeremy J."
+      },
+      {
+        "family": "LM",
+        "given": "Sathish"
+      },
+      {
+        "family": "Knowlton",
+        "given": "Kim"
+      },
+      {
+        "family": "Saha",
+        "given": "Shubhayu"
+      },
+      {
+        "family": "Dutta",
+        "given": "Priya"
+      },
+      {
+        "family": "Ganguly",
+        "given": "Parthasarathi"
+      },
+      {
+        "family": "Tiwari",
+        "given": "Abhiyant"
+      },
+      {
+        "family": "Jaiswal",
+        "given": "Anjali"
+      },
+      {
+        "family": "Sheffield",
+        "given": "Perry"
+      },
+      {
+        "family": "Sarkar",
+        "given": "Jayanta"
+      },
+      {
+        "family": "Bhan",
+        "given": "S. C."
+      },
+      {
+        "family": "Begda",
+        "given": "Amit"
+      },
+      {
+        "family": "Shah",
+        "given": "Tejas"
+      },
+      {
+        "family": "Solanki",
+        "given": "Bhavin"
+      },
+      {
+        "family": "Mavalankar",
+        "given": "Dileep"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "Journal of Environmental and Public Health",
+    "DOI": "10.1155/2018/7973519",
+    "URL": "https://doi.org/10.1155/2018/7973519",
+    "x-verified": "crossref",
+    "x-study-design": "Pre/post comparison of temperature-mortality relationships (DLNM) and incidence rate ratios, Ahmedabad 2007-2010 vs 2014-2015",
+    "x-evidence-class": "primary",
+    "x-geography": "India (Ahmedabad)",
+    "x-findings": "Maximum RR at 47 °C fell from 2.34 pre-HAP to 1.25 post-HAP; estimated 1,190 (95% CI 162-2,218) average annualised deaths avoided; IRR for Tmax >40 °C 0.95 (0.73-1.22), not significant.",
+    "x-limitations": "Pilot evaluation; short post period; no control city; different climate/AC context from Florida.",
+    "x-division": "public-policy",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "turner2022-us-municipal-heat-plans",
+    "type": "article-journal",
+    "title": "How are cities planning for heat? Analysis of United States municipal plans",
+    "author": [
+      {
+        "family": "Turner",
+        "given": "V Kelly"
+      },
+      {
+        "family": "French",
+        "given": "Emma M"
+      },
+      {
+        "family": "Dialesandro",
+        "given": "John"
+      },
+      {
+        "family": "Middel",
+        "given": "Ariane"
+      },
+      {
+        "family": "M Hondula",
+        "given": "David"
+      },
+      {
+        "family": "Weiss",
+        "given": "George Ban"
+      },
+      {
+        "family": "Abdellati",
+        "given": "Hana"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "Environmental Research Letters",
+    "DOI": "10.1088/1748-9326/ac73a9",
+    "URL": "https://doi.org/10.1088/1748-9326/ac73a9",
+    "x-verified": "crossref",
+    "x-study-design": "Content analysis of 175 municipal plans from the 50 most populous US cities",
+    "x-evidence-class": "primary",
+    "x-geography": "USA",
+    "x-findings": "Most plans mention heat but few include strategies and fewer cite information sources; two separate heat governance systems ('extreme heat event' hazard planning vs 'urban heat island' infrastructure planning); disparity framings not linked to solutions; plan type and city networks explain content, not social/environmental context.",
+    "x-limitations": "Plan text, not implementation or outcomes.",
+    "x-division": "public-policy",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "barreca2016-ac-mortality-decline",
+    "type": "article-journal",
+    "title": "Adapting to Climate Change: The Remarkable Decline in the US Temperature-Mortality Relationship over the Twentieth Century",
+    "author": [
+      {
+        "family": "Barreca",
+        "given": "Alan"
+      },
+      {
+        "family": "Clay",
+        "given": "Karen"
+      },
+      {
+        "family": "Deschenes",
+        "given": "Olivier"
+      },
+      {
+        "family": "Greenstone",
+        "given": "Michael"
+      },
+      {
+        "family": "Shapiro",
+        "given": "Joseph S."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "container-title": "Journal of Political Economy",
+    "DOI": "10.1086/684582",
+    "URL": "https://doi.org/10.1086/684582",
+    "x-verified": "crossref",
+    "x-study-design": "Panel econometric analysis of US temperature-mortality relationship across the 20th century",
+    "x-evidence-class": "primary",
+    "x-geography": "USA",
+    "x-findings": "Mortality impact of days >80 °F declined ~75%, almost entirely after 1960; diffusion of residential air conditioning explains essentially the entire decline.",
+    "x-limitations": "State-level historical data; AC attribution relies on model assumptions; does not address energy cost or outage risks.",
+    "x-division": "public-policy",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "bobb2014-heat-mortality-adaptation",
+    "type": "article-journal",
+    "title": "Heat-Related Mortality and Adaptation to Heat in the United States",
+    "author": [
+      {
+        "family": "Bobb",
+        "given": "Jennifer F."
+      },
+      {
+        "family": "Peng",
+        "given": "Roger D."
+      },
+      {
+        "family": "Bell",
+        "given": "Michelle L."
+      },
+      {
+        "family": "Dominici",
+        "given": "Francesca"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "container-title": "Environmental Health Perspectives",
+    "DOI": "10.1289/ehp.1307392",
+    "URL": "https://doi.org/10.1289/ehp.1307392",
+    "x-verified": "crossref",
+    "x-study-design": "Time-varying coefficient and Bayesian hierarchical models, 105 US cities, 1987-2005",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (105 cities)",
+    "x-findings": "Deaths attributable per 10 °F same-day increase fell from 51 to 19 per 1,000 deaths; largest declines in older adults, northern and cooler cities; no significant evidence that larger AC increases produced larger declines.",
+    "x-limitations": "City-level; AC prevalence data coarse; ends 2005.",
+    "x-division": "public-policy",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "berisha2016-maricopa-cooling-centers",
+    "type": "article-journal",
+    "title": "Assessing Adaptation Strategies for Extreme Heat: A Public Health Evaluation of Cooling Centers in Maricopa County, Arizona",
+    "author": [
+      {
+        "family": "Berisha",
+        "given": "Vjollca"
+      },
+      {
+        "family": "Hondula",
+        "given": "David"
+      },
+      {
+        "family": "Roach",
+        "given": "Matthew"
+      },
+      {
+        "family": "White",
+        "given": "Jessica R."
+      },
+      {
+        "family": "McKinney",
+        "given": "Benita"
+      },
+      {
+        "family": "Bentz",
+        "given": "Darcie"
+      },
+      {
+        "family": "Mohamed",
+        "given": "Ahmed"
+      },
+      {
+        "family": "Uebelherr",
+        "given": "Joshua"
+      },
+      {
+        "family": "Goodin",
+        "given": "Kate"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "container-title": "Weather, Climate, and Society",
+    "DOI": "10.1175/wcas-d-16-0033.1",
+    "URL": "https://doi.org/10.1175/wcas-d-16-0033.1",
+    "x-verified": "crossref",
+    "x-study-design": "Process evaluation: observation and surveys at 53 cooling centres, summer 2014",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Maricopa County, AZ)",
+    "x-findings": "Centres often housed in community, senior or religious centres, serving at least 1,500 people daily; many visitors unemployed and/or homeless; awareness mainly by word of mouth or seeing the site.",
+    "x-limitations": "No health-outcome evaluation; single season; desert climate.",
+    "x-division": "public-policy",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "nayak2019-cooling-center-access",
+    "type": "article-journal",
+    "title": "Accessibility of cooling centers to heat-vulnerable populations in New York State",
+    "author": [
+      {
+        "family": "Nayak",
+        "given": "Seema G."
+      },
+      {
+        "family": "Shrestha",
+        "given": "Srishti"
+      },
+      {
+        "family": "Sheridan",
+        "given": "Scott C."
+      },
+      {
+        "family": "Hsu",
+        "given": "Wan-Hsiang"
+      },
+      {
+        "family": "Muscatiello",
+        "given": "Neil A."
+      },
+      {
+        "family": "Pantea",
+        "given": "Cristian I."
+      },
+      {
+        "family": "Ross",
+        "given": "Zev"
+      },
+      {
+        "family": "Kinney",
+        "given": "Patrick L."
+      },
+      {
+        "family": "Zdeb",
+        "given": "Michael"
+      },
+      {
+        "family": "Hwang",
+        "given": "Syni-An A."
+      },
+      {
+        "family": "Lin",
+        "given": "Shao"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "Journal of Transport &amp; Health",
+    "DOI": "10.1016/j.jth.2019.05.002",
+    "URL": "https://doi.org/10.1016/j.jth.2019.05.002",
+    "x-verified": "crossref",
+    "x-study-design": "GIS accessibility analysis of 377 cooling centres",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (New York State excl. NYC)",
+    "x-findings": "Only about a third of population within 0.5 mile walking distance; ~51% of heat-vulnerable tracts within 0.5 mile; nearly all centres in heat-vulnerable tracts accessible by public transit; rural driving distances ~18 miles.",
+    "x-limitations": "Access, not use or health outcomes.",
+    "x-division": "public-policy",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "gettel2025-maricopa-cooling-center-survey",
+    "type": "article-journal",
+    "title": "Notes from the Field: Assessment of Awareness, Use, and Access Barriers to Cooling Centers in Maricopa County, Arizona — August 1–September 15, 2023",
+    "author": [
+      {
+        "family": "Gettel",
+        "given": "Aaron"
+      },
+      {
+        "family": "Batchelor",
+        "given": "Meaghan"
+      },
+      {
+        "family": "Bell",
+        "given": "Jessica"
+      },
+      {
+        "family": "Walker",
+        "given": "Heather L."
+      },
+      {
+        "family": "Burr",
+        "given": "Kathryn G."
+      },
+      {
+        "family": "Vutrano",
+        "given": "June"
+      },
+      {
+        "family": "Moreth",
+        "given": "Angela"
+      },
+      {
+        "family": "White",
+        "given": "Jessica R."
+      },
+      {
+        "family": "Sunenshine",
+        "given": "Rebecca"
+      },
+      {
+        "family": "Dale",
+        "given": "Ariella P."
+      },
+      {
+        "family": "Ward",
+        "given": "Jackie"
+      },
+      {
+        "family": "Jarrett",
+        "given": "Nicole M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "MMWR. Morbidity and Mortality Weekly Report",
+    "DOI": "10.15585/mmwr.mm7414a4",
+    "URL": "https://doi.org/10.15585/mmwr.mm7414a4",
+    "x-verified": "crossref",
+    "x-study-design": "Survey of cooling-centre visitors and public (public health practice, not research)",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Maricopa County, AZ)",
+    "x-findings": "Context: heat-related deaths rose from 61 (2014) to 645 (2023) while cooling centres doubled from 56 to 112; survey assessed awareness, use and access barriers (results beyond abstract not reviewed).",
+    "x-limitations": "Notes from the Field; abstract gives context only; results not reviewed.",
+    "x-division": "public-policy",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "tustin2018-occupational-heat-limits",
+    "type": "article-journal",
+    "title": "Evaluation of Occupational Exposure Limits for Heat Stress in Outdoor Workers — United States, 2011–2016",
+    "author": [
+      {
+        "family": "Tustin",
+        "given": "Aaron W."
+      },
+      {
+        "family": "Lamson",
+        "given": "Glenn E."
+      },
+      {
+        "family": "Jacklitsch",
+        "given": "Brenda L."
+      },
+      {
+        "family": "Thomas",
+        "given": "Richard J."
+      },
+      {
+        "family": "Arbury",
+        "given": "Sheila B."
+      },
+      {
+        "family": "Cannon",
+        "given": "Dawn L."
+      },
+      {
+        "family": "Gonzales",
+        "given": "Richard G."
+      },
+      {
+        "family": "Hodgson",
+        "given": "Michael J."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "MMWR. Morbidity and Mortality Weekly Report",
+    "DOI": "10.15585/mmwr.mm6726a1",
+    "URL": "https://doi.org/10.15585/mmwr.mm6726a1",
+    "x-verified": "crossref",
+    "x-study-design": "Retrospective review of 25 OSHA-investigated outdoor heat illnesses (14 fatal), 2011-2016",
+    "x-evidence-class": "primary",
+    "x-geography": "USA",
+    "x-findings": "Heat stress exceeded NIOSH/ACGIH exposure limits in all 14 fatalities and 8 of 11 non-fatal cases; a Heat Index screening threshold of 85 °F (29.4 °C) suggested when WBGT unavailable.",
+    "x-limitations": "Small case series; WBGT estimated retrospectively.",
+    "x-division": "public-policy",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "morris2020-occupational-heat-umbrella",
+    "type": "article-journal",
+    "title": "Sustainable solutions to mitigate occupational heat strain – an umbrella review of physiological effects and global health perspectives",
+    "author": [
+      {
+        "family": "Morris",
+        "given": "Nathan B."
+      },
+      {
+        "family": "Jay",
+        "given": "Ollie"
+      },
+      {
+        "family": "Flouris",
+        "given": "Andreas D."
+      },
+      {
+        "family": "Casanueva",
+        "given": "Ana"
+      },
+      {
+        "family": "Gao",
+        "given": "Chuansi"
+      },
+      {
+        "family": "Foster",
+        "given": "Josh"
+      },
+      {
+        "family": "Havenith",
+        "given": "George"
+      },
+      {
+        "family": "Nybo",
+        "given": "Lars"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "Environmental Health",
+    "DOI": "10.1186/s12940-020-00641-7",
+    "URL": "https://doi.org/10.1186/s12940-020-00641-7",
+    "x-verified": "crossref",
+    "x-study-design": "Umbrella review of 36 systematic reviews plus expert rating of interventions",
+    "x-evidence-class": "systematic-review",
+    "x-geography": "Global",
+    "x-findings": "Most effective solutions for occupational heat strain included cooling garments, heat acclimation, improved aerobic fitness and cold-water immersion (physiological outcomes).",
+    "x-limitations": "Mostly laboratory/physiological outcomes in healthy adults; not illness or mortality endpoints.",
+    "x-division": "public-policy",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "chicas2020-cooling-interventions-outdoor",
+    "type": "article-journal",
+    "title": "Cooling intervention studies among outdoor occupational groups: A review of the literature",
+    "author": [
+      {
+        "family": "Chicas",
+        "given": "Roxana"
+      },
+      {
+        "family": "Xiuhtecutli",
+        "given": "Nezahualcoyotl"
+      },
+      {
+        "family": "Dickman",
+        "given": "Nathan E."
+      },
+      {
+        "family": "Scammell",
+        "given": "Madeleine L."
+      },
+      {
+        "family": "Steenland",
+        "given": "Kyle"
+      },
+      {
+        "family": "Hertzberg",
+        "given": "Vicki S."
+      },
+      {
+        "family": "McCauley",
+        "given": "Linda"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "American Journal of Industrial Medicine",
+    "DOI": "10.1002/ajim.23175",
+    "URL": "https://doi.org/10.1002/ajim.23175",
+    "x-verified": "crossref",
+    "x-study-design": "Systematic review (21 studies, 2000-2020) of cooling interventions among outdoor occupational groups",
+    "x-evidence-class": "systematic-review",
+    "x-geography": "Global",
+    "x-findings": "Evidence indicates combining multiple cooling gear with rest cycles (and related measures) reduces heat stress in outdoor workers.",
+    "x-limitations": "Small, heterogeneous studies incl. chamber simulations.",
+    "x-division": "public-policy",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "mac2021-florida-agworkers-core-temp",
+    "type": "article-journal",
+    "title": "Risk Factors for Reaching Core Body Temperature Thresholds in Florida Agricultural Workers",
+    "author": [
+      {
+        "family": "Mac",
+        "given": "Valerie"
+      },
+      {
+        "family": "Elon",
+        "given": "Lisa"
+      },
+      {
+        "family": "Mix",
+        "given": "Jacqueline"
+      },
+      {
+        "family": "Tovar-Aguilar",
+        "given": "Antonio"
+      },
+      {
+        "family": "Flocks",
+        "given": "Joan"
+      },
+      {
+        "family": "Economos",
+        "given": "Eugenia"
+      },
+      {
+        "family": "Hertzberg",
+        "given": "Vicki"
+      },
+      {
+        "family": "McCauley",
+        "given": "Linda"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Journal of Occupational &amp; Environmental Medicine",
+    "DOI": "10.1097/jom.0000000000002150",
+    "URL": "https://doi.org/10.1097/jom.0000000000002150",
+    "x-verified": "crossref",
+    "x-study-design": "Repeated-measures field study (n=221) with core-temperature monitoring, 2015-2017",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Florida agricultural workers)",
+    "x-findings": "On an average workday 49% exceeded 38 °C core temperature and 10% exceeded 38.5 °C, typically by mid/late morning; risk factors included heat index, physical activity, BMI, field crop work.",
+    "x-limitations": "Convenience sample; not all Florida regions; individual-level, small n.",
+    "x-division": "public-policy",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "rudner2025-florida-agworkers-heat",
+    "type": "article-journal",
+    "title": "Heat Exposure, Rest Breaks, Dehydration, and Heat-Related Illness Among Agricultural Workers in Florida Summer Heat",
+    "author": [
+      {
+        "family": "Rudner",
+        "given": "Nancy"
+      },
+      {
+        "family": "Elon",
+        "given": "Lisa"
+      },
+      {
+        "family": "Xiuhtecutli",
+        "given": "Nezahualcoyotl"
+      },
+      {
+        "family": "Ruiz",
+        "given": "Ernesto"
+      },
+      {
+        "family": "Chicas",
+        "given": "Roxana"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "Journal of Health Care for the Poor and Underserved",
+    "DOI": "10.1353/hpu.2025.a959115",
+    "URL": "https://doi.org/10.1353/hpu.2025.a959115",
+    "x-verified": "crossref",
+    "x-study-design": "Field study of 115 agricultural workers over three summer days",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Florida)",
+    "x-findings": "Median summer heat index 95 °F (up to 131 °F); on average two daily breaks; workers drank about a third of recommended fluids; 66% ended workday dehydrated; 11% experienced serious HRI symptoms on at least one day.",
+    "x-limitations": "Small sample; advocacy framing in abstract; not generalisable to construction/other sectors.",
+    "x-division": "public-policy",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "macintyre2019-cool-roofs-mortality",
+    "type": "article-journal",
+    "title": "Potential benefits of cool roofs in reducing heat-related mortality during heatwaves in a European city",
+    "author": [
+      {
+        "family": "Macintyre",
+        "given": "H.L."
+      },
+      {
+        "family": "Heaviside",
+        "given": "C."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "Environment International",
+    "DOI": "10.1016/j.envint.2019.02.065",
+    "URL": "https://doi.org/10.1016/j.envint.2019.02.065",
+    "x-verified": "crossref",
+    "x-study-design": "Regional weather-model scenario with health impact assessment",
+    "x-evidence-class": "primary",
+    "x-geography": "UK (West Midlands)",
+    "x-findings": "Modelled UHI contributed up to 40% of summer heat-related mortality; citywide cool roofs could offset ~18% of seasonal heat-related mortality associated with UHI (modelled, not observed).",
+    "x-limitations": "Modelled projection, temperate climate; not transferable to humid subtropical Florida without local modelling.",
+    "x-division": "public-policy",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "skarha2021-irma-power-outage-nh",
+    "type": "article-journal",
+    "title": "Association of Power Outage With Mortality and Hospitalizations Among Florida Nursing Home Residents After Hurricane Irma",
+    "author": [
+      {
+        "family": "Skarha",
+        "given": "Julianne"
+      },
+      {
+        "family": "Gordon",
+        "given": "Lily"
+      },
+      {
+        "family": "Sakib",
+        "given": "Nazmus"
+      },
+      {
+        "family": "June",
+        "given": "Joseph"
+      },
+      {
+        "family": "Jester",
+        "given": "Dylan J."
+      },
+      {
+        "family": "Peterson",
+        "given": "Lindsay J."
+      },
+      {
+        "family": "Andel",
+        "given": "Ross"
+      },
+      {
+        "family": "Dosa",
+        "given": "David M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "JAMA Health Forum",
+    "DOI": "10.1001/jamahealthforum.2021.3900",
+    "URL": "https://doi.org/10.1001/jamahealthforum.2021.3900",
+    "x-verified": "crossref",
+    "x-study-design": "Retrospective cohort, Medicare claims, Florida nursing-home residents after Hurricane Irma (2017), exposure = facility power loss",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Florida)",
+    "x-findings": "Power loss associated with higher odds of death within 7 days (OR 1.25, 95% CI 1.05-1.48) and 30 days (OR 1.12, 1.02-1.23); hospitalisation increase only among residents aged 65-74.",
+    "x-limitations": "Facility-level exposure from state surveys; evacuated residents excluded; heat inferred as pathway, not measured.",
+    "x-division": "public-policy",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "flsenate2024-hb433",
+    "type": "webpage",
+    "title": "CS/CS/HB 433 — Employment Regulations (2024 Bill Summary)",
+    "institution": "The Florida Senate",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "URL": "https://www.flsenate.gov/Committees/billsummaries/2024/html/433",
+    "x-verified": "url",
+    "x-study-design": "Official legislative bill summary (bill page lists Chapter No. 2024-80)",
+    "x-evidence-class": "official-report",
+    "x-geography": "USA (Florida)",
+    "x-findings": "Prohibits political subdivisions from requiring employers or contractors to meet heat-exposure requirements beyond state/federal law, from preferring bidders based on heat-exposure requirements, and from seeking such information; local governments may still set requirements for their own direct employees; provisions take effect 1 July 2024 except as otherwise provided; vote Senate 24-15, House 74-36.",
+    "x-limitations": "Summary, not statutory text; does not evaluate health effects.",
+    "x-division": "public-policy",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "crs2026-osha-heat",
+    "type": "report",
+    "title": "Occupational Safety and Health Administration (OSHA) Regulation of Employee Exposure to Heat (IN11701)",
+    "institution": "Congressional Research Service",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.congress.gov/crs_external_products/IN/HTML/IN11701.html",
+    "x-verified": "url",
+    "x-study-design": "Legislative/regulatory status brief (updated 18 August 2026)",
+    "x-evidence-class": "official-report",
+    "x-geography": "USA",
+    "x-findings": "OSHA has no heat-specific standard; NPRM published 30 Aug 2024; >43,000 comments; public hearing June-July 2025; post-hearing comments to 30 Oct 2025; 'to date, no further action'; 2022 heat NEP replaced by a 2026 NEP (through April 2031) without a numeric inspection goal and with 24 fewer targeted industries; states with indoor+outdoor heat standards: CA, MD, NV, OR; BLS reports 48 work-related environmental heat deaths in 2024; cites a 2021 general-duty-clause citation of a Florida sugar-cane harvesting employer.",
+    "x-limitations": "Snapshot as of August 2026; regulatory status can change.",
+    "x-division": "public-policy",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "osha2025-heat-rulemaking-page",
+    "type": "webpage",
+    "title": "Heat Injury and Illness Prevention in Outdoor and Indoor Work Settings Rulemaking",
+    "institution": "Occupational Safety and Health Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.osha.gov/heat-exposure/rulemaking",
+    "x-verified": "url",
+    "x-study-design": "Official rulemaking status page",
+    "x-evidence-class": "official-report",
+    "x-geography": "USA",
+    "x-findings": "NPRM published 30 Aug 2024 (Federal Register 2024-14824); comment period closed 14 Jan 2025; informal hearing 16 June-2 July 2025; post-hearing comment period ended 30 Oct 2025; proposed rule would cover general industry, construction, maritime and agriculture.",
+    "x-limitations": "Page does not list a final-rule date.",
+    "x-division": "public-policy",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "nws-mfl2024-heat-criteria",
+    "type": "webpage",
+    "title": "New Experimental Heat Advisory/Warning Criteria for Broward County",
+    "institution": "NOAA National Weather Service, Miami Forecast Office",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "URL": "https://www.weather.gov/mfl/HeatCriteriaChangeBroward2024",
+    "x-verified": "url",
+    "x-study-design": "Official service-change notice",
+    "x-evidence-class": "official-report",
+    "x-geography": "USA (Miami-Dade, Broward; WFO Miami area)",
+    "x-findings": "Experimental criteria (Miami-Dade since 2023, Broward from 1 July 2024): Heat Advisory at heat index >=105 °F for >=2 h; Excessive Heat Warning >=110 °F for >=2 h; Palm Beach and other zones kept 108/113 °F; rationale: local climatology and health data showing impacts at lower heat index; evaluation planned.",
+    "x-limitations": "Experimental; no published outcome evaluation located.",
+    "x-division": "public-policy",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "miamidade2022-extreme-heat-action-plan",
+    "type": "report",
+    "title": "Extreme Heat Action Plan",
+    "institution": "Miami-Dade County Office of Resilience",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "URL": "https://www.miamidade.gov/resources/environment/documents/2022-heat-action-plan.pdf",
+    "x-verified": "url",
+    "x-study-design": "Local government action plan (first 14 of 40 pages read)",
+    "x-evidence-class": "official-report",
+    "x-geography": "USA (Miami-Dade County, FL)",
+    "x-findings": "Three goals and 19 actions (inform/prepare/protect people; cool homes and emergency facilities; cool neighbourhoods); plan to be updated around end of 2025; cites ~34 heat-related deaths per year (Uejio & Ahn 2022 county report), 51 more days >90 °F than 50 years ago (NYT 2018), outdoor workers 'up to 35 times' more likely to die of heat, >$10 bn annual labour-productivity losses (Arsht-Rock report); county HVA identified Florida City, Homestead, Hialeah, Brownsville, Allapattah and areas near MIA as most affected.",
+    "x-limitations": "Several statistics are secondary citations to non-peer-reviewed sources; plan, not evaluation.",
+    "x-division": "public-policy",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "miamidade-cho-page",
+    "type": "webpage",
+    "title": "Chief Heat Officer",
+    "institution": "Miami-Dade County",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.miamidade.gov/global/environment/heat/chief-heat-officer.page",
+    "x-verified": "url",
+    "x-study-design": "Official web page",
+    "x-evidence-class": "official-report",
+    "x-geography": "USA (Miami-Dade County, FL)",
+    "x-findings": "In 2021 a challenge grant from the Adrienne Arsht-Rockefeller Foundation Resilience Center under Resilient305 led to the world's first Chief Heat Officer position, responsible for coordinating and accelerating heat protection and convening a Climate and Heat Health Task Force.",
+    "x-limitations": "Self-description; no performance metrics.",
+    "x-division": "public-policy",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "miamidade-extreme-heat-page",
+    "type": "webpage",
+    "title": "Extreme Heat | Miami-Dade County",
+    "institution": "Miami-Dade County",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.miamidade.gov/initiative/weather-ready/extreme-heat/home.page",
+    "x-verified": "url",
+    "x-study-design": "Official web page",
+    "x-evidence-class": "official-report",
+    "x-geography": "USA (Miami-Dade County, FL)",
+    "x-findings": "Heat Season protocol 1 May-31 Oct; estimates ~600 excess deaths annually during extreme heat; claims Miami-Dade had the lowest heat-related ER visit rates of any Florida county in recent years; days above 90 °F rose from 84 to 133 per year since 1970; links cooling sites and worker heat safety.",
+    "x-limitations": "Unreferenced figures on the page; excess-death estimate not reconcilable with plan's ~34 heat-coded deaths without methods; ER-rate claim not independently verified.",
+    "x-division": "public-policy",
+    "x-retrieved": "2026-12-10"
+  }
+]

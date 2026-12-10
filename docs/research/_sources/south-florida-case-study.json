@@ -1,0 +1,1144 @@
+[
+  {
+    "id": "mcallister2022-florida-heat-stress-trends",
+    "type": "article-journal",
+    "title": "The Heat Is On: Observations and Trends of Heat Stress Metrics during Florida Summers",
+    "author": [
+      {
+        "family": "McAllister",
+        "given": "Caitlyn"
+      },
+      {
+        "family": "Stephens",
+        "given": "Aaron"
+      },
+      {
+        "family": "Milrad",
+        "given": "Shawn M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "Journal of Applied Meteorology and Climatology",
+    "DOI": "10.1175/jamc-d-21-0113.1",
+    "URL": "https://doi.org/10.1175/jamc-d-21-0113.1",
+    "x-verified": "crossref",
+    "x-study-design": "Station-based climatology and trend analysis (1950-2020) of heat index and WBGT for eight Florida cities",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Florida incl. Miami, Key West)",
+    "x-findings": "Increases in summer daily max/mean/min HI and WBGT; daily minimum HI and WBGT increased significantly at all eight stations (night-time heat stress); increases largest in coastal central/southern Florida incl. Miami; no conclusive relationship with urbanisation changes; 'danger' HI and high-WBGT days increased significantly.",
+    "x-limitations": "Airport stations (not neighbourhood exposure); estimated WBGT.",
+    "x-division": "south-florida-case-study",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "milrad2025-southeast-humid-heat",
+    "type": "article-journal",
+    "title": "Cruel Summer (and Autumn): Humid Heat Trends, Extremes, and Mechanisms in the Southeast United States",
+    "author": [
+      {
+        "family": "Milrad",
+        "given": "Shawn M."
+      },
+      {
+        "family": "Ennis",
+        "given": "Kelsey E."
+      },
+      {
+        "family": "Knight",
+        "given": "Desiree A."
+      },
+      {
+        "family": "Dello",
+        "given": "Kathie D."
+      },
+      {
+        "family": "Raye",
+        "given": "Lily"
+      },
+      {
+        "family": "Wodzicki",
+        "given": "Kyle R."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "International Journal of Climatology",
+    "DOI": "10.1002/joc.8837",
+    "URL": "https://doi.org/10.1002/joc.8837",
+    "x-verified": "crossref",
+    "x-study-design": "Gridded WBGT dataset from reanalysis; trends 1950-2023",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Southeast incl. Florida)",
+    "x-findings": "WBGT trends larger and more significant at night and in summer; autumn increases largest in the Florida Peninsula and near the Gulf; near the Gulf and in Florida nearly three additional extreme summer nights per decade; dewpoint (moisture) increases exceed temperature increases as WBGT drivers.",
+    "x-limitations": "Reanalysis resolution; estimated WBGT formula.",
+    "x-division": "south-florida-case-study",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "harduarmorano2016-florida-hri-burden",
+    "type": "article-journal",
+    "title": "A Comprehensive Evaluation of the Burden of Heat-Related Illness and Death within the Florida Population",
+    "author": [
+      {
+        "family": "Harduar Morano",
+        "given": "Laurel"
+      },
+      {
+        "family": "Watkins",
+        "given": "Sharon"
+      },
+      {
+        "family": "Kintziger",
+        "given": "Kristina"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "container-title": "International Journal of Environmental Research and Public Health",
+    "DOI": "10.3390/ijerph13060551",
+    "URL": "https://doi.org/10.3390/ijerph13060551",
+    "x-verified": "crossref",
+    "x-study-design": "Population-based descriptive surveillance analysis of HRI ED visits, hospitalisations and deaths, May-Oct 2005-2012",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Florida)",
+    "x-findings": "Age-adjusted non-work HRI rates per 100,000 person-years: 33.1 ED visits, 5.9 hospitalisations, 0.2 deaths; work-related per 100,000 worker-years: 8.5, 1.1, 0.1; highest rates in the panhandle and south-central Florida; males, minorities and rural residents had highest relative rates.",
+    "x-limitations": "Relies on HRI diagnostic codes (undercount of heat-attributable burden); dated period.",
+    "x-division": "south-florida-case-study",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "jung2021-florida-ssn-heat",
+    "type": "article-journal",
+    "title": "Using social security number to identify sub-populations vulnerable to the health impacts from extreme heat in Florida, U.S.",
+    "author": [
+      {
+        "family": "Jung",
+        "given": "Jihoon"
+      },
+      {
+        "family": "Uejio",
+        "given": "Christopher K."
+      },
+      {
+        "family": "Adeyeye",
+        "given": "Temilayo E."
+      },
+      {
+        "family": "Kintziger",
+        "given": "Kristina W."
+      },
+      {
+        "family": "Duclos",
+        "given": "Chris"
+      },
+      {
+        "family": "Reid",
+        "given": "Keshia"
+      },
+      {
+        "family": "Jordan",
+        "given": "Melissa"
+      },
+      {
+        "family": "Spector",
+        "given": "June T."
+      },
+      {
+        "family": "Insaf",
+        "given": "Tabassum Z."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Environmental Research",
+    "DOI": "10.1016/j.envres.2021.111738",
+    "URL": "https://doi.org/10.1016/j.envres.2021.111738",
+    "x-verified": "crossref",
+    "x-study-design": "Case-crossover, 8.26 million individual health records, warm seasons 2008-2012, stratified by social security number reporting",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Florida)",
+    "x-findings": "Mean temperature raised odds of five heat-sensitive outcomes (highest for HRI); patients without an SSN aged 25-44 had higher dehydration ED odds (OR 1.264 vs 1.146) and higher cardiovascular hospitalisation odds.",
+    "x-limitations": "SSN absence is a crude proxy (e.g. undocumented status); partial support per authors.",
+    "x-division": "south-florida-case-study",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "armas2026-south-florida-heat-hospitalizations",
+    "type": "article-journal",
+    "title": "Emerging Heat Risk in South Florida: Temperature Trends, Hospitalizations, and Lessons from India to Inform Early Public Health Adaptation Strategies",
+    "author": [
+      {
+        "family": "Armas",
+        "given": "Luis"
+      },
+      {
+        "family": "Dias",
+        "given": "Noel Singh"
+      },
+      {
+        "family": "Rodriguez",
+        "given": "Sarah"
+      },
+      {
+        "family": "Barreto",
+        "given": "Brenda"
+      },
+      {
+        "family": "Dévieux",
+        "given": "Jessy"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "International Journal of Environmental Research and Public Health",
+    "DOI": "10.3390/ijerph23091135",
+    "URL": "https://doi.org/10.3390/ijerph23091135",
+    "x-verified": "crossref",
+    "x-study-design": "Retrospective ecological trend comparison (South Florida counties vs Indian cities), 2005-2023, unadjusted",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (South Florida) and India",
+    "x-findings": "South Florida warming ~+0.0265 °F/yr; county regressions show positive relationships between summer mean temperature and age-adjusted heat-related hospitalisation rates (R2 0.356-0.615).",
+    "x-limitations": "Unadjusted ecological annual series; conceptual cross-country comparison; very recent.",
+    "x-division": "south-florida-case-study",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "uejio2024-miami-heat-action-plan",
+    "type": "article-journal",
+    "title": "Rapidly Developing a Community- and Evidence-Based Heat Action Plan",
+    "author": [
+      {
+        "family": "Uejio",
+        "given": "Christopher K."
+      },
+      {
+        "family": "Gilbert",
+        "given": "Jane"
+      },
+      {
+        "family": "Ahn",
+        "given": "Yoonjung"
+      },
+      {
+        "family": "Martella",
+        "given": "Ludovica"
+      },
+      {
+        "family": "Hu",
+        "given": "Leiqiu"
+      },
+      {
+        "family": "Marturano",
+        "given": "Julia"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Bulletin of the American Meteorological Society",
+    "DOI": "10.1175/bams-d-23-0055.1",
+    "URL": "https://doi.org/10.1175/bams-d-23-0055.1",
+    "x-verified": "crossref",
+    "x-study-design": "Practice report: statistical vulnerability analysis, time-series analysis of heat-related illness, and community workshops informing a county heat action plan",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Miami-Dade County, FL)",
+    "x-findings": "Places with highest severe heat-related illness rates had hotter LST and/or more outdoor workers, Indigenous residents, poverty, mobile homes and households with children; 'everyday' summer conditions rather than rare heatwaves raise heat-death risk; 298 community members engaged; plan completed in under two years; co-authored by Miami-Dade's Chief Heat Officer.",
+    "x-limitations": "Descriptive/practice paper; co-authored by the implementing official (not independent evaluation); no outcome evaluation of the plan.",
+    "x-division": "south-florida-case-study",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "szantoi2012-miami-tree-cover",
+    "type": "article-journal",
+    "title": "Socioeconomic Factors and Urban Tree Cover Policies in a Subtropical Urban Forest",
+    "author": [
+      {
+        "family": "Szantoi",
+        "given": "Zoltan"
+      },
+      {
+        "family": "Escobedo",
+        "given": "Francisco"
+      },
+      {
+        "family": "Wagner",
+        "given": "John"
+      },
+      {
+        "family": "Rodriguez",
+        "given": "Joysee M."
+      },
+      {
+        "family": "Smith",
+        "given": "Scot"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "container-title": "GIScience &amp; Remote Sensing",
+    "DOI": "10.2747/1548-1603.49.3.428",
+    "URL": "https://doi.org/10.2747/1548-1603.49.3.428",
+    "x-verified": "crossref",
+    "x-study-design": "Remote sensing + census + field data and policy analysis of urban forest cover",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Miami-Dade County, FL)",
+    "x-findings": "Urban forest cover heterogeneous and temporally variable; non-white renters younger than 19 and older than 45 more likely to live in areas with less forest cover; uniform county-wide canopy targets ill-suited.",
+    "x-limitations": "Older imagery; local sample; association.",
+    "x-division": "south-florida-case-study",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "dosa2020-irma-nursing-homes",
+    "type": "article-journal",
+    "title": "Association Between Exposure to Hurricane Irma and Mortality and Hospitalization in Florida Nursing Home Residents",
+    "author": [
+      {
+        "family": "Dosa",
+        "given": "David M."
+      },
+      {
+        "family": "Skarha",
+        "given": "Julianne"
+      },
+      {
+        "family": "Peterson",
+        "given": "Lindsay J."
+      },
+      {
+        "family": "Jester",
+        "given": "Dylan J."
+      },
+      {
+        "family": "Sakib",
+        "given": "Nazmus"
+      },
+      {
+        "family": "Ogarek",
+        "given": "Jessica"
+      },
+      {
+        "family": "Thomas",
+        "given": "Kali S."
+      },
+      {
+        "family": "Andel",
+        "given": "Ross"
+      },
+      {
+        "family": "Hyer",
+        "given": "Kathryn"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "JAMA Network Open",
+    "DOI": "10.1001/jamanetworkopen.2020.19460",
+    "URL": "https://doi.org/10.1001/jamanetworkopen.2020.19460",
+    "x-verified": "crossref",
+    "x-study-design": "Cohort study, 61,564 residents of 640 Florida nursing homes exposed to Hurricane Irma vs 2015 comparison cohort",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Florida)",
+    "x-findings": "262 additional deaths at 30 days and 433 at 90 days vs 2015; mortality OR 1.12 (30 d) and 1.07 (90 d); long-stay residents most vulnerable; disaster deaths likely underreported.",
+    "x-limitations": "Historical control year; not heat-specific exposure.",
+    "x-division": "south-florida-case-study",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "skarha2021-irma-power-outage-nh",
+    "type": "article-journal",
+    "title": "Association of Power Outage With Mortality and Hospitalizations Among Florida Nursing Home Residents After Hurricane Irma",
+    "author": [
+      {
+        "family": "Skarha",
+        "given": "Julianne"
+      },
+      {
+        "family": "Gordon",
+        "given": "Lily"
+      },
+      {
+        "family": "Sakib",
+        "given": "Nazmus"
+      },
+      {
+        "family": "June",
+        "given": "Joseph"
+      },
+      {
+        "family": "Jester",
+        "given": "Dylan J."
+      },
+      {
+        "family": "Peterson",
+        "given": "Lindsay J."
+      },
+      {
+        "family": "Andel",
+        "given": "Ross"
+      },
+      {
+        "family": "Dosa",
+        "given": "David M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "JAMA Health Forum",
+    "DOI": "10.1001/jamahealthforum.2021.3900",
+    "URL": "https://doi.org/10.1001/jamahealthforum.2021.3900",
+    "x-verified": "crossref",
+    "x-study-design": "Retrospective cohort, Medicare claims, Florida nursing-home residents after Hurricane Irma (2017), exposure = facility power loss",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Florida)",
+    "x-findings": "Power loss associated with higher odds of death within 7 days (OR 1.25, 95% CI 1.05-1.48) and 30 days (OR 1.12, 1.02-1.23); hospitalisation increase only among residents aged 65-74.",
+    "x-limitations": "Facility-level exposure from state surveys; evacuated residents excluded; heat inferred as pathway, not measured.",
+    "x-division": "south-florida-case-study",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "issa2018-irma-deaths",
+    "type": "article-journal",
+    "title": "Deaths Related to Hurricane Irma — Florida, Georgia, and North Carolina, September 4–October 10, 2017",
+    "author": [
+      {
+        "family": "Issa",
+        "given": "Anindita"
+      },
+      {
+        "family": "Ramadugu",
+        "given": "Kirtana"
+      },
+      {
+        "family": "Mulay",
+        "given": "Prakash"
+      },
+      {
+        "family": "Hamilton",
+        "given": "Janet"
+      },
+      {
+        "family": "Siegel",
+        "given": "Vivi"
+      },
+      {
+        "family": "Harrison",
+        "given": "Chris"
+      },
+      {
+        "family": "Campbell",
+        "given": "Christine Mullarkey"
+      },
+      {
+        "family": "Blackmore",
+        "given": "Carina"
+      },
+      {
+        "family": "Bayleyegn",
+        "given": "Tesfaye"
+      },
+      {
+        "family": "Boehmer",
+        "given": "Tegan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "MMWR. Morbidity and Mortality Weekly Report",
+    "DOI": "10.15585/mmwr.mm6730a5",
+    "URL": "https://doi.org/10.15585/mmwr.mm6730a5",
+    "x-verified": "crossref",
+    "x-study-design": "Disaster-related mortality surveillance",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Florida, Georgia, North Carolina)",
+    "x-findings": "Most common circumstances of Irma-related death were exacerbation of existing conditions and power outage, with heat-related and oxygen-dependent subcategories where power loss contributed.",
+    "x-limitations": "Surveillance attribution; overlapping categories.",
+    "x-division": "south-florida-case-study",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "samano2021-miami-hiv-heat",
+    "type": "article-journal",
+    "title": "Impact of Extreme Weather on Healthcare Utilization by People with HIV in Metropolitan Miami",
+    "author": [
+      {
+        "family": "Samano",
+        "given": "Daniel"
+      },
+      {
+        "family": "Saha",
+        "given": "Shubhayu"
+      },
+      {
+        "family": "Kot",
+        "given": "Taylor Corbin"
+      },
+      {
+        "family": "Potter",
+        "given": "JoNell E."
+      },
+      {
+        "family": "Duthely",
+        "given": "Lunthita M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "International Journal of Environmental Research and Public Health",
+    "DOI": "10.3390/ijerph18052442",
+    "URL": "https://doi.org/10.3390/ijerph18052442",
+    "x-verified": "crossref",
+    "x-study-design": "Time-stratified case-crossover of HIV clinic no-shows vs heat index/precipitation (MIA station)",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Miami-Dade County, FL)",
+    "x-findings": "Relative risk of missed HIV clinic visits rose across successive heat-index categories (abstract reports a 14% increase in the highest reported category).",
+    "x-limitations": "Single health system; airport station exposure; 383 study days.",
+    "x-division": "south-florida-case-study",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "ramos2025-broward-homelessness-heat",
+    "type": "article-journal",
+    "title": "Feeling the Heat: Navigating Extreme Weather, Mobility, and Routines of the Unhoused and Unsheltered",
+    "author": [
+      {
+        "family": "Ramos",
+        "given": "Andrea"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "Journal of Health and Human Services Administration",
+    "DOI": "10.1177/10793739251382599",
+    "URL": "https://doi.org/10.1177/10793739251382599",
+    "x-verified": "crossref",
+    "x-study-design": "Qualitative in-depth interviews (n=41)",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Broward County, FL)",
+    "x-findings": "Unsheltered people experiencing homelessness describe physical and mental health effects of heat, compounded by mobility constraints; calls for accessible cooling resources and flexible transit.",
+    "x-limitations": "Qualitative, small n; not generalisable prevalence.",
+    "x-division": "south-florida-case-study",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "keenan2018-climate-gentrification-miami",
+    "type": "article-journal",
+    "title": "Climate gentrification: from theory to empiricism in Miami-Dade County, Florida",
+    "author": [
+      {
+        "family": "Keenan",
+        "given": "Jesse M"
+      },
+      {
+        "family": "Hill",
+        "given": "Thomas"
+      },
+      {
+        "family": "Gumber",
+        "given": "Anurag"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "Environmental Research Letters",
+    "DOI": "10.1088/1748-9326/aabb32",
+    "URL": "https://doi.org/10.1088/1748-9326/aabb32",
+    "x-verified": "crossref",
+    "x-study-design": "Conceptual model plus empirical test of single-family price appreciation by elevation, Miami-Dade",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Miami-Dade County, FL)",
+    "x-findings": "Supports an 'Elevation Hypothesis' (appreciation positively related to elevation) and a 'Nuisance Hypothesis' (lowest-elevation cohorts' appreciation lagged since ~2000), consistent with flood-risk-related preferences.",
+    "x-limitations": "Correlational; property prices not displacement per se; flood/sea-level rise, not heat.",
+    "x-division": "south-florida-case-study",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "taylor2022-climate-gentrification-risk-rent",
+    "type": "article-journal",
+    "title": "Climate Gentrification: Risk, Rent, and Restructuring in Greater Miami",
+    "author": [
+      {
+        "family": "Taylor",
+        "given": "Zac J."
+      },
+      {
+        "family": "Aalbers",
+        "given": "Manuel B."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "Annals of the American Association of Geographers",
+    "DOI": "10.1080/24694452.2021.2000358",
+    "URL": "https://doi.org/10.1080/24694452.2021.2000358",
+    "x-verified": "crossref",
+    "x-study-design": "Qualitative political-economy study of property-finance stakeholders, Greater Miami",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Greater Miami, FL)",
+    "x-findings": "Identifies 'risk rents' and 'rent at risk' as finance-driven dynamics producing devaluation/revaluation, displacement and downgrading in Greater Miami.",
+    "x-limitations": "Qualitative vignettes; not a population-level displacement estimate.",
+    "x-division": "south-florida-case-study",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "davenport2026-climate-gentrification-gwr",
+    "type": "article-journal",
+    "title": "Spatially Explicit Assessment of Climate Gentrification in Miami-Dade County: Elevation, Sea Level Rise, and Demographic Displacement",
+    "author": [
+      {
+        "family": "Davenport",
+        "given": "Patrick"
+      },
+      {
+        "family": "Juhász",
+        "given": "Levente"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "ISPRS International Journal of Geo-Information",
+    "DOI": "10.3390/ijgi15110489",
+    "URL": "https://doi.org/10.3390/ijgi15110489",
+    "x-verified": "crossref",
+    "x-study-design": "Tract-level OLS and geographically weighted regression, 646 tracts, 2010-2023 ACS",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Miami-Dade County, FL)",
+    "x-findings": "Elevation not associated with income change county-wide, but associated with Black non-Hispanic population decline in historically Black tracts (6.6 percentage points per metre); relationship spatially heterogeneous (northern Miami-Dade); detection depends on analytical scale.",
+    "x-limitations": "Very recent, single study; ACS margins of error; ecological; association not causation.",
+    "x-division": "south-florida-case-study",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "grant2022-conversation-climate-gentrification",
+    "type": "article",
+    "title": "What’s really driving ‘climate gentrification’ in Miami? It isn’t fear of sea-level rise",
+    "author": [
+      {
+        "family": "Grant",
+        "given": "Richard"
+      },
+      {
+        "family": "Li",
+        "given": "Han"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.64628/aai.ncfaxftud",
+    "URL": "https://doi.org/10.64628/aai.ncfaxftud",
+    "x-verified": "crossref",
+    "x-study-design": "Commentary summarising the authors' Miami research (The Conversation)",
+    "x-evidence-class": "commentary",
+    "x-geography": "USA (Little Haiti, Miami)",
+    "x-findings": "Argues developer profit motives, rather than residents' fear of sea-level rise, primarily drive so-called climate gentrification in Little Haiti; rising costs push long-time residents out (read via page summary).",
+    "x-limitations": "Non-peer-reviewed commentary; underlying Cities paper (10.1016/j.cities.2022.104025) abstract not available, findings not reviewed.",
+    "x-division": "south-florida-case-study",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "mac2021-florida-agworkers-core-temp",
+    "type": "article-journal",
+    "title": "Risk Factors for Reaching Core Body Temperature Thresholds in Florida Agricultural Workers",
+    "author": [
+      {
+        "family": "Mac",
+        "given": "Valerie"
+      },
+      {
+        "family": "Elon",
+        "given": "Lisa"
+      },
+      {
+        "family": "Mix",
+        "given": "Jacqueline"
+      },
+      {
+        "family": "Tovar-Aguilar",
+        "given": "Antonio"
+      },
+      {
+        "family": "Flocks",
+        "given": "Joan"
+      },
+      {
+        "family": "Economos",
+        "given": "Eugenia"
+      },
+      {
+        "family": "Hertzberg",
+        "given": "Vicki"
+      },
+      {
+        "family": "McCauley",
+        "given": "Linda"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Journal of Occupational &amp; Environmental Medicine",
+    "DOI": "10.1097/jom.0000000000002150",
+    "URL": "https://doi.org/10.1097/jom.0000000000002150",
+    "x-verified": "crossref",
+    "x-study-design": "Repeated-measures field study (n=221) with core-temperature monitoring, 2015-2017",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Florida agricultural workers)",
+    "x-findings": "On an average workday 49% exceeded 38 °C core temperature and 10% exceeded 38.5 °C, typically by mid/late morning; risk factors included heat index, physical activity, BMI, field crop work.",
+    "x-limitations": "Convenience sample; not all Florida regions; individual-level, small n.",
+    "x-division": "south-florida-case-study",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "rudner2025-florida-agworkers-heat",
+    "type": "article-journal",
+    "title": "Heat Exposure, Rest Breaks, Dehydration, and Heat-Related Illness Among Agricultural Workers in Florida Summer Heat",
+    "author": [
+      {
+        "family": "Rudner",
+        "given": "Nancy"
+      },
+      {
+        "family": "Elon",
+        "given": "Lisa"
+      },
+      {
+        "family": "Xiuhtecutli",
+        "given": "Nezahualcoyotl"
+      },
+      {
+        "family": "Ruiz",
+        "given": "Ernesto"
+      },
+      {
+        "family": "Chicas",
+        "given": "Roxana"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "Journal of Health Care for the Poor and Underserved",
+    "DOI": "10.1353/hpu.2025.a959115",
+    "URL": "https://doi.org/10.1353/hpu.2025.a959115",
+    "x-verified": "crossref",
+    "x-study-design": "Field study of 115 agricultural workers over three summer days",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Florida)",
+    "x-findings": "Median summer heat index 95 °F (up to 131 °F); on average two daily breaks; workers drank about a third of recommended fluids; 66% ended workday dehydrated; 11% experienced serious HRI symptoms on at least one day.",
+    "x-limitations": "Small sample; advocacy framing in abstract; not generalisable to construction/other sectors.",
+    "x-division": "south-florida-case-study",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "stevens2026-state-climate-summaries",
+    "type": "report",
+    "title": "2025 State Climate Summaries for the United States",
+    "author": [
+      {
+        "family": "Stevens",
+        "given": "Laura"
+      },
+      {
+        "family": "Anheuser",
+        "given": "James"
+      },
+      {
+        "family": "Essig",
+        "given": "Mark"
+      },
+      {
+        "family": "Lamb",
+        "given": "April"
+      },
+      {
+        "family": "Maycock",
+        "given": "Thomas"
+      },
+      {
+        "family": "McCarrick",
+        "given": "Andrea"
+      },
+      {
+        "family": "Visovatti",
+        "given": "Alexis"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "DOI": "10.52750/153632",
+    "URL": "https://doi.org/10.52750/153632",
+    "x-verified": "crossref",
+    "x-study-design": "NOAA/NCICS state climate assessment (Florida chapter read at statesummaries.ncics.org/chapter/fl/)",
+    "x-evidence-class": "assessment",
+    "x-geography": "USA (Florida)",
+    "x-findings": "Florida annual average temperature increased >2 °F since early 20th century; rapid warming since 1970s; 2015-2024 warmest decade; no clear long-term trend in very hot days but very warm nights increased significantly (2020-2024 about triple the long-term average); heat index frequently exceeds 105 °F; sea level rose ~6 in 1970-2020.",
+    "x-limitations": "State-level aggregates; projections scenario-dependent. Page labels the edition '2025'; OpenAlex/DOI metadata gives 2026.",
+    "x-division": "south-florida-case-study",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "sefl-compact-temperature-indicator",
+    "type": "webpage",
+    "title": "Climate Indicators - Temperature",
+    "institution": "Southeast Florida Regional Climate Change Compact",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://southeastfloridaclimatecompact.org/initiative/indicator-temperature/",
+    "x-verified": "url",
+    "x-study-design": "Regional indicator page (NOAA NCEI data; chart courtesy of University of Miami Climate Resilience Institute)",
+    "x-evidence-class": "official-report",
+    "x-geography": "USA (Palm Beach, Broward, Miami-Dade, Monroe)",
+    "x-findings": "Summer (JAS) average max temperature rising 0.23 °F/decade (100 yr) and 0.29 °F/decade (50 yr); average minimum rising 0.35 °F/decade (100 yr) and 0.52 °F/decade (50 yr); shows hours of heat index >100 °F at four airports 1996-2024 and NOAA GFDL SSP5-8.5 projections of days with heat index >100 °F.",
+    "x-limitations": "Regional averages; high-emission scenario only for projections; airport stations.",
+    "x-division": "south-florida-case-study",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "nws-mfl2024-heat-criteria",
+    "type": "webpage",
+    "title": "New Experimental Heat Advisory/Warning Criteria for Broward County",
+    "institution": "NOAA National Weather Service, Miami Forecast Office",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "URL": "https://www.weather.gov/mfl/HeatCriteriaChangeBroward2024",
+    "x-verified": "url",
+    "x-study-design": "Official service-change notice",
+    "x-evidence-class": "official-report",
+    "x-geography": "USA (Miami-Dade, Broward; WFO Miami area)",
+    "x-findings": "Experimental criteria (Miami-Dade since 2023, Broward from 1 July 2024): Heat Advisory at heat index >=105 °F for >=2 h; Excessive Heat Warning >=110 °F for >=2 h; Palm Beach and other zones kept 108/113 °F; rationale: local climatology and health data showing impacts at lower heat index; evaluation planned.",
+    "x-limitations": "Experimental; no published outcome evaluation located.",
+    "x-division": "south-florida-case-study",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "miamidade2022-extreme-heat-action-plan",
+    "type": "report",
+    "title": "Extreme Heat Action Plan",
+    "institution": "Miami-Dade County Office of Resilience",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "URL": "https://www.miamidade.gov/resources/environment/documents/2022-heat-action-plan.pdf",
+    "x-verified": "url",
+    "x-study-design": "Local government action plan (first 14 of 40 pages read)",
+    "x-evidence-class": "official-report",
+    "x-geography": "USA (Miami-Dade County, FL)",
+    "x-findings": "Three goals and 19 actions (inform/prepare/protect people; cool homes and emergency facilities; cool neighbourhoods); plan to be updated around end of 2025; cites ~34 heat-related deaths per year (Uejio & Ahn 2022 county report), 51 more days >90 °F than 50 years ago (NYT 2018), outdoor workers 'up to 35 times' more likely to die of heat, >$10 bn annual labour-productivity losses (Arsht-Rock report); county HVA identified Florida City, Homestead, Hialeah, Brownsville, Allapattah and areas near MIA as most affected.",
+    "x-limitations": "Several statistics are secondary citations to non-peer-reviewed sources; plan, not evaluation.",
+    "x-division": "south-florida-case-study",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "miamidade-cho-page",
+    "type": "webpage",
+    "title": "Chief Heat Officer",
+    "institution": "Miami-Dade County",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.miamidade.gov/global/environment/heat/chief-heat-officer.page",
+    "x-verified": "url",
+    "x-study-design": "Official web page",
+    "x-evidence-class": "official-report",
+    "x-geography": "USA (Miami-Dade County, FL)",
+    "x-findings": "In 2021 a challenge grant from the Adrienne Arsht-Rockefeller Foundation Resilience Center under Resilient305 led to the world's first Chief Heat Officer position, responsible for coordinating and accelerating heat protection and convening a Climate and Heat Health Task Force.",
+    "x-limitations": "Self-description; no performance metrics.",
+    "x-division": "south-florida-case-study",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "miamidade-extreme-heat-page",
+    "type": "webpage",
+    "title": "Extreme Heat | Miami-Dade County",
+    "institution": "Miami-Dade County",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.miamidade.gov/initiative/weather-ready/extreme-heat/home.page",
+    "x-verified": "url",
+    "x-study-design": "Official web page",
+    "x-evidence-class": "official-report",
+    "x-geography": "USA (Miami-Dade County, FL)",
+    "x-findings": "Heat Season protocol 1 May-31 Oct; estimates ~600 excess deaths annually during extreme heat; claims Miami-Dade had the lowest heat-related ER visit rates of any Florida county in recent years; days above 90 °F rose from 84 to 133 per year since 1970; links cooling sites and worker heat safety.",
+    "x-limitations": "Unreferenced figures on the page; excess-death estimate not reconcilable with plan's ~34 heat-coded deaths without methods; ER-rate claim not independently verified.",
+    "x-division": "south-florida-case-study",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "flsenate2024-hb433",
+    "type": "webpage",
+    "title": "CS/CS/HB 433 — Employment Regulations (2024 Bill Summary)",
+    "institution": "The Florida Senate",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "URL": "https://www.flsenate.gov/Committees/billsummaries/2024/html/433",
+    "x-verified": "url",
+    "x-study-design": "Official legislative bill summary (bill page lists Chapter No. 2024-80)",
+    "x-evidence-class": "official-report",
+    "x-geography": "USA (Florida)",
+    "x-findings": "Prohibits political subdivisions from requiring employers or contractors to meet heat-exposure requirements beyond state/federal law, from preferring bidders based on heat-exposure requirements, and from seeking such information; local governments may still set requirements for their own direct employees; provisions take effect 1 July 2024 except as otherwise provided; vote Senate 24-15, House 74-36.",
+    "x-limitations": "Summary, not statutory text; does not evaluate health effects.",
+    "x-division": "south-florida-case-study",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "crs2026-osha-heat",
+    "type": "report",
+    "title": "Occupational Safety and Health Administration (OSHA) Regulation of Employee Exposure to Heat (IN11701)",
+    "institution": "Congressional Research Service",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.congress.gov/crs_external_products/IN/HTML/IN11701.html",
+    "x-verified": "url",
+    "x-study-design": "Legislative/regulatory status brief (updated 18 August 2026)",
+    "x-evidence-class": "official-report",
+    "x-geography": "USA",
+    "x-findings": "OSHA has no heat-specific standard; NPRM published 30 Aug 2024; >43,000 comments; public hearing June-July 2025; post-hearing comments to 30 Oct 2025; 'to date, no further action'; 2022 heat NEP replaced by a 2026 NEP (through April 2031) without a numeric inspection goal and with 24 fewer targeted industries; states with indoor+outdoor heat standards: CA, MD, NV, OR; BLS reports 48 work-related environmental heat deaths in 2024; cites a 2021 general-duty-clause citation of a Florida sugar-cane harvesting employer.",
+    "x-limitations": "Snapshot as of August 2026; regulatory status can change.",
+    "x-division": "south-florida-case-study",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "census2023-acs5-south-florida",
+    "type": "dataset",
+    "title": "American Community Survey 5-Year Estimates 2019-2023 (tables B01003, B19013, B03003, B02001, B05002, B17001, B25003, B25024, S0101, S1602) for Miami-Dade, Broward and Palm Beach counties",
+    "institution": "U.S. Census Bureau",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "URL": "https://api.census.gov/data/2023/acs/acs5",
+    "x-verified": "url",
+    "x-study-design": "Survey-based official estimates (retrieved via a census-gov data provider that queries api.census.gov)",
+    "x-evidence-class": "dataset",
+    "x-geography": "USA (Miami-Dade, Broward, Palm Beach counties)",
+    "x-findings": "See dossier table: population, Hispanic share, Black share, foreign-born share, poverty rate, median household income, renter share, mobile-home share, age 65+, limited-English households.",
+    "x-limitations": "Sampling error (margins of error not reported here); 5-year pooled period; county level masks tract variation.",
+    "x-division": "south-florida-case-study",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "pbc2024-climate-vulnerability-assessment",
+    "type": "webpage",
+    "title": "Climate Vulnerability Assessment and Resilience Action Plan",
+    "institution": "Palm Beach County Office of Resilience (Built Environment Risk Reduction)",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "URL": "https://discover.pbc.gov/fdo/BERR/Pages/Climate-Vulnerability-Assessment-and-RAP.aspx",
+    "x-verified": "url",
+    "x-study-design": "County planning page",
+    "x-evidence-class": "official-report",
+    "x-geography": "USA (Palm Beach County, FL)",
+    "x-findings": "County Climate Vulnerability Assessment completed end of 2024, funded by Florida Department of Commerce and HUD, informing a Resilience Action Plan; hazards emphasised include rainfall flooding and storm surge (heat content of the assessment not reviewed in detail).",
+    "x-limitations": "Read via page summary only; full report not reviewed.",
+    "x-division": "south-florida-case-study",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "broward-resilience-plan",
+    "type": "webpage",
+    "title": "Broward County Resilience Plan",
+    "institution": "Broward County",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.resilientbroward.com/",
+    "x-verified": "url",
+    "x-study-design": "County plan summary site",
+    "x-evidence-class": "official-report",
+    "x-geography": "USA (Broward County, FL)",
+    "x-findings": "50-year resilience plan addressing sea-level rise, intense rainfall and increasing heat, including aims to reduce urban temperatures alongside water management.",
+    "x-limitations": "Read via page summary; heat-specific actions not reviewed.",
+    "x-division": "south-florida-case-study",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "reid2009-heat-vulnerability-mapping",
+    "type": "article-journal",
+    "title": "Mapping Community Determinants of Heat Vulnerability",
+    "author": [
+      {
+        "family": "Reid",
+        "given": "Colleen E."
+      },
+      {
+        "family": "O’Neill",
+        "given": "Marie S."
+      },
+      {
+        "family": "Gronlund",
+        "given": "Carina J."
+      },
+      {
+        "family": "Brines",
+        "given": "Shannon J."
+      },
+      {
+        "family": "Brown",
+        "given": "Daniel G."
+      },
+      {
+        "family": "Diez-Roux",
+        "given": "Ana V."
+      },
+      {
+        "family": "Schwartz",
+        "given": "Joel"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "container-title": "Environmental Health Perspectives",
+    "DOI": "10.1289/ehp.0900683",
+    "URL": "https://doi.org/10.1289/ehp.0900683",
+    "x-verified": "crossref",
+    "x-study-design": "Factor analysis of 10 census/satellite/survey vulnerability variables; cumulative heat vulnerability index for 39,794 US tracts",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (national)",
+    "x-findings": "Four factors (social/environmental, social isolation, AC prevalence, elderly/diabetes) explained >75% of variance; vulnerability highest in Northeast and Pacific Coast, lowest in the Southeast; inner cities highest within urban areas; authors call for validation with health data.",
+    "x-limitations": "Unvalidated against outcomes in this paper; equal summation of factor scores is a weighting choice; AC data dated.",
+    "x-division": "south-florida-case-study",
+    "x-retrieved": "2026-12-10"
+  }
+]

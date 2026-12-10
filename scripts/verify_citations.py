@@ -134,6 +134,9 @@ def check_doi(it):
         res["problems"].append(f"first author '{fam}' vs registry {families}")
     if any("retract" in f for f in res["flags"]):
         res["status"] = "retracted"
+    elif res["problems"] and it.get("x-audit-note"):
+        res["status"] = "mismatch_reviewed"
+        res["flags"].append("reviewed: " + it["x-audit-note"])
     elif res["problems"]:
         res["status"] = "mismatch"
     return res
@@ -163,7 +166,8 @@ def main():
         elif it.get("URL"):
             code = url_status(it["URL"])
             ok = isinstance(code, int) and code < 400
-            r = {"id": it["id"], "url": it["URL"], "status": "url_ok" if ok else "url_failed",
+            status = "url_ok" if ok else ("url_unreachable" if not isinstance(code, int) else "url_failed")
+            r = {"id": it["id"], "url": it["URL"], "status": status,
                  "http": code, "problems": [] if ok else [f"URL returned {code}"], "flags": []}
             time.sleep(PAUSE)
         else:
@@ -196,7 +200,7 @@ def main():
         f.write(f"| total sources | {len(results)} |\n| claims pointing at missing sources | {len(orphans)} |\n\n")
         f.write("Status meanings: verified = DOI found and title, year, first author agree; mismatch = DOI found but "
                 "our metadata disagrees; not_found = DOI on neither registry; retracted = retraction notice found; "
-                "url_ok / url_failed = no DOI, URL checked; no_identifier = cannot be checked.\n\n")
+                "mismatch_reviewed = disagreement checked by a person and explained in x-audit-note; url_ok / url_failed = no DOI, URL checked and loaded / returned an HTTP error; url_unreachable = network blocked or timed out from where the script ran (re-checked in CI); no_identifier = cannot be checked.\n\n")
         bad = [r for r in results if r["status"] not in ("verified", "url_ok") or r["flags"]]
         if bad:
             f.write("## Needs attention\n\n| Source | Status | Problems and flags |\n|---|---|---|\n")
@@ -207,7 +211,7 @@ def main():
             for c, s in orphans:
                 f.write(f"- {c} cites `{s}`\n")
     print(json.dumps(counts), f"orphans={len(orphans)}")
-    if a.strict and (any(r["status"] in ("not_found", "mismatch", "retracted", "url_failed", "no_identifier") for r in results) or orphans):
+    if a.strict and (any(r["status"] in ("not_found", "mismatch", "retracted", "url_failed", "url_unreachable", "no_identifier") for r in results) or orphans):
         sys.exit(1)
 
 

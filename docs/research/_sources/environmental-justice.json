@@ -1,0 +1,1481 @@
+[
+  {
+    "id": "hsu2021-suhi-disparities",
+    "type": "article-journal",
+    "title": "Disproportionate exposure to urban heat island intensity across major US cities",
+    "author": [
+      {
+        "family": "Hsu",
+        "given": "Angel"
+      },
+      {
+        "family": "Sheriff",
+        "given": "Glenn"
+      },
+      {
+        "family": "Chakraborty",
+        "given": "Tirthankar"
+      },
+      {
+        "family": "Manya",
+        "given": "Diego"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Nature Communications",
+    "DOI": "10.1038/s41467-021-22799-5",
+    "URL": "https://doi.org/10.1038/s41467-021-22799-5",
+    "x-verified": "crossref",
+    "x-study-design": "Cross-sectional ecological analysis; satellite-derived summer daytime surface urban heat island (SUHI) intensity linked to census-tract demographics, 175 largest US urbanized areas",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (175 urbanized areas)",
+    "x-findings": "Average person of color lives in a tract with higher SUHI intensity than non-Hispanic whites in all but 6 of 175 urbanized areas; similar pattern for households below poverty vs >2x poverty line.",
+    "x-limitations": "Surface (LST-based) heat, not air temperature or personal exposure; area-level associations (ecological); summer daytime snapshot; residence-based exposure only.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "benz2021-surface-heat-race-class",
+    "type": "article-journal",
+    "title": "Widespread Race and Class Disparities in Surface Urban Heat Extremes Across the United States",
+    "author": [
+      {
+        "family": "Benz",
+        "given": "Susanne Amelie"
+      },
+      {
+        "family": "Burney",
+        "given": "Jennifer Anne"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Earth's Future",
+    "DOI": "10.1029/2021ef002016",
+    "URL": "https://doi.org/10.1029/2021ef002016",
+    "x-verified": "crossref",
+    "x-study-design": "Cross-sectional ecological analysis of Landsat/MODIS-type land surface temperature anomalies during extreme summer surface temperature events across 1,056 US counties",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (contiguous; 1,056 counties)",
+    "x-findings": "Poorest tracts hotter than richest in 76% of counties (54% for education); higher Black, Hispanic and Asian shares associated with hotter tracts; racial disparities persist after income adjustment in 71% of counties; driven mainly by built-up land, less vegetation, and to a lesser extent density.",
+    "x-limitations": "LST not air temperature; within-county tract comparisons subject to MAUP; descriptive, not causal.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "chakraborty2019-lower-income-heat",
+    "type": "article-journal",
+    "title": "Disproportionately higher exposure to urban heat in lower-income neighborhoods: a multi-city perspective",
+    "author": [
+      {
+        "family": "Chakraborty",
+        "given": "T"
+      },
+      {
+        "family": "Hsu",
+        "given": "A"
+      },
+      {
+        "family": "Manya",
+        "given": "D"
+      },
+      {
+        "family": "Sheriff",
+        "given": "G"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "Environmental Research Letters",
+    "DOI": "10.1088/1748-9326/ab3b99",
+    "URL": "https://doi.org/10.1088/1748-9326/ab3b99",
+    "x-verified": "crossref",
+    "x-study-design": "Multi-city cross-sectional comparison of satellite UHI and neighbourhood income, 25 cities worldwide",
+    "x-evidence-class": "primary",
+    "x-geography": "Global (25 cities)",
+    "x-findings": "In 72% of cases poorer neighbourhoods experienced elevated (surface) heat exposure.",
+    "x-limitations": "Surface UHI; heterogeneous census units across countries; ecological.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "mitchell2015-thermal-inequity",
+    "type": "article-journal",
+    "title": "Landscapes of thermal inequity: disproportionate exposure to urban heat in the three largest US cities",
+    "author": [
+      {
+        "family": "Mitchell",
+        "given": "Bruce C"
+      },
+      {
+        "family": "Chakraborty",
+        "given": "Jayajit"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "container-title": "Environmental Research Letters",
+    "DOI": "10.1088/1748-9326/10/11/115005",
+    "URL": "https://doi.org/10.1088/1748-9326/10/11/115005",
+    "x-verified": "crossref",
+    "x-study-design": "Cross-sectional environmental justice analysis; composite urban heat risk index (LST, vegetation, structural density) vs social vulnerability indicators in NYC, LA, Chicago",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (New York, Los Angeles, Chicago)",
+    "x-findings": "Consistent, statistically significant association between lower socioeconomic and minority status and greater urban heat risk in all three cities.",
+    "x-limitations": "Composite index construction choices; LST-based; ecological.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "hoffman2020-redlining-heat",
+    "type": "article-journal",
+    "title": "The Effects of Historical Housing Policies on Resident Exposure to Intra-Urban Heat: A Study of 108 US Urban Areas",
+    "author": [
+      {
+        "family": "Hoffman",
+        "given": "Jeremy S."
+      },
+      {
+        "family": "Shandas",
+        "given": "Vivek"
+      },
+      {
+        "family": "Pendleton",
+        "given": "Nicholas"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "Climate",
+    "DOI": "10.3390/cli8010012",
+    "URL": "https://doi.org/10.3390/cli8010012",
+    "x-verified": "crossref",
+    "x-study-design": "Cross-sectional spatial analysis of summer LST anomalies by HOLC grade, 108 US urban areas",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (108 urban areas)",
+    "x-findings": "94% of areas show elevated LST in formerly redlined (D) areas vs non-redlined; nationally ~2.6 °C warmer, up to 7 °C; largest differences in Southeast and West; partly attributable to impervious cover vs canopy.",
+    "x-limitations": "Single-date LST; no adjustment for pre-1930s conditions; authors' statement that policies 'may be directly responsible' exceeds what a cross-sectional design can show.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "wilson2020-redlining-heat-management",
+    "type": "article-journal",
+    "title": "Urban Heat Management and the Legacy of Redlining",
+    "author": [
+      {
+        "family": "Wilson",
+        "given": "Bev"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "Journal of the American Planning Association",
+    "DOI": "10.1080/01944363.2020.1759127",
+    "URL": "https://doi.org/10.1080/01944363.2020.1759127",
+    "x-verified": "crossref",
+    "x-study-design": "Comparative cross-sectional LST analysis across HOLC grades in three cities with demographic summaries",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Baltimore, Dallas, Kansas City)",
+    "x-findings": "Formerly disinvested (lower-graded) areas have higher mean LST; poor and minority residents overrepresented there; author explicitly notes LST and air temperature are not equivalent.",
+    "x-limitations": "Three cities; LST; descriptive.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "locke2021-redlining-canopy",
+    "type": "article-journal",
+    "title": "Residential housing segregation and urban tree canopy in 37 US Cities",
+    "author": [
+      {
+        "family": "Locke",
+        "given": "Dexter H."
+      },
+      {
+        "family": "Hall",
+        "given": "Billy"
+      },
+      {
+        "family": "Grove",
+        "given": "J. Morgan"
+      },
+      {
+        "family": "Pickett",
+        "given": "Steward T. A."
+      },
+      {
+        "family": "Ogden",
+        "given": "Laura A."
+      },
+      {
+        "family": "Aoki",
+        "given": "Carissa"
+      },
+      {
+        "family": "Boone",
+        "given": "Christopher G."
+      },
+      {
+        "family": "O’Neil-Dunne",
+        "given": "Jarlath P. M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "npj Urban Sustainability",
+    "DOI": "10.1038/s42949-021-00022-0",
+    "URL": "https://doi.org/10.1038/s42949-021-00022-0",
+    "x-verified": "crossref",
+    "x-study-design": "Cross-sectional analysis of present-day tree canopy by HOLC grade, 37 metropolitan areas",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (37 metros)",
+    "x-findings": "Formerly D-graded areas average ~23% canopy vs ~43% in A-graded areas; rank order of HOLC grades parallels canopy today across small and large metros.",
+    "x-limitations": "Association; HOLC polygons cover only parts of cities; possible pre-existing differences at time of grading.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "li2021-redlining-heat-ed",
+    "type": "article-journal",
+    "title": "Modeling the relationships between historical redlining, urban heat, and heat-related emergency department visits: An examination of 11 Texas cities",
+    "author": [
+      {
+        "family": "Li",
+        "given": "Dongying"
+      },
+      {
+        "family": "Newman",
+        "given": "Galen D"
+      },
+      {
+        "family": "Wilson",
+        "given": "Bev"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yue"
+      },
+      {
+        "family": "Brown",
+        "given": "Robert D"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Environment and Planning B: Urban Analytics and City Science",
+    "DOI": "10.1177/23998083211039854",
+    "URL": "https://doi.org/10.1177/23998083211039854",
+    "x-verified": "crossref",
+    "x-study-design": "Zip-code level ecological regression / spatial error-lag models linking proportion redlined, day/night LST and heat-related ED visits (2016-2019), 11 Texas cities",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Texas, 11 cities)",
+    "x-findings": "Higher proportion redlined associated with higher LST; after adjusting for social vulnerability, associated with higher heat-related outpatient and inpatient ED rates (small coefficients).",
+    "x-limitations": "Zip-code aggregation (MAUP, ecological fallacy); ED coding; residual confounding.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "swope2022-redlining-scoping-review",
+    "type": "article-journal",
+    "title": "The Relationship of Historical Redlining with Present-Day Neighborhood Environmental and Health Outcomes: A Scoping Review and Conceptual Model",
+    "author": [
+      {
+        "family": "Swope",
+        "given": "Carolyn B."
+      },
+      {
+        "family": "Hernández",
+        "given": "Diana"
+      },
+      {
+        "family": "Cushing",
+        "given": "Lara J."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "Journal of Urban Health",
+    "DOI": "10.1007/s11524-022-00665-z",
+    "URL": "https://doi.org/10.1007/s11524-022-00665-z",
+    "x-verified": "crossref",
+    "x-study-design": "Scoping review and conceptual model",
+    "x-evidence-class": "systematic-review",
+    "x-geography": "USA",
+    "x-findings": "Studies nearly universally report associations between redlining and health-relevant outcomes, but heterogeneous designs preclude direct comparison; authors critically consider evidence on HOLC causality.",
+    "x-limitations": "Scoping (no pooled estimate, no formal risk-of-bias grading per abstract).",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "lee2022-redlining-meta-analysis",
+    "type": "article-journal",
+    "title": "Health outcomes in redlined versus non-redlined neighborhoods: A systematic review and meta-analysis",
+    "author": [
+      {
+        "family": "Lee",
+        "given": "Eun Kyung"
+      },
+      {
+        "family": "Donley",
+        "given": "Gwendolyn"
+      },
+      {
+        "family": "Ciesielski",
+        "given": "Timothy H."
+      },
+      {
+        "family": "Gill",
+        "given": "India"
+      },
+      {
+        "family": "Yamoah",
+        "given": "Owusua"
+      },
+      {
+        "family": "Roche",
+        "given": "Abigail"
+      },
+      {
+        "family": "Martinez",
+        "given": "Roberto"
+      },
+      {
+        "family": "Freedman",
+        "given": "Darcy A."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "Social Science &amp; Medicine",
+    "DOI": "10.1016/j.socscimed.2021.114696",
+    "URL": "https://doi.org/10.1016/j.socscimed.2021.114696",
+    "x-verified": "crossref",
+    "x-study-design": "Systematic review and meta-analysis (12 studies, 2010-2021)",
+    "x-evidence-class": "meta-analysis",
+    "x-geography": "USA",
+    "x-findings": "Only one included study examined heat-related outcomes; meta-analysis of three preterm-birth studies OR 1.41 (95% CI 1.05-1.88); other outcomes generally worse in redlined areas.",
+    "x-limitations": "Small evidence base; heat evidence rests on a single study; observational designs.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "aaronson2021-holc-maps-effects",
+    "type": "article-journal",
+    "title": "The Effects of the 1930s HOLC “Redlining” Maps",
+    "author": [
+      {
+        "family": "Aaronson",
+        "given": "Daniel"
+      },
+      {
+        "family": "Hartley",
+        "given": "Daniel"
+      },
+      {
+        "family": "Mazumder",
+        "given": "Bhashkar"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "American Economic Journal: Economic Policy",
+    "DOI": "10.1257/pol.20190414",
+    "URL": "https://doi.org/10.1257/pol.20190414",
+    "x-verified": "crossref",
+    "x-study-design": "Quasi-experimental: boundary design, propensity scores, and population-cutoff comparison",
+    "x-evidence-class": "primary",
+    "x-geography": "USA",
+    "x-findings": "HOLC maps led to reduced home ownership, house values and rents and increased segregation in later decades.",
+    "x-limitations": "Outcomes are housing/segregation, not heat; effects estimated near boundaries.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "fishback2024-fha-redlining",
+    "type": "article-journal",
+    "title": "New Evidence on Redlining by Federal Housing Programs in the 1930s",
+    "author": [
+      {
+        "family": "Fishback",
+        "given": "Price"
+      },
+      {
+        "family": "Rose",
+        "given": "Jonathan"
+      },
+      {
+        "family": "Snowden",
+        "given": "Kenneth A."
+      },
+      {
+        "family": "Storrs",
+        "given": "Thomas"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Journal of Urban Economics",
+    "DOI": "10.1016/j.jue.2022.103462",
+    "URL": "https://doi.org/10.1016/j.jue.2022.103462",
+    "x-verified": "crossref",
+    "x-study-design": "Historical economic analysis of FHA and HOLC lending patterns (abstract read from NBER working paper version, doi 10.3386/w29244)",
+    "x-evidence-class": "primary",
+    "x-geography": "USA",
+    "x-findings": "FHA excluded low-income urban neighbourhoods before HOLC maps were drawn; HOLC itself lent broadly to such neighbourhoods; HOLC maps had little effect on the geographic distribution of either program's lending.",
+    "x-limitations": "Concerns lending, not environmental outcomes; contested by other economic historians.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "mcdonald2021-tree-cover-income",
+    "type": "article-journal",
+    "title": "The tree cover and temperature disparity in US urbanized areas: Quantifying the association with income across 5,723 communities",
+    "author": [
+      {
+        "family": "McDonald",
+        "given": "Robert I."
+      },
+      {
+        "family": "Biswas",
+        "given": "Tanushree"
+      },
+      {
+        "family": "Sachar",
+        "given": "Cedilla"
+      },
+      {
+        "family": "Housman",
+        "given": "Ian"
+      },
+      {
+        "family": "Boucher",
+        "given": "Timothy M."
+      },
+      {
+        "family": "Balk",
+        "given": "Deborah"
+      },
+      {
+        "family": "Nowak",
+        "given": "David"
+      },
+      {
+        "family": "Spotswood",
+        "given": "Erica"
+      },
+      {
+        "family": "Stanley",
+        "given": "Charlotte K."
+      },
+      {
+        "family": "Leyk",
+        "given": "Stefan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "PLOS ONE",
+    "DOI": "10.1371/journal.pone.0249715",
+    "URL": "https://doi.org/10.1371/journal.pone.0249715",
+    "x-verified": "crossref",
+    "x-study-design": "Cross-sectional block-level analysis of NAIP-derived tree cover and Landsat summer LST vs income, 5,723 communities",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (large urbanized areas)",
+    "x-findings": "In 92% of urbanized areas low-income blocks have less tree cover; on average 15.2% less cover and 1.5 °C hotter LST; association persists after controlling for density and built-up intensity.",
+    "x-limitations": "LST; block-level ecological; income from census estimates.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "reid2009-heat-vulnerability-mapping",
+    "type": "article-journal",
+    "title": "Mapping Community Determinants of Heat Vulnerability",
+    "author": [
+      {
+        "family": "Reid",
+        "given": "Colleen E."
+      },
+      {
+        "family": "O’Neill",
+        "given": "Marie S."
+      },
+      {
+        "family": "Gronlund",
+        "given": "Carina J."
+      },
+      {
+        "family": "Brines",
+        "given": "Shannon J."
+      },
+      {
+        "family": "Brown",
+        "given": "Daniel G."
+      },
+      {
+        "family": "Diez-Roux",
+        "given": "Ana V."
+      },
+      {
+        "family": "Schwartz",
+        "given": "Joel"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "container-title": "Environmental Health Perspectives",
+    "DOI": "10.1289/ehp.0900683",
+    "URL": "https://doi.org/10.1289/ehp.0900683",
+    "x-verified": "crossref",
+    "x-study-design": "Factor analysis of 10 census/satellite/survey vulnerability variables; cumulative heat vulnerability index for 39,794 US tracts",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (national)",
+    "x-findings": "Four factors (social/environmental, social isolation, AC prevalence, elderly/diabetes) explained >75% of variance; vulnerability highest in Northeast and Pacific Coast, lowest in the Southeast; inner cities highest within urban areas; authors call for validation with health data.",
+    "x-limitations": "Unvalidated against outcomes in this paper; equal summation of factor scores is a weighting choice; AC data dated.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "conlon2020-hvi-pca-critique",
+    "type": "article-journal",
+    "title": "Mapping Human Vulnerability to Extreme Heat: A Critical Assessment of Heat Vulnerability Indices Created Using Principal Components Analysis",
+    "author": [
+      {
+        "family": "Conlon",
+        "given": "Kathryn C."
+      },
+      {
+        "family": "Mallen",
+        "given": "Evan"
+      },
+      {
+        "family": "Gronlund",
+        "given": "Carina J."
+      },
+      {
+        "family": "Berrocal",
+        "given": "Veronica J."
+      },
+      {
+        "family": "Larsen",
+        "given": "Larissa"
+      },
+      {
+        "family": "O’Neill",
+        "given": "Marie S."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "Environmental Health Perspectives",
+    "DOI": "10.1289/ehp4030",
+    "URL": "https://doi.org/10.1289/ehp4030",
+    "x-verified": "crossref",
+    "x-study-design": "Methods comparison: unsupervised vs outcome-supervised PCA HVIs validated against extreme-heat mortality, Detroit 2000-2009",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Detroit, MI)",
+    "x-findings": "HVIs are sensitive to input variables and spatial scale; unsupervised HVI not associated with extreme-heat mortality; supervised tract-level HVI positively associated; outputs need careful contextual interpretation.",
+    "x-limitations": "Single city; all-cause mortality proportion on extreme heat days as validation target.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "niu2021-hvi-systematic-review",
+    "type": "article-journal",
+    "title": "A Systematic Review of the Development and Validation of the Heat Vulnerability Index: Major Factors, Methods, and Spatial Units",
+    "author": [
+      {
+        "family": "Niu",
+        "given": "Yanlin"
+      },
+      {
+        "family": "Li",
+        "given": "Zhichao"
+      },
+      {
+        "family": "Gao",
+        "given": "Yuan"
+      },
+      {
+        "family": "Liu",
+        "given": "Xiaobo"
+      },
+      {
+        "family": "Xu",
+        "given": "Lei"
+      },
+      {
+        "family": "Vardoulakis",
+        "given": "Sotiris"
+      },
+      {
+        "family": "Yue",
+        "given": "Yujuan"
+      },
+      {
+        "family": "Wang",
+        "given": "Jun"
+      },
+      {
+        "family": "Liu",
+        "given": "Qiyong"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Current Climate Change Reports",
+    "DOI": "10.1007/s40641-021-00173-3",
+    "URL": "https://doi.org/10.1007/s40641-021-00173-3",
+    "x-verified": "crossref",
+    "x-study-design": "Systematic review of HVI development and validation (13 validation studies)",
+    "x-evidence-class": "systematic-review",
+    "x-geography": "Global",
+    "x-findings": "PCA/FA dominate HVI construction; most studies show higher HVI associated with increased health risk but the strength of the relationship was weak.",
+    "x-limitations": "Small number of validation studies; heterogeneous outcomes.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "flanagan2011-svi",
+    "type": "article-journal",
+    "title": "A Social Vulnerability Index for Disaster Management",
+    "author": [
+      {
+        "family": "Flanagan",
+        "given": "Barry E."
+      },
+      {
+        "family": "Gregory",
+        "given": "Edward W."
+      },
+      {
+        "family": "Hallisey",
+        "given": "Elaine J"
+      },
+      {
+        "family": "Heitgerd",
+        "given": "Janet L."
+      },
+      {
+        "family": "Lewis",
+        "given": "Brian"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "container-title": "Journal of Homeland Security and Emergency Management",
+    "DOI": "10.2202/1547-7355.1792",
+    "URL": "https://doi.org/10.2202/1547-7355.1792",
+    "x-verified": "crossref",
+    "x-study-design": "Index development (15 census variables, tract level) with illustrative application to Hurricane Katrina",
+    "x-evidence-class": "technical-doc",
+    "x-geography": "USA",
+    "x-findings": "Describes construction of the CDC SVI from 15 census variables at tract level for emergency management.",
+    "x-limitations": "Percentile-rank summation with equal weights; not designed specifically for heat.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "tate2012-svi-uncertainty",
+    "type": "article-journal",
+    "title": "Social vulnerability indices: a comparative assessment using uncertainty and sensitivity analysis",
+    "author": [
+      {
+        "family": "Tate",
+        "given": "Eric"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "container-title": "Natural Hazards",
+    "DOI": "10.1007/s11069-012-0152-2",
+    "URL": "https://doi.org/10.1007/s11069-012-0152-2",
+    "x-verified": "crossref",
+    "x-study-design": "Uncertainty and sensitivity analysis of social vulnerability index construction choices",
+    "x-evidence-class": "primary",
+    "x-geography": "USA",
+    "x-findings": "Findings not reviewed (abstract not available via OpenAlex/Crossref in this session); cited only as the standard reference on index construction uncertainty.",
+    "x-limitations": "Not reviewed.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "spielman2020-svi-evaluation",
+    "type": "article-journal",
+    "title": "Evaluating social vulnerability indicators: criteria and their application to the Social Vulnerability Index",
+    "author": [
+      {
+        "family": "Spielman",
+        "given": "Seth E."
+      },
+      {
+        "family": "Tuccillo",
+        "given": "Joseph"
+      },
+      {
+        "family": "Folch",
+        "given": "David C."
+      },
+      {
+        "family": "Schweikert",
+        "given": "Amy"
+      },
+      {
+        "family": "Davies",
+        "given": "Rebecca"
+      },
+      {
+        "family": "Wood",
+        "given": "Nathan"
+      },
+      {
+        "family": "Tate",
+        "given": "Eric"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "Natural Hazards",
+    "DOI": "10.1007/s11069-019-03820-z",
+    "URL": "https://doi.org/10.1007/s11069-019-03820-z",
+    "x-verified": "crossref",
+    "x-study-design": "Evaluation of the SVI against indicator-quality criteria",
+    "x-evidence-class": "primary",
+    "x-geography": "USA",
+    "x-findings": "Findings not reviewed (abstract not available via OpenAlex/Crossref in this session).",
+    "x-limitations": "Not reviewed.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "rufat2019-social-vulnerability-validity",
+    "type": "article-journal",
+    "title": "How Valid Are Social Vulnerability Models?",
+    "author": [
+      {
+        "family": "Rufat",
+        "given": "Samuel"
+      },
+      {
+        "family": "Tate",
+        "given": "Eric"
+      },
+      {
+        "family": "Emrich",
+        "given": "Christopher T."
+      },
+      {
+        "family": "Antolini",
+        "given": "Federico"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "Annals of the American Association of Geographers",
+    "DOI": "10.1080/24694452.2018.1535887",
+    "URL": "https://doi.org/10.1080/24694452.2018.1535887",
+    "x-verified": "crossref",
+    "x-study-design": "Construct validation: spatial regression of Hurricane Sandy outcomes on four social vulnerability models",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Hurricane Sandy area)",
+    "x-findings": "Vulnerability models explained some outcomes but poorly explained property loss; access/functional needs, age, transportation and housing pillars most explanatory; weighted and profile configurations showed higher construct validity than prevailing indexes.",
+    "x-limitations": "Single hazard (flood/storm), not heat; outcomes are assistance and damage proxies.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "lehnert2020-svi-heat-georgia",
+    "type": "article-journal",
+    "title": "Spatial exploration of the CDC's Social Vulnerability Index and heat-related health outcomes in Georgia",
+    "author": [
+      {
+        "family": "Lehnert",
+        "given": "Erica Adams"
+      },
+      {
+        "family": "Wilt",
+        "given": "Grete"
+      },
+      {
+        "family": "Flanagan",
+        "given": "Barry"
+      },
+      {
+        "family": "Hallisey",
+        "given": "Elaine"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "International Journal of Disaster Risk Reduction",
+    "DOI": "10.1016/j.ijdrr.2020.101517",
+    "URL": "https://doi.org/10.1016/j.ijdrr.2020.101517",
+    "x-verified": "crossref",
+    "x-study-design": "County-level ecological analysis (bivariate Moran's I, regression) of CDC SVI vs heat-related ED visits and deaths, Georgia 2002-2008",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Georgia)",
+    "x-findings": "Each 10% increase in SVI ranking associated with ED visit rates x1.18 and mortality rates x1.31; significant spatial clustering of high SVI with high heat outcomes.",
+    "x-limitations": "County-level (coarse); ecological; SVI not heat-specific.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "manware2022-us-hvi-holc-cejst",
+    "type": "article-journal",
+    "title": "Residential and Race/Ethnicity Disparities in Heat Vulnerability in the United States",
+    "author": [
+      {
+        "family": "Manware",
+        "given": "Mitchell"
+      },
+      {
+        "family": "Dubrow",
+        "given": "Robert"
+      },
+      {
+        "family": "Carrión",
+        "given": "Daniel"
+      },
+      {
+        "family": "Ma",
+        "given": "Yiqun"
+      },
+      {
+        "family": "Chen",
+        "given": "Kai"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "GeoHealth",
+    "DOI": "10.1029/2022gh000695",
+    "URL": "https://doi.org/10.1029/2022gh000695",
+    "x-verified": "crossref",
+    "x-study-design": "National tract-level PCA heat vulnerability index compared across HOLC grades, CEJST status and race/ethnicity",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (55,267 tracts)",
+    "x-findings": "Mean HVI rises monotonically from HOLC A (17.56) to D (19.93); CEJST-disadvantaged tracts higher (19.13 vs 16.68); highest scores for non-Hispanic Black and Hispanic groups.",
+    "x-limitations": "HVI itself is unvalidated against outcomes in abstract; PCA construction choices; ecological.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "nasem2024-ej-geospatial-tools",
+    "type": "report",
+    "title": "Constructing Valid Geospatial Tools for Environmental Justice",
+    "institution": "National Academies of Sciences, Engineering, and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.17226/27317",
+    "URL": "https://doi.org/10.17226/27317",
+    "x-verified": "crossref",
+    "x-study-design": "Consensus study report evaluating EJ geospatial tools including CEJST",
+    "x-evidence-class": "assessment",
+    "x-geography": "USA",
+    "x-findings": "Recommends a structured, iterative process for composite EJ indicators: clear objectives and concept definitions, data/indicator selection and integration, robustness assessment, community engagement, validation against real-world experience, and thorough documentation.",
+    "x-limitations": "Recommendations; does not itself rank communities.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "mullen2023-ejscreen-tribes",
+    "type": "article-journal",
+    "title": "Indigenous Peoples and the Justice40 Screening Tool: Lessons from EJSCREEN",
+    "author": [
+      {
+        "family": "Mullen",
+        "given": "Haley"
+      },
+      {
+        "family": "Whyte",
+        "given": "Kyle"
+      },
+      {
+        "family": "Holifield",
+        "given": "Ryan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "Environmental Justice",
+    "DOI": "10.1089/env.2022.0045",
+    "URL": "https://doi.org/10.1089/env.2022.0045",
+    "x-verified": "crossref",
+    "x-study-design": "Policy commentary/analysis of EJSCREEN gaps relevant to Justice40 and CEJST",
+    "x-evidence-class": "commentary",
+    "x-geography": "USA (Tribal lands)",
+    "x-findings": "EJSCREEN does not adequately represent Tribal infrastructure and EJ needs: gaps in mining, energy extraction, cultural landscapes, meaningful spatial boundaries, qualitative data and Tribal engagement.",
+    "x-limitations": "Commentary; not an empirical evaluation.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "keenan2018-climate-gentrification-miami",
+    "type": "article-journal",
+    "title": "Climate gentrification: from theory to empiricism in Miami-Dade County, Florida",
+    "author": [
+      {
+        "family": "Keenan",
+        "given": "Jesse M"
+      },
+      {
+        "family": "Hill",
+        "given": "Thomas"
+      },
+      {
+        "family": "Gumber",
+        "given": "Anurag"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "Environmental Research Letters",
+    "DOI": "10.1088/1748-9326/aabb32",
+    "URL": "https://doi.org/10.1088/1748-9326/aabb32",
+    "x-verified": "crossref",
+    "x-study-design": "Conceptual model plus empirical test of single-family price appreciation by elevation, Miami-Dade",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Miami-Dade County, FL)",
+    "x-findings": "Supports an 'Elevation Hypothesis' (appreciation positively related to elevation) and a 'Nuisance Hypothesis' (lowest-elevation cohorts' appreciation lagged since ~2000), consistent with flood-risk-related preferences.",
+    "x-limitations": "Correlational; property prices not displacement per se; flood/sea-level rise, not heat.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "mcalpine2018-slr-real-estate-miami",
+    "type": "article-journal",
+    "title": "Estimating Recent Local Impacts of Sea-Level Rise on Current Real-Estate Losses: A Housing Market Case Study in Miami-Dade, Florida",
+    "author": [
+      {
+        "family": "McAlpine",
+        "given": "Steven A."
+      },
+      {
+        "family": "Porter",
+        "given": "Jeremy R."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "Population Research and Policy Review",
+    "DOI": "10.1007/s11113-018-9473-5",
+    "URL": "https://doi.org/10.1007/s11113-018-9473-5",
+    "x-verified": "crossref",
+    "x-study-design": "Hedonic-style estimation combining tidal-flood projections, tide-gauge trends and lot elevation",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Miami-Dade County, FL)",
+    "x-findings": "Properties projected to experience tidal flooding by 2032 have lost value relative to others (abstract reports $3.08 per square foot per year).",
+    "x-limitations": "Model-based exposure; real-estate value, not residents.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "anguelovski2019-green-climate-gentrification",
+    "type": "article-journal",
+    "title": "Why green “climate gentrification” threatens poor and vulnerable populations",
+    "author": [
+      {
+        "family": "Anguelovski",
+        "given": "Isabelle"
+      },
+      {
+        "family": "Connolly",
+        "given": "James J. T."
+      },
+      {
+        "family": "Pearsall",
+        "given": "Hamil"
+      },
+      {
+        "family": "Shokry",
+        "given": "Galia"
+      },
+      {
+        "family": "Checker",
+        "given": "Melissa"
+      },
+      {
+        "family": "Maantay",
+        "given": "Juliana"
+      },
+      {
+        "family": "Gould",
+        "given": "Kenneth"
+      },
+      {
+        "family": "Lewis",
+        "given": "Tammy"
+      },
+      {
+        "family": "Maroko",
+        "given": "Andrew"
+      },
+      {
+        "family": "Roberts",
+        "given": "J. Timmons"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the National Academy of Sciences",
+    "DOI": "10.1073/pnas.1920490117",
+    "URL": "https://doi.org/10.1073/pnas.1920490117",
+    "x-verified": "crossref",
+    "x-study-design": "Perspective/commentary",
+    "x-evidence-class": "commentary",
+    "x-geography": "Global North cities",
+    "x-findings": "Argues green climate-resilience infrastructure can drive 'green climate gentrification', displacing low-income, minority and migrant residents; calls for scrutiny of equity in green resilience.",
+    "x-limitations": "Argument and synthesis, not new empirical estimates.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "taylor2022-climate-gentrification-risk-rent",
+    "type": "article-journal",
+    "title": "Climate Gentrification: Risk, Rent, and Restructuring in Greater Miami",
+    "author": [
+      {
+        "family": "Taylor",
+        "given": "Zac J."
+      },
+      {
+        "family": "Aalbers",
+        "given": "Manuel B."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "Annals of the American Association of Geographers",
+    "DOI": "10.1080/24694452.2021.2000358",
+    "URL": "https://doi.org/10.1080/24694452.2021.2000358",
+    "x-verified": "crossref",
+    "x-study-design": "Qualitative political-economy study of property-finance stakeholders, Greater Miami",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Greater Miami, FL)",
+    "x-findings": "Identifies 'risk rents' and 'rent at risk' as finance-driven dynamics producing devaluation/revaluation, displacement and downgrading in Greater Miami.",
+    "x-limitations": "Qualitative vignettes; not a population-level displacement estimate.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "tedesco2022-climate-gentrification-index",
+    "type": "article-journal",
+    "title": "Measuring, mapping, and anticipating climate gentrification in Florida: Miami and Tampa case studies",
+    "author": [
+      {
+        "family": "Tedesco",
+        "given": "Marco"
+      },
+      {
+        "family": "Keenan",
+        "given": "Jesse M."
+      },
+      {
+        "family": "Hultquist",
+        "given": "Carolynne"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "Cities",
+    "DOI": "10.1016/j.cities.2022.103991",
+    "URL": "https://doi.org/10.1016/j.cities.2022.103991",
+    "x-verified": "crossref",
+    "x-study-design": "Experimental composite Climate Gentrification Risk Index (rentals, evictions, socioeconomic and environmental risk data)",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Miami and Tampa, FL)",
+    "x-findings": "Index flags a contested Miami neighbourhood already in transition and a Tampa district with strong metrics for future change; transitional land uses and flexible zoning in low-exposure areas key.",
+    "x-limitations": "Composite index (weighting choices); limited validation.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "davenport2026-climate-gentrification-gwr",
+    "type": "article-journal",
+    "title": "Spatially Explicit Assessment of Climate Gentrification in Miami-Dade County: Elevation, Sea Level Rise, and Demographic Displacement",
+    "author": [
+      {
+        "family": "Davenport",
+        "given": "Patrick"
+      },
+      {
+        "family": "Juhász",
+        "given": "Levente"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "ISPRS International Journal of Geo-Information",
+    "DOI": "10.3390/ijgi15110489",
+    "URL": "https://doi.org/10.3390/ijgi15110489",
+    "x-verified": "crossref",
+    "x-study-design": "Tract-level OLS and geographically weighted regression, 646 tracts, 2010-2023 ACS",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Miami-Dade County, FL)",
+    "x-findings": "Elevation not associated with income change county-wide, but associated with Black non-Hispanic population decline in historically Black tracts (6.6 percentage points per metre); relationship spatially heterogeneous (northern Miami-Dade); detection depends on analytical scale.",
+    "x-limitations": "Very recent, single study; ACS margins of error; ecological; association not causation.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "grant2022-conversation-climate-gentrification",
+    "type": "article",
+    "title": "What’s really driving ‘climate gentrification’ in Miami? It isn’t fear of sea-level rise",
+    "author": [
+      {
+        "family": "Grant",
+        "given": "Richard"
+      },
+      {
+        "family": "Li",
+        "given": "Han"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.64628/aai.ncfaxftud",
+    "URL": "https://doi.org/10.64628/aai.ncfaxftud",
+    "x-verified": "crossref",
+    "x-study-design": "Commentary summarising the authors' Miami research (The Conversation)",
+    "x-evidence-class": "commentary",
+    "x-geography": "USA (Little Haiti, Miami)",
+    "x-findings": "Argues developer profit motives, rather than residents' fear of sea-level rise, primarily drive so-called climate gentrification in Little Haiti; rising costs push long-time residents out (read via page summary).",
+    "x-limitations": "Non-peer-reviewed commentary; underlying Cities paper (10.1016/j.cities.2022.104025) abstract not available, findings not reviewed.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "epa2024-ejscreen-dataverse",
+    "type": "dataset",
+    "title": "Environmental Justice Mapping and Screening Tool (EJScreen)",
+    "institution": "U.S. Environmental Protection Agency (archived copy on Harvard Dataverse)",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Harvard Dataverse",
+    "DOI": "10.7910/dvn/rlr5ax",
+    "URL": "https://doi.org/10.7910/dvn/rlr5ax",
+    "x-verified": "openalex",
+    "x-study-design": "Archived dataset (EJScreen data files)",
+    "x-evidence-class": "dataset",
+    "x-geography": "USA (block groups)",
+    "x-findings": "Harvard Dataverse hosts downloaded EJScreen data, including EJ (2-factor) and supplemental (5-factor) indexes at block-group level.",
+    "x-limitations": "Third-party archive of a withdrawn federal product; no further EPA updates.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "edgi2025-ejscreen-removal",
+    "type": "webpage",
+    "title": "EPA Removes EJScreen from Its Website",
+    "institution": "Environmental Data and Governance Initiative (EDGI)",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://envirodatagov.org/epa-removes-ejscreen-from-its-website/",
+    "x-verified": "url",
+    "x-study-design": "Website-monitoring report with Wayback Machine snapshot links",
+    "x-evidence-class": "official-report",
+    "x-geography": "USA",
+    "x-findings": "Documents that on 5 February 2025 EPA removed EJScreen and related pages (landing, tool, data download); ejscreen.epa.gov mapper domain unresolvable by 6 Feb 2025; links archived snapshots.",
+    "x-limitations": "Non-governmental monitor; describes removal, not policy rationale.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "edgi2025-cejst-removal",
+    "type": "webpage",
+    "title": "Trump Removes Access to CEJST, Our New Coalition Restores It",
+    "institution": "Environmental Data and Governance Initiative (EDGI)",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://envirodatagov.org/trump-removes-access-to-cejst-our-new-coalition-restores-it/",
+    "x-verified": "url",
+    "x-study-design": "Organisational blog post",
+    "x-evidence-class": "commentary",
+    "x-geography": "USA",
+    "x-findings": "Reports CEQ's CEJST was taken offline in late January 2025 and that EDGI/PEDP stood up an unofficial functional copy within three days; notes CEJST does not include race.",
+    "x-limitations": "Advocacy organisation source.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "pedp2025-ejscreen-reconstruction",
+    "type": "webpage",
+    "title": "EPA EJScreen — Data + Screening Tools",
+    "institution": "Public Environmental Data Partners",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://screening-tools.com/epa-ejscreen",
+    "x-verified": "url",
+    "x-study-design": "Archive/reconstruction of web tool",
+    "x-evidence-class": "dataset",
+    "x-geography": "USA",
+    "x-findings": "States public access from EPA was discontinued on 5 February 2025; offers an initial reconstruction of EJScreen v2.3, links Harvard Dataverse data and a clone of EPA GitHub repositories.",
+    "x-limitations": "Unofficial; partial functionality.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "pedp2025-cejst-reconstruction",
+    "type": "webpage",
+    "title": "Climate + Economic Justice Screening Tool — Data + Screening Tools",
+    "institution": "Public Environmental Data Partners",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://screening-tools.com/climate-economic-justice-screening-tool",
+    "x-verified": "url",
+    "x-study-design": "Archive/reconstruction of web tool",
+    "x-evidence-class": "dataset",
+    "x-geography": "USA",
+    "x-findings": "States CEJST Version 2 (released by CEQ December 2024) public access through the White House was discontinued on 22 January 2025; hosts a re-created Version 2 with code on GitHub.",
+    "x-limitations": "Unofficial copy; frozen at v2.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "atsdr2024-svi",
+    "type": "webpage",
+    "title": "Social Vulnerability Index | Place and Health - Geospatial Research, Analysis, and Services Program (GRASP)",
+    "institution": "CDC/ATSDR",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "URL": "https://www.atsdr.cdc.gov/place-health/php/svi/index.html",
+    "x-verified": "url",
+    "x-study-design": "Official tool documentation page",
+    "x-evidence-class": "official-report",
+    "x-geography": "USA",
+    "x-findings": "Current SVI uses 16 ACS 5-year variables in four themes combined into an overall measure; page carries a banner stating HHS was required by court order to restore it to its 29 January 2025 version.",
+    "x-limitations": "Page content may be modified per the court order banner; SVI is a general hazard index, not heat-specific.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "szantoi2012-miami-tree-cover",
+    "type": "article-journal",
+    "title": "Socioeconomic Factors and Urban Tree Cover Policies in a Subtropical Urban Forest",
+    "author": [
+      {
+        "family": "Szantoi",
+        "given": "Zoltan"
+      },
+      {
+        "family": "Escobedo",
+        "given": "Francisco"
+      },
+      {
+        "family": "Wagner",
+        "given": "John"
+      },
+      {
+        "family": "Rodriguez",
+        "given": "Joysee M."
+      },
+      {
+        "family": "Smith",
+        "given": "Scot"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "container-title": "GIScience &amp; Remote Sensing",
+    "DOI": "10.2747/1548-1603.49.3.428",
+    "URL": "https://doi.org/10.2747/1548-1603.49.3.428",
+    "x-verified": "crossref",
+    "x-study-design": "Remote sensing + census + field data and policy analysis of urban forest cover",
+    "x-evidence-class": "primary",
+    "x-geography": "USA (Miami-Dade County, FL)",
+    "x-findings": "Urban forest cover heterogeneous and temporally variable; non-white renters younger than 19 and older than 45 more likely to live in areas with less forest cover; uniform county-wide canopy targets ill-suited.",
+    "x-limitations": "Older imagery; local sample; association.",
+    "x-division": "environmental-justice",
+    "x-retrieved": "2026-12-10"
+  }
+]

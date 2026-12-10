@@ -1,0 +1,11 @@
+{
+  "source": "CDC PLACES: Local Data for Better Health, Census Tract Data, 2025 release",
+  "dataset_id": "cwsq-ngmh",
+  "dataset_page": "https://data.cdc.gov/500-Cities-Places/PLACES-Local-Data-for-Better-Health-Census-Tract-D/cwsq-ngmh",
+  "metadata_api": "https://data.cdc.gov/api/views/cwsq-ngmh.json",
+  "request_url": "https://data.cdc.gov/resource/cwsq-ngmh.json?countyfips=12086&measureid=CHD&$order=locationid&$limit=1",
+  "discovered_via": "https://data.cdc.gov/api/views?q=PLACES (latest tract-level release listed: 2025 release, cwsq-ngmh; GIS-friendly wide format: yjkw-uj5s)",
+  "retrieved": "2026-12-10",
+  "rows": 1,
+  "notes": "Model-based small-area estimate (multilevel regression and poststratification from BRFSS 2023/2022 + Census 2020 + ACS). Not a direct survey measurement of the tract; 'year' field = BRFSS data year (2023). CDC cautions against using the estimates for program or policy evaluation. Value is crude prevalence among adults with 95% CI."
+}

@@ -1,0 +1,27 @@
+claim_id,division,claim,source_id,location,evidence_class,confidence
+infrastructure-001,infrastructure,"Simulated concurrent heatwave and blackout exposes 68-100% of residents of Atlanta, Detroit and Phoenix to elevated heat illness risk.",stone2021-grid-failure-heat-wave,abstract,primary,low
+infrastructure-002,infrastructure,Major US blackout events increased by more than 60% over a recent 5-year reporting period (as reported by the authors).,stone2021-grid-failure-heat-wave,abstract,primary,moderate
+infrastructure-003,infrastructure,A multiday blackout during a heatwave more than doubles estimated heat mortality in three US cities (modelled).,stone2023-blackouts-mortality,abstract,primary,low
+infrastructure-004,infrastructure,Climate change is projected to increase US peak electricity demand with up to US$180 billion additional peak capacity costs by 2100.,auffhammer2017-peak-demand,abstract,primary,moderate
+infrastructure-005,infrastructure,"Reflective pavement coating lowered surface temperature 4-6 C but raised midday mean radiant temperature ~4 C (measured, Los Angeles).",middel2020-reflective-pavement-mrt,abstract,primary,moderate
+infrastructure-006,infrastructure,Cool pavements in Pacoima produced mean afternoon air temperature differences of -0.2 to -1.2 C and MRT -0.9 to -1.3 C (measured).,taha2024-pacoima-cool-pavement,abstract,primary,low
+infrastructure-007,infrastructure,Modelled reflective materials give ~0.2-0.6 C air cooling per 0.10 albedo increase and trees ~0.3 C per 0.10 canopy increase.,krayenhoff2021-cooling-hot-cities-review,abstract,systematic-review,moderate
+infrastructure-008,infrastructure,Modelled urban cooling magnitudes depend strongly on model choice and scale.,krayenhoff2021-cooling-hot-cities-review,abstract,systematic-review,high
+infrastructure-009,infrastructure,City-wide cool roofs could offset ~18% of UHI-related seasonal heat mortality in the West Midlands (modelled).,macintyre2019-cool-roofs-mortality,abstract,primary,low
+infrastructure-010,infrastructure,Cool roofs reduce simulated annual energy loads up to 14% (present) and 22% (future) in tropical/subtropical climates but increase demand in cool climates today.,bamdad2023-cool-roofs-climate-zones,abstract,primary,moderate
+infrastructure-011,infrastructure,Reflective paint and insulation reduced measured indoor temperature in Ahmedabad slum homes.,dutta2020-ahmedabad-cool-roofs,abstract,primary,low
+infrastructure-012,infrastructure,A cluster RCT of cool roofs (600 households) is under way in Burkina Faso; no results yet.,bunker2024-burkina-cool-roof-trial,abstract,primary,high
+infrastructure-013,infrastructure,Summertime overheating hours in homes without AC may increase up to 25% by mid-century (modelled).,baniassadi2019-passive-survivability,abstract,primary,low
+infrastructure-014,infrastructure,"Older public-housing residents without central AC had indoor mean 25.6 C vs 23.2 C with central AC, with disrupted sleep and raised heart rate.",williams2019-cambridge-public-housing,abstract,primary,moderate
+infrastructure-015,infrastructure,Older adults' core temperature rose meaningfully after 8 h at 31 C and 36 C but not at 26 C.,meade2024-indoor-overheating-rct,abstract,primary,moderate
+infrastructure-016,infrastructure,Electric fans do not meaningfully reduce core temperature in air temperatures above 35 C.,meade2024-fans-critical-review,abstract,systematic-review,moderate
+infrastructure-017,infrastructure,Power loss after Hurricane Irma was associated with 25% higher odds of 7-day mortality among Florida nursing-home residents.,skarha2021-irma-nursing-homes-power,abstract,primary,moderate
+infrastructure-018,infrastructure,The 2003 NYC citywide outage was associated with mortality and renal and respiratory hospitalisations.,dominianni2018-nyc-power-outages,abstract,primary,moderate
+infrastructure-019,infrastructure,"Power outages are linked to temperature-related illness, mortality and hospitalisations, especially among electricity-dependent people.",casey2020-power-outages-review,abstract,systematic-review,moderate
+infrastructure-020,infrastructure,62% of US outages lasting 8+ hours (2018-2020) co-occurred with extreme weather including anomalous heat and tropical cyclones.,do2023-power-outages-vulnerability,abstract,primary,moderate
+infrastructure-021,infrastructure,Shade at Phoenix bus stops reduced physiological equivalent temperature by 19 C on average.,dzyuban2021-phoenix-transit-heat,abstract,primary,moderate
+infrastructure-022,infrastructure,"In Austin, bus shelters did not moderate heat effects on ridership while tree canopy did slightly.",lanza2021-bus-stop-shade,abstract,primary,low
+infrastructure-023,infrastructure,Green roofs show on average ~2 C surface cooling.,knight2021-urban-greening-review,abstract,meta-analysis,moderate
+infrastructure-024,infrastructure,Green-roof cooling-load reductions average ~10% in hot-humid vs ~50% in temperate climates.,jamei2023-green-roof-energy,abstract,systematic-review,low
+infrastructure-025,infrastructure,Reliance on AC alone is unsustainable and marginalises the most vulnerable.,jay2021-lancet-cooling-strategies,abstract,systematic-review,moderate
+infrastructure-026,infrastructure,Counties with more Hispanic residents endured more severe outages in the 2021 Texas power crisis.,flores2022-texas-power-crisis,abstract,primary,moderate

@@ -1,0 +1,79 @@
+{
+ "latitude": 25.75,
+ "longitude": -80.25,
+ "generationtime_ms": 1.5139579772949219,
+ "utc_offset_seconds": -18000,
+ "timezone": "America/New_York",
+ "timezone_abbreviation": "GMT-5",
+ "elevation": 10.0,
+ "daily_units": {
+  "time": "iso8601",
+  "temperature_2m_max": "\u00b0C",
+  "temperature_2m_min": "\u00b0C",
+  "apparent_temperature_max": "\u00b0C",
+  "apparent_temperature_min": "\u00b0C"
+ },
+ "daily": {
+  "time": [
+   "2024-01-01",
+   "2024-01-02",
+   "2024-01-03",
+   "2024-01-04",
+   "2024-01-05",
+   "2024-01-06",
+   "2024-01-07",
+   "2024-01-08",
+   "2024-01-09",
+   "2024-01-10"
+  ],
+  "temperature_2m_max": [
+   21.4,
+   21.0,
+   21.8,
+   24.3,
+   23.3,
+   25.3,
+   22.6,
+   23.3,
+   25.8,
+   23.5
+  ],
+  "temperature_2m_min": [
+   14.1,
+   14.9,
+   15.1,
+   18.2,
+   18.7,
+   22.3,
+   19.1,
+   19.2,
+   23.0,
+   19.1
+  ],
+  "apparent_temperature_max": [
+   22.1,
+   19.6,
+   20.5,
+   25.9,
+   23.7,
+   26.9,
+   25.8,
+   23.2,
+   26.1,
+   23.9
+  ],
+  "apparent_temperature_min": [
+   13.6,
+   13.3,
+   14.0,
+   17.7,
+   17.6,
+   22.6,
+   17.7,
+   17.8,
+   21.7,
+   19.1
+  ]
+ },
+ "_note": "trimmed to first 10 days by miami_era5_cmip6.py"
+}

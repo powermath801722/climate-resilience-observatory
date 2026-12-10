@@ -1,0 +1,1590 @@
+[
+ {
+  "id": "ipcc2023-wg2-ch1",
+  "type": "article-journal",
+  "title": "Point of Departure and Key Concepts",
+  "institution": "Intergovernmental Panel on Climate Change (IPCC)",
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "Climate Change 2022 – Impacts, Adaptation and Vulnerability",
+  "DOI": "10.1017/9781009325844.003",
+  "URL": "https://doi.org/10.1017/9781009325844.003",
+  "x-study-design": "IPCC AR6 WGII Chapter 1 (assessment)",
+  "x-evidence-class": "assessment",
+  "x-geography": "Global",
+  "x-findings": "Risk defined as potential for adverse consequences; from a risk perspective, mitigation reduces hazards while adaptation and development reduce exposure and vulnerability; vulnerability is a component of risk; resilience may be process or outcome including capacity for transformation; risks cascade and compound so total risk can differ from the sum of individual risks (high confidence); responses themselves can create risk.",
+  "x-limitations": "Assessment chapter; only the chapter summary (OpenAlex abstract) was read.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "ipcc2023-wg2-glossary",
+  "type": "article-journal",
+  "title": "Glossary",
+  "institution": "Intergovernmental Panel on Climate Change (IPCC)",
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "Climate Change 2022 – Impacts, Adaptation and Vulnerability",
+  "DOI": "10.1017/9781009325844.029",
+  "URL": "https://doi.org/10.1017/9781009325844.029",
+  "x-study-design": "IPCC AR6 WGII Annex II Glossary",
+  "x-evidence-class": "assessment",
+  "x-geography": "Global",
+  "x-findings": "Findings not reviewed: glossary text not retrieved (no abstract; www.ipcc.ch blocked). Cited as the canonical source for definitions of hazard, exposure, vulnerability, sensitivity, adaptive capacity and resilience.",
+  "x-limitations": "Definitions should be checked against the glossary text before being quoted in the app.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "ipcc2023-wg1-ch11",
+  "type": "article-journal",
+  "title": "Weather and Climate Extreme Events in a Changing Climate",
+  "institution": "Intergovernmental Panel on Climate Change (IPCC)",
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "Climate Change 2021 – The Physical Science Basis",
+  "DOI": "10.1017/9781009157896.013",
+  "URL": "https://doi.org/10.1017/9781009157896.013",
+  "x-study-design": "IPCC AR6 WGI Chapter 11 (assessment)",
+  "x-evidence-class": "assessment",
+  "x-geography": "Global land regions",
+  "x-findings": "Assesses observed, attributed and projected changes in weather and climate extremes, including temperature extremes, tropical cyclones and compound (multivariate and concurrent) events, by global warming level.",
+  "x-limitations": "Only the chapter summary was read; specific confidence statements not reviewed.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "ruane2022-cid",
+  "type": "article-journal",
+  "title": "The Climatic Impact‐Driver Framework for Assessment of Risk‐Relevant Climate Information",
+  "author": [
+   {
+    "family": "Ruane",
+    "given": "Alex C."
+   },
+   {
+    "family": "Vautard",
+    "given": "Robert"
+   },
+   {
+    "family": "Ranasinghe",
+    "given": "Roshanka"
+   },
+   {
+    "family": "Sillmann",
+    "given": "Jana"
+   },
+   {
+    "family": "Coppola",
+    "given": "Erika"
+   },
+   {
+    "family": "Arnell",
+    "given": "Nigel"
+   },
+   {
+    "family": "Cruz",
+    "given": "Faye Abigail"
+   },
+   {
+    "family": "Dessai",
+    "given": "Suraje"
+   },
+   {
+    "family": "Iles",
+    "given": "Carley E."
+   },
+   {
+    "family": "Islam",
+    "given": "A. K. M. Saiful"
+   },
+   {
+    "family": "Jones",
+    "given": "Richard G."
+   },
+   {
+    "family": "Rahimi",
+    "given": "Mohammad"
+   },
+   {
+    "family": "Carrascal",
+    "given": "Daniel Ruiz"
+   },
+   {
+    "family": "Seneviratne",
+    "given": "Sonia I."
+   },
+   {
+    "family": "Servonnat",
+    "given": "Jérôme"
+   },
+   {
+    "family": "Sörensson",
+    "given": "Anna A."
+   },
+   {
+    "family": "Sylla",
+    "given": "Mouhamadou Bamba"
+   },
+   {
+    "family": "Tebaldi",
+    "given": "Claudia"
+   },
+   {
+    "family": "Wang",
+    "given": "Wen"
+   },
+   {
+    "family": "Zaaboul",
+    "given": "Rashyd"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "container-title": "Earth's Future",
+  "DOI": "10.1029/2022ef002803",
+  "URL": "https://doi.org/10.1029/2022ef002803",
+  "x-study-design": "conceptual framework paper (IPCC AR6 WGI climatic impact-drivers)",
+  "x-evidence-class": "assessment",
+  "x-geography": "Global",
+  "x-findings": "Defines climatic impact-drivers (CIDs) as physical climate conditions affecting society or ecosystems, neutral as to harm; 7 CID types and 33 categories (incl. heat and cold, coastal) to link physical climate information to risk assessment.",
+  "x-limitations": "Findings beyond the abstract not reviewed.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "simpson2021-complexrisk",
+  "type": "article-journal",
+  "title": "A framework for complex climate change risk assessment",
+  "author": [
+   {
+    "family": "Simpson",
+    "given": "Nicholas P."
+   },
+   {
+    "family": "Mach",
+    "given": "Katharine J."
+   },
+   {
+    "family": "Constable",
+    "given": "Andrew"
+   },
+   {
+    "family": "Hess",
+    "given": "Jeremy"
+   },
+   {
+    "family": "Hogarth",
+    "given": "Ryan"
+   },
+   {
+    "family": "Howden",
+    "given": "Mark"
+   },
+   {
+    "family": "Lawrence",
+    "given": "Judy"
+   },
+   {
+    "family": "Lempert",
+    "given": "Robert J."
+   },
+   {
+    "family": "Muccione",
+    "given": "Veruska"
+   },
+   {
+    "family": "Mackey",
+    "given": "Brendan"
+   },
+   {
+    "family": "New",
+    "given": "Mark G."
+   },
+   {
+    "family": "O'Neill",
+    "given": "Brian"
+   },
+   {
+    "family": "Otto",
+    "given": "Friederike"
+   },
+   {
+    "family": "Pörtner",
+    "given": "Hans-O."
+   },
+   {
+    "family": "Reisinger",
+    "given": "Andy"
+   },
+   {
+    "family": "Roberts",
+    "given": "Debra"
+   },
+   {
+    "family": "Schmidt",
+    "given": "Daniela N."
+   },
+   {
+    "family": "Seneviratne",
+    "given": "Sonia"
+   },
+   {
+    "family": "Strongin",
+    "given": "Steven"
+   },
+   {
+    "family": "van Aalst",
+    "given": "Maarten"
+   },
+   {
+    "family": "Totin",
+    "given": "Edmond"
+   },
+   {
+    "family": "Trisos",
+    "given": "Christopher H."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "One Earth",
+  "DOI": "10.1016/j.oneear.2021.03.005",
+  "URL": "https://doi.org/10.1016/j.oneear.2021.03.005",
+  "x-study-design": "perspective / conceptual framework",
+  "x-evidence-class": "commentary",
+  "x-geography": "Global",
+  "x-findings": "Proposes three categories of increasingly complex climate risk focusing on interactions among multiple drivers and among multiple risks, recognising that risk can arise from responses to climate change as well as impacts.",
+  "x-limitations": "Conceptual; no empirical test. Findings beyond the abstract not reviewed.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "zscheischler2018-compound",
+  "type": "article-journal",
+  "title": "Future climate risk from compound events",
+  "author": [
+   {
+    "family": "Zscheischler",
+    "given": "Jakob"
+   },
+   {
+    "family": "Westra",
+    "given": "Seth"
+   },
+   {
+    "family": "van den Hurk",
+    "given": "Bart J. J. M."
+   },
+   {
+    "family": "Seneviratne",
+    "given": "Sonia I."
+   },
+   {
+    "family": "Ward",
+    "given": "Philip J."
+   },
+   {
+    "family": "Pitman",
+    "given": "Andy"
+   },
+   {
+    "family": "AghaKouchak",
+    "given": "Amir"
+   },
+   {
+    "family": "Bresch",
+    "given": "David N."
+   },
+   {
+    "family": "Leonard",
+    "given": "Michael"
+   },
+   {
+    "family": "Wahl",
+    "given": "Thomas"
+   },
+   {
+    "family": "Zhang",
+    "given": "Xuebin"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "container-title": "Nature Climate Change",
+  "DOI": "10.1038/s41558-018-0156-3",
+  "URL": "https://doi.org/10.1038/s41558-018-0156-3",
+  "x-study-design": "perspective",
+  "x-evidence-class": "commentary",
+  "x-geography": "Global",
+  "x-findings": "Abstract not available via OpenAlex/Crossref/Europe PMC; findings not reviewed - cited only for the concept named in its title.",
+  "x-limitations": "Not reviewed.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "zscheischler2020-typology",
+  "type": "article-journal",
+  "title": "A typology of compound weather and climate events",
+  "author": [
+   {
+    "family": "Zscheischler",
+    "given": "Jakob"
+   },
+   {
+    "family": "Martius",
+    "given": "Olivia"
+   },
+   {
+    "family": "Westra",
+    "given": "Seth"
+   },
+   {
+    "family": "Bevacqua",
+    "given": "Emanuele"
+   },
+   {
+    "family": "Raymond",
+    "given": "Colin"
+   },
+   {
+    "family": "Horton",
+    "given": "Radley M."
+   },
+   {
+    "family": "van den Hurk",
+    "given": "Bart"
+   },
+   {
+    "family": "AghaKouchak",
+    "given": "Amir"
+   },
+   {
+    "family": "Jézéquel",
+    "given": "Aglaé"
+   },
+   {
+    "family": "Mahecha",
+    "given": "Miguel D."
+   },
+   {
+    "family": "Maraun",
+    "given": "Douglas"
+   },
+   {
+    "family": "Ramos",
+    "given": "Alexandre M."
+   },
+   {
+    "family": "Ridder",
+    "given": "Nina N."
+   },
+   {
+    "family": "Thiery",
+    "given": "Wim"
+   },
+   {
+    "family": "Vignotto",
+    "given": "Edoardo"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "Nature Reviews Earth & Environment",
+  "DOI": "10.1038/s43017-020-0060-z",
+  "URL": "https://doi.org/10.1038/s43017-020-0060-z",
+  "x-study-design": "review / typology",
+  "x-evidence-class": "assessment",
+  "x-geography": "Global",
+  "x-findings": "Abstract not available via OpenAlex/Crossref/Europe PMC; findings not reviewed - cited only for the concept named in its title.",
+  "x-limitations": "Not reviewed.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "stone2023-blackouts",
+  "type": "article-journal",
+  "title": "How Blackouts during Heat Waves Amplify Mortality and Morbidity Risk",
+  "author": [
+   {
+    "family": "Stone",
+    "given": "Brian"
+   },
+   {
+    "family": "Gronlund",
+    "given": "Carina J."
+   },
+   {
+    "family": "Mallen",
+    "given": "Evan"
+   },
+   {
+    "family": "Hondula",
+    "given": "David"
+   },
+   {
+    "family": "O’Neill",
+    "given": "Marie S."
+   },
+   {
+    "family": "Rajput",
+    "given": "Mayuri"
+   },
+   {
+    "family": "Grijalva",
+    "given": "Santiago"
+   },
+   {
+    "family": "Lanza",
+    "given": "Kevin"
+   },
+   {
+    "family": "Harlan",
+    "given": "Sharon"
+   },
+   {
+    "family": "Larsen",
+    "given": "Larissa"
+   },
+   {
+    "family": "Augenbroe",
+    "given": "Godfried"
+   },
+   {
+    "family": "Krayenhoff",
+    "given": "E. Scott"
+   },
+   {
+    "family": "Broadbent",
+    "given": "Ashley"
+   },
+   {
+    "family": "Georgescu",
+    "given": "Matei"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "Environmental Science & Technology",
+  "DOI": "10.1021/acs.est.2c09588",
+  "URL": "https://doi.org/10.1021/acs.est.2c09588",
+  "x-study-design": "simulation / health impact modelling of compound heat wave + grid failure",
+  "x-evidence-class": "primary",
+  "x-geography": "Atlanta, Detroit, Phoenix, USA",
+  "x-findings": "A multiday blackout concurrent with a heat wave more than doubled estimated heat-related mortality across three cities and would require medical attention for 3% (Atlanta) to >50% (Phoenix) of the population; individually experienced temperature modelled including indoor exposure; supports grid resilience, tree canopy and high-albedo roofs.",
+  "x-limitations": "Modelled scenario, not observed outcomes; relies on exposure-response functions and building simulations; humid subtropical city not included.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "dosa2020-irma",
+  "type": "article-journal",
+  "title": "Association Between Exposure to Hurricane Irma and Mortality and Hospitalization in Florida Nursing Home Residents",
+  "author": [
+   {
+    "family": "Dosa",
+    "given": "David M."
+   },
+   {
+    "family": "Skarha",
+    "given": "Julianne"
+   },
+   {
+    "family": "Peterson",
+    "given": "Lindsay J."
+   },
+   {
+    "family": "Jester",
+    "given": "Dylan J."
+   },
+   {
+    "family": "Sakib",
+    "given": "Nazmus"
+   },
+   {
+    "family": "Ogarek",
+    "given": "Jessica"
+   },
+   {
+    "family": "Thomas",
+    "given": "Kali S."
+   },
+   {
+    "family": "Andel",
+    "given": "Ross"
+   },
+   {
+    "family": "Hyer",
+    "given": "Kathryn"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "JAMA Network Open",
+  "DOI": "10.1001/jamanetworkopen.2020.19460",
+  "URL": "https://doi.org/10.1001/jamanetworkopen.2020.19460",
+  "x-study-design": "retrospective cohort with historical control (2015)",
+  "x-evidence-class": "primary",
+  "x-geography": "Florida nursing homes (640 facilities), 2017",
+  "x-findings": "Hurricane Irma exposure associated with 262 additional deaths at 30 days and 433 at 90 days vs 2015; mortality OR 1.12 (30d), 1.07 (90d); hospitalization OR 1.09 (30d); disaster deaths may be underreported.",
+  "x-limitations": "Historical comparison year may differ in unmeasured ways; mechanism (heat, outage, evacuation) not isolated here.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "skarha2021-poweroutage",
+  "type": "article-journal",
+  "title": "Association of Power Outage With Mortality and Hospitalizations Among Florida Nursing Home Residents After Hurricane Irma",
+  "author": [
+   {
+    "family": "Skarha",
+    "given": "Julianne"
+   },
+   {
+    "family": "Gordon",
+    "given": "Lily"
+   },
+   {
+    "family": "Sakib",
+    "given": "Nazmus"
+   },
+   {
+    "family": "June",
+    "given": "Joseph"
+   },
+   {
+    "family": "Jester",
+    "given": "Dylan J."
+   },
+   {
+    "family": "Peterson",
+    "given": "Lindsay J."
+   },
+   {
+    "family": "Andel",
+    "given": "Ross"
+   },
+   {
+    "family": "Dosa",
+    "given": "David M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "JAMA Health Forum",
+  "DOI": "10.1001/jamahealthforum.2021.3900",
+  "URL": "https://doi.org/10.1001/jamahealthforum.2021.3900",
+  "x-study-design": "retrospective cohort (Medicare claims + state power-status surveys)",
+  "x-evidence-class": "primary",
+  "x-geography": "Florida nursing homes, Hurricane Irma 2017",
+  "x-findings": "Post-storm power loss associated with higher mortality at 7 days (OR 1.25, 95% CI 1.05-1.48) and 30 days (OR 1.12); hospitalization increased only among residents 65-74; facilities with and without outage were similar in size, star rating and ownership.",
+  "x-limitations": "Excludes evacuated residents (19.6%); outage status self-reported via surveys; indoor temperature not measured; residual confounding possible.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "issa2018-irma",
+  "type": "article-journal",
+  "title": "Deaths Related to Hurricane Irma — Florida, Georgia, and North Carolina, September 4–October 10, 2017",
+  "author": [
+   {
+    "family": "Issa",
+    "given": "Anindita"
+   },
+   {
+    "family": "Ramadugu",
+    "given": "Kirtana"
+   },
+   {
+    "family": "Mulay",
+    "given": "Prakash"
+   },
+   {
+    "family": "Hamilton",
+    "given": "Janet"
+   },
+   {
+    "family": "Siegel",
+    "given": "Vivi"
+   },
+   {
+    "family": "Harrison",
+    "given": "Chris"
+   },
+   {
+    "family": "Campbell",
+    "given": "Christine Mullarkey"
+   },
+   {
+    "family": "Blackmore",
+    "given": "Carina"
+   },
+   {
+    "family": "Bayleyegn",
+    "given": "Tesfaye"
+   },
+   {
+    "family": "Boehmer",
+    "given": "Tegan"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "container-title": "MMWR. Morbidity and Mortality Weekly Report",
+  "DOI": "10.15585/mmwr.mm6730a5",
+  "URL": "https://doi.org/10.15585/mmwr.mm6730a5",
+  "x-study-design": "disaster mortality surveillance (descriptive)",
+  "x-evidence-class": "official-report",
+  "x-geography": "Florida, Georgia, North Carolina, 2017",
+  "x-findings": "Most common circumstances of Irma-related death were exacerbation of existing medical conditions and power outage; subcategories of heat-related and oxygen-dependent deaths in which power outage contributed; 6.7 million Florida customers lost power.",
+  "x-limitations": "Descriptive; relies on death certificate/media-based identification; overlapping categories.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "hutton2020-emergencypower",
+  "type": "article-journal",
+  "title": "Challenges in Upgrading Emergency Power in Florida Nursing Homes following Hurricane Irma",
+  "author": [
+   {
+    "family": "Hutton",
+    "given": "Nicole S."
+   },
+   {
+    "family": "Allen",
+    "given": "Michael J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "Weather, Climate, and Society",
+  "DOI": "10.1175/wcas-d-19-0064.1",
+  "URL": "https://doi.org/10.1175/wcas-d-19-0064.1",
+  "x-study-design": "qualitative case study (12 nursing homes)",
+  "x-evidence-class": "primary",
+  "x-geography": "Florida, post-Irma",
+  "x-findings": "Implementation of new emergency-power rules after Irma was inconsistent across nursing homes and counties; facilities without prior life-safety violations complied first; inter-agency connections facilitated compliance.",
+  "x-limitations": "Small qualitative sample; measures compliance process not health outcomes.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "mcbrien2026-poweroutage",
+  "type": "article-journal",
+  "title": "The association between power outages and cardiovascular and respiratory hospitalizations among US Medicare beneficiaries in 2018: A case-crossover study",
+  "author": [
+   {
+    "family": "McBrien",
+    "given": "Heather"
+   },
+   {
+    "family": "Mork",
+    "given": "Daniel"
+   },
+   {
+    "family": "Do",
+    "given": "Vivian"
+   },
+   {
+    "family": "Kioumourtzoglou",
+    "given": "Marianthi-Anna"
+   },
+   {
+    "family": "Casey",
+    "given": "Joan A."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "container-title": "PLOS Medicine",
+  "DOI": "10.1371/journal.pmed.1004923",
+  "URL": "https://doi.org/10.1371/journal.pmed.1004923",
+  "x-study-design": "case-crossover with conditional Poisson; national outage dataset + Medicare",
+  "x-evidence-class": "primary",
+  "x-geography": "USA counties, 2018, adults 65+",
+  "x-findings": "County-days with >=1% customers in 8+ hour outages associated with CVD hospitalizations (RR 1.02 the day after) and respiratory hospitalizations (RR 1.03 same day), controlling for temperature, precipitation, wind.",
+  "x-limitations": "County-level outage exposure; single year; fee-for-service Medicare only.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "raymond2020-humidheat",
+  "type": "article-journal",
+  "title": "The emergence of heat and humidity too severe for human tolerance",
+  "author": [
+   {
+    "family": "Raymond",
+    "given": "Colin"
+   },
+   {
+    "family": "Matthews",
+    "given": "Tom"
+   },
+   {
+    "family": "Horton",
+    "given": "Radley M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "Science Advances",
+  "DOI": "10.1126/sciadv.aaw1838",
+  "URL": "https://doi.org/10.1126/sciadv.aaw1838",
+  "x-study-design": "observational climatology (station data, reanalysis)",
+  "x-evidence-class": "primary",
+  "x-geography": "Global (coastal subtropics highlighted)",
+  "x-findings": "Some coastal subtropical stations have already reported wet-bulb temperature of 35 C; extreme humid heat more than doubled in frequency since 1979; extreme humid heat is highly localised and underestimated in reanalysis products.",
+  "x-limitations": "Station data quality issues; 35 C TW is a theoretical upper limit - harm occurs at much lower values; later physiology work suggests lower limits.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "wdowinski2016-miamibeach",
+  "type": "article-journal",
+  "title": "Increasing flooding hazard in coastal communities due to rising sea level: Case study of Miami Beach, Florida",
+  "author": [
+   {
+    "family": "Wdowinski",
+    "given": "Shimon"
+   },
+   {
+    "family": "Bray",
+    "given": "Ronald"
+   },
+   {
+    "family": "Kirtman",
+    "given": "Ben P."
+   },
+   {
+    "family": "Wu",
+    "given": "Zhaohua"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "container-title": "Ocean & Coastal Management",
+  "DOI": "10.1016/j.ocecoaman.2016.03.002",
+  "URL": "https://doi.org/10.1016/j.ocecoaman.2016.03.002",
+  "x-study-design": "observational case study (per title)",
+  "x-evidence-class": "primary",
+  "x-geography": "Miami Beach, Florida",
+  "x-findings": "Abstract not available via OpenAlex/Crossref/Europe PMC; findings not reviewed - cited only for the concept named in its title.",
+  "x-limitations": "Not reviewed.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "moftakhari2017-nuisance",
+  "type": "article-journal",
+  "title": "Cumulative hazard: The case of nuisance flooding",
+  "author": [
+   {
+    "family": "Moftakhari",
+    "given": "Hamed R."
+   },
+   {
+    "family": "AghaKouchak",
+    "given": "Amir"
+   },
+   {
+    "family": "Sanders",
+    "given": "Brett F."
+   },
+   {
+    "family": "Matthew",
+    "given": "Richard A."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "container-title": "Earth's Future",
+  "DOI": "10.1002/2016ef000494",
+  "URL": "https://doi.org/10.1002/2016ef000494",
+  "x-study-design": "statistical analysis of tide-gauge exceedances and property exposure",
+  "x-evidence-class": "primary",
+  "x-geography": "US coastal cities incl. Miami",
+  "x-findings": "With sea-level rise, frequent nuisance flooding could produce cumulative property-value exposure comparable to or larger than rare extreme floods; proposes a Cumulative Hazard Index; Miami among cities where nuisance-flood impacts need prioritisation.",
+  "x-limitations": "Property exposure, not health; projection-dependent.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "jane2020-compoundflood",
+  "type": "article-journal",
+  "title": "Multivariate statistical modelling of the drivers of compound flood events in south Florida",
+  "author": [
+   {
+    "family": "Jane",
+    "given": "Robert"
+   },
+   {
+    "family": "Cadavid",
+    "given": "Luis"
+   },
+   {
+    "family": "Obeysekera",
+    "given": "Jayantha"
+   },
+   {
+    "family": "Wahl",
+    "given": "Thomas"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "Natural Hazards and Earth System Sciences",
+  "DOI": "10.5194/nhess-20-2681-2020",
+  "URL": "https://doi.org/10.5194/nhess-20-2681-2020",
+  "x-study-design": "multivariate statistical (copula) analysis",
+  "x-evidence-class": "primary",
+  "x-geography": "Miami-Dade County, Florida",
+  "x-findings": "Rainfall, ocean-side water level and groundwater level show dependence relevant to compound flooding; design assumptions are highly sensitive to the sea-level rise projection used; vine copula and Heffernan-Tawn models outperform standard copulas.",
+  "x-limitations": "Hydrological; no heat or health component; three locations.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "cutter2003-sovi",
+  "type": "article-journal",
+  "title": "Social Vulnerability to Environmental Hazards",
+  "author": [
+   {
+    "family": "Cutter",
+    "given": "Susan L."
+   },
+   {
+    "family": "Boruff",
+    "given": "Bryan J."
+   },
+   {
+    "family": "Shirley",
+    "given": "W. Lynn"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2003
+    ]
+   ]
+  },
+  "container-title": "Social Science Quarterly",
+  "DOI": "10.1111/1540-6237.8402002",
+  "URL": "https://doi.org/10.1111/1540-6237.8402002",
+  "x-study-design": "index construction (factor analysis, 42 variables)",
+  "x-evidence-class": "primary",
+  "x-geography": "US counties (1990 data)",
+  "x-findings": "Social Vulnerability Index (SoVI): 42 variables reduced to 11 factors explaining ~76% of variance, summed additively; vulnerable counties clustered in eastern metros, south Texas, Mississippi Delta; drivers differ by county.",
+  "x-limitations": "Index weights and variable choice are analyst decisions; county-level; not validated against outcomes in this paper.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "cutter2008-drop",
+  "type": "article-journal",
+  "title": "A place-based model for understanding community resilience to natural disasters",
+  "author": [
+   {
+    "family": "Cutter",
+    "given": "Susan L."
+   },
+   {
+    "family": "Barnes",
+    "given": "Lindsey"
+   },
+   {
+    "family": "Berry",
+    "given": "Melissa"
+   },
+   {
+    "family": "Burton",
+    "given": "Christopher"
+   },
+   {
+    "family": "Evans",
+    "given": "Elijah"
+   },
+   {
+    "family": "Tate",
+    "given": "Eric"
+   },
+   {
+    "family": "Webb",
+    "given": "Jennifer"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2008
+    ]
+   ]
+  },
+  "container-title": "Global Environmental Change",
+  "DOI": "10.1016/j.gloenvcha.2008.07.013",
+  "URL": "https://doi.org/10.1016/j.gloenvcha.2008.07.013",
+  "x-study-design": "conceptual model (per title)",
+  "x-evidence-class": "commentary",
+  "x-geography": "General",
+  "x-findings": "Abstract not available via OpenAlex/Crossref/Europe PMC; findings not reviewed - cited only for the concept named in its title.",
+  "x-limitations": "Not reviewed.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "tate2012-sovi",
+  "type": "article-journal",
+  "title": "Social vulnerability indices: a comparative assessment using uncertainty and sensitivity analysis",
+  "author": [
+   {
+    "family": "Tate",
+    "given": "Eric"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "container-title": "Natural Hazards",
+  "DOI": "10.1007/s11069-012-0152-2",
+  "URL": "https://doi.org/10.1007/s11069-012-0152-2",
+  "x-study-design": "uncertainty and sensitivity analysis of index construction (per title)",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "General",
+  "x-findings": "Abstract not available via OpenAlex/Crossref/Europe PMC; findings not reviewed - cited only for the concept named in its title.",
+  "x-limitations": "Not reviewed.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "rufat2019-validity",
+  "type": "article-journal",
+  "title": "How Valid Are Social Vulnerability Models?",
+  "author": [
+   {
+    "family": "Rufat",
+    "given": "Samuel"
+   },
+   {
+    "family": "Tate",
+    "given": "Eric"
+   },
+   {
+    "family": "Emrich",
+    "given": "Christopher T."
+   },
+   {
+    "family": "Antolini",
+    "given": "Federico"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": "Annals of the American Association of Geographers",
+  "DOI": "10.1080/24694452.2018.1535887",
+  "URL": "https://doi.org/10.1080/24694452.2018.1535887",
+  "x-study-design": "construct validation using Hurricane Sandy outcomes; spatial regression",
+  "x-evidence-class": "primary",
+  "x-geography": "New York/New Jersey area, USA",
+  "x-findings": "Social vulnerability indexes best explained housing assistance applicants but poorly explained property loss; access/functional needs, age, transportation and housing pillars most explanatory; weighted/profile models outperformed prevailing indexes.",
+  "x-limitations": "Single event; outcomes are administrative proxies; not heat-specific.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "beccari2016-indicators",
+  "type": "article-journal",
+  "title": "A Comparative Analysis of Disaster Risk, Vulnerability and Resilience Composite Indicators",
+  "author": [
+   {
+    "family": "Beccari",
+    "given": "Benjamin"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "container-title": "PLoS Currents",
+  "DOI": "10.1371/currents.dis.453df025e34b682e9737f95070f9b970",
+  "URL": "https://doi.org/10.1371/currents.dis.453df025e34b682e9737f95070f9b970",
+  "x-study-design": "systematic comparative review of 106 composite indicator methodologies",
+  "x-evidence-class": "systematic-review",
+  "x-geography": "Global",
+  "x-findings": "Most indices used expert-chosen variables from existing statistics combined by equal-weight addition; variables measuring mitigation/preparedness were on average 12%; only 19% of methodologies performed any sensitivity or uncertainty analysis, and only one comprehensively.",
+  "x-limitations": "Review of methods, not of predictive validity.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "reid2009-hvi",
+  "type": "article-journal",
+  "title": "Mapping Community Determinants of Heat Vulnerability",
+  "author": [
+   {
+    "family": "Reid",
+    "given": "Colleen E."
+   },
+   {
+    "family": "O’Neill",
+    "given": "Marie S."
+   },
+   {
+    "family": "Gronlund",
+    "given": "Carina J."
+   },
+   {
+    "family": "Brines",
+    "given": "Shannon J."
+   },
+   {
+    "family": "Brown",
+    "given": "Daniel G."
+   },
+   {
+    "family": "Diez-Roux",
+    "given": "Ana V."
+   },
+   {
+    "family": "Schwartz",
+    "given": "Joel"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2009
+    ]
+   ]
+  },
+  "container-title": "Environmental Health Perspectives",
+  "DOI": "10.1289/ehp.0900683",
+  "URL": "https://doi.org/10.1289/ehp.0900683",
+  "x-study-design": "index construction (factor analysis of 10 variables, 39,794 tracts)",
+  "x-evidence-class": "primary",
+  "x-geography": "USA census tracts",
+  "x-findings": "Heat vulnerability index from 4 factors (social/environmental, social isolation, AC prevalence, elderly/diabetes); higher vulnerability in Northeast and Pacific Coast, lowest in Southeast; inner cities most vulnerable.",
+  "x-limitations": "Not validated against health outcomes in this paper (authors call for validation); AC data coarse; equal additive weighting.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "bao2015-hvi",
+  "type": "article-journal",
+  "title": "The Construction and Validation of the Heat Vulnerability Index, a Review",
+  "author": [
+   {
+    "family": "Bao",
+    "given": "Junzhe"
+   },
+   {
+    "family": "Li",
+    "given": "Xudong"
+   },
+   {
+    "family": "Yu",
+    "given": "Chuanhua"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "container-title": "International Journal of Environmental Research and Public Health",
+  "DOI": "10.3390/ijerph120707220",
+  "URL": "https://doi.org/10.3390/ijerph120707220",
+  "x-study-design": "review of 15 heat vulnerability index studies",
+  "x-evidence-class": "assessment",
+  "x-geography": "Global",
+  "x-findings": "HVIs useful for targeting interventions; heat-related health outcomes can be used to validate and optimise HVIs; indicator selection and weighting need more research.",
+  "x-limitations": "Small non-systematic review.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "zuzak2022-nri",
+  "type": "article-journal",
+  "title": "The national risk index: establishing a nationwide baseline for natural hazard risk in the US",
+  "author": [
+   {
+    "family": "Zuzak",
+    "given": "Casey"
+   },
+   {
+    "family": "Mowrer",
+    "given": "Matthew"
+   },
+   {
+    "family": "Goodenough",
+    "given": "Emily"
+   },
+   {
+    "family": "Burns",
+    "given": "Jordan"
+   },
+   {
+    "family": "Ranalli",
+    "given": "Nicholas"
+   },
+   {
+    "family": "Rozelle",
+    "given": "Jesse"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "container-title": "Natural Hazards",
+  "DOI": "10.1007/s11069-022-05474-w",
+  "URL": "https://doi.org/10.1007/s11069-022-05474-w",
+  "x-study-design": "index methodology description (FEMA National Risk Index)",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "USA (tracts and counties)",
+  "x-findings": "NRI multiplies exposure, annualized frequency and historic loss ratio to estimate expected annual loss (EAL) for 18 hazards, then combines EAL with Social Vulnerability and Community Resilience scores into relative Risk Index scores for every tract and county; geoprocessing reconciles datasets with different spatial/temporal resolution.",
+  "x-limitations": "Authored by the index developers; relative (not absolute) measure; heat-wave-specific component details not in abstract.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "chakraborty2024-nri",
+  "type": "article-journal",
+  "title": "Racial/ethnic disparities in the distribution of heatwave frequency and expected economic losses in the US",
+  "author": [
+   {
+    "family": "Chakraborty",
+    "given": "Jayajit"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "Scientific Reports",
+  "DOI": "10.1038/s41598-024-67760-w",
+  "URL": "https://doi.org/10.1038/s41598-024-67760-w",
+  "x-study-design": "cross-sectional spatial regression using NRI heat wave tract data + ACS",
+  "x-evidence-class": "primary",
+  "x-geography": "Contiguous USA census tracts",
+  "x-findings": "Hispanic and American Indian shares associated with greater NRI annualized heatwave frequency and expected annual heatwave loss after controlling for spatial clustering and climate zone; all minority groups overrepresented in highest-loss tracts.",
+  "x-limitations": "Uses NRI modelled hazard/loss, not observed health outcomes; ecological tract-level associations.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "meng2025-helene",
+  "type": "article-journal",
+  "title": "Beyond wind and rainfall: insights into Hurricane Helene fatalities with the National Risk Index",
+  "author": [
+   {
+    "family": "Meng",
+    "given": "Sisi"
+   },
+   {
+    "family": "Wang",
+    "given": "Wenzhuo"
+   },
+   {
+    "family": "Zhang",
+    "given": "Kai"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "container-title": "npj Natural Hazards",
+  "DOI": "10.1038/s44304-025-00094-3",
+  "URL": "https://doi.org/10.1038/s44304-025-00094-3",
+  "x-study-design": "county-level regression of hurricane fatalities",
+  "x-evidence-class": "primary",
+  "x-geography": "Southeastern USA, Hurricane Helene 2024",
+  "x-findings": "NRI (EAL, social vulnerability, community resilience) was a strong and consistent predictor of county Helene fatalities beyond wind and rainfall.",
+  "x-limitations": "Single event; county-level; not heat.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "vanderbles2019-uncertainty",
+  "type": "article-journal",
+  "title": "Communicating uncertainty about facts, numbers and science",
+  "author": [
+   {
+    "family": "van der Bles",
+    "given": "Anne Marthe"
+   },
+   {
+    "family": "van der Linden",
+    "given": "Sander"
+   },
+   {
+    "family": "Freeman",
+    "given": "Alexandra L. J."
+   },
+   {
+    "family": "Mitchell",
+    "given": "James"
+   },
+   {
+    "family": "Galvao",
+    "given": "Ana B."
+   },
+   {
+    "family": "Zaval",
+    "given": "Lisa"
+   },
+   {
+    "family": "Spiegelhalter",
+    "given": "David J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": "Royal Society Open Science",
+  "DOI": "10.1098/rsos.181870",
+  "URL": "https://doi.org/10.1098/rsos.181870",
+  "x-study-design": "interdisciplinary review and framework",
+  "x-evidence-class": "assessment",
+  "x-geography": "General",
+  "x-findings": "Framework for communicating epistemic uncertainty: objects (facts, numbers, science), direct vs indirect (evidence quality) uncertainty, nine expressions of direct uncertainty; limited evidence suggests communicating uncertainty does not necessarily affect audiences negatively.",
+  "x-limitations": "Evidence base on effects is limited.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "vanderbles2020-trust",
+  "type": "article-journal",
+  "title": "The effects of communicating uncertainty on public trust in facts and numbers",
+  "author": [
+   {
+    "family": "van der Bles",
+    "given": "Anne Marthe"
+   },
+   {
+    "family": "van der Linden",
+    "given": "Sander"
+   },
+   {
+    "family": "Freeman",
+    "given": "Alexandra L. J."
+   },
+   {
+    "family": "Spiegelhalter",
+    "given": "David J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "Proceedings of the National Academy of Sciences",
+  "DOI": "10.1073/pnas.1913678117",
+  "URL": "https://doi.org/10.1073/pnas.1913678117",
+  "x-study-design": "five experiments incl. preregistered replication and BBC field experiment (n=5,780)",
+  "x-evidence-class": "primary",
+  "x-geography": "UK",
+  "x-findings": "Communicating numeric uncertainty about facts produced only a small decrease in trust in numbers and source; verbal uncertainty reduced trust more than numeric ranges.",
+  "x-limitations": "UK samples; topics not heat-specific.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "toloo2013-warning",
+  "type": "article-journal",
+  "title": "Evaluating the effectiveness of heat warning systems: systematic review of epidemiological evidence",
+  "author": [
+   {
+    "family": "Toloo",
+    "given": "Ghasem"
+   },
+   {
+    "family": "FitzGerald",
+    "given": "Gerard"
+   },
+   {
+    "family": "Aitken",
+    "given": "Peter"
+   },
+   {
+    "family": "Verrall",
+    "given": "Kenneth"
+   },
+   {
+    "family": "Tong",
+    "given": "Shilu"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "container-title": "International Journal of Public Health",
+  "DOI": "10.1007/s00038-013-0465-2",
+  "URL": "https://doi.org/10.1007/s00038-013-0465-2",
+  "x-study-design": "systematic review (15 articles)",
+  "x-evidence-class": "systematic-review",
+  "x-geography": "Global",
+  "x-findings": "Six studies reported fewer heat deaths after heat warning system implementation and reduced ambulance use; eight showed mere availability of warnings did not change behaviour; costs (e.g. running AC) were barriers for the poor; research limited.",
+  "x-limitations": "Mostly before-after designs; confounding by concurrent changes; abstract via Europe PMC.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "adger2006-vulnerability",
+  "type": "article-journal",
+  "title": "Vulnerability",
+  "author": [
+   {
+    "family": "Adger",
+    "given": "W. Neil"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2006
+    ]
+   ]
+  },
+  "container-title": "Global Environmental Change",
+  "DOI": "10.1016/j.gloenvcha.2006.02.006",
+  "URL": "https://doi.org/10.1016/j.gloenvcha.2006.02.006",
+  "x-study-design": "conceptual review (per title)",
+  "x-evidence-class": "assessment",
+  "x-geography": "General",
+  "x-findings": "Abstract not available via OpenAlex/Crossref/Europe PMC; findings not reviewed - cited only for the concept named in its title.",
+  "x-limitations": "Not reviewed.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "smit2006-adaptive",
+  "type": "article-journal",
+  "title": "Adaptation, adaptive capacity and vulnerability",
+  "author": [
+   {
+    "family": "Smit",
+    "given": "Barry"
+   },
+   {
+    "family": "Wandel",
+    "given": "Johanna"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2006
+    ]
+   ]
+  },
+  "container-title": "Global Environmental Change",
+  "DOI": "10.1016/j.gloenvcha.2006.03.008",
+  "URL": "https://doi.org/10.1016/j.gloenvcha.2006.03.008",
+  "x-study-design": "conceptual review (per title)",
+  "x-evidence-class": "assessment",
+  "x-geography": "General",
+  "x-findings": "Abstract not available via OpenAlex/Crossref/Europe PMC; findings not reviewed - cited only for the concept named in its title.",
+  "x-limitations": "Not reviewed.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "fema-nri-dataverse-v1190",
+  "type": "dataset",
+  "title": "US Federal Emergency Management Agency (FEMA) National Risk Index (NRI) for Natural Hazards, Version 1.19.0 (March 2023 Release)",
+  "institution": "Federal Emergency Management Agency (FEMA)",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "container-title": "Harvard Dataverse",
+  "DOI": "10.7910/dvn/6kamtn",
+  "URL": "https://doi.org/10.7910/dvn/6kamtn",
+  "x-study-design": "composite risk index dataset (archived copy on Harvard Dataverse)",
+  "x-evidence-class": "dataset",
+  "x-geography": "USA census tracts and counties",
+  "x-findings": "OpenAlex record: NRI covers 18 natural hazards; composite risk scores (percentiles) based on Expected Annual Loss adjusted for Social Vulnerability and Community Resilience; available at tract and county scale.",
+  "x-limitations": "Third-party archive of a 2023 release; check FEMA for the current version before use.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "openalex",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "fema-nri-techdoc",
+  "type": "webpage",
+  "title": "National Risk Index: Data Resources and Technical Documentation",
+  "institution": "Federal Emergency Management Agency (FEMA)",
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "",
+  "URL": "https://hazards.fema.gov/nri/data-resources",
+  "x-study-design": "technical documentation",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "USA",
+  "x-findings": "Not read: hazards.fema.gov and www.fema.gov were not reachable from this environment. Heat-wave component details (data source, loss ratios, consequence types) not reviewed.",
+  "x-limitations": "Unverified URL; content and issue date not confirmed.",
+  "x-division": "risk-and-resilience",
+  "x-verified": "unverified",
+  "x-retrieved": "2026-12-10"
+ }
+]

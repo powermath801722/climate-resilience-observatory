@@ -1,0 +1,29 @@
+claim_id,division,claim,source_id,location,evidence_class,confidence
+public-policy-001,public-policy,Miami-Dade created the world's first Chief Heat Officer position in 2021 through an Arsht-Rock challenge grant under Resilient305.,miamidade-cho-page,web page,official-report,high
+public-policy-002,public-policy,Miami-Dade's 2022 Extreme Heat Action Plan has three goals and 19 actions and was to be updated around the end of 2025.,miamidade2022-extreme-heat-action-plan,Summary,official-report,high
+public-policy-003,public-policy,"In Miami-Dade, severe heat-related illness was concentrated where LST was hotter and outdoor workers, poverty and mobile homes were more common.",uejio2024-miami-heat-action-plan,abstract,primary,moderate
+public-policy-004,public-policy,Everyday summer conditions rather than rare heatwaves increase heat-death risk in Miami-Dade.,uejio2024-miami-heat-action-plan,abstract,primary,moderate
+public-policy-005,public-policy,Miami-Dade activates a Heat Season protocol from 1 May to 31 October.,miamidade-extreme-heat-page,web page,official-report,high
+public-policy-006,public-policy,Miami-Dade claims the lowest heat-related ER visit rates of any Florida county in recent years (not independently verified).,miamidade-extreme-heat-page,web page,official-report,low
+public-policy-007,public-policy,"Florida HB 433 (2024) prohibits political subdivisions from requiring employers to meet heat-exposure requirements beyond state or federal law, effective 1 July 2024.",flsenate2024-hb433,bill summary,official-report,high
+public-policy-008,public-policy,Under HB 433 local governments retain authority to set heat-exposure requirements for their own direct employees.,flsenate2024-hb433,bill summary,official-report,high
+public-policy-009,public-policy,OSHA published a proposed heat injury and illness prevention rule on 30 August 2024 and held an informal hearing 16 June-2 July 2025.,osha2025-heat-rulemaking-page,web page,official-report,high
+public-policy-010,public-policy,"As of August 2026 OSHA had taken no further action on the heat NPRM, and the 2026 heat NEP removed numeric inspection goals.",crs2026-osha-heat,report,official-report,high
+public-policy-011,public-policy,NWS heat alerts were not associated with lower mortality among US adults 65+ (RR 1.005) but were associated with more heat-stroke hospitalisations.,weinberger2021-heat-alerts-medicare,abstract,primary,moderate
+public-policy-012,public-policy,The Philadelphia heat watch/warning system was estimated to save ~2.6 lives per warning day and 117 lives over three years.,ebi2004-philadelphia-hhws,abstract,primary,low
+public-policy-013,public-policy,Mere availability of heat warning systems did not change behaviour in eight of 15 reviewed studies; evidence is limited.,toloo2013-hws-systematic-review,abstract,systematic-review,moderate
+public-policy-014,public-policy,"Heat prevention measures are generally associated with reduced adverse effects, but methodological challenges hinder rigorous evaluation.",boeckmann2014-planned-adaptation-sr,abstract,systematic-review,moderate
+public-policy-015,public-policy,"Montreal's heat action plan reduced hot-day mortality, with larger reductions for older people and low-education neighbourhoods.",benmarhnia2016-montreal-hap-did,abstract,primary,moderate
+public-policy-016,public-policy,"Ahmedabad's heat action plan was associated with an estimated ~1,190 avoided deaths per year, with imprecise IRRs.",hess2018-ahmedabad-hap,abstract,primary,low
+public-policy-017,public-policy,Most large-US-city plans mention heat but few include strategies or cite evidence.,turner2022-us-municipal-heat-plans,abstract,primary,high
+public-policy-018,public-policy,Diffusion of residential air conditioning explains essentially the entire 20th-century decline in US hot-day mortality.,barreca2016-ac-mortality-decline,abstract,primary,moderate
+public-policy-019,public-policy,"Heat-attributable deaths per 10 °F fell from 51 to 19 per 1,000 deaths across 105 US cities 1987-2005 without clear link to AC increases.",bobb2014-heat-mortality-adaptation,abstract,primary,moderate
+public-policy-020,public-policy,Only about a third of New York State's population (excl. NYC) lives within walking distance of a cooling centre.,nayak2019-cooling-center-access,abstract,primary,moderate
+public-policy-021,public-policy,"Maricopa County cooling centres served at least 1,500 people daily, many unemployed or homeless.",berisha2016-maricopa-cooling-centers,abstract,primary,moderate
+public-policy-022,public-policy,Heat stress exceeded NIOSH/ACGIH limits in all 14 OSHA-investigated outdoor heat fatalities reviewed (2011-2016).,tustin2018-occupational-heat-limits,abstract,primary,moderate
+public-policy-023,public-policy,On an average workday 49% of Florida agricultural workers exceeded 38 °C core temperature.,mac2021-florida-agworkers-core-temp,abstract,primary,moderate
+public-policy-024,public-policy,66% of Florida agricultural workers studied finished the workday dehydrated.,rudner2025-florida-agworkers-heat,abstract,primary,low
+public-policy-025,public-policy,"Cooling garments, heat acclimation and aerobic fitness are among the most effective measures against occupational heat strain.",morris2020-occupational-heat-umbrella,abstract,systematic-review,moderate
+public-policy-026,public-policy,Citywide cool roofs could offset ~18% of UHI-related seasonal heat mortality in a modelled UK city.,macintyre2019-cool-roofs-mortality,abstract,primary,low
+public-policy-027,public-policy,Power loss after Hurricane Irma was associated with higher 7-day mortality among Florida nursing-home residents (OR 1.25).,skarha2021-irma-power-outage-nh,abstract,primary,moderate
+public-policy-028,public-policy,NWS Miami uses experimental heat advisory/warning criteria of heat index 105/110 °F for Miami-Dade and Broward versus 108/113 °F elsewhere.,nws-mfl2024-heat-criteria,web page,official-report,high

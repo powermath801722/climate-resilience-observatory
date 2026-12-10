@@ -1,0 +1,52 @@
+{
+  "source": "ncei-ads-daily-summaries",
+  "request_url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00012839,USW00012849,USW00012844&startDate=2024-07-01&endDate=2024-07-03&dataTypes=TMAX,TMIN&units=metric&format=json&includeStationName=true",
+  "http_status": 200,
+  "retrieved": "2026-12-10",
+  "user_agent": "climate-observatory-research/0.1",
+  "note": "GHCN-Daily via NCEI Access Data Service; Miami Intl (USW00012839), Fort Lauderdale Intl (USW00012849), Palm Beach Intl (USW00012844).",
+  "sample": [
+    {
+      "DATE": "2024-07-01",
+      "STATION": "USW00012839",
+      "TMAX": "31.1",
+      "TMIN": "24.4",
+      "NAME": "MIAMI INTERNATIONAL AIRPORT, FL US"
+    },
+    {
+      "DATE": "2024-07-02",
+      "STATION": "USW00012839",
+      "TMAX": "33.3",
+      "TMIN": "26.1",
+      "NAME": "MIAMI INTERNATIONAL AIRPORT, FL US"
+    },
+    {
+      "DATE": "2024-07-03",
+      "STATION": "USW00012839",
+      "TMAX": "32.8",
+      "TMIN": "27.2",
+      "NAME": "MIAMI INTERNATIONAL AIRPORT, FL US"
+    },
+    {
+      "DATE": "2024-07-01",
+      "STATION": "USW00012849",
+      "TMAX": "32.2",
+      "TMIN": "23.9",
+      "NAME": "FORT LAUDERDALE INTERNATIONAL AIRPORT, FL US"
+    },
+    {
+      "DATE": "2024-07-02",
+      "STATION": "USW00012849",
+      "TMAX": "32.8",
+      "TMIN": "27.2",
+      "NAME": "FORT LAUDERDALE INTERNATIONAL AIRPORT, FL US"
+    },
+    {
+      "DATE": "2024-07-03",
+      "STATION": "USW00012849",
+      "TMAX": "32.2",
+      "TMIN": "28.3",
+      "NAME": "FORT LAUDERDALE INTERNATIONAL AIRPORT, FL US"
+    }
+  ]
+}

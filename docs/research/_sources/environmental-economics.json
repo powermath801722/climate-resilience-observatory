@@ -1,0 +1,1609 @@
+[
+  {
+    "id": "flouris2018-occupational-heat-strain",
+    "type": "article-journal",
+    "title": "Workers' health and productivity under occupational heat strain: a systematic review and meta-analysis",
+    "author": [
+      {
+        "family": "Flouris",
+        "given": "Andreas D"
+      },
+      {
+        "family": "Dinas",
+        "given": "Petros C"
+      },
+      {
+        "family": "Ioannou",
+        "given": "Leonidas G"
+      },
+      {
+        "family": "Nybo",
+        "given": "Lars"
+      },
+      {
+        "family": "Havenith",
+        "given": "George"
+      },
+      {
+        "family": "Kenny",
+        "given": "Glen P"
+      },
+      {
+        "family": "Kjellstrom",
+        "given": "Tord"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "The Lancet Planetary Health",
+    "DOI": "10.1016/s2542-5196(18)30237-7",
+    "URL": "https://doi.org/10.1016/s2542-5196(18)30237-7",
+    "x-study-design": "Systematic review and random-effects meta-analysis of 111 measured (non-modelled) studies, 30 countries",
+    "x-evidence-class": "meta-analysis",
+    "x-geography": "Global",
+    "x-findings": "Working a shift under heat stress (WBGT >22-24.8 C by work intensity) raised odds of occupational heat strain about 4-fold (OR 4.01, 95% CI 2.45-6.58); 30% (21-39%) of workers under heat stress reported productivity losses; 15% of habitually heat-exposed workers had kidney disease/AKI. GRADE confidence mostly moderate.",
+    "x-limitations": "Large heterogeneity; productivity loss is largely self-reported; few studies from humid subtropical US settings; excludes grey literature.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "borg2021-occupational-heat-economic-burden",
+    "type": "article-journal",
+    "title": "Occupational heat stress and economic burden: A review of global evidence",
+    "author": [
+      {
+        "family": "Borg",
+        "given": "Matthew A."
+      },
+      {
+        "family": "Xiang",
+        "given": "Jianjun"
+      },
+      {
+        "family": "Anikeeva",
+        "given": "Olga"
+      },
+      {
+        "family": "Pisaniello",
+        "given": "Dino"
+      },
+      {
+        "family": "Hansen",
+        "given": "Alana"
+      },
+      {
+        "family": "Zander",
+        "given": "Kerstin"
+      },
+      {
+        "family": "Dear",
+        "given": "Keith"
+      },
+      {
+        "family": "Sim",
+        "given": "Malcolm R."
+      },
+      {
+        "family": "Bi",
+        "given": "Peng"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Environmental Research",
+    "DOI": "10.1016/j.envres.2021.110781",
+    "URL": "https://doi.org/10.1016/j.envres.2021.110781",
+    "x-study-design": "Systematic literature review (20 studies) of costs of occupational heat stress",
+    "x-evidence-class": "systematic-review",
+    "x-geography": "Global",
+    "x-findings": "18 of 20 studies estimated costs from heat-induced labour productivity loss; modelled global costs of lost worktime ~US$311 billion in 2010 (~0.5% GDP) rising to 2.4-2.5 trillion in 2030 and up to 4% of GDP by 2100. Healthcare costs of heat-related occupational injury were documented only in three settings. Costs per worker higher in outdoor industries.",
+    "x-limitations": "Most cost figures are model projections, not observed costs; English-only; few healthcare-cost studies; no Florida-specific estimates.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "somanathan2021-temperature-productivity",
+    "type": "article-journal",
+    "title": "The Impact of Temperature on Productivity and Labor Supply: Evidence from Indian Manufacturing",
+    "author": [
+      {
+        "family": "Somanathan",
+        "given": "E."
+      },
+      {
+        "family": "Somanathan",
+        "given": "Rohini"
+      },
+      {
+        "family": "Sudarshan",
+        "given": "Anant"
+      },
+      {
+        "family": "Tewari",
+        "given": "Meenu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Journal of Political Economy",
+    "DOI": "10.1086/713733",
+    "URL": "https://doi.org/10.1086/713733",
+    "x-study-design": "Quasi-experimental panel econometrics using firm worker-level microdata and national factory panel",
+    "x-evidence-class": "primary",
+    "x-geography": "India",
+    "x-findings": "Hot days reduce worker productivity and increase absenteeism; climate control (cooling) in factories significantly mitigates productivity losses; annual plant output falls about 2% per 1 C.",
+    "x-limitations": "Indian manufacturing context; transfer to US service/construction sectors uncertain; plant-level estimates are associational at annual scale.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "graffzivin2014-temperature-time-allocation",
+    "type": "article-journal",
+    "title": "Temperature and the Allocation of Time: Implications for Climate Change",
+    "author": [
+      {
+        "family": "Graff Zivin",
+        "given": "Joshua"
+      },
+      {
+        "family": "Neidell",
+        "given": "Matthew"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "container-title": "Journal of Labor Economics",
+    "DOI": "10.1086/671766",
+    "URL": "https://doi.org/10.1086/671766",
+    "x-study-design": "Panel econometrics of US time-use survey against within-county temperature variation",
+    "x-evidence-class": "primary",
+    "x-geography": "United States",
+    "x-findings": "High temperatures reduce hours worked in climate-exposed industries (agriculture, construction, etc.) and shift time from outdoor to indoor leisure; suggestive short-run adaptation via temporal substitution.",
+    "x-limitations": "Self-reported time-use data; measures labour supply not output; county-level weather assigned to individuals (exposure misclassification).",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "parsons2022-humid-heat-labor",
+    "type": "article-journal",
+    "title": "Global labor loss due to humid heat exposure underestimated for outdoor workers",
+    "author": [
+      {
+        "family": "Parsons",
+        "given": "Luke A"
+      },
+      {
+        "family": "Masuda",
+        "given": "Yuta J"
+      },
+      {
+        "family": "Kroeger",
+        "given": "Timm"
+      },
+      {
+        "family": "Shindell",
+        "given": "Drew"
+      },
+      {
+        "family": "Wolff",
+        "given": "Nicholas H"
+      },
+      {
+        "family": "Spector",
+        "given": "June T"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "Environmental Research Letters",
+    "DOI": "10.1088/1748-9326/ac3dae",
+    "URL": "https://doi.org/10.1088/1748-9326/ac3dae",
+    "x-study-design": "Global modelling study applying empirical humid-heat exposure-response function to reanalysis climate data",
+    "x-evidence-class": "primary",
+    "x-geography": "Global",
+    "x-findings": "Humid heat may currently be associated with >650 billion hours of lost labour annually (~148 million FTE jobs), ~400 billion hours more than earlier estimates; ~US$2.1 trillion (2017 PPP) per year; heat-related labour losses rose >=9% over four decades.",
+    "x-limitations": "Modelled estimates dependent on choice of exposure-response function; outdoor heavy labour assumptions; not observed productivity data.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "parsons2021-labor-loss-adaptation",
+    "type": "article-journal",
+    "title": "Increased labor losses and decreased adaptation potential in a warmer world",
+    "author": [
+      {
+        "family": "Parsons",
+        "given": "Luke A."
+      },
+      {
+        "family": "Shindell",
+        "given": "Drew"
+      },
+      {
+        "family": "Tigchelaar",
+        "given": "Michelle"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuqiang"
+      },
+      {
+        "family": "Spector",
+        "given": "June T."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Nature Communications",
+    "DOI": "10.1038/s41467-021-27328-y",
+    "URL": "https://doi.org/10.1038/s41467-021-27328-y",
+    "x-study-design": "Global modelling study using reanalysis data and work-shift scenarios",
+    "x-evidence-class": "primary",
+    "x-geography": "Global",
+    "x-findings": "In the current climate ~30% of heavy-labour losses could be recovered by moving work away from the hottest hours, but this shift-based adaptation potential declines ~2% per degree of global warming as early-morning heat rises.",
+    "x-limitations": "Modelled; assumes labour can be rescheduled; does not include humid-subtropical night-time conditions in local detail.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "dasgupta2021-labour-productivity-supply",
+    "type": "article-journal",
+    "title": "Effects of climate change on combined labour productivity and supply: an empirical, multi-model study",
+    "author": [
+      {
+        "family": "Dasgupta",
+        "given": "Shouro"
+      },
+      {
+        "family": "van Maanen",
+        "given": "Nicole"
+      },
+      {
+        "family": "Gosling",
+        "given": "Simon N"
+      },
+      {
+        "family": "Piontek",
+        "given": "Franziska"
+      },
+      {
+        "family": "Otto",
+        "given": "Christian"
+      },
+      {
+        "family": "Schleussner",
+        "given": "Carl-Friedrich"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "The Lancet Planetary Health",
+    "DOI": "10.1016/s2542-5196(21)00170-4",
+    "URL": "https://doi.org/10.1016/s2542-5196(21)00170-4",
+    "x-study-design": "Empirical multi-model study combining micro-survey labour-supply response functions with productivity functions under warming scenarios",
+    "x-evidence-class": "primary",
+    "x-geography": "Global; regional (Africa, Asia, Americas)",
+    "x-findings": "Current climate already reduces labour effectiveness especially in tropical countries; at 3.0 C global warming total labour in low-exposure sectors projected to fall 18 percentage points globally (range -48.8 to 5.3) and 10.4 pp in the Americas, more for outdoor full-sun work.",
+    "x-limitations": "Projections with very wide uncertainty ranges; regional aggregation hides sub-national variation; not Florida-specific.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "fatima2021-heat-occupational-injuries",
+    "type": "article-journal",
+    "title": "Extreme heat and occupational injuries in different climate zones: A systematic review and meta-analysis of epidemiological evidence",
+    "author": [
+      {
+        "family": "Fatima",
+        "given": "Syeda Hira"
+      },
+      {
+        "family": "Rothmore",
+        "given": "Paul"
+      },
+      {
+        "family": "Giles",
+        "given": "Lynne C."
+      },
+      {
+        "family": "Varghese",
+        "given": "Blesson M."
+      },
+      {
+        "family": "Bi",
+        "given": "Peng"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Environment International",
+    "DOI": "10.1016/j.envint.2021.106384",
+    "URL": "https://doi.org/10.1016/j.envint.2021.106384",
+    "x-study-design": "Systematic review and meta-analysis of 22 epidemiological studies (~22 million injuries)",
+    "x-evidence-class": "meta-analysis",
+    "x-geography": "Australia, Canada, China, Italy, Spain, USA",
+    "x-findings": "Occupational injury risk rose 1% per 1 C above reference (RR 1.010, 95% CI 1.009-1.011) and 17.4% during heatwaves; humid subtropical climates showed the highest per-degree risk (RR 1.017); young, male, agriculture/construction/manufacturing workers most at risk; no tropical studies found.",
+    "x-limitations": "Area-level time series (ecological exposure); injury under-reporting; heterogeneity in temperature metrics and reference values.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "mac2021-florida-agricultural-workers",
+    "type": "article-journal",
+    "title": "Risk Factors for Reaching Core Body Temperature Thresholds in Florida Agricultural Workers",
+    "author": [
+      {
+        "family": "Mac",
+        "given": "Valerie"
+      },
+      {
+        "family": "Elon",
+        "given": "Lisa"
+      },
+      {
+        "family": "Mix",
+        "given": "Jacqueline"
+      },
+      {
+        "family": "Tovar-Aguilar",
+        "given": "Antonio"
+      },
+      {
+        "family": "Flocks",
+        "given": "Joan"
+      },
+      {
+        "family": "Economos",
+        "given": "Eugenia"
+      },
+      {
+        "family": "Hertzberg",
+        "given": "Vicki"
+      },
+      {
+        "family": "McCauley",
+        "given": "Linda"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Journal of Occupational & Environmental Medicine",
+    "DOI": "10.1097/jom.0000000000002150",
+    "URL": "https://doi.org/10.1097/jom.0000000000002150",
+    "x-study-design": "Prospective field study with ingestible core-temperature sensors, 221 workers over 3 workdays (2015-2017)",
+    "x-evidence-class": "primary",
+    "x-geography": "Florida, USA",
+    "x-findings": "On an average workday 49% of Florida agricultural workers exceeded 38.0 C core temperature and 10% exceeded 38.5 C, first exceeding thresholds mid-morning (~10:38 AM); risk associated with heat index, moderate-to-vigorous activity, BMI, field crop work.",
+    "x-limitations": "Convenience sample of agricultural workers; physiological strain not productivity or cost; generalisation to construction/landscaping in Miami-Dade uncertain.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "park2020-heat-and-learning",
+    "type": "article-journal",
+    "title": "Heat and Learning",
+    "author": [
+      {
+        "family": "Park",
+        "given": "R. Jisung"
+      },
+      {
+        "family": "Goodman",
+        "given": "Joshua"
+      },
+      {
+        "family": "Hurwitz",
+        "given": "Michael"
+      },
+      {
+        "family": "Smith",
+        "given": "Jonathan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "American Economic Journal: Economic Policy",
+    "DOI": "10.1257/pol.20180612",
+    "URL": "https://doi.org/10.1257/pol.20180612",
+    "x-study-design": "Student fixed-effects panel using PSAT retakes; national school-level AC measures",
+    "x-evidence-class": "primary",
+    "x-geography": "United States",
+    "x-findings": "Hotter school days in prior years reduce test scores; without school AC a 1 F hotter school year reduces that year's learning by ~1%; AC appears to largely offset the effect; hot school days account for ~5% of the racial achievement gap.",
+    "x-limitations": "AC penetration is inferred, not directly measured per classroom; PSAT retakers are a selected population; associative for AC mitigation.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "park2020-learning-heat-international",
+    "type": "article-journal",
+    "title": "Learning is inhibited by heat exposure, both internationally and within the United States",
+    "author": [
+      {
+        "family": "Park",
+        "given": "R. Jisung"
+      },
+      {
+        "family": "Behrer",
+        "given": "A. Patrick"
+      },
+      {
+        "family": "Goodman",
+        "given": "Joshua"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "Nature Human Behaviour",
+    "DOI": "10.1038/s41562-020-00959-9",
+    "URL": "https://doi.org/10.1038/s41562-020-00959-9",
+    "x-study-design": "Panel analysis of achievement data in 58 countries and 12,000 US school districts linked to weather and academic calendars",
+    "x-evidence-class": "primary",
+    "x-geography": "International; United States",
+    "x-findings": "Rate of learning decreases with the number of hot school days, both across countries and within the US by socioeconomic status.",
+    "x-limitations": "Ecological district/country-level analysis. Note: a publisher correction exists (doi 10.1038/s41562-020-01032-1); content of correction not reviewed.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "barreca2016-ac-mortality-decline",
+    "type": "article-journal",
+    "title": "Adapting to Climate Change: The Remarkable Decline in the US Temperature-Mortality Relationship over the Twentieth Century",
+    "author": [
+      {
+        "family": "Barreca",
+        "given": "Alan"
+      },
+      {
+        "family": "Clay",
+        "given": "Karen"
+      },
+      {
+        "family": "Deschenes",
+        "given": "Olivier"
+      },
+      {
+        "family": "Greenstone",
+        "given": "Michael"
+      },
+      {
+        "family": "Shapiro",
+        "given": "Joseph S."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "container-title": "Journal of Political Economy",
+    "DOI": "10.1086/684582",
+    "URL": "https://doi.org/10.1086/684582",
+    "x-study-design": "Historical state-month panel econometrics, 1900-2004",
+    "x-evidence-class": "primary",
+    "x-geography": "United States",
+    "x-findings": "Mortality impact of days >80 F mean temperature declined ~75% over the 20th century, almost entirely after 1960; diffusion of residential AC explains essentially the entire decline; consumer surplus from residential AC estimated US$85-185 billion (2012 dollars).",
+    "x-limitations": "Aggregate panel; AC diffusion correlated with other modernisation; historical relationships may not hold for future grid-failure conditions.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "carleton2022-mortality-valuation",
+    "type": "article-journal",
+    "title": "Valuing the Global Mortality Consequences of Climate Change Accounting for Adaptation Costs and Benefits",
+    "author": [
+      {
+        "family": "Carleton",
+        "given": "Tamma"
+      },
+      {
+        "family": "Jina",
+        "given": "Amir"
+      },
+      {
+        "family": "Delgado",
+        "given": "Michael"
+      },
+      {
+        "family": "Greenstone",
+        "given": "Michael"
+      },
+      {
+        "family": "Houser",
+        "given": "Trevor"
+      },
+      {
+        "family": "Hsiang",
+        "given": "Solomon"
+      },
+      {
+        "family": "Hultgren",
+        "given": "Andrew"
+      },
+      {
+        "family": "Kopp",
+        "given": "Robert E"
+      },
+      {
+        "family": "McCusker",
+        "given": "Kelly E"
+      },
+      {
+        "family": "Nath",
+        "given": "Ishan"
+      },
+      {
+        "family": "Rising",
+        "given": "James"
+      },
+      {
+        "family": "Rode",
+        "given": "Ashwin"
+      },
+      {
+        "family": "Seo",
+        "given": "Hee Kwon"
+      },
+      {
+        "family": "Viaene",
+        "given": "Arvid"
+      },
+      {
+        "family": "Yuan",
+        "given": "Jiacan"
+      },
+      {
+        "family": "Zhang",
+        "given": "Alice Tianbo"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "The Quarterly Journal of Economics",
+    "DOI": "10.1093/qje/qjac020",
+    "URL": "https://doi.org/10.1093/qje/qjac020",
+    "x-study-design": "Global econometric estimation of age-specific mortality-temperature functions (40 countries) with revealed-preference adaptation costs",
+    "x-evidence-class": "primary",
+    "x-geography": "Global",
+    "x-findings": "U-shaped temperature-mortality relationship flattened by income and adaptation; climate-change mortality risk including adaptation costs valued at ~3.2% of global GDP in 2100 under high emissions; mortality partial social cost of carbon US$36.6/tCO2 (IQR -7.8 to 73.0); hot and poor locations bear large damages.",
+    "x-limitations": "Extrapolation to data-poor regions; valuation depends on VSL assumptions and discounting; adaptation cost inferred from revealed preference.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "romitti2022-ac-inequality",
+    "type": "article-journal",
+    "title": "Inequality in the availability of residential air conditioning across 115 US metropolitan areas",
+    "author": [
+      {
+        "family": "Romitti",
+        "given": "Yasmin"
+      },
+      {
+        "family": "Sue Wing",
+        "given": "Ian"
+      },
+      {
+        "family": "Spangler",
+        "given": "Keith R"
+      },
+      {
+        "family": "Wellenius",
+        "given": "Gregory A"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "PNAS Nexus",
+    "DOI": "10.1093/pnasnexus/pgac210",
+    "URL": "https://doi.org/10.1093/pnasnexus/pgac210",
+    "x-study-design": "Empirically derived tract-level probabilities of residential AC for 45,995 census tracts in 115 US metros",
+    "x-evidence-class": "primary",
+    "x-geography": "United States (115 metropolitan areas)",
+    "x-findings": "Residential AC is unequally distributed within cities: urban-core tracts have systematically lower AC prevalence than suburbs; disparity correlates strongly with social vulnerability indicators and daytime surface UHI intensity.",
+    "x-limitations": "Modelled AC probabilities (from housing survey data), not observed per-household AC presence or use; does not capture AC affordability or functioning units; LST-based UHI.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "ito2018-equitable-ac-nyc",
+    "type": "article-journal",
+    "title": "Equitable Access to Air Conditioning: A City Health Department’s Perspective on Preventing Heat-related Deaths",
+    "author": [
+      {
+        "family": "Ito",
+        "given": "Kazuhiko"
+      },
+      {
+        "family": "Lane",
+        "given": "Kathryn"
+      },
+      {
+        "family": "Olson",
+        "given": "Carolyn"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "Epidemiology",
+    "DOI": "10.1097/ede.0000000000000912",
+    "URL": "https://doi.org/10.1097/ede.0000000000000912",
+    "x-study-design": "Commentary/practice perspective from NYC health department with case-review evidence",
+    "x-evidence-class": "commentary",
+    "x-geography": "New York City, USA",
+    "x-findings": "Of 48 heat-stroke deaths 2008-2011, 85% had onset at home; of 26 with information on home AC, none had a working air conditioner; estimated ~115 excess deaths per year associated with extreme heat events, ~10x the heat-stroke count.",
+    "x-limitations": "Small case series; commentary, not a formal study; NYC climate differs from South Florida where AC prevalence is near-universal.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "chua2023-ac-net-mortality",
+    "type": "article-journal",
+    "title": "Net impact of air conditioning on heat-related mortality in Japanese cities",
+    "author": [
+      {
+        "family": "Chua",
+        "given": "Paul L.C."
+      },
+      {
+        "family": "Takane",
+        "given": "Yuya"
+      },
+      {
+        "family": "Ng",
+        "given": "Chris Fook Sheng"
+      },
+      {
+        "family": "Oka",
+        "given": "Kazutaka"
+      },
+      {
+        "family": "Honda",
+        "given": "Yasushi"
+      },
+      {
+        "family": "Kim",
+        "given": "Yoonhee"
+      },
+      {
+        "family": "Hashizume",
+        "given": "Masahiro"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "Environment International",
+    "DOI": "10.1016/j.envint.2023.108310",
+    "URL": "https://doi.org/10.1016/j.envint.2023.108310",
+    "x-study-design": "Coupled WRF-BEP/BEM urban climate modelling and two-stage time-series health analysis",
+    "x-evidence-class": "primary",
+    "x-geography": "Seven Japanese cities",
+    "x-findings": "Anthropogenic waste heat from AC raised August urban temperatures by ~0.046 C (up to 0.18 C under 3 C urban warming), attributable to 3.1-3.5% of heat deaths, while AC use averted ~36-47% of heat-related deaths.",
+    "x-limitations": "Modelled temperature effects; Japanese housing/AC context; does not include grid-failure scenarios.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "wondmagegn2019-healthcare-costs-heat",
+    "type": "article-journal",
+    "title": "What do we know about the healthcare costs of extreme heat exposure? A comprehensive literature review",
+    "author": [
+      {
+        "family": "Wondmagegn",
+        "given": "Berhanu Y."
+      },
+      {
+        "family": "Xiang",
+        "given": "Jianjun"
+      },
+      {
+        "family": "Williams",
+        "given": "Susan"
+      },
+      {
+        "family": "Pisaniello",
+        "given": "Dino"
+      },
+      {
+        "family": "Bi",
+        "given": "Peng"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "Science of The Total Environment",
+    "DOI": "10.1016/j.scitotenv.2018.11.479",
+    "URL": "https://doi.org/10.1016/j.scitotenv.2018.11.479",
+    "x-study-design": "Comprehensive literature review (10 studies) of heat-related healthcare costs",
+    "x-evidence-class": "systematic-review",
+    "x-geography": "Mostly high-income countries",
+    "x-findings": "Healthcare costs of heat extremes are poorly investigated and not reported for developing countries; available studies show a substantial burden; women, elderly, low-income and ethnic minorities had the highest costs; none quantified a temperature-cost exposure-response relationship.",
+    "x-limitations": "Only 10 studies; English only; cost methods heterogeneous.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "schmeltz2016-hri-hospitalization-costs",
+    "type": "article-journal",
+    "title": "Economic Burden of Hospitalizations for Heat-Related Illnesses in the United States, 2001–2010",
+    "author": [
+      {
+        "family": "Schmeltz",
+        "given": "Michael"
+      },
+      {
+        "family": "Petkova",
+        "given": "Elisaveta"
+      },
+      {
+        "family": "Gamble",
+        "given": "Janet"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "container-title": "International Journal of Environmental Research and Public Health",
+    "DOI": "10.3390/ijerph13090894",
+    "URL": "https://doi.org/10.3390/ijerph13090894",
+    "x-study-design": "Cross-sectional cost analysis of Nationwide Inpatient Sample 2001-2010 (log-gamma model)",
+    "x-evidence-class": "primary",
+    "x-geography": "United States",
+    "x-findings": "Mean costs of heat-related illness hospitalisations were higher for racial/ethnic minorities than Whites; costs also differed significantly by income, insurance and gender.",
+    "x-limitations": "Inpatient costs only (excludes ED, outpatient, lost wages); HRI coding under-captures heat-attributable admissions.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "scheier2022-energy-burden-measurement",
+    "type": "article-journal",
+    "title": "A measurement strategy to address disparities across household energy burdens",
+    "author": [
+      {
+        "family": "Scheier",
+        "given": "Eric"
+      },
+      {
+        "family": "Kittner",
+        "given": "Noah"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "Nature Communications",
+    "DOI": "10.1038/s41467-021-27673-y",
+    "URL": "https://doi.org/10.1038/s41467-021-27673-y",
+    "x-study-design": "National household energy burden analysis using Net Energy Analysis framework and DOE/ACS-derived household data",
+    "x-evidence-class": "primary",
+    "x-geography": "United States",
+    "x-findings": "~16% of US households experience energy poverty (>6% of income on energy); >5.2 million households above the Federal Poverty Line face energy poverty, disproportionately Black, Hispanic and Native American households.",
+    "x-limitations": "Relies on modelled household energy expenditure (area-level synthetic data), not billing data; 6% threshold is a convention.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "jones2023-phoenix-energy-burden",
+    "type": "article-journal",
+    "title": "Climate change impacts on future residential electricity consumption and energy burden: A case study in Phoenix, Arizona",
+    "author": [
+      {
+        "family": "Jones",
+        "given": "Andrew"
+      },
+      {
+        "family": "Nock",
+        "given": "Destenie"
+      },
+      {
+        "family": "Samaras",
+        "given": "Constantine"
+      },
+      {
+        "family": "Qiu",
+        "given": "Yueming (Lucy)"
+      },
+      {
+        "family": "Xing",
+        "given": "Bo"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "Energy Policy",
+    "DOI": "10.1016/j.enpol.2023.113811",
+    "URL": "https://doi.org/10.1016/j.enpol.2023.113811",
+    "x-study-design": "Smart-meter-derived household temperature response functions coupled with climate projections 2020-2070",
+    "x-evidence-class": "primary",
+    "x-geography": "Phoenix, Arizona, USA",
+    "x-findings": "Elderly and low-income households face ~5 percentage points larger projected percentage increases in electricity use; AC efficiency upgrades could cut cooling consumption up to 70% for vulnerable groups; disproportionate shares of Hispanic (21%), Black (18%), Asian (12%) households have energy burdens >6%.",
+    "x-limitations": "Single utility service area in hot-dry climate; projections depend on scenario; smart-meter sample may not represent unmetered/renters.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "mcdonald2019-tree-cover-value",
+    "type": "article-journal",
+    "title": "The Value of US Urban Tree Cover for Reducing Heat-Related Health Impacts and Electricity Consumption",
+    "author": [
+      {
+        "family": "McDonald",
+        "given": "Robert I."
+      },
+      {
+        "family": "Kroeger",
+        "given": "Timm"
+      },
+      {
+        "family": "Zhang",
+        "given": "Ping"
+      },
+      {
+        "family": "Hamel",
+        "given": "Perrine"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "Ecosystems",
+    "DOI": "10.1007/s10021-019-00395-5",
+    "URL": "https://doi.org/10.1007/s10021-019-00395-5",
+    "x-study-design": "Regression-based benefit valuation across 97 US cities (tree cover vs summer air temperature, health and electricity)",
+    "x-evidence-class": "primary",
+    "x-geography": "United States (97 cities)",
+    "x-findings": "78% of urban dwellers live where tree cover <20%; current tree cover avoids an estimated 245-346 deaths annually; annual value of avoided mortality, morbidity and electricity use US$1.3-2.9 billion ($21-49 per capita); value for mortality has declined as AC spread while value for electricity has likely increased.",
+    "x-limitations": "Cross-sectional regressions of temperature on cover (not causal); benefit transfer of health functions; VSL-dependent valuation.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "mcdonald2024-tree-inequality",
+    "type": "article-journal",
+    "title": "Current inequality and future potential of US urban tree cover for reducing heat-related health impacts",
+    "author": [
+      {
+        "family": "McDonald",
+        "given": "Robert I."
+      },
+      {
+        "family": "Biswas",
+        "given": "Tanushree"
+      },
+      {
+        "family": "Chakraborty",
+        "given": "T. C."
+      },
+      {
+        "family": "Kroeger",
+        "given": "Timm"
+      },
+      {
+        "family": "Cook-Patton",
+        "given": "Susan C."
+      },
+      {
+        "family": "Fargione",
+        "given": "Joseph E."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "npj Urban Sustainability",
+    "DOI": "10.1038/s42949-024-00150-3",
+    "URL": "https://doi.org/10.1038/s42949-024-00150-3",
+    "x-study-design": "National modelling of tree-cover cooling, health and electricity benefits across 5,723 US places",
+    "x-evidence-class": "primary",
+    "x-geography": "United States",
+    "x-findings": "Trees in majority non-Hispanic white neighbourhoods cool air ~0.19 C more than in POC neighbourhoods; an ambitious programme (1.2 billion trees) could cut population-weighted summer temperature ~0.38 C and annual heat deaths by ~464; total benefits ~US$9.6 billion/yr, but in many neighbourhoods planting/maintenance costs exceed benefits, except low-canopy (often majority POC) areas with higher ROI.",
+    "x-limitations": "Modelled temperature and health effects; costs generalised; does not capture hurricane risk to canopy in South Florida.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "hess2018-ahmedabad-hap",
+    "type": "article-journal",
+    "title": "Building Resilience to Climate Change: Pilot Evaluation of the Impact of India’s First Heat Action Plan on All-Cause Mortality",
+    "author": [
+      {
+        "family": "Hess",
+        "given": "Jeremy J."
+      },
+      {
+        "family": "LM",
+        "given": "Sathish"
+      },
+      {
+        "family": "Knowlton",
+        "given": "Kim"
+      },
+      {
+        "family": "Saha",
+        "given": "Shubhayu"
+      },
+      {
+        "family": "Dutta",
+        "given": "Priya"
+      },
+      {
+        "family": "Ganguly",
+        "given": "Parthasarathi"
+      },
+      {
+        "family": "Tiwari",
+        "given": "Abhiyant"
+      },
+      {
+        "family": "Jaiswal",
+        "given": "Anjali"
+      },
+      {
+        "family": "Sheffield",
+        "given": "Perry"
+      },
+      {
+        "family": "Sarkar",
+        "given": "Jayanta"
+      },
+      {
+        "family": "Bhan",
+        "given": "S. C."
+      },
+      {
+        "family": "Begda",
+        "given": "Amit"
+      },
+      {
+        "family": "Shah",
+        "given": "Tejas"
+      },
+      {
+        "family": "Solanki",
+        "given": "Bhavin"
+      },
+      {
+        "family": "Mavalankar",
+        "given": "Dileep"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "Journal of Environmental and Public Health",
+    "DOI": "10.1155/2018/7973519",
+    "URL": "https://doi.org/10.1155/2018/7973519",
+    "x-study-design": "Pre-post time-series evaluation (DLNM) of heat action plan, 2007-2010 vs 2014-2015",
+    "x-evidence-class": "primary",
+    "x-geography": "Ahmedabad, India",
+    "x-findings": "Maximum relative risk of mortality at 47 C fell from 2.34 pre-HAP to 1.25 post-HAP; estimated ~1,190 (95% CI 162-2,218) average annualised deaths avoided post-HAP.",
+    "x-limitations": "Pre-post design without control city; secular trends (incl. AC uptake) may confound; pilot evaluation.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "benmarhnia2016-montreal-hap",
+    "type": "article-journal",
+    "title": "A Difference-in-Differences Approach to Assess the Effect of a Heat Action Plan on Heat-Related Mortality, and Differences in Effectiveness According to Sex, Age, and Socioeconomic Status (Montreal, Quebec)",
+    "author": [
+      {
+        "family": "Benmarhnia",
+        "given": "Tarik"
+      },
+      {
+        "family": "Bailey",
+        "given": "Zinzi"
+      },
+      {
+        "family": "Kaiser",
+        "given": "David"
+      },
+      {
+        "family": "Auger",
+        "given": "Nathalie"
+      },
+      {
+        "family": "King",
+        "given": "Nicholas"
+      },
+      {
+        "family": "Kaufman",
+        "given": "Jay S."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "container-title": "Environmental Health Perspectives",
+    "DOI": "10.1289/ehp203",
+    "URL": "https://doi.org/10.1289/ehp203",
+    "x-study-design": "Quasi-experimental difference-in-differences on death registry data 2000-2007",
+    "x-evidence-class": "primary",
+    "x-geography": "Montreal, Canada",
+    "x-findings": "Heat action plan contributed to reduced mortality on hot days, with greater reductions among elderly people and residents of low-education neighbourhoods.",
+    "x-limitations": "Single city; DiD relies on parallel-trends assumption; temperate climate.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "sampson2013-cooling-behaviors",
+    "type": "article-journal",
+    "title": "Staying cool in a changing climate: Reaching vulnerable populations during heat events",
+    "author": [
+      {
+        "family": "Sampson",
+        "given": "Natalie R."
+      },
+      {
+        "family": "Gronlund",
+        "given": "Carina J."
+      },
+      {
+        "family": "Buxton",
+        "given": "Miatta A."
+      },
+      {
+        "family": "Catalano",
+        "given": "Linda"
+      },
+      {
+        "family": "White-Newsome",
+        "given": "Jalonne L."
+      },
+      {
+        "family": "Conlon",
+        "given": "Kathryn C."
+      },
+      {
+        "family": "O’Neill",
+        "given": "Marie S."
+      },
+      {
+        "family": "McCormick",
+        "given": "Sabrina"
+      },
+      {
+        "family": "Parker",
+        "given": "Edith A."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "container-title": "Global Environmental Change",
+    "DOI": "10.1016/j.gloenvcha.2012.12.011",
+    "URL": "https://doi.org/10.1016/j.gloenvcha.2012.12.011",
+    "x-study-design": "Qualitative multiple case study, 173 interviews",
+    "x-evidence-class": "primary",
+    "x-geography": "Phoenix, Detroit, New York City, Philadelphia, USA",
+    "x-findings": "AC use and cooling-centre attendance decisions are complex; these resources are often inaccessible financially, physically or culturally; some harmful cooling behaviours (e.g., improper fan use) observed.",
+    "x-limitations": "Qualitative; not designed to quantify effectiveness of cooling centres; 2009-2010 data.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "drupp2018-discounting-disentangled",
+    "type": "article-journal",
+    "title": "Discounting Disentangled",
+    "author": [
+      {
+        "family": "Drupp",
+        "given": "Moritz A."
+      },
+      {
+        "family": "Freeman",
+        "given": "Mark C."
+      },
+      {
+        "family": "Groom",
+        "given": "Ben"
+      },
+      {
+        "family": "Nesje",
+        "given": "Frikk"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "American Economic Journal: Economic Policy",
+    "DOI": "10.1257/pol.20160240",
+    "URL": "https://doi.org/10.1257/pol.20160240",
+    "x-study-design": "Expert survey (>200 experts) on social discount rate components",
+    "x-evidence-class": "primary",
+    "x-geography": "International (expert survey)",
+    "x-findings": "Most experts do not follow the simple Ramsey rule; despite disagreement, >75% find a median risk-free social discount rate of 2% acceptable.",
+    "x-limitations": "Expert opinion, not empirical market evidence; risk-free rate only.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "unep2023-adaptation-gap",
+    "type": "report",
+    "title": "Adaptation Gap Report 2023: Underfinanced. Underprepared. Inadequate investment and planning on climate adaptation leaves world exposed",
+    "institution": "United Nations Environment Programme",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "United Nations Environment Programme",
+    "DOI": "10.59117/20.500.11822/43796",
+    "URL": "https://doi.org/10.59117/20.500.11822/43796",
+    "x-study-design": "Annual global assessment of adaptation planning, finance and implementation",
+    "x-evidence-class": "official-report",
+    "x-geography": "Global",
+    "x-findings": "Report series assesses adaptation planning, financing and implementation; the 2023 edition includes an in-depth finance chapter and a loss-and-damage chapter (per the publisher abstract; specific finance-gap figures not reviewed here).",
+    "x-limitations": "Only the abstract was read; numeric finance gap figures not extracted; global, not city-level.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "estrada2017-city-policies",
+    "type": "article-journal",
+    "title": "A global economic assessment of city policies to reduce climate change impacts",
+    "author": [
+      {
+        "family": "Estrada",
+        "given": "Francisco"
+      },
+      {
+        "family": "Botzen",
+        "given": "W. J. Wouter"
+      },
+      {
+        "family": "Tol",
+        "given": "Richard S. J."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "container-title": "Nature Climate Change",
+    "DOI": "10.1038/nclimate3301",
+    "URL": "https://doi.org/10.1038/nclimate3301",
+    "x-study-design": "Global economic assessment (title indicates city-scale policy modelling)",
+    "x-evidence-class": "primary",
+    "x-geography": "Global (cities)",
+    "x-findings": "Findings not reviewed: abstract not available via OpenAlex/Crossref/Europe PMC; only title and bibliographic metadata were seen.",
+    "x-limitations": "Not reviewed; do not cite for specific numbers until full text or abstract is read.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "uejio2024-miami-dade-heat-action-plan",
+    "type": "article-journal",
+    "title": "Rapidly Developing a Community- and Evidence-Based Heat Action Plan",
+    "author": [
+      {
+        "family": "Uejio",
+        "given": "Christopher K."
+      },
+      {
+        "family": "Gilbert",
+        "given": "Jane"
+      },
+      {
+        "family": "Ahn",
+        "given": "Yoonjung"
+      },
+      {
+        "family": "Martella",
+        "given": "Ludovica"
+      },
+      {
+        "family": "Hu",
+        "given": "Leiqiu"
+      },
+      {
+        "family": "Marturano",
+        "given": "Julia"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Bulletin of the American Meteorological Society",
+    "DOI": "10.1175/bams-d-23-0055.1",
+    "URL": "https://doi.org/10.1175/bams-d-23-0055.1",
+    "x-study-design": "Mixed-methods: statistical vulnerability and time-series analysis plus community workshops (298 participants)",
+    "x-evidence-class": "primary",
+    "x-geography": "Miami-Dade County, Florida, USA",
+    "x-findings": "Places with highest severe heat-related illness rates had hotter land surface temperatures and/or higher proportions of outdoor workers, Indigenous residents, people in poverty or mobile homes, and households with children; on hot humid days 7.8% (603 deaths) of summer deaths per year associated with same/previous-day heat; everyday summer conditions rather than rare heatwaves drive risk; recommendations included resilience hubs, affordable housing and greenspace.",
+    "x-limitations": "Area-level (ecological) vulnerability analysis; LST rather than air temperature; workshop recommendations are not effectiveness evidence.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "delong2024-florida-heat-protection-restrictions",
+    "type": "article-journal",
+    "title": "Boiling point: the health risks of heat protection restrictions for agriculture and construction workers",
+    "author": [
+      {
+        "family": "DeLong",
+        "given": "Chase"
+      },
+      {
+        "family": "Marudo",
+        "given": "Catherine"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Frontiers in Public Health",
+    "DOI": "10.3389/fpubh.2024.1484975",
+    "URL": "https://doi.org/10.3389/fpubh.2024.1484975",
+    "x-study-design": "Perspective/commentary with clinical vignette",
+    "x-evidence-class": "commentary",
+    "x-geography": "Florida and Texas, USA",
+    "x-findings": "Argues that recent Florida and Texas state legislation banning local workplace heat-protection measures puts agriculture and construction workers at risk.",
+    "x-limitations": "Opinion piece; no new data; legislative details should be verified against primary statute text.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "ipcc2023-ar6-wg2-ch6-cities",
+    "type": "report",
+    "title": "Cities, Settlements and Key Infrastructure",
+    "institution": "Intergovernmental Panel on Climate Change (IPCC) Working Group II",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "Climate Change 2022 – Impacts, Adaptation and Vulnerability",
+    "DOI": "10.1017/9781009325844.008",
+    "URL": "https://doi.org/10.1017/9781009325844.008",
+    "x-study-design": "IPCC AR6 WGII Chapter 6 assessment (Cities, Settlements and Key Infrastructure)",
+    "x-evidence-class": "assessment",
+    "x-geography": "Global",
+    "x-findings": "High confidence that urban climate risk to people and assets has increased; observed losses arise from single, compound, cascading and systemic events, including blackouts from damaged energy infrastructure; impacts disproportionately affect economically and socially marginalised urban communities; some maladaptive responses exacerbate inequality.",
+    "x-limitations": "Global assessment; read executive-summary abstract only.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "niosh2016-heat-criteria",
+    "type": "report",
+    "title": "Criteria for a recommended standard: occupational exposure to heat and hot environments - revised criteria 2016.",
+    "institution": "National Institute for Occupational Safety and Health (NIOSH)",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "container-title": "U.S. Department of Health and Human Services, Public Health Service, Centers for Disease Control and Prevention, National Institute for Occupational Safety and Health",
+    "DOI": "10.26616/nioshpub2016106",
+    "URL": "https://doi.org/10.26616/nioshpub2016106",
+    "x-study-design": "Federal criteria document (recommended standard)",
+    "x-evidence-class": "official-report",
+    "x-geography": "United States",
+    "x-findings": "Occupational heat exposure can result in injuries, disease, death and reduced productivity; heat also increases workplace injury risk; provides recommendations for control and prevention.",
+    "x-limitations": "Recommendations, not a binding standard; read summary only.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "jay2021-lancet-cooling-strategies",
+    "type": "article-journal",
+    "title": "Reducing the health effects of hot weather and heat extremes: from personal cooling strategies to green cities",
+    "author": [
+      {
+        "family": "Jay",
+        "given": "Ollie"
+      },
+      {
+        "family": "Capon",
+        "given": "Anthony"
+      },
+      {
+        "family": "Berry",
+        "given": "Peter"
+      },
+      {
+        "family": "Broderick",
+        "given": "Carolyn"
+      },
+      {
+        "family": "de Dear",
+        "given": "Richard"
+      },
+      {
+        "family": "Havenith",
+        "given": "George"
+      },
+      {
+        "family": "Honda",
+        "given": "Yasushi"
+      },
+      {
+        "family": "Kovats",
+        "given": "R Sari"
+      },
+      {
+        "family": "Ma",
+        "given": "Wei"
+      },
+      {
+        "family": "Malik",
+        "given": "Arunima"
+      },
+      {
+        "family": "Morris",
+        "given": "Nathan B"
+      },
+      {
+        "family": "Nybo",
+        "given": "Lars"
+      },
+      {
+        "family": "Seneviratne",
+        "given": "Sonia I"
+      },
+      {
+        "family": "Vanos",
+        "given": "Jennifer"
+      },
+      {
+        "family": "Ebi",
+        "given": "Kristie L"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "The Lancet",
+    "DOI": "10.1016/s0140-6736(21)01209-5",
+    "URL": "https://doi.org/10.1016/s0140-6736(21)01209-5",
+    "x-study-design": "Series review paper",
+    "x-evidence-class": "systematic-review",
+    "x-geography": "Global",
+    "x-findings": "Argues future reliance on AC is unsustainable and marginalises the most vulnerable; summarises benefits and limitations of cooling strategies at landscape/urban, building and individual scales and recommends integration into heat action plans with surveillance.",
+    "x-limitations": "Narrative series review; effectiveness claims vary in underlying evidence quality.",
+    "x-division": "environmental-economics",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "eia-recs",
+    "type": "dataset",
+    "title": "Residential Energy Consumption Survey (RECS)",
+    "institution": "U.S. Energy Information Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "",
+    "URL": "https://www.eia.gov/consumption/residential/",
+    "x-study-design": "Dataset (not analysed here)",
+    "x-evidence-class": "dataset",
+    "x-geography": "United States (Census division/state-level microdata)",
+    "x-findings": "Household survey of energy use, AC equipment and energy insecurity indicators; candidate source for AC prevalence and cooling energy in Florida.",
+    "x-limitations": "URL could not be loaded from this research environment (host blocked by network policy); existence and current access terms unverified here. Issued year is a placeholder for the current release.",
+    "x-division": "environmental-economics",
+    "x-verified": "unverified",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "doe-lead-tool",
+    "type": "dataset",
+    "title": "Low-Income Energy Affordability Data (LEAD) Tool",
+    "institution": "U.S. Department of Energy",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "",
+    "URL": "https://www.energy.gov/scep/slsc/lead-tool",
+    "x-study-design": "Dataset (not analysed here)",
+    "x-evidence-class": "dataset",
+    "x-geography": "United States (census tract)",
+    "x-findings": "Modelled tract-level energy burden by income bracket and housing type; modelled, not billing data.",
+    "x-limitations": "URL could not be loaded from this research environment (host blocked by network policy); existence and current access terms unverified here. Issued year is a placeholder for the current release.",
+    "x-division": "environmental-economics",
+    "x-verified": "unverified",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "census-ahs",
+    "type": "dataset",
+    "title": "American Housing Survey",
+    "institution": "U.S. Census Bureau / HUD",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "",
+    "URL": "https://www.census.gov/programs-surveys/ahs.html",
+    "x-study-design": "Dataset (not analysed here)",
+    "x-evidence-class": "dataset",
+    "x-geography": "United States (metro areas incl. Miami)",
+    "x-findings": "Housing characteristics including AC presence; basis for AC-probability models.",
+    "x-limitations": "URL could not be loaded from this research environment (host blocked by network policy); existence and current access terms unverified here. Issued year is a placeholder for the current release.",
+    "x-division": "environmental-economics",
+    "x-verified": "unverified",
+    "x-retrieved": "2026-12-10"
+  }
+]

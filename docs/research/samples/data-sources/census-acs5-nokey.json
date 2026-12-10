@@ -1,0 +1,11 @@
+{
+  "source": "census-acs5-nokey",
+  "request_url": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B01003_001E,B19013_001E&for=tract:*&in=state:12%20county:086",
+  "http_status": 302,
+  "retrieved": "2026-12-10",
+  "user_agent": "climate-observatory-research/0.1",
+  "note": "Data query without key is redirected to missing_key page. Metadata endpoints (e.g. /data/2024/acs/acs5/variables/B19013_001E.json) returned 200 without key.",
+  "sample": {
+    "redirect": "https://api.census.gov/data/missing_key.html"
+  }
+}

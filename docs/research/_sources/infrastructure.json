@@ -1,0 +1,1620 @@
+[
+  {
+    "id": "stone2021-grid-failure-heat-wave",
+    "type": "article-journal",
+    "title": "Compound Climate and Infrastructure Events: How Electrical Grid Failure Alters Heat Wave Risk",
+    "author": [
+      {
+        "family": "Stone",
+        "given": "Brian"
+      },
+      {
+        "family": "Mallen",
+        "given": "Evan"
+      },
+      {
+        "family": "Rajput",
+        "given": "Mayuri"
+      },
+      {
+        "family": "Gronlund",
+        "given": "Carina J."
+      },
+      {
+        "family": "Broadbent",
+        "given": "Ashley M."
+      },
+      {
+        "family": "Krayenhoff",
+        "given": "E. Scott"
+      },
+      {
+        "family": "Augenbroe",
+        "given": "Godfried"
+      },
+      {
+        "family": "O’Neill",
+        "given": "Marie S."
+      },
+      {
+        "family": "Georgescu",
+        "given": "Matei"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Environmental Science & Technology",
+    "DOI": "10.1021/acs.est.1c00024",
+    "URL": "https://doi.org/10.1021/acs.est.1c00024",
+    "x-study-design": "Simulation: WRF regional climate model coupled with building energy model for >2.8 million residents",
+    "x-evidence-class": "primary",
+    "x-geography": "Atlanta, Detroit, Phoenix, USA",
+    "x-findings": "Major US blackout events (>=1 h, >=50,000 customers) increased by >60% over the most recent 5-year reporting period; simulated concurrent heat wave and grid failure of recent intensity/duration exposed 68-100% of the urban population to elevated risk of heat exhaustion and/or heat stroke.",
+    "x-limitations": "Modelled indoor temperatures for archetype buildings; not observed health outcomes; cities differ from humid subtropical South Florida.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "stone2023-blackouts-mortality",
+    "type": "article-journal",
+    "title": "How Blackouts during Heat Waves Amplify Mortality and Morbidity Risk",
+    "author": [
+      {
+        "family": "Stone",
+        "given": "Brian"
+      },
+      {
+        "family": "Gronlund",
+        "given": "Carina J."
+      },
+      {
+        "family": "Mallen",
+        "given": "Evan"
+      },
+      {
+        "family": "Hondula",
+        "given": "David"
+      },
+      {
+        "family": "O’Neill",
+        "given": "Marie S."
+      },
+      {
+        "family": "Rajput",
+        "given": "Mayuri"
+      },
+      {
+        "family": "Grijalva",
+        "given": "Santiago"
+      },
+      {
+        "family": "Lanza",
+        "given": "Kevin"
+      },
+      {
+        "family": "Harlan",
+        "given": "Sharon"
+      },
+      {
+        "family": "Larsen",
+        "given": "Larissa"
+      },
+      {
+        "family": "Augenbroe",
+        "given": "Godfried"
+      },
+      {
+        "family": "Krayenhoff",
+        "given": "E. Scott"
+      },
+      {
+        "family": "Broadbent",
+        "given": "Ashley"
+      },
+      {
+        "family": "Georgescu",
+        "given": "Matei"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "Environmental Science & Technology",
+    "DOI": "10.1021/acs.est.2c09588",
+    "URL": "https://doi.org/10.1021/acs.est.2c09588",
+    "x-study-design": "Simulation of individually experienced temperature combining outdoor and building-interior exposure during historical heat waves with/without blackout",
+    "x-evidence-class": "primary",
+    "x-geography": "Atlanta, Detroit, Phoenix, USA",
+    "x-findings": "A concurrent multiday blackout during heat wave conditions more than doubled the estimated heat-related mortality rate in all three cities and would require medical attention for between 3% (Atlanta) and >50% (Phoenix) of the urban population; supports expanded tree canopy and high-albedo roofing.",
+    "x-limitations": "Modelled mortality/morbidity via exposure-response functions applied to simulated exposures; no observed compound event of this scale; mitigation benefits also modelled.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "stone2021-phoenix-blackout-indoor",
+    "type": "article-journal",
+    "title": "Climate change and infrastructure risk: Indoor heat exposure during a concurrent heat wave and blackout event in Phoenix, Arizona",
+    "author": [
+      {
+        "family": "Stone",
+        "given": "Brian"
+      },
+      {
+        "family": "Mallen",
+        "given": "Evan"
+      },
+      {
+        "family": "Rajput",
+        "given": "Mayuri"
+      },
+      {
+        "family": "Broadbent",
+        "given": "Ashley"
+      },
+      {
+        "family": "Krayenhoff",
+        "given": "E. Scott"
+      },
+      {
+        "family": "Augenbroe",
+        "given": "Godfried"
+      },
+      {
+        "family": "Georgescu",
+        "given": "Matei"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Urban Climate",
+    "DOI": "10.1016/j.uclim.2021.100787",
+    "URL": "https://doi.org/10.1016/j.uclim.2021.100787",
+    "x-study-design": "Simulation study (title indicates concurrent heat wave and blackout indoor exposure in Phoenix)",
+    "x-evidence-class": "primary",
+    "x-geography": "Phoenix, Arizona, USA",
+    "x-findings": "Findings not reviewed: abstract not available via OpenAlex/Crossref/Europe PMC; only title and bibliographic metadata were seen.",
+    "x-limitations": "Not reviewed.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "auffhammer2017-peak-demand",
+    "type": "article-journal",
+    "title": "Climate change is projected to have severe impacts on the frequency and intensity of peak electricity demand across the United States",
+    "author": [
+      {
+        "family": "Auffhammer",
+        "given": "Maximilian"
+      },
+      {
+        "family": "Baylis",
+        "given": "Patrick"
+      },
+      {
+        "family": "Hausman",
+        "given": "Catherine H."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the National Academy of Sciences",
+    "DOI": "10.1073/pnas.1613193114",
+    "URL": "https://doi.org/10.1073/pnas.1613193114",
+    "x-study-design": "Statistical temperature-response functions from 166 load balancing authorities coupled with 18 downscaled GCMs",
+    "x-evidence-class": "primary",
+    "x-geography": "United States",
+    "x-findings": "Average electricity consumption projected to rise ~2.8% by end of century, but peak load events projected to increase substantially in intensity and frequency; additional peak generating capacity costs up to US$180 billion by end of century under business as usual.",
+    "x-limitations": "Assumes current technology and market structure; projection, not observation; balancing-authority scale.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "middel2020-reflective-pavement-mrt",
+    "type": "article-journal",
+    "title": "Solar reflective pavements—A policy panacea to heat mitigation?",
+    "author": [
+      {
+        "family": "Middel",
+        "given": "Ariane"
+      },
+      {
+        "family": "Turner",
+        "given": "V Kelly"
+      },
+      {
+        "family": "Schneider",
+        "given": "Florian A"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yujia"
+      },
+      {
+        "family": "Stiller",
+        "given": "Matthew"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "Environmental Research Letters",
+    "DOI": "10.1088/1748-9326/ab87d4",
+    "URL": "https://doi.org/10.1088/1748-9326/ab87d4",
+    "x-study-design": "Field biometeorological observations with mobile platform (MaRTy), hourly transects on one summer day",
+    "x-evidence-class": "primary",
+    "x-geography": "Los Angeles, California, USA",
+    "x-findings": "Coated (reflective) asphalt surface was 4-6 C cooler, but reflected on average 118 W/m2 more shortwave radiation (168 W/m2 at noon); mean radiant temperature over reflective pavement was ~4 C higher at midday; air temperature reduced ~0.5 C in afternoon; negligible after-sunset cooling.",
+    "x-limitations": "Single day, two neighbourhoods; measured effects specific to coating albedo and canyon geometry; pedestrian MRT increase is the key trade-off.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "taha2024-pacoima-cool-pavement",
+    "type": "article-journal",
+    "title": "Micrometeorological effects and thermal-environmental benefits of cool pavements: findings from a detailed observational field study in Pacoima, California",
+    "author": [
+      {
+        "family": "Taha",
+        "given": "Haider"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Environmental Research Communications",
+    "DOI": "10.1088/2515-7620/ad2a8e",
+    "URL": "https://doi.org/10.1088/2515-7620/ad2a8e",
+    "x-study-design": "Multi-platform field observational study with real-time and difference-of-difference comparisons",
+    "x-evidence-class": "primary",
+    "x-geography": "Pacoima, Los Angeles, California, USA",
+    "x-findings": "Typical afternoon street-segment mean air temperature differences of -0.2 C (real-time) and -1.2 C (difference-of-difference), maxima up to -1.9 C during a heatwave; mean surface temperature -2.6 to -4.9 C; mean radiant temperature differences -0.9 to -1.3 C, i.e., predominantly cooling for pedestrians, with large variability.",
+    "x-limitations": "Project installed by a pavement-coating manufacturer (GAF) - potential conflict of interest should be checked in full text; single neighbourhood; results conflict in direction for MRT with Middel et al. 2020.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "king2026-phoenix-reflective-pavement",
+    "type": "article-journal",
+    "title": "Beyond surface cooling: Comprehensive field assessment of reflective pavement thermal performance in Phoenix, Arizona",
+    "author": [
+      {
+        "family": "King",
+        "given": "Parker"
+      },
+      {
+        "family": "Vanos",
+        "given": "Jennifer"
+      },
+      {
+        "family": "Van Tol",
+        "given": "Zachary"
+      },
+      {
+        "family": "Medina Campillo",
+        "given": "Jose R."
+      },
+      {
+        "family": "Middel",
+        "given": "Ariane"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "Building and Environment",
+    "DOI": "10.1016/j.buildenv.2026.114373",
+    "URL": "https://doi.org/10.1016/j.buildenv.2026.114373",
+    "x-study-design": "Field assessment (title indicates comprehensive field study of reflective pavement in Phoenix)",
+    "x-evidence-class": "primary",
+    "x-geography": "Phoenix, Arizona, USA",
+    "x-findings": "Findings not reviewed: abstract not available via OpenAlex/Crossref/Europe PMC; only title and bibliographic metadata were seen.",
+    "x-limitations": "Not reviewed.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "wang2021-cool-pavements-review",
+    "type": "article-journal",
+    "title": "Cool pavements for urban heat island mitigation: A synthetic review",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "Chenghao"
+      },
+      {
+        "family": "Wang",
+        "given": "Zhi-Hua"
+      },
+      {
+        "family": "Kaloush",
+        "given": "Kamil E."
+      },
+      {
+        "family": "Shacat",
+        "given": "Joseph"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Renewable and Sustainable Energy Reviews",
+    "DOI": "10.1016/j.rser.2021.111171",
+    "URL": "https://doi.org/10.1016/j.rser.2021.111171",
+    "x-study-design": "Synthetic review of cool pavements",
+    "x-evidence-class": "systematic-review",
+    "x-geography": "Global",
+    "x-findings": "Findings not reviewed: abstract not available via OpenAlex/Crossref/Europe PMC; only title and bibliographic metadata were seen.",
+    "x-limitations": "Not reviewed; listed as a lead for full-text reading. Evidence class reflects a narrative/synthetic review, not a formal systematic review.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "krayenhoff2021-cooling-hot-cities-review",
+    "type": "article-journal",
+    "title": "Cooling hot cities: a systematic and critical review of the numerical modelling literature",
+    "author": [
+      {
+        "family": "Krayenhoff",
+        "given": "E Scott"
+      },
+      {
+        "family": "Broadbent",
+        "given": "Ashley M"
+      },
+      {
+        "family": "Zhao",
+        "given": "Lei"
+      },
+      {
+        "family": "Georgescu",
+        "given": "Matei"
+      },
+      {
+        "family": "Middel",
+        "given": "Ariane"
+      },
+      {
+        "family": "Voogt",
+        "given": "James A"
+      },
+      {
+        "family": "Martilli",
+        "given": "Alberto"
+      },
+      {
+        "family": "Sailor",
+        "given": "David J"
+      },
+      {
+        "family": "Erell",
+        "given": "Evyatar"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Environmental Research Letters",
+    "DOI": "10.1088/1748-9326/abdcf1",
+    "URL": "https://doi.org/10.1088/1748-9326/abdcf1",
+    "x-study-design": "Systematic and critical review of 146 numerical modelling studies (1987-2017) with 25 quality criteria",
+    "x-evidence-class": "systematic-review",
+    "x-geography": "Global",
+    "x-findings": "In 47 higher-quality modelling studies, reflective coatings/materials offer ~0.2-0.6 C air cooling per 0.10 neighbourhood albedo increase and trees ~0.3 C per 0.10 canopy cover increase (afternoon, clear-sky summer); cooling estimates depend strikingly on model choice and scale; base-case evaluation is not sufficient to ensure accurate simulation of mitigation.",
+    "x-limitations": "Covers modelled studies only (not field measurements); sensitivity to model physics means single-model claims should be treated with caution.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "macintyre2019-cool-roofs-mortality",
+    "type": "article-journal",
+    "title": "Potential benefits of cool roofs in reducing heat-related mortality during heatwaves in a European city",
+    "author": [
+      {
+        "family": "Macintyre",
+        "given": "H.L."
+      },
+      {
+        "family": "Heaviside",
+        "given": "C."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "Environment International",
+    "DOI": "10.1016/j.envint.2019.02.065",
+    "URL": "https://doi.org/10.1016/j.envint.2019.02.065",
+    "x-study-design": "Regional weather model (WRF) scenario simulation coupled with heat-mortality functions",
+    "x-evidence-class": "primary",
+    "x-geography": "West Midlands, UK",
+    "x-findings": "Modelled city-wide cool roofs could offset ~18% of seasonal heat-related mortality associated with the UHI (~7% of total heat mortality), reduce city-centre daytime 2 m air temperature by ~0.5 C on average (max ~3 C) during heatwaves, and reduce UHI-related heat mortality by ~25% during a heatwave; targeting commercial/industrial roofs gave over half the benefit.",
+    "x-limitations": "Entirely modelled; temperate climate; assumes uniform full deployment; mortality via exposure-response functions.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "dutta2020-ahmedabad-cool-roofs",
+    "type": "article-journal",
+    "title": "Combating climate change-induced heat stress: Assessing cool roofs and its impact on the indoor ambient temperature of the households in the Urban slums of Ahmedabad",
+    "author": [
+      {
+        "family": "Dutta",
+        "given": "Priya"
+      },
+      {
+        "family": "Vellingiri",
+        "given": "Selvakumar"
+      },
+      {
+        "family": "Singh",
+        "given": "Srishti"
+      },
+      {
+        "family": "Sathish",
+        "given": "LM"
+      },
+      {
+        "family": "Pingle",
+        "given": "Shyam"
+      },
+      {
+        "family": "Brahmbhatt",
+        "given": "Bijal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "Indian Journal of Occupational and Environmental Medicine",
+    "DOI": "10.4103/ijoem.ijoem_120_19",
+    "URL": "https://doi.org/10.4103/ijoem.ijoem_120_19",
+    "x-study-design": "Field measurement of indoor temperature with data loggers comparing cool-roof interventions with non-intervention roofs plus survey",
+    "x-evidence-class": "primary",
+    "x-geography": "Ahmedabad, India (urban slums)",
+    "x-findings": "Thermocol insulation, solar-reflective white paint and Modroof reduced measured indoor temperature compared with tin, asbestos/cement and concrete non-intervention roofs (magnitudes not given in abstract).",
+    "x-limitations": "Observational comparison, not randomised; abstract does not report effect sizes; informal housing with uninsulated sheet roofs differs from Florida housing stock.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "bunker2024-burkina-cool-roof-trial",
+    "type": "article-journal",
+    "title": "The effects of cool roofs on health, environmental, and economic outcomes in rural Africa: study protocol for a community-based cluster randomized controlled trial",
+    "author": [
+      {
+        "family": "Bunker",
+        "given": "Aditi"
+      },
+      {
+        "family": "Compoaré",
+        "given": "Guillaume"
+      },
+      {
+        "family": "Sewe",
+        "given": "Maquins Odhiambo"
+      },
+      {
+        "family": "Laurent",
+        "given": "Jose Guillermo Cedeno"
+      },
+      {
+        "family": "Zabré",
+        "given": "Pascal"
+      },
+      {
+        "family": "Boudo",
+        "given": "Valentin"
+      },
+      {
+        "family": "Ouédraogo",
+        "given": "Windpanga Aristide"
+      },
+      {
+        "family": "Ouermi",
+        "given": "Lucienne"
+      },
+      {
+        "family": "Jackson",
+        "given": "Susan T."
+      },
+      {
+        "family": "Arisco",
+        "given": "Nicholas"
+      },
+      {
+        "family": "Vijayakumar",
+        "given": "Govind"
+      },
+      {
+        "family": "Yildirim",
+        "given": "Ferhat Baran"
+      },
+      {
+        "family": "Barteit",
+        "given": "Sandra"
+      },
+      {
+        "family": "Maggioni",
+        "given": "Martina Anna"
+      },
+      {
+        "family": "Woodward",
+        "given": "Alistair"
+      },
+      {
+        "family": "Buonocore",
+        "given": "Jonathan J."
+      },
+      {
+        "family": "Regassa",
+        "given": "Mekdim Dereje"
+      },
+      {
+        "family": "Brück",
+        "given": "Tilman"
+      },
+      {
+        "family": "Sié",
+        "given": "Ali"
+      },
+      {
+        "family": "Bärnighausen",
+        "given": "Till"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Trials",
+    "DOI": "10.1186/s13063-023-07804-0",
+    "URL": "https://doi.org/10.1186/s13063-023-07804-0",
+    "x-study-design": "Protocol for 2-year community-based stratified cluster randomised controlled trial (600 households, 1,200 participants)",
+    "x-evidence-class": "primary",
+    "x-geography": "Nouna, Burkina Faso",
+    "x-findings": "Protocol only: randomises cool-roof coatings on mud-brick and tin roofs; primary endpoint heart rate; 22 secondary outcomes including indoor climate, sleep, cognition, economic/productivity outcomes. No results reported in this paper.",
+    "x-limitations": "Protocol - no effect estimates; rural Sahel context.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "bamdad2023-cool-roofs-climate-zones",
+    "type": "article-journal",
+    "title": "Cool roofs: A climate change mitigation and adaptation strategy for residential buildings",
+    "author": [
+      {
+        "family": "Bamdad",
+        "given": "Keivan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "Building and Environment",
+    "DOI": "10.1016/j.buildenv.2023.110271",
+    "URL": "https://doi.org/10.1016/j.buildenv.2023.110271",
+    "x-study-design": "Building energy simulation across climates under present and future climate",
+    "x-evidence-class": "primary",
+    "x-geography": "Australia (multiple climate zones)",
+    "x-findings": "Simulated cool roofs reduce annual energy loads by up to 14% (present) and 22% (future) in tropical and subtropical climates; in cool/mild temperate climates they currently increase total energy demand (heating penalty) but are projected to yield savings by the 2050s-2070s.",
+    "x-limitations": "Simulation only; residential archetypes; Australian climates.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "rawat2022-cool-roof-review",
+    "type": "article-journal",
+    "title": "A study on the comparative review of cool roof thermal performance in various regions",
+    "author": [
+      {
+        "family": "Rawat",
+        "given": "Mohan"
+      },
+      {
+        "family": "Singh",
+        "given": "R. N."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "Energy and Built Environment",
+    "DOI": "10.1016/j.enbenv.2021.03.001",
+    "URL": "https://doi.org/10.1016/j.enbenv.2021.03.001",
+    "x-study-design": "Literature review of cool roof thermal performance across climate zones",
+    "x-evidence-class": "systematic-review",
+    "x-geography": "Global",
+    "x-findings": "Reported average energy savings of 15-35.7% across climate zones and roof surface temperature reductions of 1.4-4.7 C (as summarised from the literature).",
+    "x-limitations": "Narrative review mixing simulated and measured studies; no formal risk-of-bias assessment; evidence class is review, not systematic meta-analysis.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "parker1997-florida-roof-reflectance",
+    "type": "article-journal",
+    "title": "Roof solar reflectance and cooling energy use: field research results from Florida",
+    "author": [
+      {
+        "family": "Parker",
+        "given": "Danny S."
+      },
+      {
+        "family": "Barkaszi",
+        "given": "Stephen F."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "container-title": "Energy and Buildings",
+    "DOI": "10.1016/s0378-7788(96)01000-6",
+    "URL": "https://doi.org/10.1016/s0378-7788(96)01000-6",
+    "x-study-design": "Field research (title indicates measured cooling energy in Florida homes)",
+    "x-evidence-class": "primary",
+    "x-geography": "Florida, USA",
+    "x-findings": "Findings not reviewed: abstract not available via OpenAlex/Crossref/Europe PMC; only title and bibliographic metadata were seen.",
+    "x-limitations": "Not reviewed; highly relevant to the pilot region; obtain full text before citing any savings figure.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "akbari2005-california-cool-roofs",
+    "type": "article-journal",
+    "title": "Monitoring the energy-use effects of cool roofs on California commercial buildings",
+    "author": [
+      {
+        "family": "Akbari",
+        "given": "Hashem"
+      },
+      {
+        "family": "Levinson",
+        "given": "Ronnen"
+      },
+      {
+        "family": "Rainer",
+        "given": "Leo"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "container-title": "Energy and Buildings",
+    "DOI": "10.1016/j.enbuild.2004.11.013",
+    "URL": "https://doi.org/10.1016/j.enbuild.2004.11.013",
+    "x-study-design": "Field monitoring (title indicates measured energy use of cool roofs on commercial buildings)",
+    "x-evidence-class": "primary",
+    "x-geography": "California, USA",
+    "x-findings": "Findings not reviewed: abstract not available via OpenAlex/Crossref/Europe PMC; only title and bibliographic metadata were seen.",
+    "x-limitations": "Not reviewed.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "baniassadi2019-passive-survivability",
+    "type": "article-journal",
+    "title": "Passive survivability of buildings under changing urban climates across eight US cities",
+    "author": [
+      {
+        "family": "Baniassadi",
+        "given": "Amir"
+      },
+      {
+        "family": "Sailor",
+        "given": "David J"
+      },
+      {
+        "family": "Krayenhoff",
+        "given": "E Scott"
+      },
+      {
+        "family": "Broadbent",
+        "given": "Ashley M"
+      },
+      {
+        "family": "Georgescu",
+        "given": "Matei"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "Environmental Research Letters",
+    "DOI": "10.1088/1748-9326/ab28ba",
+    "URL": "https://doi.org/10.1088/1748-9326/ab28ba",
+    "x-study-design": "Whole-building energy simulation of archetype single-family homes without AC driven by 10-year regional climate simulations",
+    "x-evidence-class": "primary",
+    "x-geography": "Eight US cities",
+    "x-findings": "Summertime indoor overheat time in homes without AC may increase by up to 25% by mid-century; newer building codes reduce comfort under moderate weather but perform better under extreme heat; notes indoor exposure is implicated in nearly half of fatal US heat cases and lack of functioning AC is the predominant cause of overheating.",
+    "x-limitations": "Simulated archetypes; mid-century projection under business-as-usual; indoor-death statistic cited from other sources.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "williams2019-cambridge-public-housing",
+    "type": "article-journal",
+    "title": "Building Vulnerability in a Changing Climate: Indoor Temperature Exposures and Health Outcomes in Older Adults Living in Public Housing during an Extreme Heat Event in Cambridge, MA",
+    "author": [
+      {
+        "family": "Williams",
+        "given": "Augusta A."
+      },
+      {
+        "family": "Spengler",
+        "given": "John D."
+      },
+      {
+        "family": "Catalano",
+        "given": "Paul"
+      },
+      {
+        "family": "Allen",
+        "given": "Joseph G."
+      },
+      {
+        "family": "Cedeno-Laurent",
+        "given": "Jose G."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "International Journal of Environmental Research and Public Health",
+    "DOI": "10.3390/ijerph16132373",
+    "URL": "https://doi.org/10.3390/ijerph16132373",
+    "x-study-design": "Personal monitoring panel of 51 low-income older adults in public housing during an extreme heat event",
+    "x-evidence-class": "primary",
+    "x-geography": "Cambridge, Massachusetts, USA",
+    "x-findings": "Units without central AC averaged 25.6 C vs 23.2 C with central AC (p<0.001); higher indoor temperatures associated with more disrupted sleep and increased galvanic skin response and heart rate; little behavioural adaptation observed.",
+    "x-limitations": "Small sample; one heat event; cooler climate; observational.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "meade2024-indoor-overheating-rct",
+    "type": "article-journal",
+    "title": "Effects of Daylong Exposure to Indoor Overheating on Thermal and Cardiovascular Strain in Older Adults: A Randomized Crossover Trial",
+    "author": [
+      {
+        "family": "Meade",
+        "given": "Robert D."
+      },
+      {
+        "family": "Akerman",
+        "given": "Ashley P."
+      },
+      {
+        "family": "Notley",
+        "given": "Sean R."
+      },
+      {
+        "family": "Kirby",
+        "given": "Nathalie V."
+      },
+      {
+        "family": "Sigal",
+        "given": "Ronald J."
+      },
+      {
+        "family": "Kenny",
+        "given": "Glen P."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Environmental Health Perspectives",
+    "DOI": "10.1289/ehp13159",
+    "URL": "https://doi.org/10.1289/ehp13159",
+    "x-study-design": "Randomised crossover laboratory trial, 16 older adults, 8-h exposures at 22, 26, 31 and 36 C",
+    "x-evidence-class": "primary",
+    "x-geography": "Ottawa, Canada (laboratory)",
+    "x-findings": "Compared with 22 C, core temperature rose meaningfully at 31 C (+0.7 C) and 36 C (+0.9 C) but not at 26 C (+0.2 C); cardiovascular strain increased progressively above 26 C; supports a 26 C indoor upper limit for vulnerable occupants in temperate continental climates.",
+    "x-limitations": "Small healthy older sample; laboratory humidity may not match humid subtropical homes; surrogate outcomes.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "meade2024-fans-critical-review",
+    "type": "article-journal",
+    "title": "A critical review of the effectiveness of electric fans as a personal cooling intervention in hot weather and heatwaves",
+    "author": [
+      {
+        "family": "Meade",
+        "given": "Robert D"
+      },
+      {
+        "family": "Notley",
+        "given": "Sean R"
+      },
+      {
+        "family": "Kirby",
+        "given": "Nathalie V"
+      },
+      {
+        "family": "Kenny",
+        "given": "Glen P"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "The Lancet Planetary Health",
+    "DOI": "10.1016/s2542-5196(24)00030-5",
+    "URL": "https://doi.org/10.1016/s2542-5196(24)00030-5",
+    "x-study-design": "Critical review of evidence cited for fan-use guidance",
+    "x-evidence-class": "systematic-review",
+    "x-geography": "Global",
+    "x-findings": "Fan use improves sweat evaporation but benefits are insufficient to meaningfully reduce core temperature in air temperatures >35 C; agencies should continue to advise against fan use above 35 C, especially for adults >=65; improving access to ambient cooling and reducing its costs is crucial.",
+    "x-limitations": "Critical (not systematic) review; humidity interactions and Florida-specific conditions not quantified in abstract.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "jay2021-lancet-cooling-strategies",
+    "type": "article-journal",
+    "title": "Reducing the health effects of hot weather and heat extremes: from personal cooling strategies to green cities",
+    "author": [
+      {
+        "family": "Jay",
+        "given": "Ollie"
+      },
+      {
+        "family": "Capon",
+        "given": "Anthony"
+      },
+      {
+        "family": "Berry",
+        "given": "Peter"
+      },
+      {
+        "family": "Broderick",
+        "given": "Carolyn"
+      },
+      {
+        "family": "de Dear",
+        "given": "Richard"
+      },
+      {
+        "family": "Havenith",
+        "given": "George"
+      },
+      {
+        "family": "Honda",
+        "given": "Yasushi"
+      },
+      {
+        "family": "Kovats",
+        "given": "R Sari"
+      },
+      {
+        "family": "Ma",
+        "given": "Wei"
+      },
+      {
+        "family": "Malik",
+        "given": "Arunima"
+      },
+      {
+        "family": "Morris",
+        "given": "Nathan B"
+      },
+      {
+        "family": "Nybo",
+        "given": "Lars"
+      },
+      {
+        "family": "Seneviratne",
+        "given": "Sonia I"
+      },
+      {
+        "family": "Vanos",
+        "given": "Jennifer"
+      },
+      {
+        "family": "Ebi",
+        "given": "Kristie L"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "The Lancet",
+    "DOI": "10.1016/s0140-6736(21)01209-5",
+    "URL": "https://doi.org/10.1016/s0140-6736(21)01209-5",
+    "x-study-design": "Series review paper",
+    "x-evidence-class": "systematic-review",
+    "x-geography": "Global",
+    "x-findings": "Argues future reliance on AC is unsustainable and marginalises the most vulnerable; summarises benefits and limitations of cooling strategies at landscape/urban, building and individual scales and recommends integration into heat action plans with surveillance.",
+    "x-limitations": "Narrative series review; effectiveness claims vary in underlying evidence quality.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "skarha2021-irma-nursing-homes-power",
+    "type": "article-journal",
+    "title": "Association of Power Outage With Mortality and Hospitalizations Among Florida Nursing Home Residents After Hurricane Irma",
+    "author": [
+      {
+        "family": "Skarha",
+        "given": "Julianne"
+      },
+      {
+        "family": "Gordon",
+        "given": "Lily"
+      },
+      {
+        "family": "Sakib",
+        "given": "Nazmus"
+      },
+      {
+        "family": "June",
+        "given": "Joseph"
+      },
+      {
+        "family": "Jester",
+        "given": "Dylan J."
+      },
+      {
+        "family": "Peterson",
+        "given": "Lindsay J."
+      },
+      {
+        "family": "Andel",
+        "given": "Ross"
+      },
+      {
+        "family": "Dosa",
+        "given": "David M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "JAMA Health Forum",
+    "DOI": "10.1001/jamahealthforum.2021.3900",
+    "URL": "https://doi.org/10.1001/jamahealthforum.2021.3900",
+    "x-study-design": "Retrospective cohort, 54,095 Florida nursing-home residents (Medicare claims), power-loss vs no power-loss after Hurricane Irma (2017)",
+    "x-evidence-class": "primary",
+    "x-geography": "Florida, USA",
+    "x-findings": "Post-storm power loss was associated with increased odds of mortality within 7 days (OR 1.25, 95% CI 1.05-1.48) and 30 days (OR 1.12, 1.02-1.23) and hospitalisation within 30 days among residents aged 65-74 (OR 1.16); authors call for assessing benefits and costs of policies requiring emergency alternate power.",
+    "x-limitations": "Observational; power status from state surveys; evacuated residents excluded (selection); exposure is facility-level, heat not directly measured.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "dominianni2018-nyc-power-outages",
+    "type": "article-journal",
+    "title": "Health Impacts of Citywide and Localized Power Outages in New York City",
+    "author": [
+      {
+        "family": "Dominianni",
+        "given": "Christine"
+      },
+      {
+        "family": "Lane",
+        "given": "Kathryn"
+      },
+      {
+        "family": "Johnson",
+        "given": "Sarah"
+      },
+      {
+        "family": "Ito",
+        "given": "Kazuhiko"
+      },
+      {
+        "family": "Matte",
+        "given": "Thomas"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "Environmental Health Perspectives",
+    "DOI": "10.1289/ehp2154",
+    "URL": "https://doi.org/10.1289/ehp2154",
+    "x-study-design": "Poisson time-series analysis of citywide (2003) and localized outages 1999-2014 across 66 grid networks",
+    "x-evidence-class": "primary",
+    "x-geography": "New York City, USA",
+    "x-findings": "Respiratory hospitalisations associated with the 2006 localized and 2003 citywide outages; renal hospitalisations with the 2003 outage and pooled localized warm-weather outages (RR 1.16 at lag 3); all-cause mortality significantly associated with the 2003 outage only.",
+    "x-limitations": "Network-level ecological exposure; mixed and partly null findings for localized warm-weather outages; temperate city.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "casey2020-power-outages-review",
+    "type": "article-journal",
+    "title": "Power Outages and Community Health: a Narrative Review",
+    "author": [
+      {
+        "family": "Casey",
+        "given": "Joan A."
+      },
+      {
+        "family": "Fukurai",
+        "given": "Mihoka"
+      },
+      {
+        "family": "Hernández",
+        "given": "Diana"
+      },
+      {
+        "family": "Balsari",
+        "given": "Satchit"
+      },
+      {
+        "family": "Kiang",
+        "given": "Mathew V."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "Current Environmental Health Reports",
+    "DOI": "10.1007/s40572-020-00295-0",
+    "URL": "https://doi.org/10.1007/s40572-020-00295-0",
+    "x-study-design": "Narrative review of 50 studies (2004-2020)",
+    "x-evidence-class": "systematic-review",
+    "x-geography": "Mostly United States",
+    "x-findings": "Power outages linked to CO poisoning, temperature-related illness, GI illness, mortality and hospitalisations, especially for electricity-dependent medical equipment users; exposure assessment remains basic and 86% of studies evaluate single large outages; few use spatial/temporal controls.",
+    "x-limitations": "Narrative (not systematic) review; heterogeneous designs.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "do2023-power-outages-vulnerability",
+    "type": "article-journal",
+    "title": "Spatiotemporal distribution of power outages with climate events and social vulnerability in the USA",
+    "author": [
+      {
+        "family": "Do",
+        "given": "Vivian"
+      },
+      {
+        "family": "McBrien",
+        "given": "Heather"
+      },
+      {
+        "family": "Flores",
+        "given": "Nina M."
+      },
+      {
+        "family": "Northrop",
+        "given": "Alexander J."
+      },
+      {
+        "family": "Schlegelmilch",
+        "given": "Jeffrey"
+      },
+      {
+        "family": "Kiang",
+        "given": "Mathew V."
+      },
+      {
+        "family": "Casey",
+        "given": "Joan A."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "Nature Communications",
+    "DOI": "10.1038/s41467-023-38084-6",
+    "URL": "https://doi.org/10.1038/s41467-023-38084-6",
+    "x-study-design": "Descriptive spatiotemporal analysis of county-level outage data 2018-2020 (2,447 counties)",
+    "x-evidence-class": "primary",
+    "x-geography": "United States",
+    "x-findings": "Average ~520 million customer-hours without power annually; 17,484 outages of 8+ hours; 62.1% of 8+ hour outages co-occurred with extreme weather/climate events, particularly heavy precipitation, anomalous heat and tropical cyclones.",
+    "x-limitations": "County-level customer outage data (not household); 3-year window; co-occurrence is not causation.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "flores2022-texas-power-crisis",
+    "type": "article-journal",
+    "title": "The 2021 Texas Power Crisis: distribution, duration, and disparities",
+    "author": [
+      {
+        "family": "Flores",
+        "given": "Nina M."
+      },
+      {
+        "family": "McBrien",
+        "given": "Heather"
+      },
+      {
+        "family": "Do",
+        "given": "Vivian"
+      },
+      {
+        "family": "Kiang",
+        "given": "Mathew V."
+      },
+      {
+        "family": "Schlegelmilch",
+        "given": "Jeffrey"
+      },
+      {
+        "family": "Casey",
+        "given": "Joan A."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "Journal of Exposure Science & Environmental Epidemiology",
+    "DOI": "10.1038/s41370-022-00462-5",
+    "URL": "https://doi.org/10.1038/s41370-022-00462-5",
+    "x-study-design": "County-level spatial analysis of hourly outage data plus non-representative internet survey (n=1,038)",
+    "x-evidence-class": "primary",
+    "x-geography": "Texas, USA",
+    "x-findings": "At peak ~1/3 of Texas customers (~4 million) lost power; counties with more Hispanic residents endured more severe outages (OR 1.16); Black respondents more likely to report outages of 24+ hours; younger and less-educated respondents less prepared.",
+    "x-limitations": "Winter (cold) event, not heat; ecological county analysis; non-representative survey.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "lanza2021-bus-stop-shade",
+    "type": "article-journal",
+    "title": "Heat-Moderating Effects of Bus Stop Shelters and Tree Shade on Public Transport Ridership",
+    "author": [
+      {
+        "family": "Lanza",
+        "given": "Kevin"
+      },
+      {
+        "family": "Durand",
+        "given": "Casey P."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "International Journal of Environmental Research and Public Health",
+    "DOI": "10.3390/ijerph18020463",
+    "URL": "https://doi.org/10.3390/ijerph18020463",
+    "x-study-design": "Multilevel negative binomial regression of ridership at 2,271 bus stops vs temperature, shelters and tree canopy",
+    "x-evidence-class": "primary",
+    "x-geography": "Austin, Texas, USA",
+    "x-findings": "Shelters did not moderate the effect of high temperatures on ridership; each 1% increase in tree canopy was associated with a slightly smaller ridership decrease during high temperatures (1.6% vs 1.7%); shelters and trees generally equitably distributed.",
+    "x-limitations": "Single weather station for temperature; ridership not heat exposure; transit-dependent riders may not change behaviour.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "dzyuban2021-phoenix-transit-heat",
+    "type": "article-journal",
+    "title": "Public transit infrastructure and heat perceptions in hot and dry climates",
+    "author": [
+      {
+        "family": "Dzyuban",
+        "given": "Yuliya"
+      },
+      {
+        "family": "Hondula",
+        "given": "David M."
+      },
+      {
+        "family": "Coseo",
+        "given": "Paul J."
+      },
+      {
+        "family": "Redman",
+        "given": "Charles L."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "International Journal of Biometeorology",
+    "DOI": "10.1007/s00484-021-02074-4",
+    "URL": "https://doi.org/10.1007/s00484-021-02074-4",
+    "x-study-design": "Micrometeorological measurements and rider surveys at bus stops with varying design",
+    "x-evidence-class": "primary",
+    "x-geography": "Phoenix, Arizona, USA",
+    "x-findings": "On average shade reduced physiological equivalent temperature by 19 C; a vegetated awning gave no statistically significant afternoon reduction; sun-exposed man-made surfaces exceeded skin-burn thresholds in the afternoon; almost half of riders felt hot or very hot.",
+    "x-limitations": "Hot-dry climate (humidity effects differ in Florida); one summer; PET is a modelled index from measured inputs.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "knight2021-urban-greening-review",
+    "type": "article-journal",
+    "title": "How effective is ‘greening’ of urban areas in reducing human exposure to ground-level ozone concentrations, UV exposure and the ‘urban heat island effect’? An updated systematic review",
+    "author": [
+      {
+        "family": "Knight",
+        "given": "Teri"
+      },
+      {
+        "family": "Price",
+        "given": "Sian"
+      },
+      {
+        "family": "Bowler",
+        "given": "Diana"
+      },
+      {
+        "family": "Hookway",
+        "given": "Amy"
+      },
+      {
+        "family": "King",
+        "given": "Sian"
+      },
+      {
+        "family": "Konno",
+        "given": "Ko"
+      },
+      {
+        "family": "Richter",
+        "given": "Raja Lorena"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Environmental Evidence",
+    "DOI": "10.1186/s13750-021-00226-y",
+    "URL": "https://doi.org/10.1186/s13750-021-00226-y",
+    "x-study-design": "Updated systematic review with meta-analysis (308 studies)",
+    "x-evidence-class": "meta-analysis",
+    "x-geography": "Global (mainly Europe and temperate regions)",
+    "x-findings": "Air temperature under trees on average 0.8 C cooler (treed areas can be warmer at night); urban forests 1.6 C cooler; parks/gardens 0.8 C; green roofs and walls showed surface-temperature cooling of 2.0 C and 1.8 C on average, influenced by substrate water content and plant cover.",
+    "x-limitations": "Mostly temperate studies; green roof effects are surface temperature, not indoor or pedestrian air temperature.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "jamei2023-green-roof-energy",
+    "type": "article-journal",
+    "title": "Green roof and energy – role of climate and design elements in hot and temperate climates",
+    "author": [
+      {
+        "family": "Jamei",
+        "given": "E."
+      },
+      {
+        "family": "Chau",
+        "given": "H.W."
+      },
+      {
+        "family": "Seyedmahmoudian",
+        "given": "M."
+      },
+      {
+        "family": "Mekhilef",
+        "given": "Saad"
+      },
+      {
+        "family": "Hafez",
+        "given": "Fatma S."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "Heliyon",
+    "DOI": "10.1016/j.heliyon.2023.e15917",
+    "URL": "https://doi.org/10.1016/j.heliyon.2023.e15917",
+    "x-study-design": "Scoping review of articles 2000-2020 on green roofs and building energy",
+    "x-evidence-class": "systematic-review",
+    "x-geography": "Hot-humid, temperate and hot-dry climates",
+    "x-findings": "Cooling-load reduction from green roofs is greatest in temperate climates (mean 50.2% for well-irrigated, uninsulated roofs) and smaller in hot-humid (mean 10%) and hot-dry (mean 14.8%) climates; design elements and irrigation strongly influence savings.",
+    "x-limitations": "Scoping review mixing simulated and measured studies; savings figures are relative to specific baselines and often uninsulated roofs.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "santamouris2015-uhi-power-demand-review",
+    "type": "article-journal",
+    "title": "On the impact of urban heat island and global warming on the power demand and electricity consumption of buildings—A review",
+    "author": [
+      {
+        "family": "Santamouris",
+        "given": "M."
+      },
+      {
+        "family": "Cartalis",
+        "given": "C."
+      },
+      {
+        "family": "Synnefa",
+        "given": "A."
+      },
+      {
+        "family": "Kolokotsa",
+        "given": "D."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "container-title": "Energy and Buildings",
+    "DOI": "10.1016/j.enbuild.2014.09.052",
+    "URL": "https://doi.org/10.1016/j.enbuild.2014.09.052",
+    "x-study-design": "Review of UHI and global warming impacts on building power demand and electricity consumption",
+    "x-evidence-class": "systematic-review",
+    "x-geography": "Global",
+    "x-findings": "Findings not reviewed: abstract not available via OpenAlex/Crossref/Europe PMC; only title and bibliographic metadata were seen.",
+    "x-limitations": "Not reviewed.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "ipcc2023-ar6-wg2-ch6-cities",
+    "type": "report",
+    "title": "Cities, Settlements and Key Infrastructure",
+    "institution": "Intergovernmental Panel on Climate Change (IPCC) Working Group II",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "Climate Change 2022 – Impacts, Adaptation and Vulnerability",
+    "DOI": "10.1017/9781009325844.008",
+    "URL": "https://doi.org/10.1017/9781009325844.008",
+    "x-study-design": "IPCC AR6 WGII Chapter 6 assessment (Cities, Settlements and Key Infrastructure)",
+    "x-evidence-class": "assessment",
+    "x-geography": "Global",
+    "x-findings": "High confidence that urban climate risk has increased; observed losses include compound and cascading events such as damage to energy infrastructure causing blackouts with knock-on human and financial impacts.",
+    "x-limitations": "Global assessment; read executive-summary abstract only.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "uejio2024-miami-dade-heat-action-plan",
+    "type": "article-journal",
+    "title": "Rapidly Developing a Community- and Evidence-Based Heat Action Plan",
+    "author": [
+      {
+        "family": "Uejio",
+        "given": "Christopher K."
+      },
+      {
+        "family": "Gilbert",
+        "given": "Jane"
+      },
+      {
+        "family": "Ahn",
+        "given": "Yoonjung"
+      },
+      {
+        "family": "Martella",
+        "given": "Ludovica"
+      },
+      {
+        "family": "Hu",
+        "given": "Leiqiu"
+      },
+      {
+        "family": "Marturano",
+        "given": "Julia"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Bulletin of the American Meteorological Society",
+    "DOI": "10.1175/bams-d-23-0055.1",
+    "URL": "https://doi.org/10.1175/bams-d-23-0055.1",
+    "x-study-design": "Mixed-methods vulnerability and time-series analysis plus community workshops",
+    "x-evidence-class": "primary",
+    "x-geography": "Miami-Dade County, Florida, USA",
+    "x-findings": "Higher heat-related illness rates where land surface temperatures are hotter and more residents live in poverty or mobile homes; ~7.8% (603) of summer deaths per year associated with heat on hot humid days; recommendations include resilience hubs and affordable housing.",
+    "x-limitations": "Ecological analysis; LST-based; recommendations are not effectiveness evidence.",
+    "x-division": "infrastructure",
+    "x-verified": "crossref",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "eia-recs",
+    "type": "dataset",
+    "title": "Residential Energy Consumption Survey (RECS)",
+    "institution": "U.S. Energy Information Administration",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "",
+    "URL": "https://www.eia.gov/consumption/residential/",
+    "x-study-design": "Dataset (not analysed here)",
+    "x-evidence-class": "dataset",
+    "x-geography": "United States (Census division/state-level microdata)",
+    "x-findings": "Household survey of energy use, AC equipment and energy insecurity indicators; candidate source for AC prevalence and cooling energy in Florida.",
+    "x-limitations": "URL could not be loaded from this research environment (host blocked by network policy); existence and current access terms unverified here. Issued year is a placeholder for the current release.",
+    "x-division": "infrastructure",
+    "x-verified": "unverified",
+    "x-retrieved": "2026-12-10"
+  },
+  {
+    "id": "ornl-eagle-i",
+    "type": "dataset",
+    "title": "EAGLE-I power outage data",
+    "institution": "Oak Ridge National Laboratory / U.S. DOE",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "",
+    "URL": "https://eagle-i.doe.gov/",
+    "x-study-design": "Dataset (not analysed here)",
+    "x-evidence-class": "dataset",
+    "x-geography": "United States (county, 15-minute)",
+    "x-findings": "County-level customers-without-power records used by outage-health studies; candidate for Florida outage exposure.",
+    "x-limitations": "URL could not be loaded from this research environment (host blocked by network policy); existence and current access terms unverified here. Issued year is a placeholder for the current release.",
+    "x-division": "infrastructure",
+    "x-verified": "unverified",
+    "x-retrieved": "2026-12-10"
+  }
+]

@@ -1,0 +1,1770 @@
+[
+ {
+  "id": "bowler2010-urban-greening-cooling",
+  "type": "article-journal",
+  "title": "Urban greening to cool towns and cities: A systematic review of the empirical evidence",
+  "author": [
+   {
+    "family": "Bowler",
+    "given": "Diana E."
+   },
+   {
+    "family": "Buyung-Ali",
+    "given": "Lisette"
+   },
+   {
+    "family": "Knight",
+    "given": "Teri M."
+   },
+   {
+    "family": "Pullin",
+    "given": "Andrew S."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "container-title": "Landscape and Urban Planning",
+  "DOI": "10.1016/j.landurbplan.2010.05.006",
+  "URL": "https://doi.org/10.1016/j.landurbplan.2010.05.006",
+  "x-study-design": "systematic review with meta-analysis of empirical (mostly observational) greening-temperature studies",
+  "x-evidence-class": "systematic-review",
+  "x-geography": "multi-country (international)",
+  "x-findings": "Findings not reviewed: no abstract available via Crossref/OpenAlex/Europe PMC and publisher page not reachable from this session; cited only for its topic/title.",
+  "x-limitations": "2010 evidence base dominated by small observational park studies; abstract not reviewed in this session.",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "ziter2019-canopy-threshold",
+  "type": "article-journal",
+  "title": "Scale-dependent interactions between tree canopy cover and impervious surfaces reduce daytime urban heat during summer",
+  "author": [
+   {
+    "family": "Ziter",
+    "given": "Carly D."
+   },
+   {
+    "family": "Pedersen",
+    "given": "Eric J."
+   },
+   {
+    "family": "Kucharik",
+    "given": "Christopher J."
+   },
+   {
+    "family": "Turner",
+    "given": "Monica G."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": "Proceedings of the National Academy of Sciences",
+  "DOI": "10.1073/pnas.1817561116",
+  "URL": "https://doi.org/10.1073/pnas.1817561116",
+  "x-study-design": "mobile (bicycle) air-temperature transects, 10 transects ~7 km sampled 3-12 times; land cover at 10-90 m radii",
+  "x-evidence-class": "primary",
+  "x-geography": "Madison, Wisconsin, USA (mid-sized Upper Midwest city)",
+  "x-findings": "Daytime air temperature fell nonlinearly with canopy cover, with greatest cooling when canopy exceeded 40%; cooling increased with spatial scale and peaked at block size (60-90 m); impervious cover warmed linearly but less than canopy cooled; at night canopy effects were limited and impervious surface drove warming.",
+  "x-limitations": "Single temperate city, summer only, observational; threshold is site- and scale-specific and not established for humid subtropical South Florida; air temperature not heat index.",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "schwaab2021-urban-trees-lst-europe",
+  "type": "article-journal",
+  "title": "The role of urban trees in reducing land surface temperatures in European cities",
+  "author": [
+   {
+    "family": "Schwaab",
+    "given": "Jonas"
+   },
+   {
+    "family": "Meier",
+    "given": "Ronny"
+   },
+   {
+    "family": "Mussetti",
+    "given": "Gianluca"
+   },
+   {
+    "family": "Seneviratne",
+    "given": "Sonia"
+   },
+   {
+    "family": "Bürgi",
+    "given": "Christine"
+   },
+   {
+    "family": "Davin",
+    "given": "Edouard L."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "Nature Communications",
+  "DOI": "10.1038/s41467-021-26768-w",
+  "URL": "https://doi.org/10.1038/s41467-021-26768-w",
+  "x-study-design": "cross-sectional satellite land surface temperature (LST) comparison across land-cover classes in 293 cities",
+  "x-evidence-class": "primary",
+  "x-geography": "293 European cities",
+  "x-findings": "Urban trees had lower summer LST than continuous urban fabric: 0-4 K lower in Southern Europe and 8-12 K in Central Europe; treeless green space cooling was roughly 2-4 times lower than tree cooling.",
+  "x-limitations": "LST (surface skin temperature) not air temperature or human heat stress; European climates only; cross-sectional association.",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "iungman2023-tree-cover-hia-europe",
+  "type": "article-journal",
+  "title": "Cooling cities through urban green infrastructure: a health impact assessment of European cities",
+  "author": [
+   {
+    "family": "Iungman",
+    "given": "Tamara"
+   },
+   {
+    "family": "Cirach",
+    "given": "Marta"
+   },
+   {
+    "family": "Marando",
+    "given": "Federica"
+   },
+   {
+    "family": "Pereira Barboza",
+    "given": "Evelise"
+   },
+   {
+    "family": "Khomenko",
+    "given": "Sasha"
+   },
+   {
+    "family": "Masselot",
+    "given": "Pierre"
+   },
+   {
+    "family": "Quijal-Zamorano",
+    "given": "Marcos"
+   },
+   {
+    "family": "Mueller",
+    "given": "Natalie"
+   },
+   {
+    "family": "Gasparrini",
+    "given": "Antonio"
+   },
+   {
+    "family": "Urquiza",
+    "given": "José"
+   },
+   {
+    "family": "Heris",
+    "given": "Mehdi"
+   },
+   {
+    "family": "Thondoo",
+    "given": "Meelan"
+   },
+   {
+    "family": "Nieuwenhuijsen",
+    "given": "Mark"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "The Lancet",
+  "DOI": "10.1016/s0140-6736(22)02585-5",
+  "URL": "https://doi.org/10.1016/s0140-6736(22)02585-5",
+  "x-study-design": "quantitative health impact assessment (modelled), 250 m grid, Monte Carlo uncertainty propagation, summer 2015",
+  "x-evidence-class": "assessment",
+  "x-geography": "93 European cities",
+  "x-findings": "UHI-attributable summer deaths estimated at 6700 (95% CI 5254-8162; ~4.33% of summer deaths). Raising tree cover to 30% modelled to cool cities by mean 0.4 C (range 0.0-1.3) and prevent 2644 (95% CI 2444-2824) deaths (1.84% of summer deaths).",
+  "x-limitations": "Modelled counterfactual, not observed intervention effect; relies on exposure-response functions and modelled temperature reductions; European data; intervals reflect propagated input uncertainty, not structural model uncertainty.",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "mcdonald2021-tree-cover-income-disparity",
+  "type": "article-journal",
+  "title": "The tree cover and temperature disparity in US urbanized areas: Quantifying the association with income across 5,723 communities",
+  "author": [
+   {
+    "family": "McDonald",
+    "given": "Robert I."
+   },
+   {
+    "family": "Biswas",
+    "given": "Tanushree"
+   },
+   {
+    "family": "Sachar",
+    "given": "Cedilla"
+   },
+   {
+    "family": "Housman",
+    "given": "Ian"
+   },
+   {
+    "family": "Boucher",
+    "given": "Timothy M."
+   },
+   {
+    "family": "Balk",
+    "given": "Deborah"
+   },
+   {
+    "family": "Nowak",
+    "given": "David"
+   },
+   {
+    "family": "Spotswood",
+    "given": "Erica"
+   },
+   {
+    "family": "Stanley",
+    "given": "Charlotte K."
+   },
+   {
+    "family": "Leyk",
+    "given": "Stefan"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "PLOS ONE",
+  "DOI": "10.1371/journal.pone.0249715",
+  "URL": "https://doi.org/10.1371/journal.pone.0249715",
+  "x-study-design": "cross-sectional census-block analysis using NAIP imagery tree cover and Landsat LST",
+  "x-evidence-class": "primary",
+  "x-geography": "5,723 communities in US urbanized areas",
+  "x-findings": "In 92% of urbanized areas low-income blocks had less tree cover; on average 15.2% less tree cover and 1.5 C hotter LST than high-income blocks (up to 30% less and 4.0 C hotter in some Northeast areas). Income-tree cover association persisted after controlling for population density and built-up intensity.",
+  "x-limitations": "Ecological (block-level), cross-sectional; LST not air temperature; cost estimates are modelled.",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "locke2021-redlining-tree-canopy",
+  "type": "article-journal",
+  "title": "Residential housing segregation and urban tree canopy in 37 US Cities",
+  "author": [
+   {
+    "family": "Locke",
+    "given": "Dexter H."
+   },
+   {
+    "family": "Hall",
+    "given": "Billy"
+   },
+   {
+    "family": "Grove",
+    "given": "J. Morgan"
+   },
+   {
+    "family": "Pickett",
+    "given": "Steward T. A."
+   },
+   {
+    "family": "Ogden",
+    "given": "Laura A."
+   },
+   {
+    "family": "Aoki",
+    "given": "Carissa"
+   },
+   {
+    "family": "Boone",
+    "given": "Christopher G."
+   },
+   {
+    "family": "O’Neil-Dunne",
+    "given": "Jarlath P. M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "npj Urban Sustainability",
+  "DOI": "10.1038/s42949-021-00022-0",
+  "URL": "https://doi.org/10.1038/s42949-021-00022-0",
+  "x-study-design": "cross-sectional comparison of present-day canopy across historical HOLC grades",
+  "x-evidence-class": "primary",
+  "x-geography": "37 US metropolitan areas",
+  "x-findings": "Formerly D-graded (redlined) areas average ~23% canopy today versus ~43% in A-graded areas; the HOLC rank order parallels today's canopy rank order across small and large metros.",
+  "x-limitations": "Descriptive association with historical policy; HOLC polygons cover only part of each city; does not by itself identify a causal effect; city-specific results (and whether pilot-region cities are among the 37) not reviewed.",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "schwarz2015-trees-grow-on-money",
+  "type": "article-journal",
+  "title": "Trees Grow on Money: Urban Tree Canopy Cover and Environmental Justice",
+  "author": [
+   {
+    "family": "Schwarz",
+    "given": "Kirsten"
+   },
+   {
+    "family": "Fragkias",
+    "given": "Michail"
+   },
+   {
+    "family": "Boone",
+    "given": "Christopher G."
+   },
+   {
+    "family": "Zhou",
+    "given": "Weiqi"
+   },
+   {
+    "family": "McHale",
+    "given": "Melissa"
+   },
+   {
+    "family": "Grove",
+    "given": "J. Morgan"
+   },
+   {
+    "family": "O’Neil-Dunne",
+    "given": "Jarlath"
+   },
+   {
+    "family": "McFadden",
+    "given": "Joseph P."
+   },
+   {
+    "family": "Buckley",
+    "given": "Geoffrey L."
+   },
+   {
+    "family": "Childers",
+    "given": "Dan"
+   },
+   {
+    "family": "Ogden",
+    "given": "Laura"
+   },
+   {
+    "family": "Pincetl",
+    "given": "Stephanie"
+   },
+   {
+    "family": "Pataki",
+    "given": "Diane"
+   },
+   {
+    "family": "Whitmer",
+    "given": "Ali"
+   },
+   {
+    "family": "Cadenasso",
+    "given": "Mary L."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "container-title": "PLOS ONE",
+  "DOI": "10.1371/journal.pone.0122051",
+  "URL": "https://doi.org/10.1371/journal.pone.0122051",
+  "x-study-design": "cross-sectional block-group analysis (Spearman, OLS, spatial autoregressive models)",
+  "x-evidence-class": "primary",
+  "x-geography": "Baltimore, Los Angeles, New York, Philadelphia, Raleigh, Sacramento, Washington DC (USA)",
+  "x-findings": "Strong positive correlation between tree canopy and median household income in all seven cities; race-canopy correlations in bivariate models generally disappeared in multivariate models with income, education and housing age; SAR models fit better than OLS, indicating important spatial autocorrelation.",
+  "x-limitations": "Ecological, cross-sectional; MAUP and collinearity among SES variables; no Florida city.",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "gunawardena2017-green-blue-uhi",
+  "type": "article-journal",
+  "title": "Utilising green and bluespace to mitigate urban heat island intensity",
+  "author": [
+   {
+    "family": "Gunawardena",
+    "given": "K.R."
+   },
+   {
+    "family": "Wells",
+    "given": "M.J."
+   },
+   {
+    "family": "Kershaw",
+    "given": "T."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "container-title": "Science of The Total Environment",
+  "DOI": "10.1016/j.scitotenv.2017.01.158",
+  "URL": "https://doi.org/10.1016/j.scitotenv.2017.01.158",
+  "x-study-design": "meta-analysis/narrative synthesis of green and bluespace effects on canopy- and boundary-layer temperature",
+  "x-evidence-class": "meta-analysis",
+  "x-geography": "international",
+  "x-findings": "Evapotranspiration cooling from green and bluespace mainly affects the urban canopy layer; tree-dominated greenspace offers the greatest heat-stress relief when most needed; cooling depends on size, spread and geometry; boundary-layer cooling attributed mainly to roughness/convection; bluespace may warm at night.",
+  "x-limitations": "Mixed-method synthesis rather than a formal pooled effect estimate (as described in abstract); heterogeneous study designs.",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "yu2020-blue-green-threshold-review",
+  "type": "article-journal",
+  "title": "Critical review on the cooling effect of urban blue-green space: A threshold-size perspective",
+  "author": [
+   {
+    "family": "Yu",
+    "given": "Zhaowu"
+   },
+   {
+    "family": "Yang",
+    "given": "Gaoyuan"
+   },
+   {
+    "family": "Zuo",
+    "given": "Shudi"
+   },
+   {
+    "family": "Jørgensen",
+    "given": "Gertrud"
+   },
+   {
+    "family": "Koga",
+    "given": "Motoya"
+   },
+   {
+    "family": "Vejre",
+    "given": "Henrik"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "Urban Forestry & Urban Greening",
+  "DOI": "10.1016/j.ufug.2020.126630",
+  "URL": "https://doi.org/10.1016/j.ufug.2020.126630",
+  "x-study-design": "systematic-search critical review",
+  "x-evidence-class": "systematic-review",
+  "x-geography": "international",
+  "x-findings": "Threshold-size research on blue-green space cooling is limited; controversies remain over the effects of size, shape, composition and configuration; background climate and landscape context need quantification.",
+  "x-limitations": "Narrative/inductive synthesis; no pooled estimate; mostly LST-based primary studies.",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "meili2021-tree-effects-partition",
+  "type": "article-journal",
+  "title": "Tree effects on urban microclimate: Diurnal, seasonal, and climatic temperature differences explained by separating radiation, evapotranspiration, and roughness effects",
+  "author": [
+   {
+    "family": "Meili",
+    "given": "Naika"
+   },
+   {
+    "family": "Manoli",
+    "given": "Gabriele"
+   },
+   {
+    "family": "Burlando",
+    "given": "Paolo"
+   },
+   {
+    "family": "Carmeliet",
+    "given": "Jan"
+   },
+   {
+    "family": "Chow",
+    "given": "Winston T.L."
+   },
+   {
+    "family": "Coutts",
+    "given": "Andrew M."
+   },
+   {
+    "family": "Roth",
+    "given": "Matthias"
+   },
+   {
+    "family": "Velasco",
+    "given": "Erik"
+   },
+   {
+    "family": "Vivoni",
+    "given": "Enrique R."
+   },
+   {
+    "family": "Fatichi",
+    "given": "Simone"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "Urban Forestry & Urban Greening",
+  "DOI": "10.1016/j.ufug.2020.126970",
+  "URL": "https://doi.org/10.1016/j.ufug.2020.126970",
+  "x-study-design": "mechanistic urban ecohydrological model experiments (radiation, evapotranspiration, roughness switched on/off)",
+  "x-evidence-class": "primary",
+  "x-geography": "Phoenix, Singapore, Melbourne, Zurich (simulated)",
+  "x-findings": "Evapotranspiration of well-watered trees alone can lower local 2 m air temperature by up to 3.1-5.8 C in summer; stomatal closure under high vapour pressure deficit limits further cooling; shading lowers surface temperature but a non-transpiring tree can raise 2 m air temperature by up to 1.6-2.1 C in some hours; reduced roughness can raise daytime air temperature; night effects variable.",
+  "x-limitations": "Model study (no wind-blockage), idealized canyon; results depend on irrigation/well-watered assumption.",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "chakraborty2022-urban-humidity-heat-stress",
+  "type": "article-journal",
+  "title": "Lower Urban Humidity Moderates Outdoor Heat Stress",
+  "author": [
+   {
+    "family": "Chakraborty",
+    "given": "T."
+   },
+   {
+    "family": "Venter",
+    "given": "Z. S."
+   },
+   {
+    "family": "Qian",
+    "given": "Y."
+   },
+   {
+    "family": "Lee",
+    "given": "X."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "container-title": "AGU Advances",
+  "DOI": "10.1029/2022av000729",
+  "URL": "https://doi.org/10.1029/2022av000729",
+  "x-study-design": "observational analysis of >40,000 crowdsourced weather stations in ~600 urban clusters during 2019 heatwave",
+  "x-evidence-class": "primary",
+  "x-geography": "Europe",
+  "x-findings": "Urban humidity reduction moderates outdoor heat stress: daytime urban-rural heat index differences are weak; surface temperature is a poor proxy for intra-urban heat index during daytime; urban vegetation shows ~1/6th as strong an association with heat index as with surface temperature.",
+  "x-limitations": "European climates; crowdsourced station quality issues; shaded-condition indices; not directly transferable to humid subtropical Miami without local data.",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "yang2022-global-tree-cooling-efficiency",
+  "type": "article-journal",
+  "title": "Global assessment of urban trees’ cooling efficiency based on satellite observations",
+  "author": [
+   {
+    "family": "Yang",
+    "given": "Qiquan"
+   },
+   {
+    "family": "Huang",
+    "given": "Xin"
+   },
+   {
+    "family": "Tong",
+    "given": "Xiaohua"
+   },
+   {
+    "family": "Xiao",
+    "given": "Changjiang"
+   },
+   {
+    "family": "Yang",
+    "given": "Jie"
+   },
+   {
+    "family": "Liu",
+    "given": "Yue"
+   },
+   {
+    "family": "Cao",
+    "given": "Yinxia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "container-title": "Environmental Research Letters",
+  "DOI": "10.1088/1748-9326/ac4c1c",
+  "URL": "https://doi.org/10.1088/1748-9326/ac4c1c",
+  "x-study-design": "multi-city satellite regression of LST on fractional tree cover, elevation and night lights",
+  "x-evidence-class": "primary",
+  "x-geography": "510 cities worldwide",
+  "x-findings": "Global mean daytime cooling efficiency ~0.063 C LST per 1% tree cover, nighttime ~0.007 C/%; CE higher in hot and dry cities (vapour pressure deficit); bivariate regressions overestimated CE, especially at night.",
+  "x-limitations": "LST not air temperature; cross-sectional regression subject to confounding; city-level aggregates.",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "yu2025-tree-cooling-229-cities",
+  "type": "article-journal",
+  "title": "Enhancing Climate-Driven Urban Tree Cooling with Targeted Nonclimatic Interventions",
+  "author": [
+   {
+    "family": "Yu",
+    "given": "Zhaowu"
+   },
+   {
+    "family": "Li",
+    "given": "Siheng"
+   },
+   {
+    "family": "Yang",
+    "given": "Wenjun"
+   },
+   {
+    "family": "Chen",
+    "given": "Jiquan"
+   },
+   {
+    "family": "Rahman",
+    "given": "Mohammad A."
+   },
+   {
+    "family": "Wang",
+    "given": "Chenghao"
+   },
+   {
+    "family": "Ma",
+    "given": "Wenjuan"
+   },
+   {
+    "family": "Yao",
+    "given": "Xihan"
+   },
+   {
+    "family": "Xiong",
+    "given": "Junqi"
+   },
+   {
+    "family": "Xu",
+    "given": "Chi"
+   },
+   {
+    "family": "Zhou",
+    "given": "Yuyu"
+   },
+   {
+    "family": "Chen",
+    "given": "Jike"
+   },
+   {
+    "family": "Huang",
+    "given": "Kangning"
+   },
+   {
+    "family": "Gao",
+    "given": "Xiaojiang"
+   },
+   {
+    "family": "Fensholt",
+    "given": "Rasmus"
+   },
+   {
+    "family": "Weng",
+    "given": "Qihao"
+   },
+   {
+    "family": "Zhou",
+    "given": "Weiqi"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "container-title": "Environmental Science & Technology",
+  "DOI": "10.1021/acs.est.4c14275",
+  "URL": "https://doi.org/10.1021/acs.est.4c14275",
+  "x-study-design": "multi-city satellite analysis with machine-learning attribution",
+  "x-evidence-class": "primary",
+  "x-geography": "229 cities across four climate zones",
+  "x-findings": "Every 10% tree cover increase associated with 0.25 C lower daytime and 0.04 C lower nighttime surface temperature; humid-region trees had highest daytime cooling efficiency; nonlinear effects of impervious cover with suggested optima (~40% impervious in humid areas).",
+  "x-limitations": "LST-based; machine-learning attribution is associational; thresholds model-dependent.",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "rojasrueda2019-greenspace-mortality-meta",
+  "type": "article-journal",
+  "title": "Green spaces and mortality: a systematic review and meta-analysis of cohort studies",
+  "author": [
+   {
+    "family": "Rojas-Rueda",
+    "given": "David"
+   },
+   {
+    "family": "Nieuwenhuijsen",
+    "given": "Mark J"
+   },
+   {
+    "family": "Gascon",
+    "given": "Mireia"
+   },
+   {
+    "family": "Perez-Leon",
+    "given": "Daniela"
+   },
+   {
+    "family": "Mudu",
+    "given": "Pierpaolo"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": "The Lancet Planetary Health",
+  "DOI": "10.1016/s2542-5196(19)30215-3",
+  "URL": "https://doi.org/10.1016/s2542-5196(19)30215-3",
+  "x-study-design": "systematic review and random-effects meta-analysis of cohort studies (PROSPERO CRD42018090315)",
+  "x-evidence-class": "meta-analysis",
+  "x-geography": "9 cohort studies, 7 countries, 8.3 million people",
+  "x-findings": "Pooled HR for all-cause mortality per 0.1 NDVI increase within <=500 m of residence 0.96 (95% CI 0.94-0.97); 7 of 9 studies found inverse associations.",
+  "x-limitations": "Very high heterogeneity (I2 95%); NDVI is a crude greenness proxy; residual confounding by SES possible; not heat-specific.",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "twohigbennett2018-greenspace-health-meta",
+  "type": "article-journal",
+  "title": "The health benefits of the great outdoors: A systematic review and meta-analysis of greenspace exposure and health outcomes",
+  "author": [
+   {
+    "family": "Twohig-Bennett",
+    "given": "Caoimhe"
+   },
+   {
+    "family": "Jones",
+    "given": "Andy"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "container-title": "Environmental Research",
+  "DOI": "10.1016/j.envres.2018.06.030",
+  "URL": "https://doi.org/10.1016/j.envres.2018.06.030",
+  "x-study-design": "systematic review and meta-analysis of 103 observational and 40 interventional studies",
+  "x-evidence-class": "meta-analysis",
+  "x-geography": "international",
+  "x-findings": "Greenspace exposure associated with lower salivary cortisol, heart rate, diastolic BP, preterm birth, type 2 diabetes, all-cause mortality (pooled 0.69, 95% CI 0.55-0.87) and cardiovascular mortality (0.84, 0.76-0.93), and more good self-reported health.",
+  "x-limitations": "Authors note poor study quality and high heterogeneity limit several pooled results; mostly observational.",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "choi2022-greenness-heat-mortality",
+  "type": "article-journal",
+  "title": "Effect modification of greenness on the association between heat and mortality: A multi-city multi-country study",
+  "author": [
+   {
+    "family": "Choi",
+    "given": "Hayon Michelle"
+   },
+   {
+    "family": "Lee",
+    "given": "Whanhee"
+   },
+   {
+    "family": "Roye",
+    "given": "Dominic"
+   },
+   {
+    "family": "Heo",
+    "given": "Seulkee"
+   },
+   {
+    "family": "Urban",
+    "given": "Aleš"
+   },
+   {
+    "family": "Entezari",
+    "given": "Alireza"
+   },
+   {
+    "family": "Vicedo-Cabrera",
+    "given": "Ana Maria"
+   },
+   {
+    "family": "Zanobetti",
+    "given": "Antonella"
+   },
+   {
+    "family": "Gasparrini",
+    "given": "Antonio"
+   },
+   {
+    "family": "Analitis",
+    "given": "Antonis"
+   },
+   {
+    "family": "Tobias",
+    "given": "Aurelio"
+   },
+   {
+    "family": "Armstrong",
+    "given": "Ben"
+   },
+   {
+    "family": "Forsberg",
+    "given": "Bertil"
+   },
+   {
+    "family": "Íñiguez",
+    "given": "Carmen"
+   },
+   {
+    "family": "Åström",
+    "given": "Christofer"
+   },
+   {
+    "family": "Indermitte",
+    "given": "Ene"
+   },
+   {
+    "family": "Lavigne",
+    "given": "Eric"
+   },
+   {
+    "family": "Mayvaneh",
+    "given": "Fatemeh"
+   },
+   {
+    "family": "Acquaotta",
+    "given": "Fiorella"
+   },
+   {
+    "family": "Sera",
+    "given": "Francesco"
+   },
+   {
+    "family": "Orru",
+    "given": "Hans"
+   },
+   {
+    "family": "Kim",
+    "given": "Ho"
+   },
+   {
+    "family": "Kyselý",
+    "given": "Jan"
+   },
+   {
+    "family": "Madueira",
+    "given": "Joana"
+   },
+   {
+    "family": "Schwartz",
+    "given": "Joel"
+   },
+   {
+    "family": "Jaakkola",
+    "given": "Jouni J.K."
+   },
+   {
+    "family": "Katsouyanni",
+    "given": "Klea"
+   },
+   {
+    "family": "Diaz",
+    "given": "Magali Hurtado"
+   },
+   {
+    "family": "Ragettli",
+    "given": "Martina S."
+   },
+   {
+    "family": "Pascal",
+    "given": "Mathilde"
+   },
+   {
+    "family": "Ryti",
+    "given": "Niilo"
+   },
+   {
+    "family": "Scovronick",
+    "given": "Noah"
+   },
+   {
+    "family": "Osorio",
+    "given": "Samuel"
+   },
+   {
+    "family": "Tong",
+    "given": "Shilu"
+   },
+   {
+    "family": "Seposo",
+    "given": "Xerxes"
+   },
+   {
+    "family": "Guo",
+    "given": "Yue Leon"
+   },
+   {
+    "family": "Guo",
+    "given": "Yuming"
+   },
+   {
+    "family": "Bell",
+    "given": "Michelle L."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "container-title": "eBioMedicine",
+  "DOI": "10.1016/j.ebiom.2022.104251",
+  "URL": "https://doi.org/10.1016/j.ebiom.2022.104251",
+  "x-study-design": "multi-country time-series (DLNM per city) with meta-regression by greenness tercile",
+  "x-evidence-class": "primary",
+  "x-geography": "452 locations in 24 countries",
+  "x-findings": "Heat-mortality RR (99th percentile vs minimum mortality temperature) 1.19 (95% CI 1.13-1.25) in high-greenspace cities vs 1.46 (1.31-1.62) in low-greenspace cities; 20% more greenspace associated with 9.02% lower heat-attributable fraction - authors stress causality was not assessed.",
+  "x-limitations": "City-level (ecological) effect modification; EVI proxy; a corrigendum was published (Crossref 10.1016/j.ebiom.2022.104396) - check before quoting numbers.",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "duryea2007-hurricanes-urban-forest-1",
+  "type": "article-journal",
+  "title": "Hurricanes and the Urban Forest: I. Effects on Southeastern United States Coastal Plain Tree Species",
+  "author": [
+   {
+    "family": "Duryea",
+    "given": "Mary"
+   },
+   {
+    "family": "Kampf",
+    "given": "Eliana"
+   },
+   {
+    "family": "Littell",
+    "given": "Ramon"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2007
+    ]
+   ]
+  },
+  "container-title": "Arboriculture & Urban Forestry",
+  "DOI": "10.48044/jauf.2007.010",
+  "URL": "https://doi.org/10.48044/jauf.2007.010",
+  "x-study-design": "post-hurricane field surveys of urban trees across 9 hurricanes plus expert survey",
+  "x-evidence-class": "primary",
+  "x-geography": "Southeastern US coastal plain (Florida incl. panhandle)",
+  "x-findings": "Urban forest loss rose with wind speed; most wind-resistant species included sand live oak, live oak, southern magnolia, sabal palm; laurel oak survived significantly worse; trees in groups survived better; higher wood density associated with greater survival; dense-crowned species survived best.",
+  "x-limitations": "Observational, not randomized; species-site confounding; lists are relative not absolute.",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "duryea2007-hurricanes-urban-forest-2",
+  "type": "article-journal",
+  "title": "Hurricanes and the Urban Forest: II. Effects on Tropical and Subtropical Tree Species",
+  "author": [
+   {
+    "family": "Duryea",
+    "given": "Mary"
+   },
+   {
+    "family": "Kampf",
+    "given": "Eliana"
+   },
+   {
+    "family": "Littell",
+    "given": "Ramon"
+   },
+   {
+    "family": "Rodríguez-Pedraza",
+    "given": "Carlos"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2007
+    ]
+   ]
+  },
+  "container-title": "Arboriculture & Urban Forestry",
+  "DOI": "10.48044/jauf.2007.011",
+  "URL": "https://doi.org/10.48044/jauf.2007.011",
+  "x-study-design": "post-hurricane field surveys of tropical/subtropical urban trees",
+  "x-evidence-class": "primary",
+  "x-geography": "South Florida (Jeanne, Charley 2004) and Puerto Rico (Georges 1998); Andrew data reanalysed",
+  "x-findings": "Urban forest loss 13-18%; palms survived significantly better than other trees in Jeanne and Charley; good survivors included gumbo limbo, sea grape, strangler fig, live oak, laurel oak, baldcypress; native species survived better than exotics in Jeanne and Charley; trees in groups and with more rooting space (>7 m2) fared better; 3-11% of fallen trees damaged property.",
+  "x-limitations": "Hurricane-specific results not always consistent; observational; palms survive wind well but provide less shade (shade not studied here).",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "staudhammer2009-florida-hurricane-debris",
+  "type": "article-journal",
+  "title": "Technical Note: Patterns of Urban Forest Debris from the 2004 and 2005 Florida Hurricane Seasons",
+  "author": [
+   {
+    "family": "Staudhammer",
+    "given": "Christina L."
+   },
+   {
+    "family": "Escobedo",
+    "given": "Francisco"
+   },
+   {
+    "family": "Luley",
+    "given": "Christopher"
+   },
+   {
+    "family": "Bond",
+    "given": "Jerry"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2009
+    ]
+   ]
+  },
+  "container-title": "Southern Journal of Applied Forestry",
+  "DOI": "10.1093/sjaf/33.4.193",
+  "URL": "https://doi.org/10.1093/sjaf/33.4.193",
+  "x-study-design": "random sample of communities in affected counties; debris volume and cost analysis with spatial analysis",
+  "x-evidence-class": "primary",
+  "x-geography": "Florida, 2004-2005 hurricane seasons",
+  "x-findings": "Average urban tree debris 488 cubic yards per street mile; removal cost averaged $21.50 per cubic yard; costs per yard higher in southeast Florida; forest structure, community characteristics and storm severity influenced debris.",
+  "x-limitations": "2004-2005 costs; technical note; not adjusted to present costs.",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "roman2011-street-tree-survival-meta",
+  "type": "article-journal",
+  "title": "Street tree survival rates: Meta-analysis of previous studies and application to a field survey in Philadelphia, PA, USA",
+  "author": [
+   {
+    "family": "Roman",
+    "given": "Lara A."
+   },
+   {
+    "family": "Scatena",
+    "given": "Frederick N."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2011
+    ]
+   ]
+  },
+  "container-title": "Urban Forestry & Urban Greening",
+  "DOI": "10.1016/j.ufug.2011.05.008",
+  "URL": "https://doi.org/10.1016/j.ufug.2011.05.008",
+  "x-study-design": "meta-analysis of street tree survival studies plus Philadelphia field survey",
+  "x-evidence-class": "meta-analysis",
+  "x-geography": "international + Philadelphia, USA",
+  "x-findings": "Findings not reviewed: no abstract available via Crossref/OpenAlex/Europe PMC and publisher page not reachable from this session; cited only for its topic/title.",
+  "x-limitations": "Abstract not reviewed in this session.",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "hilbert2019-urban-tree-mortality-review",
+  "type": "article-journal",
+  "title": "Urban Tree Mortality: A Literature Review",
+  "author": [
+   {
+    "family": "Hilbert",
+    "given": "Deborah"
+   },
+   {
+    "family": "Roman",
+    "given": "Lara"
+   },
+   {
+    "family": "Koeser",
+    "given": "Andrew"
+   },
+   {
+    "family": "Vogt",
+    "given": "Jess"
+   },
+   {
+    "family": "van Doorn",
+    "given": "Natalie"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": "Arboriculture & Urban Forestry",
+  "DOI": "10.48044/jauf.2019.015",
+  "URL": "https://doi.org/10.48044/jauf.2019.015",
+  "x-study-design": "literature review of 56 studies (not described as systematic in abstract)",
+  "x-evidence-class": "systematic-review",
+  "x-geography": "mostly North America/Europe",
+  "x-findings": "Annual mortality ranged 0.6-68.5% in planting-cohort studies and 0-30% in repeated inventories; median annual mortality ~4.4-6.5% for planting cohorts, highest in the first five years after planting; stewardship, maintenance and vandalism most cited human factors.",
+  "x-limitations": "Heterogeneous study designs; few subtropical studies.",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "beninde2015-urban-biodiversity-meta",
+  "type": "article-journal",
+  "title": "Biodiversity in cities needs space: a meta‐analysis of factors determining intra‐urban biodiversity variation",
+  "author": [
+   {
+    "family": "Beninde",
+    "given": "Joscha"
+   },
+   {
+    "family": "Veith",
+    "given": "Michael"
+   },
+   {
+    "family": "Hochkirch",
+    "given": "Axel"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "container-title": "Ecology Letters",
+  "DOI": "10.1111/ele.12427",
+  "URL": "https://doi.org/10.1111/ele.12427",
+  "x-study-design": "meta-analysis of intra-urban biodiversity drivers across taxa",
+  "x-evidence-class": "meta-analysis",
+  "x-geography": "75 cities worldwide",
+  "x-findings": "Patch area and corridors had the strongest positive effects on biodiversity, complemented by vegetation structure; local, biotic and management variables more important than landscape/design variables; sites >50 ha needed to prevent rapid loss of area-sensitive species.",
+  "x-limitations": "Heterogeneous taxa and metrics; few tropical cities likely.",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "aronson2014-urban-bird-plant-diversity",
+  "type": "article-journal",
+  "title": "A global analysis of the impacts of urbanization on bird and plant diversity reveals key anthropogenic drivers",
+  "author": [
+   {
+    "family": "Aronson",
+    "given": "Myla F. J."
+   },
+   {
+    "family": "La Sorte",
+    "given": "Frank A."
+   },
+   {
+    "family": "Nilon",
+    "given": "Charles H."
+   },
+   {
+    "family": "Katti",
+    "given": "Madhusudan"
+   },
+   {
+    "family": "Goddard",
+    "given": "Mark A."
+   },
+   {
+    "family": "Lepczyk",
+    "given": "Christopher A."
+   },
+   {
+    "family": "Warren",
+    "given": "Paige S."
+   },
+   {
+    "family": "Williams",
+    "given": "Nicholas S. G."
+   },
+   {
+    "family": "Cilliers",
+    "given": "Sarel"
+   },
+   {
+    "family": "Clarkson",
+    "given": "Bruce"
+   },
+   {
+    "family": "Dobbs",
+    "given": "Cynnamon"
+   },
+   {
+    "family": "Dolan",
+    "given": "Rebecca"
+   },
+   {
+    "family": "Hedblom",
+    "given": "Marcus"
+   },
+   {
+    "family": "Klotz",
+    "given": "Stefan"
+   },
+   {
+    "family": "Kooijmans",
+    "given": "Jip Louwe"
+   },
+   {
+    "family": "Kühn",
+    "given": "Ingolf"
+   },
+   {
+    "family": "MacGregor-Fors",
+    "given": "Ian"
+   },
+   {
+    "family": "McDonnell",
+    "given": "Mark"
+   },
+   {
+    "family": "Mörtberg",
+    "given": "Ulla"
+   },
+   {
+    "family": "Pyšek",
+    "given": "Petr"
+   },
+   {
+    "family": "Siebert",
+    "given": "Stefan"
+   },
+   {
+    "family": "Sushinsky",
+    "given": "Jessica"
+   },
+   {
+    "family": "Werner",
+    "given": "Peter"
+   },
+   {
+    "family": "Winter",
+    "given": "Marten"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "container-title": "Proceedings of the Royal Society B: Biological Sciences",
+  "DOI": "10.1098/rspb.2013.3330",
+  "URL": "https://doi.org/10.1098/rspb.2013.3330",
+  "x-study-design": "global comparative dataset analysis",
+  "x-evidence-class": "primary",
+  "x-geography": "54 cities (birds), 110 cities (plants)",
+  "x-findings": "Most urban bird and plant species are native; only 8% of native bird and 25% of native plant species densities retained relative to non-urban estimates; anthropogenic features (land cover, city age) best explained losses.",
+  "x-limitations": "Species-density estimates rely on checklists of variable quality.",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "keenan2018-climate-gentrification-miami",
+  "type": "article-journal",
+  "title": "Climate gentrification: from theory to empiricism in Miami-Dade County, Florida",
+  "author": [
+   {
+    "family": "Keenan",
+    "given": "Jesse M"
+   },
+   {
+    "family": "Hill",
+    "given": "Thomas"
+   },
+   {
+    "family": "Gumber",
+    "given": "Anurag"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "container-title": "Environmental Research Letters",
+  "DOI": "10.1088/1748-9326/aabb32",
+  "URL": "https://doi.org/10.1088/1748-9326/aabb32",
+  "x-study-design": "hedonic/price-appreciation analysis by elevation cohort",
+  "x-evidence-class": "primary",
+  "x-geography": "Miami-Dade County, Florida, USA",
+  "x-findings": "Single-family property price appreciation in Miami-Dade positively related to elevation; lowest-elevation cohorts lagged higher cohorts since ~2000, consistent with flood-risk-driven 'climate gentrification'.",
+  "x-limitations": "About flood/elevation, not greening; correlational market analysis; mechanism not directly observed.",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "wolch2014-just-green-enough",
+  "type": "article-journal",
+  "title": "Urban green space, public health, and environmental justice: The challenge of making cities ‘just green enough’",
+  "author": [
+   {
+    "family": "Wolch",
+    "given": "Jennifer R."
+   },
+   {
+    "family": "Byrne",
+    "given": "Jason"
+   },
+   {
+    "family": "Newell",
+    "given": "Joshua P."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "container-title": "Landscape and Urban Planning",
+  "DOI": "10.1016/j.landurbplan.2014.01.017",
+  "URL": "https://doi.org/10.1016/j.landurbplan.2014.01.017",
+  "x-study-design": "review/commentary on green space, health and environmental justice",
+  "x-evidence-class": "commentary",
+  "x-geography": "USA/international",
+  "x-findings": "Findings not reviewed: no abstract available via Crossref/OpenAlex/Europe PMC and publisher page not reachable from this session; cited only for its topic/title.",
+  "x-limitations": "Abstract not reviewed in this session.",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "anguelovski2019-green-climate-gentrification",
+  "type": "article-journal",
+  "title": "Why green “climate gentrification” threatens poor and vulnerable populations",
+  "author": [
+   {
+    "family": "Anguelovski",
+    "given": "Isabelle"
+   },
+   {
+    "family": "Connolly",
+    "given": "James J. T."
+   },
+   {
+    "family": "Pearsall",
+    "given": "Hamil"
+   },
+   {
+    "family": "Shokry",
+    "given": "Galia"
+   },
+   {
+    "family": "Checker",
+    "given": "Melissa"
+   },
+   {
+    "family": "Maantay",
+    "given": "Juliana"
+   },
+   {
+    "family": "Gould",
+    "given": "Kenneth"
+   },
+   {
+    "family": "Lewis",
+    "given": "Tammy"
+   },
+   {
+    "family": "Maroko",
+    "given": "Andrew"
+   },
+   {
+    "family": "Roberts",
+    "given": "J. Timmons"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": "Proceedings of the National Academy of Sciences",
+  "DOI": "10.1073/pnas.1920490117",
+  "URL": "https://doi.org/10.1073/pnas.1920490117",
+  "x-study-design": "perspective/opinion",
+  "x-evidence-class": "commentary",
+  "x-geography": "Global North cities (Philadelphia, Boston, Malmo, Barcelona examples)",
+  "x-findings": "Argues green climate-resilience infrastructure can cause residential and social displacement of low-income, minority and migrant residents ('green climate gentrification') and calls for research on inequities embedded in green resilience.",
+  "x-limitations": "Opinion piece; no new quantitative data.",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "rigolon2019-green-gentrification-parks",
+  "type": "article-journal",
+  "title": "Green gentrification or ‘just green enough’: Do park location, size and function affect whether a place gentrifies or not?",
+  "author": [
+   {
+    "family": "Rigolon",
+    "given": "Alessandro"
+   },
+   {
+    "family": "Németh",
+    "given": "Jeremy"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": "Urban Studies",
+  "DOI": "10.1177/0042098019849380",
+  "URL": "https://doi.org/10.1177/0042098019849380",
+  "x-study-design": "multilevel logistic regression of tract gentrification around new parks (2000-2008, 2008-2015)",
+  "x-evidence-class": "primary",
+  "x-geography": "10 US cities",
+  "x-findings": "Park function (greenways with active transport) and location (closer to downtown) predicted surrounding tract gentrification; park size did not, contradicting the 'just green enough' claim that small parks gentrify less.",
+  "x-limitations": "Observational; gentrification definitions vary; no Florida city.",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "flocks2011-miami-dade-tree-equity",
+  "type": "article-journal",
+  "title": "Environmental Justice Implications of Urban Tree Cover in Miami-Dade County, Florida",
+  "author": [
+   {
+    "family": "Flocks",
+    "given": "Joan"
+   },
+   {
+    "family": "Escobedo",
+    "given": "Francisco"
+   },
+   {
+    "family": "Wade",
+    "given": "Jeff"
+   },
+   {
+    "family": "Varela",
+    "given": "Sebastian"
+   },
+   {
+    "family": "Wald",
+    "given": "Claudia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2011
+    ]
+   ]
+  },
+  "container-title": "Environmental Justice",
+  "DOI": "10.1089/env.2010.0018",
+  "URL": "https://doi.org/10.1089/env.2010.0018",
+  "x-study-design": "field plots + Census data + ecosystem service modelling",
+  "x-evidence-class": "primary",
+  "x-geography": "Miami-Dade County, Florida, USA",
+  "x-findings": "Compared urban forest cover, tree diversity and condition among predominantly White, African American and Hispanic areas and quantified ecosystem services; discusses how provision of tree benefits can be inequitable.",
+  "x-limitations": "Abstract gives no effect sizes; older (circa 2010) data; quantitative details not reviewed.",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "chow2016-tropical-urban-forest-comfort",
+  "type": "article-journal",
+  "title": "Assessment of measured and perceived microclimates within a tropical urban forest",
+  "author": [
+   {
+    "family": "Chow",
+    "given": "Winston T.L."
+   },
+   {
+    "family": "Akbar",
+    "given": "Siti Nur ‘Assyakirin Binte Ali"
+   },
+   {
+    "family": "Heng",
+    "given": "Su Li"
+   },
+   {
+    "family": "Roth",
+    "given": "Matthias"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "container-title": "Urban Forestry & Urban Greening",
+  "DOI": "10.1016/j.ufug.2016.01.010",
+  "URL": "https://doi.org/10.1016/j.ufug.2016.01.010",
+  "x-study-design": "field microclimate measurements at 4 sites + 1573 visitor surveys over two monsoon seasons",
+  "x-evidence-class": "primary",
+  "x-geography": "Singapore Botanic Gardens (tropical humid)",
+  "x-findings": "Significant measured and perceived microclimate differences across sites; heat-stress thresholds exceeded at several sites; humidity voted most uncomfortable variable; canopy characteristics affecting wind and sun exposure important for comfort.",
+  "x-limitations": "Single park; tropical not subtropical; perceived comfort affected by acclimatisation.",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "werbin2020-boston-tree-planting-tool",
+  "type": "article-journal",
+  "title": "A tree-planting decision support tool for urban heat mitigation",
+  "author": [
+   {
+    "family": "Werbin",
+    "given": "Zoey R."
+   },
+   {
+    "family": "Heidari",
+    "given": "Leila"
+   },
+   {
+    "family": "Buckley",
+    "given": "Sarabeth"
+   },
+   {
+    "family": "Brochu",
+    "given": "Paige"
+   },
+   {
+    "family": "Butler",
+    "given": "Lindsey J."
+   },
+   {
+    "family": "Connolly",
+    "given": "Catherine"
+   },
+   {
+    "family": "Houttuijn Bloemendaal",
+    "given": "Lucila"
+   },
+   {
+    "family": "McCabe",
+    "given": "Tempest D."
+   },
+   {
+    "family": "Miller",
+    "given": "Tara K."
+   },
+   {
+    "family": "Hutyra",
+    "given": "Lucy R."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "PLOS ONE",
+  "DOI": "10.1371/journal.pone.0224959",
+  "URL": "https://doi.org/10.1371/journal.pone.0224959",
+  "x-study-design": "decision-support web application combining heat vulnerability index and LST",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "Boston, Massachusetts, USA",
+  "x-findings": "Describes 'Right Place, Right Tree - Boston' tool; notes canopy expansion hindered by maintenance costs and high tree mortality; integrates HVI, LST, pests, species suitability, ownership and maintenance guidance.",
+  "x-limitations": "Tool description; no evaluation of outcomes.",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "wong2021-greenery-urban-heat-review",
+  "type": "article-journal",
+  "title": "Greenery as a mitigation and adaptation strategy to urban heat",
+  "author": [
+   {
+    "family": "Wong",
+    "given": "Nyuk Hien"
+   },
+   {
+    "family": "Tan",
+    "given": "Chun Liang"
+   },
+   {
+    "family": "Kolokotsa",
+    "given": "Dionysia Denia"
+   },
+   {
+    "family": "Takebayashi",
+    "given": "Hideki"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "Nature Reviews Earth & Environment",
+  "DOI": "10.1038/s43017-020-00129-5",
+  "URL": "https://doi.org/10.1038/s43017-020-00129-5",
+  "x-study-design": "narrative review (not systematic)",
+  "x-evidence-class": "commentary",
+  "x-geography": "international",
+  "x-findings": "Findings not reviewed: no abstract available via Crossref/OpenAlex/Europe PMC and publisher page not reachable from this session; cited only for its topic/title.",
+  "x-limitations": "Abstract not reviewed in this session; Nature Reviews article is a narrative (not systematic) review.",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "mcdonald2019-value-us-tree-cover-heat",
+  "type": "article-journal",
+  "title": "The Value of US Urban Tree Cover for Reducing Heat-Related Health Impacts and Electricity Consumption",
+  "author": [
+   {
+    "family": "McDonald",
+    "given": "Robert I."
+   },
+   {
+    "family": "Kroeger",
+    "given": "Timm"
+   },
+   {
+    "family": "Zhang",
+    "given": "Ping"
+   },
+   {
+    "family": "Hamel",
+    "given": "Perrine"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": "Ecosystems",
+  "DOI": "10.1007/s10021-019-00395-5",
+  "URL": "https://doi.org/10.1007/s10021-019-00395-5",
+  "x-study-design": "regression-based modelling of tree cover effect on air temperature and health/electricity outcomes",
+  "x-evidence-class": "assessment",
+  "x-geography": "97 US cities (59 million people)",
+  "x-findings": "78% of urban dwellers live in neighbourhoods with <20% tree cover; current tree cover estimated to avoid 245-346 heat deaths annually; value of tree cover for avoiding mortality declined as air-conditioning spread; annual value $1.3-2.9 billion for 97 cities.",
+  "x-limitations": "Modelled; relies on regression transfer and exposure-response functions; AC prevalence strongly modifies estimates.",
+  "x-division": "urban-ecology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ }
+]

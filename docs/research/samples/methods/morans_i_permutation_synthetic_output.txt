@@ -1,0 +1,29 @@
+SYNTHETIC DATA ONLY - simulated lattice, not real tracts
+seed=20261210  units=225  weights=rook, row-standardised  permutations=999
+E[I] under no autocorrelation = -1/(n-1) = -0.0045
+
+[A] SAR-simulated variable (true rho=0.6)
+    Moran's I = 0.3056  pseudo-p = 0.0010  z_sim = 6.33  perm mean = -0.0066  perm sd = 0.0493
+[B] independent random variable (no spatial structure by construction)
+    Moran's I = -0.0318  pseudo-p = 0.2920  z_sim = -0.52
+[C] OLS y = b0 + b1*x with spatial-error DGP (true b1 = -0.5, error lambda = 0.7)
+    b1 = -0.524  naive OLS 95% CI = [-0.694, -0.353]
+    residual Moran's I = 0.4595  pseudo-p = 0.0010  -> iid-error assumption violated;
+    naive SEs are not trustworthy; consider spatial error/lag models (diagnose with LM tests).
+    Note: permutation p for regression residuals is approximate (residuals are not exchangeable).
+[D] local Moran's I on variable A (conditional permutation, 999 draws per unit)
+    mean of I_i = 0.3056 (equals global I for row-standardised W: 0.3056)
+    units with p<=0.05 unadjusted: 32 / 225
+    units significant after Benjamini-Hochberg FDR q=0.05: 0  (high-high 0, low-low 0)
+    units significant after Bonferroni (0.05/225): 0
+    Smallest attainable pseudo-p with 999 permutations = 0.001, so Bonferroni at
+    0.00022 can never be met here: multiplicity control needs more permutations.
+[E] local Moran's I on variable A with 9,999 conditional permutations
+    units with p<=0.05 unadjusted: 34 / 225
+    units significant after BH FDR q=0.05: 1  (high-high 1, low-low 0)
+    units significant after Bonferroni: 1
+    Under a global null ~11 of 225 units would pass p<=0.05 by chance alone.
+    Lesson: the field truly is autocorrelated (case A), yet with <=4 rook neighbours
+    per unit the local tests have little power. Unadjusted 'hot spot' maps mix real
+    and chance flags; adjusted maps flag few. Report the adjustment and permutations.
+    Also note Moran's I (0.31 here) is a descriptive statistic, not an estimate of rho.

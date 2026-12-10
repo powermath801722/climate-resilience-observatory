@@ -1,0 +1,12 @@
+{
+  "source": "ncei-cdo-v2-no-token",
+  "request_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/datasets",
+  "http_status": 400,
+  "retrieved": "2026-12-10",
+  "user_agent": "climate-observatory-research/0.1",
+  "note": "CDO v2 without token returns 400 'Token parameter is required.' Host reachable; no token available in this session.",
+  "sample": {
+    "status": "400",
+    "message": "Token parameter is required."
+  }
+}

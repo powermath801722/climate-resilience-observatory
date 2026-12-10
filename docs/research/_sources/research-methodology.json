@@ -1,0 +1,1636 @@
+[
+ {
+  "id": "page2021-prisma2020",
+  "type": "article-journal",
+  "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+  "author": [
+   {
+    "family": "Page",
+    "given": "Matthew J"
+   },
+   {
+    "family": "McKenzie",
+    "given": "Joanne E"
+   },
+   {
+    "family": "Bossuyt",
+    "given": "Patrick M"
+   },
+   {
+    "family": "Boutron",
+    "given": "Isabelle"
+   },
+   {
+    "family": "Hoffmann",
+    "given": "Tammy C"
+   },
+   {
+    "family": "Mulrow",
+    "given": "Cynthia D"
+   },
+   {
+    "family": "Shamseer",
+    "given": "Larissa"
+   },
+   {
+    "family": "Tetzlaff",
+    "given": "Jennifer M"
+   },
+   {
+    "family": "Akl",
+    "given": "Elie A"
+   },
+   {
+    "family": "Brennan",
+    "given": "Sue E"
+   },
+   {
+    "family": "Chou",
+    "given": "Roger"
+   },
+   {
+    "family": "Glanville",
+    "given": "Julie"
+   },
+   {
+    "family": "Grimshaw",
+    "given": "Jeremy M"
+   },
+   {
+    "family": "Hróbjartsson",
+    "given": "Asbjørn"
+   },
+   {
+    "family": "Lalu",
+    "given": "Manoj M"
+   },
+   {
+    "family": "Li",
+    "given": "Tianjing"
+   },
+   {
+    "family": "Loder",
+    "given": "Elizabeth W"
+   },
+   {
+    "family": "Mayo-Wilson",
+    "given": "Evan"
+   },
+   {
+    "family": "McDonald",
+    "given": "Steve"
+   },
+   {
+    "family": "McGuinness",
+    "given": "Luke A"
+   },
+   {
+    "family": "Stewart",
+    "given": "Lesley A"
+   },
+   {
+    "family": "Thomas",
+    "given": "James"
+   },
+   {
+    "family": "Tricco",
+    "given": "Andrea C"
+   },
+   {
+    "family": "Welch",
+    "given": "Vivian A"
+   },
+   {
+    "family": "Whiting",
+    "given": "Penny"
+   },
+   {
+    "family": "Moher",
+    "given": "David"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "BMJ",
+  "DOI": "10.1136/bmj.n71",
+  "URL": "https://doi.org/10.1136/bmj.n71",
+  "x-study-design": "reporting guideline (consensus)",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "international",
+  "x-findings": "PRISMA 2020 replaces PRISMA 2009, with a 27-item checklist, expanded checklist, abstract checklist and revised flow diagrams for original and updated systematic reviews.",
+  "x-limitations": "Reporting guideline, not a quality/risk-of-bias tool.",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "guyatt2008-grade",
+  "type": "article-journal",
+  "title": "GRADE: an emerging consensus on rating quality of evidence and strength of recommendations",
+  "author": [
+   {
+    "family": "Guyatt",
+    "given": "Gordon H"
+   },
+   {
+    "family": "Oxman",
+    "given": "Andrew D"
+   },
+   {
+    "family": "Vist",
+    "given": "Gunn E"
+   },
+   {
+    "family": "Kunz",
+    "given": "Regina"
+   },
+   {
+    "family": "Falck-Ytter",
+    "given": "Yngve"
+   },
+   {
+    "family": "Alonso-Coello",
+    "given": "Pablo"
+   },
+   {
+    "family": "Schünemann",
+    "given": "Holger J"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2008
+    ]
+   ]
+  },
+  "container-title": "BMJ",
+  "DOI": "10.1136/bmj.39489.470347.ad",
+  "URL": "https://doi.org/10.1136/bmj.39489.470347.ad",
+  "x-study-design": "methods/consensus paper",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "international",
+  "x-findings": "Introduces the advantages of the GRADE system for rating quality of evidence and strength of recommendations, noting guidelines had been inconsistent.",
+  "x-limitations": "Clinical origin; observational studies start at 'low' certainty, which environmental-health frameworks have adapted.",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "guyatt2011-grade-rating-up",
+  "type": "article-journal",
+  "title": "GRADE guidelines: 9. Rating up the quality of evidence",
+  "author": [
+   {
+    "family": "Guyatt",
+    "given": "Gordon H."
+   },
+   {
+    "family": "Oxman",
+    "given": "Andrew D."
+   },
+   {
+    "family": "Sultan",
+    "given": "Shahnaz"
+   },
+   {
+    "family": "Glasziou",
+    "given": "Paul"
+   },
+   {
+    "family": "Akl",
+    "given": "Elie A."
+   },
+   {
+    "family": "Alonso-Coello",
+    "given": "Pablo"
+   },
+   {
+    "family": "Atkins",
+    "given": "David"
+   },
+   {
+    "family": "Kunz",
+    "given": "Regina"
+   },
+   {
+    "family": "Brozek",
+    "given": "Jan"
+   },
+   {
+    "family": "Montori",
+    "given": "Victor"
+   },
+   {
+    "family": "Jaeschke",
+    "given": "Roman"
+   },
+   {
+    "family": "Rind",
+    "given": "David"
+   },
+   {
+    "family": "Dahm",
+    "given": "Philipp"
+   },
+   {
+    "family": "Meerpohl",
+    "given": "Joerg"
+   },
+   {
+    "family": "Vist",
+    "given": "Gunn"
+   },
+   {
+    "family": "Berliner",
+    "given": "Elise"
+   },
+   {
+    "family": "Norris",
+    "given": "Susan"
+   },
+   {
+    "family": "Falck-Ytter",
+    "given": "Yngve"
+   },
+   {
+    "family": "Murad",
+    "given": "M. Hassan"
+   },
+   {
+    "family": "Schünemann",
+    "given": "Holger J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2011
+    ]
+   ]
+  },
+  "container-title": "Journal of Clinical Epidemiology",
+  "DOI": "10.1016/j.jclinepi.2011.06.004",
+  "URL": "https://doi.org/10.1016/j.jclinepi.2011.06.004",
+  "x-study-design": "methods guidance",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "international",
+  "x-findings": "GRADE suggests rating up observational evidence one level for >=2-fold risk change and two levels for >=5-fold, and considering dose-response gradients and situations where plausible confounding would reduce the observed effect.",
+  "x-limitations": "Large-effect thresholds rarely met in heat/greening research where effects are modest.",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "woodruff2014-navigation-guide",
+  "type": "article-journal",
+  "title": "The Navigation Guide Systematic Review Methodology: A Rigorous and Transparent Method for Translating Environmental Health Science into Better Health Outcomes",
+  "author": [
+   {
+    "family": "Woodruff",
+    "given": "Tracey J."
+   },
+   {
+    "family": "Sutton",
+    "given": "Patrice"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "container-title": "Environmental Health Perspectives",
+  "DOI": "10.1289/ehp.1307175",
+  "URL": "https://doi.org/10.1289/ehp.1307175",
+  "x-study-design": "methods proposal for environmental health systematic review",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "USA (environmental health)",
+  "x-findings": "Navigation Guide adapts evidence-based medicine with a prespecified protocol, comprehensive search, risk-of-bias assessment and separation of science from values; departs from GRADE by assigning human observational studies an initial 'moderate' rating and combining evidence streams.",
+  "x-limitations": "Developed for chemical exposures; validation ongoing at time of publication.",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "higgins2024-robins-e",
+  "type": "article-journal",
+  "title": "A tool to assess risk of bias in non-randomized follow-up studies of exposure effects (ROBINS-E)",
+  "author": [
+   {
+    "family": "Higgins",
+    "given": "Julian P.T."
+   },
+   {
+    "family": "Morgan",
+    "given": "Rebecca L."
+   },
+   {
+    "family": "Rooney",
+    "given": "Andrew A."
+   },
+   {
+    "family": "Taylor",
+    "given": "Kyla W."
+   },
+   {
+    "family": "Thayer",
+    "given": "Kristina A."
+   },
+   {
+    "family": "Silva",
+    "given": "Raquel A."
+   },
+   {
+    "family": "Lemeris",
+    "given": "Courtney"
+   },
+   {
+    "family": "Akl",
+    "given": "Elie A."
+   },
+   {
+    "family": "Bateson",
+    "given": "Thomas F."
+   },
+   {
+    "family": "Berkman",
+    "given": "Nancy D."
+   },
+   {
+    "family": "Glenn",
+    "given": "Barbara S."
+   },
+   {
+    "family": "Hróbjartsson",
+    "given": "Asbjørn"
+   },
+   {
+    "family": "LaKind",
+    "given": "Judy S."
+   },
+   {
+    "family": "McAleenan",
+    "given": "Alexandra"
+   },
+   {
+    "family": "Meerpohl",
+    "given": "Joerg J."
+   },
+   {
+    "family": "Nachman",
+    "given": "Rebecca M."
+   },
+   {
+    "family": "Obbagy",
+    "given": "Julie E."
+   },
+   {
+    "family": "O'Connor",
+    "given": "Annette"
+   },
+   {
+    "family": "Radke",
+    "given": "Elizabeth G."
+   },
+   {
+    "family": "Savović",
+    "given": "Jelena"
+   },
+   {
+    "family": "Schünemann",
+    "given": "Holger J."
+   },
+   {
+    "family": "Shea",
+    "given": "Beverley"
+   },
+   {
+    "family": "Tilling",
+    "given": "Kate"
+   },
+   {
+    "family": "Verbeek",
+    "given": "Jos"
+   },
+   {
+    "family": "Viswanathan",
+    "given": "Meera"
+   },
+   {
+    "family": "Sterne",
+    "given": "Jonathan A.C."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "Environment International",
+  "DOI": "10.1016/j.envint.2024.108602",
+  "URL": "https://doi.org/10.1016/j.envint.2024.108602",
+  "x-study-design": "risk-of-bias tool development (consensus, pilot testing)",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "international",
+  "x-findings": "ROBINS-E assesses risk of bias in a specific exposure-effect estimate from cohort studies across seven domains using signalling questions, yielding an overall judgement and direction of bias.",
+  "x-limitations": "Designed for cohort studies; variants for other designs (e.g. case-control, ecological time-series) not yet available per abstract.",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "robinson1950-ecological-correlations",
+  "type": "article-journal",
+  "title": "Ecological Correlations and the Behavior of Individuals",
+  "author": [
+   {
+    "family": "Robinson",
+    "given": "W. S."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1950
+    ]
+   ]
+  },
+  "container-title": "American Sociological Review",
+  "DOI": "10.2307/2087176",
+  "URL": "https://doi.org/10.2307/2087176",
+  "x-study-design": "methodological analysis",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "USA (illustrative Census data)",
+  "x-findings": "Findings not reviewed: no abstract available via Crossref/OpenAlex/Europe PMC; cited only for the concept named in its title, which is standard attribution.",
+  "x-limitations": "Classic paper; content not reviewed in this session.",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "greenland1989-ecological-bias",
+  "type": "article-journal",
+  "title": "Ecological Bias, Confounding, and Effect Modification",
+  "author": [
+   {
+    "family": "GREENLAND",
+    "given": "SANDER"
+   },
+   {
+    "family": "MORGENSTERN",
+    "given": "HAL"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1989
+    ]
+   ]
+  },
+  "container-title": "International Journal of Epidemiology",
+  "DOI": "10.1093/ije/18.1.269",
+  "URL": "https://doi.org/10.1093/ije/18.1.269",
+  "x-study-design": "methodological analysis",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "n/a",
+  "x-findings": "Ecological bias can arise from effect modification even when the grouping variable is not a confounder; conditions for ecological bias are much broader than for individual-level confounding; standardisation or ecological control is generally insufficient to remove it.",
+  "x-limitations": "Theoretical; does not provide a fix for area-level designs.",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "fotheringham1991-maup-multivariate",
+  "type": "article-journal",
+  "title": "The Modifiable Areal Unit Problem in Multivariate Statistical Analysis",
+  "author": [
+   {
+    "family": "Fotheringham",
+    "given": "A S"
+   },
+   {
+    "family": "Wong",
+    "given": "D W S"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1991
+    ]
+   ]
+  },
+  "container-title": "Environment and Planning A: Economy and Space",
+  "DOI": "10.1068/a231025",
+  "URL": "https://doi.org/10.1068/a231025",
+  "x-study-design": "simulation/empirical analysis of regression estimates across zonings and scales",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "UK/USA census-style areal data",
+  "x-findings": "MAUP effects on multivariate regression and logit estimates are essentially unpredictable in intensity and direction and much larger than in univariate/bivariate analysis.",
+  "x-limitations": "Pre-dates modern sensitivity frameworks; demonstrates the problem rather than solving it.",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "kwan2012-ugcop",
+  "type": "article-journal",
+  "title": "The Uncertain Geographic Context Problem",
+  "author": [
+   {
+    "family": "Kwan",
+    "given": "Mei-Po"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "container-title": "Annals of the Association of American Geographers",
+  "DOI": "10.1080/00045608.2012.687349",
+  "URL": "https://doi.org/10.1080/00045608.2012.687349",
+  "x-study-design": "conceptual/methodological review",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "n/a",
+  "x-findings": "Defines the uncertain geographic context problem (UGCoP): effects of area attributes depend on how contextual units are delineated and on temporal uncertainty of exposure; distinct from MAUP; reviews evidence that findings are sensitive to delineation.",
+  "x-limitations": "Conceptual; mitigation strategies require mobility/time-activity data.",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "greenland1999-causal-diagrams",
+  "type": "article-journal",
+  "title": "Causal Diagrams for Epidemiologic Research",
+  "author": [
+   {
+    "family": "Greenland",
+    "given": "Sander"
+   },
+   {
+    "family": "Pearl",
+    "given": "Judea"
+   },
+   {
+    "family": "Robins",
+    "given": "James M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1999
+    ]
+   ]
+  },
+  "container-title": "Epidemiology",
+  "DOI": "10.1097/00001648-199901000-00008",
+  "URL": "https://doi.org/10.1097/00001648-199901000-00008",
+  "x-study-design": "methodological exposition",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "n/a",
+  "x-findings": "Causal diagrams identify which variables must be measured and controlled for unconfounded estimates and reveal shortcomings of traditional confounder criteria with multiple confounders.",
+  "x-limitations": "Requires correct causal assumptions; graphs are not testable from data alone.",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "tennant2020-dags-review",
+  "type": "article-journal",
+  "title": "Use of directed acyclic graphs (DAGs) to identify confounders in applied health research: review and recommendations",
+  "author": [
+   {
+    "family": "Tennant",
+    "given": "Peter W G"
+   },
+   {
+    "family": "Murray",
+    "given": "Eleanor J"
+   },
+   {
+    "family": "Arnold",
+    "given": "Kellyn F"
+   },
+   {
+    "family": "Berrie",
+    "given": "Laurie"
+   },
+   {
+    "family": "Fox",
+    "given": "Matthew P"
+   },
+   {
+    "family": "Gadd",
+    "given": "Sarah C"
+   },
+   {
+    "family": "Harrison",
+    "given": "Wendy J"
+   },
+   {
+    "family": "Keeble",
+    "given": "Claire"
+   },
+   {
+    "family": "Ranker",
+    "given": "Lynsie R"
+   },
+   {
+    "family": "Textor",
+    "given": "Johannes"
+   },
+   {
+    "family": "Tomova",
+    "given": "Georgia D"
+   },
+   {
+    "family": "Gilthorpe",
+    "given": "Mark S"
+   },
+   {
+    "family": "Ellison",
+    "given": "George T H"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "International Journal of Epidemiology",
+  "DOI": "10.1093/ije/dyaa213",
+  "URL": "https://doi.org/10.1093/ije/dyaa213",
+  "x-study-design": "methodological review of 234 applied health articles (1999-2017)",
+  "x-evidence-class": "systematic-review",
+  "x-geography": "international",
+  "x-findings": "Only 21% reported target estimands and 48% reported adjustment sets; 62% made a DAG available; DAGs averaged 12 nodes and 29 arcs; substantial variation in DAG use and reporting; recommendations offered.",
+  "x-limitations": "Reporting review; does not assess correctness of DAGs. Crossref issued year 2020 (journal volume 2021).",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "hernan2004-selection-bias",
+  "type": "article-journal",
+  "title": "A Structural Approach to Selection Bias",
+  "author": [
+   {
+    "family": "Hernán",
+    "given": "Miguel A."
+   },
+   {
+    "family": "Hernández-Díaz",
+    "given": "Sonia"
+   },
+   {
+    "family": "Robins",
+    "given": "James M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2004
+    ]
+   ]
+  },
+  "container-title": "Epidemiology",
+  "DOI": "10.1097/01.ede.0000135174.63482.43",
+  "URL": "https://doi.org/10.1097/01.ede.0000135174.63482.43",
+  "x-study-design": "methodological exposition",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "n/a",
+  "x-findings": "Selection bias shares a common structure - conditioning on a common effect of exposure (or its cause) and outcome (or its cause); distinguishes it structurally from confounding (common causes).",
+  "x-limitations": "Conceptual.",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "vanderweele2017-e-value",
+  "type": "article-journal",
+  "title": "Sensitivity Analysis in Observational Research: Introducing the E-Value",
+  "author": [
+   {
+    "family": "VanderWeele",
+    "given": "Tyler J."
+   },
+   {
+    "family": "Ding",
+    "given": "Peng"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "container-title": "Annals of Internal Medicine",
+  "DOI": "10.7326/m16-2607",
+  "URL": "https://doi.org/10.7326/m16-2607",
+  "x-study-design": "methodological proposal",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "n/a",
+  "x-findings": "E-value is the minimum strength of association (risk ratio scale) an unmeasured confounder would need with both exposure and outcome to fully explain away an association; recommended for estimate and CI limit closest to null.",
+  "x-limitations": "Does not address measurement error or selection bias; can be misread as proof of causality.",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "branas2011-vacant-lot-greening-did",
+  "type": "article-journal",
+  "title": "A Difference-in-Differences Analysis of Health, Safety, and Greening Vacant Urban Space",
+  "author": [
+   {
+    "family": "Branas",
+    "given": "Charles C."
+   },
+   {
+    "family": "Cheney",
+    "given": "Rose A."
+   },
+   {
+    "family": "MacDonald",
+    "given": "John M."
+   },
+   {
+    "family": "Tam",
+    "given": "Vicky W."
+   },
+   {
+    "family": "Jackson",
+    "given": "Tara D."
+   },
+   {
+    "family": "Ten Have",
+    "given": "Thomas R."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2011
+    ]
+   ]
+  },
+  "container-title": "American Journal of Epidemiology",
+  "DOI": "10.1093/aje/kwr273",
+  "URL": "https://doi.org/10.1093/aje/kwr273",
+  "x-study-design": "difference-in-differences with matched control lots (3:1), random-effects regression, decade-long",
+  "x-evidence-class": "primary",
+  "x-geography": "Philadelphia, Pennsylvania, USA",
+  "x-findings": "Greening 4,436 vacant lots (1999-2008) associated with consistent reductions in gun assaults across all four city sections and vandalism in one; residents reported less stress and more exercise in select sections.",
+  "x-limitations": "Non-randomised; parallel trends assumption; outcomes not heat-related.",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "branas2018-vacant-land-cluster-rct",
+  "type": "article-journal",
+  "title": "Citywide cluster randomized trial to restore blighted vacant land and its effects on violence, crime, and fear",
+  "author": [
+   {
+    "family": "Branas",
+    "given": "Charles C."
+   },
+   {
+    "family": "South",
+    "given": "Eugenia"
+   },
+   {
+    "family": "Kondo",
+    "given": "Michelle C."
+   },
+   {
+    "family": "Hohl",
+    "given": "Bernadette C."
+   },
+   {
+    "family": "Bourgois",
+    "given": "Philippe"
+   },
+   {
+    "family": "Wiebe",
+    "given": "Douglas J."
+   },
+   {
+    "family": "MacDonald",
+    "given": "John M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "container-title": "Proceedings of the National Academy of Sciences",
+  "DOI": "10.1073/pnas.1718503115",
+  "URL": "https://doi.org/10.1073/pnas.1718503115",
+  "x-study-design": "citywide cluster randomized controlled trial (541 lots), mixed methods, 38 months",
+  "x-evidence-class": "primary",
+  "x-geography": "Philadelphia, Pennsylvania, USA",
+  "x-findings": "Vacant lot restoration reduced perceived crime, vandalism and safety concerns and increased outdoor use; in neighbourhoods below the poverty line crime fell 13.3% and gun violence 29.1%.",
+  "x-limitations": "Crime/safety outcomes, not heat; generalisability beyond Philadelphia unknown.",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "south2018-greening-mental-health-rct",
+  "type": "article-journal",
+  "title": "Effect of Greening Vacant Land on Mental Health of Community-Dwelling Adults",
+  "author": [
+   {
+    "family": "South",
+    "given": "Eugenia C."
+   },
+   {
+    "family": "Hohl",
+    "given": "Bernadette C."
+   },
+   {
+    "family": "Kondo",
+    "given": "Michelle C."
+   },
+   {
+    "family": "MacDonald",
+    "given": "John M."
+   },
+   {
+    "family": "Branas",
+    "given": "Charles C."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "container-title": "JAMA Network Open",
+  "DOI": "10.1001/jamanetworkopen.2018.0298",
+  "URL": "https://doi.org/10.1001/jamanetworkopen.2018.0298",
+  "x-study-design": "cluster randomized trial, 110 clusters, 442 adults, ITT analysis",
+  "x-evidence-class": "primary",
+  "x-geography": "Philadelphia, Pennsylvania, USA",
+  "x-findings": "Greening vs no intervention reduced participants feeling depressed (-41.5%, 95% CI -63.6 to -5.9) and worthless (-50.9%, -74.7 to -4.7).",
+  "x-limitations": "77% follow-up; self-reported outcomes; wide CIs; not heat outcomes.",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "benmarhnia2016-heat-action-plan-did",
+  "type": "article-journal",
+  "title": "A Difference-in-Differences Approach to Assess the Effect of a Heat Action Plan on Heat-Related Mortality, and Differences in Effectiveness According to Sex, Age, and Socioeconomic Status (Montreal, Quebec)",
+  "author": [
+   {
+    "family": "Benmarhnia",
+    "given": "Tarik"
+   },
+   {
+    "family": "Bailey",
+    "given": "Zinzi"
+   },
+   {
+    "family": "Kaiser",
+    "given": "David"
+   },
+   {
+    "family": "Auger",
+    "given": "Nathalie"
+   },
+   {
+    "family": "King",
+    "given": "Nicholas"
+   },
+   {
+    "family": "Kaufman",
+    "given": "Jay S."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "container-title": "Environmental Health Perspectives",
+  "DOI": "10.1289/ehp203",
+  "URL": "https://doi.org/10.1289/ehp203",
+  "x-study-design": "difference-in-differences using death registry, summers 2000-2007, HAP from 2004",
+  "x-evidence-class": "primary",
+  "x-geography": "Montreal, Quebec, Canada",
+  "x-findings": "Heat action plan contributed to reduced mortality on hot days; reduction larger for people >=65 and residents of low-education neighbourhoods.",
+  "x-limitations": "Single city; concurrent secular changes (e.g. AC uptake) possible; effect sizes not in abstract.",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "bor2014-regression-discontinuity-epi",
+  "type": "article-journal",
+  "title": "Regression Discontinuity Designs in Epidemiology",
+  "author": [
+   {
+    "family": "Bor",
+    "given": "Jacob"
+   },
+   {
+    "family": "Moscoe",
+    "given": "Ellen"
+   },
+   {
+    "family": "Mutevedzi",
+    "given": "Portia"
+   },
+   {
+    "family": "Newell",
+    "given": "Marie-Louise"
+   },
+   {
+    "family": "Bärnighausen",
+    "given": "Till"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "container-title": "Epidemiology",
+  "DOI": "10.1097/ede.0000000000000138",
+  "URL": "https://doi.org/10.1097/ede.0000000000000138",
+  "x-study-design": "methods exposition with applied example",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "South Africa (example)",
+  "x-findings": "Describes RD design, assumptions and extension to survival models; example: CD4 just below 200 threshold had 35% lower hazard of death (HR 0.65, 95% CI 0.45-0.94).",
+  "x-limitations": "Local effect at threshold only; example is HIV not environment.",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "bernal2016-its-tutorial",
+  "type": "article-journal",
+  "title": "Interrupted time series regression for the evaluation of public health interventions: a tutorial",
+  "author": [
+   {
+    "family": "Lopez Bernal",
+    "given": "James"
+   },
+   {
+    "family": "Cummins",
+    "given": "Steven"
+   },
+   {
+    "family": "Gasparrini",
+    "given": "Antonio"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "container-title": "International Journal of Epidemiology",
+  "DOI": "10.1093/ije/dyw098",
+  "URL": "https://doi.org/10.1093/ije/dyw098",
+  "x-study-design": "methods tutorial",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "n/a",
+  "x-findings": "Explains interrupted time series with segmented regression, a-priori impact models, overdispersion, autocorrelation, seasonality and time-varying confounding.",
+  "x-limitations": "A corrigendum (10.1093/ije/dyaa118, 2020) corrected the algebraic model definition on p.351 - use corrected version. Crossref issued year 2016 (print volume 2017).",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "abadie2010-synthetic-control",
+  "type": "article-journal",
+  "title": "Synthetic Control Methods for Comparative Case Studies: Estimating the Effect of California’s Tobacco Control Program",
+  "author": [
+   {
+    "family": "Abadie",
+    "given": "Alberto"
+   },
+   {
+    "family": "Diamond",
+    "given": "Alexis"
+   },
+   {
+    "family": "Hainmueller",
+    "given": "Jens"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "container-title": "Journal of the American Statistical Association",
+  "DOI": "10.1198/jasa.2009.ap08746",
+  "URL": "https://doi.org/10.1198/jasa.2009.ap08746",
+  "x-study-design": "methods paper with policy application",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "California, USA",
+  "x-findings": "Synthetic control constructs a weighted comparison unit; estimated ~26 fewer cigarette packs per capita by 2000 attributable to Proposition 99; suited to few aggregate treated units.",
+  "x-limitations": "Requires good pre-period fit and donor pool; inference via placebo tests.",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "goodmanbacon2021-did-timing",
+  "type": "article-journal",
+  "title": "Difference-in-differences with variation in treatment timing",
+  "author": [
+   {
+    "family": "Goodman-Bacon",
+    "given": "Andrew"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "Journal of Econometrics",
+  "DOI": "10.1016/j.jeconom.2021.03.014",
+  "URL": "https://doi.org/10.1016/j.jeconom.2021.03.014",
+  "x-study-design": "econometric methods paper",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "n/a",
+  "x-findings": "Findings not reviewed: no abstract available via Crossref/OpenAlex/Europe PMC; cited only for the concept named in its title, which is standard attribution. The NBER working-paper abstract (OpenAlex) states the two-way fixed effects DD estimator is a weighted average of all 2x2 DD comparisons; that version, not the journal abstract, was read.",
+  "x-limitations": "Journal abstract not available.",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "diezroux2001-neighborhood-effects",
+  "type": "article-journal",
+  "title": "Investigating Neighborhood and Area Effects on Health",
+  "author": [
+   {
+    "family": "Diez Roux",
+    "given": "Ana V."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2001
+    ]
+   ]
+  },
+  "container-title": "American Journal of Public Health",
+  "DOI": "10.2105/ajph.91.11.1783",
+  "URL": "https://doi.org/10.2105/ajph.91.11.1783",
+  "x-study-design": "commentary/methodological review",
+  "x-evidence-class": "commentary",
+  "x-geography": "n/a",
+  "x-findings": "Reviews ecologic, contextual/multilevel and small-n neighbourhood designs; key challenges include defining relevant areas, identifying area characteristics, specifying individual-level variables and life-course dimensions.",
+  "x-limitations": "Conceptual.",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "hodges2010-spatial-confounding",
+  "type": "article-journal",
+  "title": "Adding Spatially-Correlated Errors Can Mess Up the Fixed Effect You Love",
+  "author": [
+   {
+    "family": "Hodges",
+    "given": "James S."
+   },
+   {
+    "family": "Reich",
+    "given": "Brian J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "container-title": "The American Statistician",
+  "DOI": "10.1198/tast.2010.10052",
+  "URL": "https://doi.org/10.1198/tast.2010.10052",
+  "x-study-design": "statistical methods paper",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "n/a",
+  "x-findings": "Adding a spatially correlated random effect can substantially change fixed-effect estimates (spatial confounding); debunks the belief that it adjusts for spatially structured missing covariates; proposes restricted spatial regression.",
+  "x-limitations": "Later work (Khan & Calder 2020) shows RSR has its own problems.",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "reich2021-spatial-causal-inference-review",
+  "type": "article-journal",
+  "title": "A Review of Spatial Causal Inference Methods for Environmental and Epidemiological Applications",
+  "author": [
+   {
+    "family": "Reich",
+    "given": "Brian J."
+   },
+   {
+    "family": "Yang",
+    "given": "Shu"
+   },
+   {
+    "family": "Guan",
+    "given": "Yawen"
+   },
+   {
+    "family": "Giffin",
+    "given": "Andrew B."
+   },
+   {
+    "family": "Miller",
+    "given": "Matthew J."
+   },
+   {
+    "family": "Rappold",
+    "given": "Ana"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "International Statistical Review",
+  "DOI": "10.1111/insr.12452",
+  "URL": "https://doi.org/10.1111/insr.12452",
+  "x-study-design": "methodological review with simulation and applied example",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "USA (air pollution-COVID example)",
+  "x-findings": "Reviews spatial causal inference: using spatial structure to address unmeasured confounding, spatial interference (treatment at one place affecting outcomes elsewhere), spatiotemporal extensions; compares methods by simulation.",
+  "x-limitations": "Methods-oriented; Bayesian implementation.",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "khan2020-restricted-spatial-regression",
+  "type": "article-journal",
+  "title": "Restricted Spatial Regression Methods: Implications for Inference",
+  "author": [
+   {
+    "family": "Khan",
+    "given": "Kori"
+   },
+   {
+    "family": "Calder",
+    "given": "Catherine A."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "Journal of the American Statistical Association",
+  "DOI": "10.1080/01621459.2020.1788949",
+  "URL": "https://doi.org/10.1080/01621459.2020.1788949",
+  "x-study-design": "statistical methods paper with simulation",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "n/a",
+  "x-findings": "Shows many spatial-confounding remedies are restricted spatial regression models and that RSR methods will typically perform worse than non-spatial methods for inference on regression coefficients.",
+  "x-limitations": "Areal linear model focus; GLM results by simulation.",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "zeger2000-exposure-measurement-error",
+  "type": "article-journal",
+  "title": "Exposure measurement error in time-series studies of air pollution: concepts and consequences.",
+  "author": [
+   {
+    "family": "Zeger",
+    "given": "S L"
+   },
+   {
+    "family": "Thomas",
+    "given": "D"
+   },
+   {
+    "family": "Dominici",
+    "given": "F"
+   },
+   {
+    "family": "Samet",
+    "given": "J M"
+   },
+   {
+    "family": "Schwartz",
+    "given": "J"
+   },
+   {
+    "family": "Dockery",
+    "given": "D"
+   },
+   {
+    "family": "Cohen",
+    "given": "A"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2000
+    ]
+   ]
+  },
+  "container-title": "Environmental Health Perspectives",
+  "DOI": "10.1289/ehp.00108419",
+  "URL": "https://doi.org/10.1289/ehp.00108419",
+  "x-study-design": "methodological review with data illustration",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "USA",
+  "x-findings": "Distinguishes Berkson vs classical measurement error and univariate vs multivariate cases; proposes framework for error components in time-series studies.",
+  "x-limitations": "Air pollution focus; principles transfer to fixed-monitor temperature exposure.",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "brunsdon2020-reproducible-spatial-data-science",
+  "type": "article-journal",
+  "title": "Opening practice: supporting reproducibility and critical spatial data science",
+  "author": [
+   {
+    "family": "Brunsdon",
+    "given": "Chris"
+   },
+   {
+    "family": "Comber",
+    "given": "Alexis"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "Journal of Geographical Systems",
+  "DOI": "10.1007/s10109-020-00334-2",
+  "URL": "https://doi.org/10.1007/s10109-020-00334-2",
+  "x-study-design": "perspective/methodological essay",
+  "x-evidence-class": "commentary",
+  "x-geography": "n/a",
+  "x-findings": "Argues for open, code-based, reproducible spatial data science; closed tools can hide issues such as MAUP, leading to inappropriate policies.",
+  "x-limitations": "Opinion/perspective.",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "nosek2015-top-guidelines",
+  "type": "article-journal",
+  "title": "Promoting an open research culture",
+  "author": [
+   {
+    "family": "Nosek",
+    "given": "B. A."
+   },
+   {
+    "family": "Alter",
+    "given": "G."
+   },
+   {
+    "family": "Banks",
+    "given": "G. C."
+   },
+   {
+    "family": "Borsboom",
+    "given": "D."
+   },
+   {
+    "family": "Bowman",
+    "given": "S. D."
+   },
+   {
+    "family": "Breckler",
+    "given": "S. J."
+   },
+   {
+    "family": "Buck",
+    "given": "S."
+   },
+   {
+    "family": "Chambers",
+    "given": "C. D."
+   },
+   {
+    "family": "Chin",
+    "given": "G."
+   },
+   {
+    "family": "Christensen",
+    "given": "G."
+   },
+   {
+    "family": "Contestabile",
+    "given": "M."
+   },
+   {
+    "family": "Dafoe",
+    "given": "A."
+   },
+   {
+    "family": "Eich",
+    "given": "E."
+   },
+   {
+    "family": "Freese",
+    "given": "J."
+   },
+   {
+    "family": "Glennerster",
+    "given": "R."
+   },
+   {
+    "family": "Goroff",
+    "given": "D."
+   },
+   {
+    "family": "Green",
+    "given": "D. P."
+   },
+   {
+    "family": "Hesse",
+    "given": "B."
+   },
+   {
+    "family": "Humphreys",
+    "given": "M."
+   },
+   {
+    "family": "Ishiyama",
+    "given": "J."
+   },
+   {
+    "family": "Karlan",
+    "given": "D."
+   },
+   {
+    "family": "Kraut",
+    "given": "A."
+   },
+   {
+    "family": "Lupia",
+    "given": "A."
+   },
+   {
+    "family": "Mabry",
+    "given": "P."
+   },
+   {
+    "family": "Madon",
+    "given": "T."
+   },
+   {
+    "family": "Malhotra",
+    "given": "N."
+   },
+   {
+    "family": "Mayo-Wilson",
+    "given": "E."
+   },
+   {
+    "family": "McNutt",
+    "given": "M."
+   },
+   {
+    "family": "Miguel",
+    "given": "E."
+   },
+   {
+    "family": "Paluck",
+    "given": "E. Levy"
+   },
+   {
+    "family": "Simonsohn",
+    "given": "U."
+   },
+   {
+    "family": "Soderberg",
+    "given": "C."
+   },
+   {
+    "family": "Spellman",
+    "given": "B. A."
+   },
+   {
+    "family": "Turitto",
+    "given": "J."
+   },
+   {
+    "family": "VandenBos",
+    "given": "G."
+   },
+   {
+    "family": "Vazire",
+    "given": "S."
+   },
+   {
+    "family": "Wagenmakers",
+    "given": "E. J."
+   },
+   {
+    "family": "Wilson",
+    "given": "R."
+   },
+   {
+    "family": "Yarkoni",
+    "given": "T."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "container-title": "Science",
+  "DOI": "10.1126/science.aab2374",
+  "URL": "https://doi.org/10.1126/science.aab2374",
+  "x-study-design": "policy forum / guideline proposal",
+  "x-evidence-class": "commentary",
+  "x-geography": "international",
+  "x-findings": "Proposes journal author guidelines (TOP) to promote transparency, openness and reproducibility.",
+  "x-limitations": "Only the one-line summary was available; details not reviewed.",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "hill1965-association-causation",
+  "type": "article-journal",
+  "title": "The Environment and Disease: Association or Causation?",
+  "author": [
+   {
+    "family": "Hill",
+    "given": "Austin Bradford"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1965
+    ]
+   ]
+  },
+  "container-title": "Proceedings of the Royal Society of Medicine",
+  "DOI": "10.1177/003591576505800503",
+  "URL": "https://doi.org/10.1177/003591576505800503",
+  "x-study-design": "lecture/essay",
+  "x-evidence-class": "commentary",
+  "x-geography": "UK",
+  "x-findings": "Findings not reviewed: no abstract available via Crossref/OpenAlex/Europe PMC; cited only for the concept named in its title, which is standard attribution.",
+  "x-limitations": "Classic; content not reviewed in this session.",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "dormann2007-spatial-autocorrelation-methods",
+  "type": "article-journal",
+  "title": "Methods to account for spatial autocorrelation in the analysis of species distributional data: a review",
+  "author": [
+   {
+    "family": "F. Dormann",
+    "given": "Carsten"
+   },
+   {
+    "family": "M. McPherson",
+    "given": "Jana"
+   },
+   {
+    "family": "B. Araújo",
+    "given": "Miguel"
+   },
+   {
+    "family": "Bivand",
+    "given": "Roger"
+   },
+   {
+    "family": "Bolliger",
+    "given": "Janine"
+   },
+   {
+    "family": "Carl",
+    "given": "Gudrun"
+   },
+   {
+    "family": "G. Davies",
+    "given": "Richard"
+   },
+   {
+    "family": "Hirzel",
+    "given": "Alexandre"
+   },
+   {
+    "family": "Jetz",
+    "given": "Walter"
+   },
+   {
+    "family": "Daniel Kissling",
+    "given": "W."
+   },
+   {
+    "family": "Kühn",
+    "given": "Ingolf"
+   },
+   {
+    "family": "Ohlemüller",
+    "given": "Ralf"
+   },
+   {
+    "family": "R. Peres‐Neto",
+    "given": "Pedro"
+   },
+   {
+    "family": "Reineking",
+    "given": "Björn"
+   },
+   {
+    "family": "Schröder",
+    "given": "Boris"
+   },
+   {
+    "family": "M. Schurr",
+    "given": "Frank"
+   },
+   {
+    "family": "Wilson",
+    "given": "Robert"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2007
+    ]
+   ]
+  },
+  "container-title": "Ecography",
+  "DOI": "10.1111/j.2007.0906-7590.05171.x",
+  "URL": "https://doi.org/10.1111/j.2007.0906-7590.05171.x",
+  "x-study-design": "methodological review with simulations",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "n/a",
+  "x-findings": "Spatial autocorrelation in residuals violates iid assumptions, can bias estimates and inflate type I error; reviews autocovariate regression, spatial eigenvectors, GLS, CAR/SAR and GEE; most methods controlled type I error in simple simulations; autocovariate methods underestimated effects.",
+  "x-limitations": "Ecology focus; simulations simplistic; a published comment (Betts et al. 2009) debates conclusions.",
+  "x-division": "research-methodology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ }
+]

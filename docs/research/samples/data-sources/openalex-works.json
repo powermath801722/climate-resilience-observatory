@@ -1,0 +1,36 @@
+{
+  "source": "openalex-works",
+  "request_url": "https://api.openalex.org/works?search=urban%20heat%20Miami&per-page=2",
+  "http_status": 200,
+  "retrieved": "2026-12-10",
+  "user_agent": "climate-observatory-research/0.1",
+  "note": "No key sent. Headers showed x-ratelimit-cost-usd: 0.001 per list request and x-ratelimit-remaining-usd budget headers.",
+  "sample": {
+    "meta": {
+      "count": 14251,
+      "page": 1,
+      "per_page": 2,
+      "cost_usd": 0.001
+    },
+    "results": [
+      {
+        "id": "https://openalex.org/W2899457013",
+        "doi": "https://doi.org/10.1111/gcb.14509",
+        "display_name": "Miami heat: Urban heat islands influence the thermal suitability of habitats for ectotherms",
+        "publication_year": 2018,
+        "type": "article",
+        "cited_by_count": 88,
+        "is_retracted": false
+      },
+      {
+        "id": "https://openalex.org/W4413059624",
+        "doi": "https://doi.org/10.3390/atmos16070880",
+        "display_name": "Investigating Urban Heat Islands in Miami, Florida, Utilizing Planet and Landsat Satellite Data",
+        "publication_year": 2025,
+        "type": "article",
+        "cited_by_count": 4,
+        "is_retracted": false
+      }
+    ]
+  }
+}

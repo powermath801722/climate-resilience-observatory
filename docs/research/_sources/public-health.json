@@ -1,0 +1,2203 @@
+[
+ {
+  "id": "gasparrini2010-dlnm",
+  "type": "article-journal",
+  "title": "Distributed lag non‐linear models",
+  "author": [
+   {
+    "family": "Gasparrini",
+    "given": "A."
+   },
+   {
+    "family": "Armstrong",
+    "given": "B."
+   },
+   {
+    "family": "Kenward",
+    "given": "M. G."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "container-title": "Statistics in Medicine",
+  "DOI": "10.1002/sim.3940",
+  "URL": "https://doi.org/10.1002/sim.3940",
+  "x-study-design": "statistical methods paper (DLNM framework) with NYC NMMAPS 1987-2000 illustration",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "New York City, USA (illustration)",
+  "x-findings": "Introduces distributed lag non-linear models using a cross-basis that jointly models a non-linear exposure-response and delayed (lagged) effects; implemented in R package dlnm; illustrated with temperature-mortality.",
+  "x-limitations": "Methods paper; results depend on analyst choices (basis functions, knots, lag length) that need sensitivity analysis. Findings beyond the abstract not reviewed.",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "gasparrini2014-attributable",
+  "type": "article-journal",
+  "title": "Attributable risk from distributed lag models",
+  "author": [
+   {
+    "family": "Gasparrini",
+    "given": "Antonio"
+   },
+   {
+    "family": "Leone",
+    "given": "Michela"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "container-title": "BMC Medical Research Methodology",
+  "DOI": "10.1186/1471-2288-14-55",
+  "URL": "https://doi.org/10.1186/1471-2288-14-55",
+  "x-study-design": "statistical methods paper; time series London 1993-2006, Rome 1992-2010",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "London, UK; Rome, Italy",
+  "x-findings": "Extends attributable number/fraction to DLNMs with forward and backward perspectives; separates burden into heat vs cold and mild vs extreme components.",
+  "x-limitations": "Attributable fractions are model-based and conditional on the chosen reference (minimum mortality temperature) and causal interpretation of the association. Findings beyond the abstract not reviewed.",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "bhaskaran2013-timeseries",
+  "type": "article-journal",
+  "title": "Time series regression studies in environmental epidemiology",
+  "author": [
+   {
+    "family": "Bhaskaran",
+    "given": "Krishnan"
+   },
+   {
+    "family": "Gasparrini",
+    "given": "Antonio"
+   },
+   {
+    "family": "Hajat",
+    "given": "Shakoor"
+   },
+   {
+    "family": "Smeeth",
+    "given": "Liam"
+   },
+   {
+    "family": "Armstrong",
+    "given": "Ben"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "container-title": "International Journal of Epidemiology",
+  "DOI": "10.1093/ije/dyt092",
+  "URL": "https://doi.org/10.1093/ije/dyt092",
+  "x-study-design": "methods tutorial",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "General",
+  "x-findings": "Describes time series regression for short-term environmental exposures: control of seasonality and long-term trends, time-varying confounders, lagged associations, model checking and sensitivity analysis.",
+  "x-limitations": "Tutorial; addresses short-term associations only, not long-term or individual-level effects. Findings beyond the abstract not reviewed.",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "lu2006-casecrossover",
+  "type": "article-journal",
+  "title": "On the equivalence of case-crossover and time series methods in environmental epidemiology",
+  "author": [
+   {
+    "family": "Lu",
+    "given": "Y."
+   },
+   {
+    "family": "Zeger",
+    "given": "S. L."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2006
+    ]
+   ]
+  },
+  "container-title": "Biostatistics",
+  "DOI": "10.1093/biostatistics/kxl013",
+  "URL": "https://doi.org/10.1093/biostatistics/kxl013",
+  "x-study-design": "statistical methods paper",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "General",
+  "x-findings": "Shows that case-crossover with conditional logistic regression is a special case of time series log-linear regression when exposure is common to the population (e.g. ambient environment); time series handles overdispersion, case-crossover typically does not.",
+  "x-limitations": "Equivalence holds under shared exposure; differences remain in overdispersion handling. Findings beyond the abstract not reviewed.",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "tobias2024-casecrossover",
+  "type": "article-journal",
+  "title": "Time-stratified case-crossover studies for aggregated data in environmental epidemiology: a tutorial",
+  "author": [
+   {
+    "family": "Tobias",
+    "given": "Aurelio"
+   },
+   {
+    "family": "Kim",
+    "given": "Yoonhee"
+   },
+   {
+    "family": "Madaniyazi",
+    "given": "Lina"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "International Journal of Epidemiology",
+  "DOI": "10.1093/ije/dyae020",
+  "URL": "https://doi.org/10.1093/ije/dyae020",
+  "x-study-design": "methods tutorial (time-stratified case-crossover, conditional Poisson)",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "General",
+  "x-findings": "Tutorial for time-stratified case-crossover for aggregated outcomes using conditional Poisson regression; time-varying confounders adjusted directly; spatial units require strata combining time and space; effect modification via interaction models.",
+  "x-limitations": "Tutorial; illustrated with air pollution rather than heat. Findings beyond the abstract not reviewed.",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "gasparrini2015-multicountry",
+  "type": "article-journal",
+  "title": "Mortality risk attributable to high and low ambient temperature: a multicountry observational study",
+  "author": [
+   {
+    "family": "Gasparrini",
+    "given": "Antonio"
+   },
+   {
+    "family": "Guo",
+    "given": "Yuming"
+   },
+   {
+    "family": "Hashizume",
+    "given": "Masahiro"
+   },
+   {
+    "family": "Lavigne",
+    "given": "Eric"
+   },
+   {
+    "family": "Zanobetti",
+    "given": "Antonella"
+   },
+   {
+    "family": "Schwartz",
+    "given": "Joel"
+   },
+   {
+    "family": "Tobias",
+    "given": "Aurelio"
+   },
+   {
+    "family": "Tong",
+    "given": "Shilu"
+   },
+   {
+    "family": "Rocklöv",
+    "given": "Joacim"
+   },
+   {
+    "family": "Forsberg",
+    "given": "Bertil"
+   },
+   {
+    "family": "Leone",
+    "given": "Michela"
+   },
+   {
+    "family": "De Sario",
+    "given": "Manuela"
+   },
+   {
+    "family": "Bell",
+    "given": "Michelle L"
+   },
+   {
+    "family": "Guo",
+    "given": "Yue-Liang Leon"
+   },
+   {
+    "family": "Wu",
+    "given": "Chang-fu"
+   },
+   {
+    "family": "Kan",
+    "given": "Haidong"
+   },
+   {
+    "family": "Yi",
+    "given": "Seung-Muk"
+   },
+   {
+    "family": "de Sousa Zanotti Stagliorio Coelho",
+    "given": "Micheline"
+   },
+   {
+    "family": "Saldiva",
+    "given": "Paulo Hilario Nascimento"
+   },
+   {
+    "family": "Honda",
+    "given": "Yasushi"
+   },
+   {
+    "family": "Kim",
+    "given": "Ho"
+   },
+   {
+    "family": "Armstrong",
+    "given": "Ben"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "container-title": "The Lancet",
+  "DOI": "10.1016/s0140-6736(14)62114-0",
+  "URL": "https://doi.org/10.1016/s0140-6736(14)62114-0",
+  "x-study-design": "two-stage time series (DLNM, 21-day lag) + multivariate meta-regression; MCC network",
+  "x-evidence-class": "primary",
+  "x-geography": "384 locations in 13 countries incl. USA",
+  "x-findings": "74.2M deaths 1985-2012; 7.71% of mortality attributable to non-optimum temperature; cold 7.29% vs heat 0.42%; extreme temperatures 0.86%; minimum mortality temperature percentile ~60th in tropical areas to ~80-90th in temperate areas.",
+  "x-limitations": "Ecological time series; cold attribution is sensitive to long lags and model specification; locations not a random sample; low-and-middle-income settings under-represented.",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "gasparrini2015-temporal",
+  "type": "article-journal",
+  "title": "Temporal Variation in Heat–Mortality Associations: A Multicountry Study",
+  "author": [
+   {
+    "family": "Gasparrini",
+    "given": "Antonio"
+   },
+   {
+    "family": "Guo",
+    "given": "Yuming"
+   },
+   {
+    "family": "Hashizume",
+    "given": "Masahiro"
+   },
+   {
+    "family": "Kinney",
+    "given": "Patrick L."
+   },
+   {
+    "family": "Petkova",
+    "given": "Elisaveta P."
+   },
+   {
+    "family": "Lavigne",
+    "given": "Eric"
+   },
+   {
+    "family": "Zanobetti",
+    "given": "Antonella"
+   },
+   {
+    "family": "Schwartz",
+    "given": "Joel D."
+   },
+   {
+    "family": "Tobias",
+    "given": "Aurelio"
+   },
+   {
+    "family": "Leone",
+    "given": "Michela"
+   },
+   {
+    "family": "Tong",
+    "given": "Shilu"
+   },
+   {
+    "family": "Honda",
+    "given": "Yasushi"
+   },
+   {
+    "family": "Kim",
+    "given": "Ho"
+   },
+   {
+    "family": "Armstrong",
+    "given": "Ben G."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "container-title": "Environmental Health Perspectives",
+  "DOI": "10.1289/ehp.1409070",
+  "URL": "https://doi.org/10.1289/ehp.1409070",
+  "x-study-design": "two-stage time series with time-varying DLNM; multivariate meta-analysis",
+  "x-evidence-class": "primary",
+  "x-geography": "272 locations in 7 countries incl. USA",
+  "x-findings": "Heat-mortality relative risk declined between 1993 and 2006 in the USA, Japan and Spain; in the USA risk appeared abated for summer temperatures below the 99th percentile in 2006 but significant excess persisted at higher temperatures.",
+  "x-limitations": "Cannot identify which factors drove the decline; low power in some countries; summer-only analysis.",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "sera2020-airconditioning",
+  "type": "article-journal",
+  "title": "Air Conditioning and Heat-related Mortality",
+  "author": [
+   {
+    "family": "Sera",
+    "given": "Francesco"
+   },
+   {
+    "family": "Hashizume",
+    "given": "Masahiro"
+   },
+   {
+    "family": "Honda",
+    "given": "Yasushi"
+   },
+   {
+    "family": "Lavigne",
+    "given": "Eric"
+   },
+   {
+    "family": "Schwartz",
+    "given": "Joel"
+   },
+   {
+    "family": "Zanobetti",
+    "given": "Antonella"
+   },
+   {
+    "family": "Tobias",
+    "given": "Aurelio"
+   },
+   {
+    "family": "Iñiguez",
+    "given": "Carmen"
+   },
+   {
+    "family": "Vicedo-Cabrera",
+    "given": "Ana M."
+   },
+   {
+    "family": "Blangiardo",
+    "given": "Marta"
+   },
+   {
+    "family": "Armstrong",
+    "given": "Ben"
+   },
+   {
+    "family": "Gasparrini",
+    "given": "Antonio"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "Epidemiology",
+  "DOI": "10.1097/ede.0000000000001241",
+  "URL": "https://doi.org/10.1097/ede.0000000000001241",
+  "x-study-design": "multi-country longitudinal time series; DLNM + multilevel spatio-temporal meta-regression",
+  "x-evidence-class": "primary",
+  "x-geography": "311 locations in Canada, Japan, Spain, USA, 1972-2009",
+  "x-findings": "Higher air-conditioning prevalence independently associated with lower heat-mortality risk, but AC explained only ~14-20% of the observed attenuation (16.7% in USA); USA heat-attributable excess fell from 1.70% to 0.53%.",
+  "x-limitations": "AC prevalence is area-level and yearly; ecological effect modification; other unmeasured adaptation factors; does not address AC affordability, outages or waste heat.",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "sera2019-urban",
+  "type": "article-journal",
+  "title": "How urban characteristics affect vulnerability to heat and cold: a multi-country analysis",
+  "author": [
+   {
+    "family": "Sera",
+    "given": "Francesco"
+   },
+   {
+    "family": "Armstrong",
+    "given": "Ben"
+   },
+   {
+    "family": "Tobias",
+    "given": "Aurelio"
+   },
+   {
+    "family": "Vicedo-Cabrera",
+    "given": "Ana Maria"
+   },
+   {
+    "family": "Åström",
+    "given": "Christofer"
+   },
+   {
+    "family": "Bell",
+    "given": "Michelle L"
+   },
+   {
+    "family": "Chen",
+    "given": "Bing-Yu"
+   },
+   {
+    "family": "de Sousa Zanotti Stagliorio Coelho",
+    "given": "Micheline"
+   },
+   {
+    "family": "Matus Correa",
+    "given": "Patricia"
+   },
+   {
+    "family": "Cruz",
+    "given": "Julio Cesar"
+   },
+   {
+    "family": "Dang",
+    "given": "Tran Ngoc"
+   },
+   {
+    "family": "Hurtado-Diaz",
+    "given": "Magali"
+   },
+   {
+    "family": "Do Van",
+    "given": "Dung"
+   },
+   {
+    "family": "Forsberg",
+    "given": "Bertil"
+   },
+   {
+    "family": "Guo",
+    "given": "Yue Leon"
+   },
+   {
+    "family": "Guo",
+    "given": "Yuming"
+   },
+   {
+    "family": "Hashizume",
+    "given": "Masahiro"
+   },
+   {
+    "family": "Honda",
+    "given": "Yasushi"
+   },
+   {
+    "family": "Iñiguez",
+    "given": "Carmen"
+   },
+   {
+    "family": "Jaakkola",
+    "given": "Jouni J K"
+   },
+   {
+    "family": "Kan",
+    "given": "Haidong"
+   },
+   {
+    "family": "Kim",
+    "given": "Ho"
+   },
+   {
+    "family": "Lavigne",
+    "given": "Eric"
+   },
+   {
+    "family": "Michelozzi",
+    "given": "Paola"
+   },
+   {
+    "family": "Ortega",
+    "given": "Nicolas Valdes"
+   },
+   {
+    "family": "Osorio",
+    "given": "Samuel"
+   },
+   {
+    "family": "Pascal",
+    "given": "Mathilde"
+   },
+   {
+    "family": "Ragettli",
+    "given": "Martina S"
+   },
+   {
+    "family": "Ryti",
+    "given": "Niilo R I"
+   },
+   {
+    "family": "Saldiva",
+    "given": "Paulo Hilario Nascimento"
+   },
+   {
+    "family": "Schwartz",
+    "given": "Joel"
+   },
+   {
+    "family": "Scortichini",
+    "given": "Matteo"
+   },
+   {
+    "family": "Seposo",
+    "given": "Xerxes"
+   },
+   {
+    "family": "Tong",
+    "given": "Shilu"
+   },
+   {
+    "family": "Zanobetti",
+    "given": "Antonella"
+   },
+   {
+    "family": "Gasparrini",
+    "given": "Antonio"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": "International Journal of Epidemiology",
+  "DOI": "10.1093/ije/dyz008",
+  "URL": "https://doi.org/10.1093/ije/dyz008",
+  "x-study-design": "multi-country time series with meta-regression on city indicators",
+  "x-evidence-class": "primary",
+  "x-geography": "340 cities in 22 countries, 1985-2014",
+  "x-findings": "Heat-attributable 0.54% and cold 6.05% of deaths; higher heat impact with greater population density, PM2.5, GDP and Gini index; more green space associated with lower heat effect.",
+  "x-limitations": "City-level (ecological) effect modifiers; cross-sectional comparison across cities, not causal intervention evidence.",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "vicedocabrera2021-attribution",
+  "type": "article-journal",
+  "title": "The burden of heat-related mortality attributable to recent human-induced climate change",
+  "author": [
+   {
+    "family": "Vicedo-Cabrera",
+    "given": "A. M."
+   },
+   {
+    "family": "Scovronick",
+    "given": "N."
+   },
+   {
+    "family": "Sera",
+    "given": "F."
+   },
+   {
+    "family": "Royé",
+    "given": "D."
+   },
+   {
+    "family": "Schneider",
+    "given": "R."
+   },
+   {
+    "family": "Tobias",
+    "given": "A."
+   },
+   {
+    "family": "Astrom",
+    "given": "C."
+   },
+   {
+    "family": "Guo",
+    "given": "Y."
+   },
+   {
+    "family": "Honda",
+    "given": "Y."
+   },
+   {
+    "family": "Hondula",
+    "given": "D. M."
+   },
+   {
+    "family": "Abrutzky",
+    "given": "R."
+   },
+   {
+    "family": "Tong",
+    "given": "S."
+   },
+   {
+    "family": "Coelho",
+    "given": "M. de Sousa Zanotti Stagliorio"
+   },
+   {
+    "family": "Saldiva",
+    "given": "P. H. Nascimento"
+   },
+   {
+    "family": "Lavigne",
+    "given": "E."
+   },
+   {
+    "family": "Correa",
+    "given": "P. Matus"
+   },
+   {
+    "family": "Ortega",
+    "given": "N. Valdes"
+   },
+   {
+    "family": "Kan",
+    "given": "H."
+   },
+   {
+    "family": "Osorio",
+    "given": "S."
+   },
+   {
+    "family": "Kyselý",
+    "given": "J."
+   },
+   {
+    "family": "Urban",
+    "given": "A."
+   },
+   {
+    "family": "Orru",
+    "given": "H."
+   },
+   {
+    "family": "Indermitte",
+    "given": "E."
+   },
+   {
+    "family": "Jaakkola",
+    "given": "J. J. K."
+   },
+   {
+    "family": "Ryti",
+    "given": "N."
+   },
+   {
+    "family": "Pascal",
+    "given": "M."
+   },
+   {
+    "family": "Schneider",
+    "given": "A."
+   },
+   {
+    "family": "Katsouyanni",
+    "given": "K."
+   },
+   {
+    "family": "Samoli",
+    "given": "E."
+   },
+   {
+    "family": "Mayvaneh",
+    "given": "F."
+   },
+   {
+    "family": "Entezari",
+    "given": "A."
+   },
+   {
+    "family": "Goodman",
+    "given": "P."
+   },
+   {
+    "family": "Zeka",
+    "given": "A."
+   },
+   {
+    "family": "Michelozzi",
+    "given": "P."
+   },
+   {
+    "family": "de’Donato",
+    "given": "F."
+   },
+   {
+    "family": "Hashizume",
+    "given": "M."
+   },
+   {
+    "family": "Alahmad",
+    "given": "B."
+   },
+   {
+    "family": "Diaz",
+    "given": "M. Hurtado"
+   },
+   {
+    "family": "Valencia",
+    "given": "C. De La Cruz"
+   },
+   {
+    "family": "Overcenco",
+    "given": "A."
+   },
+   {
+    "family": "Houthuijs",
+    "given": "D."
+   },
+   {
+    "family": "Ameling",
+    "given": "C."
+   },
+   {
+    "family": "Rao",
+    "given": "S."
+   },
+   {
+    "family": "Di Ruscio",
+    "given": "F."
+   },
+   {
+    "family": "Carrasco-Escobar",
+    "given": "G."
+   },
+   {
+    "family": "Seposo",
+    "given": "X."
+   },
+   {
+    "family": "Silva",
+    "given": "S."
+   },
+   {
+    "family": "Madureira",
+    "given": "J."
+   },
+   {
+    "family": "Holobaca",
+    "given": "I. H."
+   },
+   {
+    "family": "Fratianni",
+    "given": "S."
+   },
+   {
+    "family": "Acquaotta",
+    "given": "F."
+   },
+   {
+    "family": "Kim",
+    "given": "H."
+   },
+   {
+    "family": "Lee",
+    "given": "W."
+   },
+   {
+    "family": "Iniguez",
+    "given": "C."
+   },
+   {
+    "family": "Forsberg",
+    "given": "B."
+   },
+   {
+    "family": "Ragettli",
+    "given": "M. S."
+   },
+   {
+    "family": "Guo",
+    "given": "Y. L. L."
+   },
+   {
+    "family": "Chen",
+    "given": "B. Y."
+   },
+   {
+    "family": "Li",
+    "given": "S."
+   },
+   {
+    "family": "Armstrong",
+    "given": "B."
+   },
+   {
+    "family": "Aleman",
+    "given": "A."
+   },
+   {
+    "family": "Zanobetti",
+    "given": "A."
+   },
+   {
+    "family": "Schwartz",
+    "given": "J."
+   },
+   {
+    "family": "Dang",
+    "given": "T. N."
+   },
+   {
+    "family": "Dung",
+    "given": "D. V."
+   },
+   {
+    "family": "Gillett",
+    "given": "N."
+   },
+   {
+    "family": "Haines",
+    "given": "A."
+   },
+   {
+    "family": "Mengel",
+    "given": "M."
+   },
+   {
+    "family": "Huber",
+    "given": "V."
+   },
+   {
+    "family": "Gasparrini",
+    "given": "A."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "Nature Climate Change",
+  "DOI": "10.1038/s41558-021-01058-x",
+  "URL": "https://doi.org/10.1038/s41558-021-01058-x",
+  "x-study-design": "detection-attribution combining MCC epidemiological models with factual vs counterfactual climate simulations",
+  "x-evidence-class": "primary",
+  "x-geography": "732 locations in 43 countries, 1991-2018",
+  "x-findings": "37.0% (range 20.5-76.3%) of warm-season heat-related deaths attributable to anthropogenic climate change; increases evident on every continent.",
+  "x-limitations": "Depends on climate model counterfactuals and on exposure-response functions estimated from observational data; locations not globally representative.",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "gasparrini2017-projections",
+  "type": "article-journal",
+  "title": "Projections of temperature-related excess mortality under climate change scenarios",
+  "author": [
+   {
+    "family": "Gasparrini",
+    "given": "Antonio"
+   },
+   {
+    "family": "Guo",
+    "given": "Yuming"
+   },
+   {
+    "family": "Sera",
+    "given": "Francesco"
+   },
+   {
+    "family": "Vicedo-Cabrera",
+    "given": "Ana Maria"
+   },
+   {
+    "family": "Huber",
+    "given": "Veronika"
+   },
+   {
+    "family": "Tong",
+    "given": "Shilu"
+   },
+   {
+    "family": "de Sousa Zanotti Stagliorio Coelho",
+    "given": "Micheline"
+   },
+   {
+    "family": "Nascimento Saldiva",
+    "given": "Paulo Hilario"
+   },
+   {
+    "family": "Lavigne",
+    "given": "Eric"
+   },
+   {
+    "family": "Matus Correa",
+    "given": "Patricia"
+   },
+   {
+    "family": "Valdes Ortega",
+    "given": "Nicolas"
+   },
+   {
+    "family": "Kan",
+    "given": "Haidong"
+   },
+   {
+    "family": "Osorio",
+    "given": "Samuel"
+   },
+   {
+    "family": "Kyselý",
+    "given": "Jan"
+   },
+   {
+    "family": "Urban",
+    "given": "Aleš"
+   },
+   {
+    "family": "Jaakkola",
+    "given": "Jouni J K"
+   },
+   {
+    "family": "Ryti",
+    "given": "Niilo R I"
+   },
+   {
+    "family": "Pascal",
+    "given": "Mathilde"
+   },
+   {
+    "family": "Goodman",
+    "given": "Patrick G"
+   },
+   {
+    "family": "Zeka",
+    "given": "Ariana"
+   },
+   {
+    "family": "Michelozzi",
+    "given": "Paola"
+   },
+   {
+    "family": "Scortichini",
+    "given": "Matteo"
+   },
+   {
+    "family": "Hashizume",
+    "given": "Masahiro"
+   },
+   {
+    "family": "Honda",
+    "given": "Yasushi"
+   },
+   {
+    "family": "Hurtado-Diaz",
+    "given": "Magali"
+   },
+   {
+    "family": "Cesar Cruz",
+    "given": "Julio"
+   },
+   {
+    "family": "Seposo",
+    "given": "Xerxes"
+   },
+   {
+    "family": "Kim",
+    "given": "Ho"
+   },
+   {
+    "family": "Tobias",
+    "given": "Aurelio"
+   },
+   {
+    "family": "Iñiguez",
+    "given": "Carmen"
+   },
+   {
+    "family": "Forsberg",
+    "given": "Bertil"
+   },
+   {
+    "family": "Åström",
+    "given": "Daniel Oudin"
+   },
+   {
+    "family": "Ragettli",
+    "given": "Martina S"
+   },
+   {
+    "family": "Guo",
+    "given": "Yue Leon"
+   },
+   {
+    "family": "Wu",
+    "given": "Chang-fu"
+   },
+   {
+    "family": "Zanobetti",
+    "given": "Antonella"
+   },
+   {
+    "family": "Schwartz",
+    "given": "Joel"
+   },
+   {
+    "family": "Bell",
+    "given": "Michelle L"
+   },
+   {
+    "family": "Dang",
+    "given": "Tran Ngoc"
+   },
+   {
+    "family": "Van",
+    "given": "Dung Do"
+   },
+   {
+    "family": "Heaviside",
+    "given": "Clare"
+   },
+   {
+    "family": "Vardoulakis",
+    "given": "Sotiris"
+   },
+   {
+    "family": "Hajat",
+    "given": "Shakoor"
+   },
+   {
+    "family": "Haines",
+    "given": "Andy"
+   },
+   {
+    "family": "Armstrong",
+    "given": "Ben"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "container-title": "The Lancet Planetary Health",
+  "DOI": "10.1016/s2542-5196(17)30156-0",
+  "URL": "https://doi.org/10.1016/s2542-5196(17)30156-0",
+  "x-study-design": "two-stage time series + climate projections (4 RCPs, 5 GCMs)",
+  "x-evidence-class": "primary",
+  "x-geography": "451 locations in 23 countries",
+  "x-findings": "Net temperature-related excess mortality increases under high-emission scenarios, with large heat increases in warmer regions (e.g. 3.0% Central America to 12.7% SE Asia net change by 2090-99 under highest scenario); mitigation avoids most of this.",
+  "x-limitations": "Projections, not observations; assumes no adaptation or demographic change; wide uncertainty intervals.",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "bobb2014-hospital",
+  "type": "article-journal",
+  "title": "Cause-Specific Risk of Hospital Admission Related to Extreme Heat in Older Adults",
+  "author": [
+   {
+    "family": "Bobb",
+    "given": "Jennifer F."
+   },
+   {
+    "family": "Obermeyer",
+    "given": "Ziad"
+   },
+   {
+    "family": "Wang",
+    "given": "Yun"
+   },
+   {
+    "family": "Dominici",
+    "given": "Francesca"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "container-title": "JAMA",
+  "DOI": "10.1001/jama.2014.15715",
+  "URL": "https://doi.org/10.1001/jama.2014.15715",
+  "x-study-design": "matched time series analysis of Medicare hospital admissions",
+  "x-evidence-class": "primary",
+  "x-geography": "1,943 US counties, 1999-2010, adults >=65",
+  "x-findings": "Heat wave days associated with higher hospitalization risk for fluid/electrolyte disorders (RR 1.18), renal failure (1.14), UTI (1.10), septicemia (1.06), heat stroke (2.54); lower for congestive heart failure; absolute risk differences small (<0.4 per 100,000).",
+  "x-limitations": "Fee-for-service Medicare only; county-level temperature; heat wave definition specific (99th percentile, >=2 days).",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "gronlund2014-hospital",
+  "type": "article-journal",
+  "title": "Heat, Heat Waves, and Hospital Admissions among the Elderly in the United States, 1992–2006",
+  "author": [
+   {
+    "family": "Gronlund",
+    "given": "Carina J."
+   },
+   {
+    "family": "Zanobetti",
+    "given": "Antonella"
+   },
+   {
+    "family": "Schwartz",
+    "given": "Joel D."
+   },
+   {
+    "family": "Wellenius",
+    "given": "Gregory A."
+   },
+   {
+    "family": "O’Neill",
+    "given": "Marie S."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "container-title": "Environmental Health Perspectives",
+  "DOI": "10.1289/ehp.1206132",
+  "URL": "https://doi.org/10.1289/ehp.1206132",
+  "x-study-design": "time-stratified case-crossover, Medicare inpatient records",
+  "x-evidence-class": "primary",
+  "x-geography": "114 US cities, 5 climate zones, 1992-2006, adults >=65",
+  "x-findings": "Extreme heat (99th pct apparent temperature) associated with 3% increase in all-cause admissions over 8 days; renal +15%, respiratory +4%, not cardiovascular; added heat-wave effect for renal and respiratory.",
+  "x-limitations": "Older adults only; city-level exposure; apparent temperature metric. Findings beyond the abstract not reviewed.",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "sun2021-ed",
+  "type": "article-journal",
+  "title": "Ambient heat and risks of emergency department visits among adults in the United States: time stratified case crossover study",
+  "author": [
+   {
+    "family": "Sun",
+    "given": "Shengzhi"
+   },
+   {
+    "family": "Weinberger",
+    "given": "Kate R"
+   },
+   {
+    "family": "Nori-Sarma",
+    "given": "Amruta"
+   },
+   {
+    "family": "Spangler",
+    "given": "Keith R"
+   },
+   {
+    "family": "Sun",
+    "given": "Yuantong"
+   },
+   {
+    "family": "Dominici",
+    "given": "Francesca"
+   },
+   {
+    "family": "Wellenius",
+    "given": "Gregory A"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "BMJ",
+  "DOI": "10.1136/bmj-2021-065653",
+  "URL": "https://doi.org/10.1136/bmj-2021-065653",
+  "x-study-design": "time-stratified case-crossover with DLNM; commercial and Medicare Advantage claims",
+  "x-evidence-class": "primary",
+  "x-geography": "2,939 US counties, May-Sep 2010-2019, insured adults",
+  "x-findings": "Extreme heat days associated with +7.8% ED visits all-cause, +66.3% heat-related illness, +30.4% renal disease, +7.9% mental disorders; no association with cardiovascular or respiratory ED visits; stronger in north-east/continental counties.",
+  "x-limitations": "Insured population only (excludes uninsured, Medicaid); county-level exposure; humid subtropical South showed weaker relative effects (possible adaptation) - not Florida-specific.",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "ebi2021-heat",
+  "type": "article-journal",
+  "title": "Hot weather and heat extremes: health risks",
+  "author": [
+   {
+    "family": "Ebi",
+    "given": "Kristie L"
+   },
+   {
+    "family": "Capon",
+    "given": "Anthony"
+   },
+   {
+    "family": "Berry",
+    "given": "Peter"
+   },
+   {
+    "family": "Broderick",
+    "given": "Carolyn"
+   },
+   {
+    "family": "de Dear",
+    "given": "Richard"
+   },
+   {
+    "family": "Havenith",
+    "given": "George"
+   },
+   {
+    "family": "Honda",
+    "given": "Yasushi"
+   },
+   {
+    "family": "Kovats",
+    "given": "R Sari"
+   },
+   {
+    "family": "Ma",
+    "given": "Wei"
+   },
+   {
+    "family": "Malik",
+    "given": "Arunima"
+   },
+   {
+    "family": "Morris",
+    "given": "Nathan B"
+   },
+   {
+    "family": "Nybo",
+    "given": "Lars"
+   },
+   {
+    "family": "Seneviratne",
+    "given": "Sonia I"
+   },
+   {
+    "family": "Vanos",
+    "given": "Jennifer"
+   },
+   {
+    "family": "Jay",
+    "given": "Ollie"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "The Lancet",
+  "DOI": "10.1016/s0140-6736(21)01208-3",
+  "URL": "https://doi.org/10.1016/s0140-6736(21)01208-3",
+  "x-study-design": "narrative review (Lancet series)",
+  "x-evidence-class": "assessment",
+  "x-geography": "Global",
+  "x-findings": "Heat increases mortality, morbidity, adverse pregnancy outcomes and poor mental health; many heat deaths preventable via heat action plans; some evidence of adaptation in high-income countries; urban anthropogenic heat amplifies exposure.",
+  "x-limitations": "Narrative review, not systematic; abstract-level reading only.",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "liu2022-cardiovascular",
+  "type": "article-journal",
+  "title": "Heat exposure and cardiovascular health outcomes: a systematic review and meta-analysis",
+  "author": [
+   {
+    "family": "Liu",
+    "given": "Jingwen"
+   },
+   {
+    "family": "Varghese",
+    "given": "Blesson M"
+   },
+   {
+    "family": "Hansen",
+    "given": "Alana"
+   },
+   {
+    "family": "Zhang",
+    "given": "Ying"
+   },
+   {
+    "family": "Driscoll",
+    "given": "Timothy"
+   },
+   {
+    "family": "Morgan",
+    "given": "Geoffrey"
+   },
+   {
+    "family": "Dear",
+    "given": "Keith"
+   },
+   {
+    "family": "Gourley",
+    "given": "Michelle"
+   },
+   {
+    "family": "Capon",
+    "given": "Anthony"
+   },
+   {
+    "family": "Bi",
+    "given": "Peng"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "container-title": "The Lancet Planetary Health",
+  "DOI": "10.1016/s2542-5196(22)00117-6",
+  "URL": "https://doi.org/10.1016/s2542-5196(22)00117-6",
+  "x-study-design": "systematic review and meta-analysis (282 studies; 266 meta-analysed)",
+  "x-evidence-class": "meta-analysis",
+  "x-geography": "Global",
+  "x-findings": "Per 1 C increase, CVD mortality RR 1.021 (95% CI 1.020-1.023), highest for stroke and coronary heart disease; heatwaves associated with ~12-17% higher CVD mortality; higher risk in women, >=65, tropical climates, lower-middle income countries.",
+  "x-limitations": "Very high heterogeneity (I2 up to 98.9%); mostly ecological time series/case-crossover designs; publication bias possible.",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "liu2021-mentalhealth",
+  "type": "article-journal",
+  "title": "Is there an association between hot weather and poor mental health outcomes? A systematic review and meta-analysis",
+  "author": [
+   {
+    "family": "Liu",
+    "given": "Jingwen"
+   },
+   {
+    "family": "Varghese",
+    "given": "Blesson M."
+   },
+   {
+    "family": "Hansen",
+    "given": "Alana"
+   },
+   {
+    "family": "Xiang",
+    "given": "Jianjun"
+   },
+   {
+    "family": "Zhang",
+    "given": "Ying"
+   },
+   {
+    "family": "Dear",
+    "given": "Keith"
+   },
+   {
+    "family": "Gourley",
+    "given": "Michelle"
+   },
+   {
+    "family": "Driscoll",
+    "given": "Timothy"
+   },
+   {
+    "family": "Morgan",
+    "given": "Geoffrey"
+   },
+   {
+    "family": "Capon",
+    "given": "Anthony"
+   },
+   {
+    "family": "Bi",
+    "given": "Peng"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "Environment International",
+  "DOI": "10.1016/j.envint.2021.106533",
+  "URL": "https://doi.org/10.1016/j.envint.2021.106533",
+  "x-study-design": "systematic review and meta-analysis (53 studies)",
+  "x-evidence-class": "meta-analysis",
+  "x-geography": "Global",
+  "x-findings": "Per 1 C increase, mental-health mortality RR 1.022 and morbidity RR 1.009; vulnerability higher in tropical/subtropical climates and age >65; heatwave effect sizes vary by definition.",
+  "x-limitations": "Moderate-to-high heterogeneity; heatwave definitions inconsistent; outcome coding varies.",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "thompson2023-mentalhealth",
+  "type": "article-journal",
+  "title": "Ambient temperature and mental health: a systematic review and meta-analysis",
+  "author": [
+   {
+    "family": "Thompson",
+    "given": "Rhiannon"
+   },
+   {
+    "family": "Lawrance",
+    "given": "Emma L"
+   },
+   {
+    "family": "Roberts",
+    "given": "Lily F"
+   },
+   {
+    "family": "Grailey",
+    "given": "Kate"
+   },
+   {
+    "family": "Ashrafian",
+    "given": "Hutan"
+   },
+   {
+    "family": "Maheswaran",
+    "given": "Hendramoorthy"
+   },
+   {
+    "family": "Toledano",
+    "given": "Mireille B"
+   },
+   {
+    "family": "Darzi",
+    "given": "Ara"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "The Lancet Planetary Health",
+  "DOI": "10.1016/s2542-5196(23)00104-3",
+  "URL": "https://doi.org/10.1016/s2542-5196(23)00104-3",
+  "x-study-design": "systematic review and meta-analysis (114 studies; 19 meta-analysed); OHAT certainty",
+  "x-evidence-class": "meta-analysis",
+  "x-geography": "Global",
+  "x-findings": "Temperature associated with suicide (~1.5-1.7% per 1 C) and hospital attendance for mental illness (heatwaves +9.7%); much evidence low certainty with high heterogeneity.",
+  "x-limitations": "Few studies poolable; low-certainty evidence; mostly high-income settings.",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "liu2021-kidney",
+  "type": "article-journal",
+  "title": "Hot weather as a risk factor for kidney disease outcomes: A systematic review and meta-analysis of epidemiological evidence",
+  "author": [
+   {
+    "family": "Liu",
+    "given": "Jingwen"
+   },
+   {
+    "family": "Varghese",
+    "given": "Blesson M."
+   },
+   {
+    "family": "Hansen",
+    "given": "Alana"
+   },
+   {
+    "family": "Borg",
+    "given": "Matthew A."
+   },
+   {
+    "family": "Zhang",
+    "given": "Ying"
+   },
+   {
+    "family": "Driscoll",
+    "given": "Timothy"
+   },
+   {
+    "family": "Morgan",
+    "given": "Geoffrey"
+   },
+   {
+    "family": "Dear",
+    "given": "Keith"
+   },
+   {
+    "family": "Gourley",
+    "given": "Michelle"
+   },
+   {
+    "family": "Capon",
+    "given": "Anthony"
+   },
+   {
+    "family": "Bi",
+    "given": "Peng"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "Science of The Total Environment",
+  "DOI": "10.1016/j.scitotenv.2021.149806",
+  "URL": "https://doi.org/10.1016/j.scitotenv.2021.149806",
+  "x-study-design": "systematic review and meta-analysis (82 studies meta-analysed)",
+  "x-evidence-class": "meta-analysis",
+  "x-geography": "Global",
+  "x-findings": "Per 1 C increase, kidney-related morbidity RR 1.010 (greatest for urolithiasis) and mortality RR 1.031; heatwave morbidity +5.9% (low intensity) to +7.7% (high intensity); greater RRs for males, age <=64, temperate zones.",
+  "x-limitations": "Heterogeneous designs and exposure metrics; abstract obtained via Europe PMC.",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "harduarmorano2016-florida",
+  "type": "article-journal",
+  "title": "A Comprehensive Evaluation of the Burden of Heat-Related Illness and Death within the Florida Population",
+  "author": [
+   {
+    "family": "Harduar Morano",
+    "given": "Laurel"
+   },
+   {
+    "family": "Watkins",
+    "given": "Sharon"
+   },
+   {
+    "family": "Kintziger",
+    "given": "Kristina"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "container-title": "International Journal of Environmental Research and Public Health",
+  "DOI": "10.3390/ijerph13060551",
+  "URL": "https://doi.org/10.3390/ijerph13060551",
+  "x-study-design": "descriptive surveillance analysis (ED, hospital discharge, death records)",
+  "x-evidence-class": "primary",
+  "x-geography": "Florida, USA, May-Oct 2005-2012",
+  "x-findings": "Age-adjusted non-work HRI rates per 100,000 person-years: 33.1 ED visits, 5.9 hospitalizations, 0.2 deaths; highest rates in panhandle and south-central Florida; males, minorities and rural residents had highest relative rates; ages 15-35 highest ED rates.",
+  "x-limitations": "Counts only ICD-coded heat-related illness (under-ascertains heat-attributable deaths from other causes); descriptive, no exposure-response modelling; data end 2012.",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "vaidyanathan2024-ed",
+  "type": "article-journal",
+  "title": "Heat-Related Emergency Department Visits — United States, May–September 2023",
+  "author": [
+   {
+    "family": "Vaidyanathan",
+    "given": "Ambarish"
+   },
+   {
+    "family": "Gates",
+    "given": "Abigail"
+   },
+   {
+    "family": "Brown",
+    "given": "Claudia"
+   },
+   {
+    "family": "Prezzato",
+    "given": "Emily"
+   },
+   {
+    "family": "Bernstein",
+    "given": "Aaron"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "MMWR. Morbidity and Mortality Weekly Report",
+  "DOI": "10.15585/mmwr.mm7315a1",
+  "URL": "https://doi.org/10.15585/mmwr.mm7315a1",
+  "x-study-design": "syndromic surveillance descriptive report (NSSP)",
+  "x-evidence-class": "official-report",
+  "x-geography": "USA, May-Sep 2023 vs 2018-2022",
+  "x-findings": "In 2023 daily heat-related illness ED visit rates peaked in several regions and stayed elevated for prolonged periods; more males than females, especially 18-64; supports near-real-time monitoring to time risk communication.",
+  "x-limitations": "Syndromic definitions; descriptive; NSSP facility coverage varies by jurisdiction.",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "zhang2014-mrp",
+  "type": "article-journal",
+  "title": "Multilevel Regression and Poststratification for Small-Area Estimation of Population Health Outcomes: A Case Study of Chronic Obstructive Pulmonary Disease Prevalence Using the Behavioral Risk Factor Surveillance System",
+  "author": [
+   {
+    "family": "Zhang",
+    "given": "X."
+   },
+   {
+    "family": "Holt",
+    "given": "J. B."
+   },
+   {
+    "family": "Lu",
+    "given": "H."
+   },
+   {
+    "family": "Wheaton",
+    "given": "A. G."
+   },
+   {
+    "family": "Ford",
+    "given": "E. S."
+   },
+   {
+    "family": "Greenlund",
+    "given": "K. J."
+   },
+   {
+    "family": "Croft",
+    "given": "J. B."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "container-title": "American Journal of Epidemiology",
+  "DOI": "10.1093/aje/kwu018",
+  "URL": "https://doi.org/10.1093/aje/kwu018",
+  "x-study-design": "small-area estimation method (multilevel logistic regression + poststratification), BRFSS 2011",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "USA",
+  "x-findings": "MRP approach with state and county random effects poststratified to census blocks; model-based county estimates of COPD correlated 0.88-0.95 with direct county survey estimates (0.99 at state).",
+  "x-limitations": "Internal comparison with BRFSS direct estimates; estimates driven by demographic composition and model covariates rather than local measurement.",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "zhang2015-validation",
+  "type": "article-journal",
+  "title": "Validation of Multilevel Regression and Poststratification Methodology for Small Area Estimation of Health Indicators From the Behavioral Risk Factor Surveillance System",
+  "author": [
+   {
+    "family": "Zhang",
+    "given": "Xingyou"
+   },
+   {
+    "family": "Holt",
+    "given": "James B."
+   },
+   {
+    "family": "Yun",
+    "given": "Shumei"
+   },
+   {
+    "family": "Lu",
+    "given": "Hua"
+   },
+   {
+    "family": "Greenlund",
+    "given": "Kurt J."
+   },
+   {
+    "family": "Croft",
+    "given": "Janet B."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "container-title": "American Journal of Epidemiology",
+  "DOI": "10.1093/aje/kwv002",
+  "URL": "https://doi.org/10.1093/aje/kwv002",
+  "x-study-design": "external validation of MRP small-area estimates",
+  "x-evidence-class": "primary",
+  "x-geography": "Missouri counties; US counties (ACS)",
+  "x-findings": "Correlation of MRP county estimates with independent Missouri County-Level Study ranged 0.28 (obesity, no coverage) to 0.69 (COPD); 0.85 vs ACS insurance at county level.",
+  "x-limitations": "Validation at county level only, not census tract; modest correlations for some measures indicate limited ability to capture local deviations.",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "wang2018-sae",
+  "type": "article-journal",
+  "title": "Using 3 Health Surveys to Compare Multilevel Models for Small Area Estimation for Chronic Diseases and Health Behaviors",
+  "author": [
+   {
+    "family": "Wang",
+    "given": "Yan"
+   },
+   {
+    "family": "Holt",
+    "given": "James B."
+   },
+   {
+    "family": "Xu",
+    "given": "Fang"
+   },
+   {
+    "family": "Zhang",
+    "given": "Xingyou"
+   },
+   {
+    "family": "Dooley",
+    "given": "Daniel P."
+   },
+   {
+    "family": "Lu",
+    "given": "Hua"
+   },
+   {
+    "family": "Croft",
+    "given": "Janet B."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "container-title": "Preventing Chronic Disease",
+  "DOI": "10.5888/pcd15.180313",
+  "URL": "https://doi.org/10.5888/pcd15.180313",
+  "x-study-design": "comparison of MRP models across three surveys",
+  "x-evidence-class": "primary",
+  "x-geography": "Boston, MA, USA",
+  "x-findings": "Model-based city estimates for several outcomes fell within the 95% CI of independent Boston BRFSS direct estimates; adding education improved accuracy (e.g. smoking); area-level poverty added little.",
+  "x-limitations": "City-level (not tract) comparison; single city.",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "bobb2014-adaptation",
+  "type": "article-journal",
+  "title": "Heat-Related Mortality and Adaptation to Heat in the United States",
+  "author": [
+   {
+    "family": "Bobb",
+    "given": "Jennifer F."
+   },
+   {
+    "family": "Peng",
+    "given": "Roger D."
+   },
+   {
+    "family": "Bell",
+    "given": "Michelle L."
+   },
+   {
+    "family": "Dominici",
+    "given": "Francesca"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "container-title": "Environmental Health Perspectives",
+  "DOI": "10.1289/ehp.1307392",
+  "URL": "https://doi.org/10.1289/ehp.1307392",
+  "x-study-design": "time-varying coefficient + Bayesian hierarchical models",
+  "x-evidence-class": "primary",
+  "x-geography": "105 US cities, summers 1987-2005",
+  "x-findings": "Deaths per 1,000 attributable to each 10 F increase fell from 51 (1987) to 19 (2005); largest decline in >=75, northern and cooler cities; no significant evidence that larger AC increases explained larger declines.",
+  "x-limitations": "Ecological; city-level AC prevalence; ends 2005.",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "weinberger2020-uscounties",
+  "type": "article-journal",
+  "title": "Estimating the number of excess deaths attributable to heat in 297 United States counties",
+  "author": [
+   {
+    "family": "Weinberger",
+    "given": "Kate R."
+   },
+   {
+    "family": "Harris",
+    "given": "Daniel"
+   },
+   {
+    "family": "Spangler",
+    "given": "Keith R."
+   },
+   {
+    "family": "Zanobetti",
+    "given": "Antonella"
+   },
+   {
+    "family": "Wellenius",
+    "given": "Gregory A."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "Environmental Epidemiology",
+  "DOI": "10.1097/ee9.0000000000000096",
+  "URL": "https://doi.org/10.1097/ee9.0000000000000096",
+  "x-study-design": "two-stage time series replicating MCC approach",
+  "x-evidence-class": "primary",
+  "x-geography": "297 US counties (61.9% of population), 1997-2006",
+  "x-findings": "An average of 5,608 (95% eCI 4,748-6,291) deaths/year attributable to heat, substantially more than death-certificate counts.",
+  "x-limitations": "Model-based attribution depends on MMT reference; data end 2006; county aggregation.",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "hajat2009-heterogeneity",
+  "type": "article-journal",
+  "title": "Heat-related mortality: a review and exploration of heterogeneity",
+  "author": [
+   {
+    "family": "Hajat",
+    "given": "Shakoor"
+   },
+   {
+    "family": "Kosatky",
+    "given": "Tom"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2009
+    ]
+   ]
+  },
+  "container-title": "Journal of Epidemiology and Community Health",
+  "DOI": "10.1136/jech.2009.087999",
+  "URL": "https://doi.org/10.1136/jech.2009.087999",
+  "x-study-design": "review with random-effects meta-regression of published estimates",
+  "x-evidence-class": "meta-analysis",
+  "x-geography": "Global",
+  "x-findings": "Heat thresholds higher closer to the equator (suggesting adaptation); in nearly half of locations mortality rose 1-3% per 1 C above threshold; higher density, lower GDP and older populations associated with steeper heat slopes.",
+  "x-limitations": "Meta-regression on heterogeneous published estimates; ecological city-level modifiers.",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "klinenberg2002-heatwave",
+  "type": "book",
+  "title": "Heat Wave",
+  "author": [
+   {
+    "family": "Klinenberg",
+    "given": "Eric"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2002
+    ]
+   ]
+  },
+  "container-title": "",
+  "DOI": "10.7208/chicago/9780226026718.001.0001",
+  "URL": "https://doi.org/10.7208/chicago/9780226026718.001.0001",
+  "x-study-design": "sociological case study (\"social autopsy\") of the 1995 Chicago heat wave",
+  "x-evidence-class": "primary",
+  "x-geography": "Chicago, USA, 1995",
+  "x-findings": "Over 700 deaths in the 1995 heat wave; examines why many died at home alone and why some neighbourhoods had greater mortality, emphasising social isolation and institutional response.",
+  "x-limitations": "Book; only publisher description read; qualitative case study. Findings beyond the description not reviewed.",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "kovats2008-heatstress",
+  "type": "article-journal",
+  "title": "Heat Stress and Public Health: A Critical Review",
+  "author": [
+   {
+    "family": "Kovats",
+    "given": "R. Sari"
+   },
+   {
+    "family": "Hajat",
+    "given": "Shakoor"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2008
+    ]
+   ]
+  },
+  "container-title": "Annual Review of Public Health",
+  "DOI": "10.1146/annurev.publhealth.29.020907.090843",
+  "URL": "https://doi.org/10.1146/annurev.publhealth.29.020907.090843",
+  "x-study-design": "critical review",
+  "x-evidence-class": "assessment",
+  "x-geography": "Global",
+  "x-findings": "Heat-mortality risk rises with age and social/physical vulnerability; vulnerability differs by climate, culture, housing; effectiveness of acute heat-wave measures had not been formally evaluated.",
+  "x-limitations": "Narrative review from 2008. Findings beyond the abstract not reviewed.",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "bouchama2007-prognostic",
+  "type": "article-journal",
+  "title": "Prognostic Factors in Heat Wave–Related Deaths A Meta-analysis",
+  "author": [
+   {
+    "family": "Bouchama",
+    "given": "Abderrezak"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2007
+    ]
+   ]
+  },
+  "container-title": "Archives of Internal Medicine",
+  "DOI": "10.1001/archinte.167.20.ira70009",
+  "URL": "https://doi.org/10.1001/archinte.167.20.ira70009",
+  "x-study-design": "meta-analysis of 6 case-control studies",
+  "x-evidence-class": "meta-analysis",
+  "x-geography": "Mostly USA and Europe",
+  "x-findings": "Being confined to bed (OR 6.44), not leaving home daily (3.35), unable to care for self (2.97), psychiatric illness (3.61), cardiovascular (2.48) and pulmonary (1.61) illness raised heat-wave death risk; home AC (OR 0.23), visiting cool places (0.34) and social contact (0.40) were protective.",
+  "x-limitations": "Only 6 case-control studies (1,065 deaths); individual-level observational; recall/proxy-reporting bias; protective factors may be confounded by health and wealth.",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "mcallister2022-florida",
+  "type": "article-journal",
+  "title": "The Heat Is On: Observations and Trends of Heat Stress Metrics during Florida Summers",
+  "author": [
+   {
+    "family": "McAllister",
+    "given": "Caitlyn"
+   },
+   {
+    "family": "Stephens",
+    "given": "Aaron"
+   },
+   {
+    "family": "Milrad",
+    "given": "Shawn M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "container-title": "Journal of Applied Meteorology and Climatology",
+  "DOI": "10.1175/jamc-d-21-0113.1",
+  "URL": "https://doi.org/10.1175/jamc-d-21-0113.1",
+  "x-study-design": "climatological trend analysis of heat index and WBGT at 8 stations",
+  "x-evidence-class": "primary",
+  "x-geography": "Florida, USA (incl. Miami, Key West), 1950-2020",
+  "x-findings": "Summer heat index and WBGT increased across Florida, with significant increases in daily minimum (night-time) heat stress at all 8 stations; largest increases at coastal central/southern sites incl. Miami; danger HI/high WBGT days now >20% of summer days at coastal peninsula and Keys sites.",
+  "x-limitations": "Station-based; no health outcomes; no conclusive relationship with urbanization changes.",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "greenland1989-ecological",
+  "type": "article-journal",
+  "title": "Ecological Bias, Confounding, and Effect Modification",
+  "author": [
+   {
+    "family": "GREENLAND",
+    "given": "SANDER"
+   },
+   {
+    "family": "MORGENSTERN",
+    "given": "HAL"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1989
+    ]
+   ]
+  },
+  "container-title": "International Journal of Epidemiology",
+  "DOI": "10.1093/ije/18.1.269",
+  "URL": "https://doi.org/10.1093/ije/18.1.269",
+  "x-study-design": "methodological paper",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "General",
+  "x-findings": "Ecological bias can arise from effect modification even when the grouping variable is not a confounder; conditions for ecological bias are broader than for individual-level confounding; standardization or ecological control generally insufficient to remove it.",
+  "x-limitations": "Theoretical. Findings beyond the abstract not reviewed.",
+  "x-division": "public-health",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "cdc-places-2025-tract",
+  "type": "dataset",
+  "title": "PLACES: Local Data for Better Health, Census Tract Data, 2025 release",
+  "institution": "Centers for Disease Control and Prevention (CDC), Division of Population Health",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "container-title": "data.cdc.gov (Socrata id cwsq-ngmh)",
+  "URL": "https://data.cdc.gov/500-Cities-Places/PLACES-Local-Data-for-Better-Health-Census-Tract-D/cwsq-ngmh",
+  "x-study-design": "model-based small-area estimates (BRFSS + Census + ACS)",
+  "x-evidence-class": "dataset",
+  "x-geography": "USA (50 states + DC), census tracts",
+  "x-findings": "Dataset metadata (read via https://data.cdc.gov/api/views/cwsq-ngmh.json): 40 measures; model-based tract estimates from BRFSS 2023 (35 measures) or 2022 (5 measures), Census 2020 population and ACS 2019-2023/2018-2022; CDC cautions that the small-area model cannot detect effects of local interventions and estimates should not be used for program or policy evaluation. 1-row Miami-Dade sample saved.",
+  "x-limitations": "Modelled, not measured; tract values largely reflect demographic/socioeconomic composition; not suitable for evaluating local interventions or for individual inference; BRFSS self-report; time lag between data year and release.",
+  "x-division": "public-health",
+  "x-verified": "url",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "cdc-places-methodology",
+  "type": "webpage",
+  "title": "PLACES: Methodology",
+  "institution": "Centers for Disease Control and Prevention (CDC)",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "container-title": "",
+  "URL": "https://www.cdc.gov/places/methodology/index.html",
+  "x-study-design": "methodology documentation",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "USA",
+  "x-findings": "Not read: page could not be fetched from this environment (www.cdc.gov blocked by network policy). Methodology statements in the dossier rely on the dataset metadata and the peer-reviewed MRP papers instead.",
+  "x-limitations": "Unverified URL; content and issue date not confirmed.",
+  "x-division": "public-health",
+  "x-verified": "unverified",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "cdc-heat-health-tracker",
+  "type": "webpage",
+  "title": "Heat & Health Tracker",
+  "institution": "Centers for Disease Control and Prevention (CDC), National Environmental Public Health Tracking Program",
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "",
+  "URL": "https://ephtracking.cdc.gov/Applications/HeatTracker/",
+  "x-study-design": "surveillance dashboard",
+  "x-evidence-class": "official-report",
+  "x-geography": "USA",
+  "x-findings": "Not read: ephtracking.cdc.gov blocked by network policy in this environment. Findings not reviewed.",
+  "x-limitations": "Unverified URL; content, update cadence and geographic resolution not confirmed.",
+  "x-division": "public-health",
+  "x-verified": "unverified",
+  "x-retrieved": "2026-12-10"
+ }
+]

@@ -1,0 +1,78 @@
+{
+  "source": "nws-alerts-fl",
+  "request_url": "https://api.weather.gov/alerts/active?area=FL",
+  "http_status": 200,
+  "retrieved": "2026-12-10",
+  "user_agent": "climate-observatory-research/0.1",
+  "note": "Active alerts for area=FL at retrieval time (none were heat-related; December).",
+  "sample": {
+    "feature_count": 6,
+    "features_first3": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.982c0a658b3a387177547278610f896742b37e12.001.1",
+        "event": "Flood Warning",
+        "severity": "Severe",
+        "urgency": "Immediate",
+        "certainty": "Observed",
+        "areaDesc": "Lake, FL; Volusia, FL",
+        "sent": "2026-12-09T19:51:00-05:00",
+        "effective": "2026-12-09T19:51:00-05:00",
+        "expires": "2026-12-10T12:00:00-05:00",
+        "senderName": "NWS Melbourne FL",
+        "headline": "Flood Warning issued December 9 at 7:51PM EST by NWS Melbourne FL",
+        "geocode": {
+          "SAME": [
+            "012069",
+            "012127"
+          ],
+          "UGC": [
+            "FLC069",
+            "FLC127"
+          ]
+        }
+      },
+      {
+        "id": "urn:oid:2.49.0.1.840.0.44f1b24198c2aac139d20cee78bee3ab33fe38cd.001.1",
+        "event": "Flood Warning",
+        "severity": "Severe",
+        "urgency": "Immediate",
+        "certainty": "Observed",
+        "areaDesc": "Seminole, FL",
+        "sent": "2026-12-09T19:49:00-05:00",
+        "effective": "2026-12-09T19:49:00-05:00",
+        "expires": "2026-12-10T12:00:00-05:00",
+        "senderName": "NWS Melbourne FL",
+        "headline": "Flood Warning issued December 9 at 7:49PM EST by NWS Melbourne FL",
+        "geocode": {
+          "SAME": [
+            "012117"
+          ],
+          "UGC": [
+            "FLC117"
+          ]
+        }
+      },
+      {
+        "id": "urn:oid:2.49.0.1.840.0.ea85c958d1ff70989b017f0a7a54c0137709babd.001.1",
+        "event": "Flood Warning",
+        "severity": "Severe",
+        "urgency": "Immediate",
+        "certainty": "Observed",
+        "areaDesc": "Brevard, FL",
+        "sent": "2026-12-09T19:46:00-05:00",
+        "effective": "2026-12-09T19:46:00-05:00",
+        "expires": "2026-12-10T12:15:00-05:00",
+        "senderName": "NWS Melbourne FL",
+        "headline": "Flood Warning issued December 9 at 7:46PM EST by NWS Melbourne FL",
+        "geocode": {
+          "SAME": [
+            "012009"
+          ],
+          "UGC": [
+            "FLC009"
+          ]
+        }
+      }
+    ]
+  }
+}

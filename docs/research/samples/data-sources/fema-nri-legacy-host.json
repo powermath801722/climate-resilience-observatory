@@ -1,0 +1,11 @@
+{
+  "source": "fema-nri-legacy-host",
+  "request_url": "https://hazards.fema.gov/nri/data-resources",
+  "http_status": 301,
+  "retrieved": "2026-12-10",
+  "user_agent": "climate-observatory-research/0.1",
+  "note": "Legacy NRI app and bulk-download paths on hazards.fema.gov now redirect to the RAPT page. Current NRI v1.20 data is on OpenFEMA at www.fema.gov (host not in this session's allowlist; not fetched).",
+  "sample": {
+    "location": "https://www.fema.gov:443/emergency-managers/practitioners/resilience-analysis-and-planning-tool"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "source": "europepmc-search",
+  "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22urban%20heat%22%20AND%20Florida&format=json&pageSize=2",
+  "http_status": 200,
+  "retrieved": "2026-12-10",
+  "user_agent": "climate-observatory-research/0.1",
+  "note": "",
+  "sample": {
+    "version": "6.9",
+    "hitCount": 317,
+    "results": [
+      {
+        "id": "42424329",
+        "source": "MED",
+        "pmid": "42424329",
+        "doi": "10.1371/journal.pone.0350611",
+        "title": "The heat exposure, aging trajectories, and Alzheimer's disease (HEAT-AD) study protocol.",
+        "pubYear": "2026",
+        "journalTitle": "PLoS One"
+      },
+      {
+        "id": "42240153",
+        "source": "MED",
+        "pmid": "42240153",
+        "doi": "10.1177/07334648261457981",
+        "title": "Relationships Between the Community Environment, Physical Activity, and Fall Risk in Low-Income Older Adults.",
+        "pubYear": "2026",
+        "journalTitle": "J Appl Gerontol"
+      }
+    ]
+  }
+}

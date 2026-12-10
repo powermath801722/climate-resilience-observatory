@@ -1,0 +1,100 @@
+{
+  "source": "cdc-places-tract-2025",
+  "request_url": "https://data.cdc.gov/resource/cwsq-ngmh.json?$where=countyfips%20in('12086','12011','12099')&$limit=5",
+  "http_status": 200,
+  "retrieved": "2026-12-10",
+  "user_agent": "climate-observatory-research/0.1",
+  "note": "PLACES 2025 release, tract level, dataset cwsq-ngmh. First 3 rows.",
+  "sample": [
+    {
+      "year": "2023",
+      "stateabbr": "FL",
+      "statedesc": "Florida",
+      "countyname": "Broward",
+      "countyfips": "12011",
+      "locationname": "12011010104",
+      "datasource": "BRFSS",
+      "category": "Health Outcomes",
+      "measure": "Obesity among adults",
+      "data_value_unit": "%",
+      "data_value_type": "Crude prevalence",
+      "data_value": "27.3",
+      "low_confidence_limit": "22.3",
+      "high_confidence_limit": "32.2",
+      "totalpopulation": "2283",
+      "totalpop18plus": "2117",
+      "geolocation": {
+        "type": "Point",
+        "coordinates": [
+          -80.0768224,
+          26.3131776
+        ]
+      },
+      "locationid": "12011010104",
+      "categoryid": "HLTHOUT",
+      "measureid": "OBESITY",
+      "datavaluetypeid": "CrdPrv",
+      "short_question_text": "Obesity"
+    },
+    {
+      "year": "2023",
+      "stateabbr": "FL",
+      "statedesc": "Florida",
+      "countyname": "Broward",
+      "countyfips": "12011",
+      "locationname": "12011010304",
+      "datasource": "BRFSS",
+      "category": "Health Outcomes",
+      "measure": "Stroke among adults",
+      "data_value_unit": "%",
+      "data_value_type": "Crude prevalence",
+      "data_value": "5.3",
+      "low_confidence_limit": "4.7",
+      "high_confidence_limit": "6.0",
+      "totalpopulation": "3875",
+      "totalpop18plus": "2842",
+      "geolocation": {
+        "type": "Point",
+        "coordinates": [
+          -80.1137229,
+          26.3008841
+        ]
+      },
+      "locationid": "12011010304",
+      "categoryid": "HLTHOUT",
+      "measureid": "STROKE",
+      "datavaluetypeid": "CrdPrv",
+      "short_question_text": "Stroke"
+    },
+    {
+      "year": "2023",
+      "stateabbr": "FL",
+      "statedesc": "Florida",
+      "countyname": "Broward",
+      "countyfips": "12011",
+      "locationname": "12011010401",
+      "datasource": "BRFSS",
+      "category": "Health Outcomes",
+      "measure": "Diagnosed diabetes among adults",
+      "data_value_unit": "%",
+      "data_value_type": "Crude prevalence",
+      "data_value": "10.3",
+      "low_confidence_limit": "8.9",
+      "high_confidence_limit": "11.8",
+      "totalpopulation": "5401",
+      "totalpop18plus": "4384",
+      "geolocation": {
+        "type": "Point",
+        "coordinates": [
+          -80.1621976,
+          26.3225329
+        ]
+      },
+      "locationid": "12011010401",
+      "categoryid": "HLTHOUT",
+      "measureid": "DIABETES",
+      "datavaluetypeid": "CrdPrv",
+      "short_question_text": "Diabetes"
+    }
+  ]
+}

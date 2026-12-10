@@ -1,0 +1,881 @@
+[
+ {
+  "id": "moran1950-continuous-stochastic",
+  "type": "article-journal",
+  "title": "NOTES ON CONTINUOUS STOCHASTIC PHENOMENA",
+  "author": [
+   {
+    "family": "MORAN",
+    "given": "P. A. P."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1950
+    ]
+   ]
+  },
+  "container-title": "Biometrika",
+  "DOI": "10.1093/biomet/37.1-2.17",
+  "URL": "https://doi.org/10.1093/biomet/37.1-2.17",
+  "x-study-design": "statistical theory paper",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "n/a",
+  "x-findings": "Findings not reviewed: no abstract available via Crossref/OpenAlex/Europe PMC; cited only for the method named in its title (standard attribution).",
+  "x-limitations": "Original source of Moran's I; content not reviewed in this session.",
+  "x-division": "statistical-methods",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "anselin1995-lisa",
+  "type": "article-journal",
+  "title": "Local Indicators of Spatial Association—LISA",
+  "author": [
+   {
+    "family": "Anselin",
+    "given": "Luc"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1995
+    ]
+   ]
+  },
+  "container-title": "Geographical Analysis",
+  "DOI": "10.1111/j.1538-4632.1995.tb00338.x",
+  "URL": "https://doi.org/10.1111/j.1538-4632.1995.tb00338.x",
+  "x-study-design": "statistical methods paper with application and Monte Carlo",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "African countries (example)",
+  "x-findings": "Defines local indicators of spatial association (LISA) that decompose global statistics such as Moran's I into per-observation contributions; useful for hot spots and influential observations; evaluates the local Moran by Monte Carlo.",
+  "x-limitations": "Local tests are multiple and correlated; inference needs multiplicity handling.",
+  "x-division": "statistical-methods",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "getis1992-g-statistics",
+  "type": "article-journal",
+  "title": "The Analysis of Spatial Association by Use of Distance Statistics",
+  "author": [
+   {
+    "family": "Getis",
+    "given": "Arthur"
+   },
+   {
+    "family": "Ord",
+    "given": "J. K."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1992
+    ]
+   ]
+  },
+  "container-title": "Geographical Analysis",
+  "DOI": "10.1111/j.1538-4632.1992.tb00261.x",
+  "URL": "https://doi.org/10.1111/j.1538-4632.1992.tb00261.x",
+  "x-study-design": "statistical methods paper with applications",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "North Carolina SIDS; San Diego dwelling prices",
+  "x-findings": "Introduces G statistics of spatial association; recommends using G with Moran's I; Gi and Gi* detect local pockets of dependence not revealed by global statistics.",
+  "x-limitations": "Distance-band choice affects results.",
+  "x-division": "statistical-methods",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "ord1995-local-gi-star",
+  "type": "article-journal",
+  "title": "Local Spatial Autocorrelation Statistics: Distributional Issues and an Application",
+  "author": [
+   {
+    "family": "Ord",
+    "given": "J. K."
+   },
+   {
+    "family": "Getis",
+    "given": "Arthur"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1995
+    ]
+   ]
+  },
+  "container-title": "Geographical Analysis",
+  "DOI": "10.1111/j.1538-4632.1995.tb00912.x",
+  "URL": "https://doi.org/10.1111/j.1538-4632.1995.tb00912.x",
+  "x-study-design": "statistical methods paper",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "San Francisco area AIDS data (example)",
+  "x-findings": "Extends Gi(d) and Gi*(d) to non-binary weights, relates them to Moran's I, derives correlations between nearby statistics and uses a Bonferroni criterion for extreme values.",
+  "x-limitations": "Bonferroni is conservative with many correlated tests.",
+  "x-division": "statistical-methods",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "anselin1996-lm-diagnostics",
+  "type": "article-journal",
+  "title": "Simple diagnostic tests for spatial dependence",
+  "author": [
+   {
+    "family": "Anselin",
+    "given": "Luc"
+   },
+   {
+    "family": "Bera",
+    "given": "Anil K."
+   },
+   {
+    "family": "Florax",
+    "given": "Raymond"
+   },
+   {
+    "family": "Yoon",
+    "given": "Mann J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1996
+    ]
+   ]
+  },
+  "container-title": "Regional Science and Urban Economics",
+  "DOI": "10.1016/0166-0462(95)02111-6",
+  "URL": "https://doi.org/10.1016/0166-0462(95)02111-6",
+  "x-study-design": "econometric methods paper",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "n/a",
+  "x-findings": "Findings not reviewed: no abstract available via Crossref/OpenAlex/Europe PMC; cited only for the method named in its title (standard attribution).",
+  "x-limitations": "Source of robust Lagrange multiplier tests for spatial lag vs error; content not reviewed in this session.",
+  "x-division": "statistical-methods",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "anselin2010-thirty-years-spatial-econometrics",
+  "type": "article-journal",
+  "title": "Thirty years of spatial econometrics",
+  "author": [
+   {
+    "family": "Anselin",
+    "given": "Luc"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "container-title": "Papers in Regional Science",
+  "DOI": "10.1111/j.1435-5957.2010.00279.x",
+  "URL": "https://doi.org/10.1111/j.1435-5957.2010.00279.x",
+  "x-study-design": "personal historical review",
+  "x-evidence-class": "commentary",
+  "x-geography": "n/a",
+  "x-findings": "Describes spatial econometrics moving from margins to mainstream across preconditions, takeoff and maturity phases, listing major contributions.",
+  "x-limitations": "Personal view.",
+  "x-division": "statistical-methods",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "bivand2018-comparing-lisa-implementations",
+  "type": "article-journal",
+  "title": "Comparing implementations of global and local indicators of spatial association",
+  "author": [
+   {
+    "family": "Bivand",
+    "given": "Roger S."
+   },
+   {
+    "family": "Wong",
+    "given": "David W. S."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "container-title": "TEST",
+  "DOI": "10.1007/s11749-018-0599-x",
+  "URL": "https://doi.org/10.1007/s11749-018-0599-x",
+  "x-study-design": "software comparison",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "n/a",
+  "x-findings": "Findings not reviewed: no abstract available via Crossref/OpenAlex/Europe PMC; cited only for the method named in its title (standard attribution).",
+  "x-limitations": "Compares implementations of global/local spatial association measures across software; content not reviewed in this session.",
+  "x-division": "statistical-methods",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "rey2007-pysal",
+  "type": "article-journal",
+  "title": "PySAL: A Python Library of Spatial Analytical Methods",
+  "author": [
+   {
+    "family": "Rey",
+    "given": "Sergio J."
+   },
+   {
+    "family": "Anselin",
+    "given": "Luc"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2007
+    ]
+   ]
+  },
+  "container-title": "Review of Regional Studies",
+  "DOI": "10.52324/001c.8285",
+  "URL": "https://doi.org/10.52324/001c.8285",
+  "x-study-design": "software paper",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "n/a",
+  "x-findings": "PySAL is an open-source Python library for spatial analysis built on GeoDa and STARS functionality.",
+  "x-limitations": "Early version; superseded by the PySAL ecosystem (Rey et al. 2021).",
+  "x-division": "statistical-methods",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "rey2021-pysal-ecosystem",
+  "type": "article-journal",
+  "title": "The PySAL Ecosystem: Philosophy and Implementation",
+  "author": [
+   {
+    "family": "Rey",
+    "given": "Sergio J."
+   },
+   {
+    "family": "Anselin",
+    "given": "Luc"
+   },
+   {
+    "family": "Amaral",
+    "given": "Pedro"
+   },
+   {
+    "family": "Arribas‐Bel",
+    "given": "Dani"
+   },
+   {
+    "family": "Cortes",
+    "given": "Renan Xavier"
+   },
+   {
+    "family": "Gaboardi",
+    "given": "James David"
+   },
+   {
+    "family": "Kang",
+    "given": "Wei"
+   },
+   {
+    "family": "Knaap",
+    "given": "Elijah"
+   },
+   {
+    "family": "Li",
+    "given": "Ziqi"
+   },
+   {
+    "family": "Lumnitz",
+    "given": "Stefanie"
+   },
+   {
+    "family": "Oshan",
+    "given": "Taylor M."
+   },
+   {
+    "family": "Shao",
+    "given": "Hu"
+   },
+   {
+    "family": "Wolf",
+    "given": "Levi John"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "Geographical Analysis",
+  "DOI": "10.1111/gean.12276",
+  "URL": "https://doi.org/10.1111/gean.12276",
+  "x-study-design": "software paper",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "n/a",
+  "x-findings": "Describes the current PySAL ecosystem for geocomputation and spatial data science and its conceptual underpinnings.",
+  "x-limitations": "Software description; no validation results in abstract.",
+  "x-division": "statistical-methods",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "besag1991-bym",
+  "type": "article-journal",
+  "title": "Bayesian image restoration, with two applications in spatial statistics",
+  "author": [
+   {
+    "family": "Besag",
+    "given": "Julian"
+   },
+   {
+    "family": "York",
+    "given": "Jeremy"
+   },
+   {
+    "family": "Mollié",
+    "given": "Annie"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1991
+    ]
+   ]
+  },
+  "container-title": "Annals of the Institute of Statistical Mathematics",
+  "DOI": "10.1007/bf00116466",
+  "URL": "https://doi.org/10.1007/bf00116466",
+  "x-study-design": "statistical methods paper",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "n/a",
+  "x-findings": "Findings not reviewed: no abstract available via Crossref/OpenAlex/Europe PMC; cited only for the method named in its title (standard attribution).",
+  "x-limitations": "Origin of the BYM disease-mapping model; content not reviewed in this session. Crossref returns a mis-encoded surname for the third author (Mollie); corrected here to Mollié.",
+  "x-division": "statistical-methods",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "riebler2016-bym2",
+  "type": "article-journal",
+  "title": "An intuitive Bayesian spatial model for disease mapping that accounts for scaling",
+  "author": [
+   {
+    "family": "Riebler",
+    "given": "Andrea"
+   },
+   {
+    "family": "Sørbye",
+    "given": "Sigrunn H"
+   },
+   {
+    "family": "Simpson",
+    "given": "Daniel"
+   },
+   {
+    "family": "Rue",
+    "given": "Håvard"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "container-title": "Statistical Methods in Medical Research",
+  "DOI": "10.1177/0962280216660421",
+  "URL": "https://doi.org/10.1177/0962280216660421",
+  "x-study-design": "statistical methods paper with simulation",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "n/a",
+  "x-findings": "Reparameterised and scaled BYM model (BYM2) with penalised-complexity priors; separates structured/unstructured variance interpretably; performs at least as well as existing parameterisations.",
+  "x-limitations": "Bayesian; requires INLA/MCMC software.",
+  "x-division": "statistical-methods",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "benjamini1995-fdr",
+  "type": "article-journal",
+  "title": "Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing",
+  "author": [
+   {
+    "family": "Benjamini",
+    "given": "Yoav"
+   },
+   {
+    "family": "Hochberg",
+    "given": "Yosef"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1995
+    ]
+   ]
+  },
+  "container-title": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+  "DOI": "10.1111/j.2517-6161.1995.tb02031.x",
+  "URL": "https://doi.org/10.1111/j.2517-6161.1995.tb02031.x",
+  "x-study-design": "statistical methods paper",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "n/a",
+  "x-findings": "Proposes controlling the false discovery rate with a sequential Bonferroni-type procedure; FDR equals FWER when all nulls true but is smaller otherwise, giving substantial power gains.",
+  "x-limitations": "Proof for independent test statistics; local spatial tests are dependent.",
+  "x-division": "statistical-methods",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "rubin1976-missing-data",
+  "type": "article-journal",
+  "title": "Inference and missing data",
+  "author": [
+   {
+    "family": "RUBIN",
+    "given": "DONALD B."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1976
+    ]
+   ]
+  },
+  "container-title": "Biometrika",
+  "DOI": "10.1093/biomet/63.3.581",
+  "URL": "https://doi.org/10.1093/biomet/63.3.581",
+  "x-study-design": "statistical theory paper",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "n/a",
+  "x-findings": "Ignoring the missing-data mechanism is appropriate for sampling-distribution inference if data are missing at random and observed at random; for likelihood/Bayesian inference, MAR plus distinct parameters suffice.",
+  "x-limitations": "Theoretical.",
+  "x-division": "statistical-methods",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "sterne2009-multiple-imputation",
+  "type": "article-journal",
+  "title": "Multiple imputation for missing data in epidemiological and clinical research: potential and pitfalls",
+  "author": [
+   {
+    "family": "Sterne",
+    "given": "J. A C"
+   },
+   {
+    "family": "White",
+    "given": "I. R"
+   },
+   {
+    "family": "Carlin",
+    "given": "J. B"
+   },
+   {
+    "family": "Spratt",
+    "given": "M."
+   },
+   {
+    "family": "Royston",
+    "given": "P."
+   },
+   {
+    "family": "Kenward",
+    "given": "M. G"
+   },
+   {
+    "family": "Wood",
+    "given": "A. M"
+   },
+   {
+    "family": "Carpenter",
+    "given": "J. R"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2009
+    ]
+   ]
+  },
+  "container-title": "BMJ",
+  "DOI": "10.1136/bmj.b2393",
+  "URL": "https://doi.org/10.1136/bmj.b2393",
+  "x-study-design": "methods guidance",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "n/a",
+  "x-findings": "Describes appropriate use and reporting of multiple imputation (one-line summary only available).",
+  "x-limitations": "Detailed recommendations not reviewed.",
+  "x-division": "statistical-methods",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "vanbuuren2011-mice",
+  "type": "article-journal",
+  "title": "mice: Multivariate Imputation by Chained Equations in R",
+  "author": [
+   {
+    "family": "Buuren",
+    "given": "Stef van"
+   },
+   {
+    "family": "Groothuis-Oudshoorn",
+    "given": "Karin"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2011
+    ]
+   ]
+  },
+  "container-title": "Journal of Statistical Software",
+  "DOI": "10.18637/jss.v045.i03",
+  "URL": "https://doi.org/10.18637/jss.v045.i03",
+  "x-study-design": "software paper",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "n/a",
+  "x-findings": "Documents the mice R package for multivariate imputation by chained equations, with pooling, multilevel imputation and diagnostics.",
+  "x-limitations": "R-specific.",
+  "x-division": "statistical-methods",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "wasserstein2016-asa-p-values",
+  "type": "article-journal",
+  "title": "The ASA Statement on p-Values: Context, Process, and Purpose",
+  "author": [
+   {
+    "family": "Wasserstein",
+    "given": "Ronald L."
+   },
+   {
+    "family": "Lazar",
+    "given": "Nicole A."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "container-title": "The American Statistician",
+  "DOI": "10.1080/00031305.2016.1154108",
+  "URL": "https://doi.org/10.1080/00031305.2016.1154108",
+  "x-study-design": "professional society statement",
+  "x-evidence-class": "commentary",
+  "x-geography": "n/a",
+  "x-findings": "Findings not reviewed: no abstract available via Crossref/OpenAlex/Europe PMC; cited only for the method named in its title (standard attribution).",
+  "x-limitations": "Statement on p-value use; content not reviewed in this session.",
+  "x-division": "statistical-methods",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "greenland2016-p-value-misinterpretations",
+  "type": "article-journal",
+  "title": "Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations",
+  "author": [
+   {
+    "family": "Greenland",
+    "given": "Sander"
+   },
+   {
+    "family": "Senn",
+    "given": "Stephen J."
+   },
+   {
+    "family": "Rothman",
+    "given": "Kenneth J."
+   },
+   {
+    "family": "Carlin",
+    "given": "John B."
+   },
+   {
+    "family": "Poole",
+    "given": "Charles"
+   },
+   {
+    "family": "Goodman",
+    "given": "Steven N."
+   },
+   {
+    "family": "Altman",
+    "given": "Douglas G."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "container-title": "European Journal of Epidemiology",
+  "DOI": "10.1007/s10654-016-0149-3",
+  "URL": "https://doi.org/10.1007/s10654-016-0149-3",
+  "x-study-design": "methods/educational review",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "n/a",
+  "x-findings": "Lists 25 misinterpretations of P values, confidence intervals and power; selective reporting can produce misleading P values; provides guidance for interpretation and reporting.",
+  "x-limitations": "Educational.",
+  "x-division": "statistical-methods",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "box1964-transformations",
+  "type": "article-journal",
+  "title": "An Analysis of Transformations",
+  "author": [
+   {
+    "family": "Box",
+    "given": "G. E. P."
+   },
+   {
+    "family": "Cox",
+    "given": "D. R."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1964
+    ]
+   ]
+  },
+  "container-title": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+  "DOI": "10.1111/j.2517-6161.1964.tb00553.x",
+  "URL": "https://doi.org/10.1111/j.2517-6161.1964.tb00553.x",
+  "x-study-design": "statistical methods paper",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "n/a",
+  "x-findings": "Box-Cox: chooses a power transformation by likelihood so that a normal, homoscedastic, additive linear model is appropriate; separates contributions of normality, homoscedasticity and additivity.",
+  "x-limitations": "Transformations change the estimand/scale of interpretation.",
+  "x-division": "statistical-methods",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "schielzeth2010-centring-standardising",
+  "type": "article-journal",
+  "title": "Simple means to improve the interpretability of regression coefficients",
+  "author": [
+   {
+    "family": "Schielzeth",
+    "given": "Holger"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "container-title": "Methods in Ecology and Evolution",
+  "DOI": "10.1111/j.2041-210x.2010.00012.x",
+  "URL": "https://doi.org/10.1111/j.2041-210x.2010.00012.x",
+  "x-study-design": "methods guidance",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "n/a",
+  "x-findings": "Centring and standardising inputs make main effects interpretable with interactions/polynomials and give standardized slopes comparable within and between studies; emphasises estimation and CIs over significance thresholds.",
+  "x-limitations": "Ecology/evolution framing.",
+  "x-division": "statistical-methods",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "gasparrini2010-dlnm",
+  "type": "article-journal",
+  "title": "Distributed lag non‐linear models",
+  "author": [
+   {
+    "family": "Gasparrini",
+    "given": "A."
+   },
+   {
+    "family": "Armstrong",
+    "given": "B."
+   },
+   {
+    "family": "Kenward",
+    "given": "M. G."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "container-title": "Statistics in Medicine",
+  "DOI": "10.1002/sim.3940",
+  "URL": "https://doi.org/10.1002/sim.3940",
+  "x-study-design": "statistical methods paper (DLNM) with NMMAPS New York illustration",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "New York City, USA (illustration)",
+  "x-findings": "Introduces distributed lag non-linear models using a cross-basis that represents non-linear exposure-response and delayed effects simultaneously; implemented in R package dlnm; illustrated with temperature-mortality.",
+  "x-limitations": "Results depend on basis/knot/lag choices needing sensitivity analysis.",
+  "x-division": "statistical-methods",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "bhaskaran2013-time-series-regression",
+  "type": "article-journal",
+  "title": "Time series regression studies in environmental epidemiology",
+  "author": [
+   {
+    "family": "Bhaskaran",
+    "given": "Krishnan"
+   },
+   {
+    "family": "Gasparrini",
+    "given": "Antonio"
+   },
+   {
+    "family": "Hajat",
+    "given": "Shakoor"
+   },
+   {
+    "family": "Smeeth",
+    "given": "Liam"
+   },
+   {
+    "family": "Armstrong",
+    "given": "Ben"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "container-title": "International Journal of Epidemiology",
+  "DOI": "10.1093/ije/dyt092",
+  "URL": "https://doi.org/10.1093/ije/dyt092",
+  "x-study-design": "methods tutorial",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "n/a",
+  "x-findings": "Tutorial on time-series regression in environmental epidemiology: descriptive analysis, controlling seasonality and long-term trends, time-varying confounders, lagged associations, model checking and sensitivity analysis.",
+  "x-limitations": "Daily-count aggregate design; not tract-level cross-section.",
+  "x-division": "statistical-methods",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "fotheringham2017-mgwr",
+  "type": "article-journal",
+  "title": "Multiscale Geographically Weighted Regression (MGWR)",
+  "author": [
+   {
+    "family": "Fotheringham",
+    "given": "A. Stewart"
+   },
+   {
+    "family": "Yang",
+    "given": "Wenbai"
+   },
+   {
+    "family": "Kang",
+    "given": "Wei"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "container-title": "Annals of the American Association of Geographers",
+  "DOI": "10.1080/24694452.2017.1352480",
+  "URL": "https://doi.org/10.1080/24694452.2017.1352480",
+  "x-study-design": "statistical methods paper with simulation and application",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "Ireland (famine example)",
+  "x-findings": "MGWR lets each covariate relationship operate at its own spatial scale (bandwidth); outperforms GWR in replicating parameter surfaces in simulations.",
+  "x-limitations": "Local coefficient surfaces invite over-interpretation and multiple testing.",
+  "x-division": "statistical-methods",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "oshan2019-mgwr-python",
+  "type": "article-journal",
+  "title": "mgwr: A Python Implementation of Multiscale Geographically Weighted Regression for Investigating Process Spatial Heterogeneity and Scale",
+  "author": [
+   {
+    "family": "Oshan",
+    "given": "Taylor"
+   },
+   {
+    "family": "Li",
+    "given": "Ziqi"
+   },
+   {
+    "family": "Kang",
+    "given": "Wei"
+   },
+   {
+    "family": "Wolf",
+    "given": "Levi"
+   },
+   {
+    "family": "Fotheringham",
+    "given": "A."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": "ISPRS International Journal of Geo-Information",
+  "DOI": "10.3390/ijgi8060269",
+  "URL": "https://doi.org/10.3390/ijgi8060269",
+  "x-study-design": "software paper",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "n/a",
+  "x-findings": "Introduces mgwr Python implementation with inference, multiscale diagnostics and faster estimation.",
+  "x-limitations": "Software description.",
+  "x-division": "statistical-methods",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ }
+]

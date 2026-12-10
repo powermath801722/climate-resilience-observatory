@@ -1,0 +1,1269 @@
+[
+ {
+  "id": "oke1976-canopy-boundary",
+  "type": "article-journal",
+  "title": "The distinction between canopy and boundary‐layer urban heat islands",
+  "author": [
+   {
+    "family": "Oke",
+    "given": "T.R."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1976
+    ]
+   ]
+  },
+  "container-title": "Atmosphere",
+  "DOI": "10.1080/00046973.1976.9648422",
+  "URL": "https://doi.org/10.1080/00046973.1976.9648422",
+  "x-study-design": "Observational (car traverses) plus model testing",
+  "x-evidence-class": "primary",
+  "x-geography": "Vancouver, Canada",
+  "x-findings": "Car-traverse air temperatures tested two UHI models; an empirical model fit well, an advective model poorly, attributed to failing to distinguish the urban canopy layer from the overlying urban boundary layer. Origin of the canopy-layer vs boundary-layer UHI distinction.",
+  "x-limitations": "Single mid-latitude city; 1970s instrumentation; not a humid subtropical setting.",
+  "x-division": "urban-climatology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "oke1982-energetic-basis",
+  "type": "article-journal",
+  "title": "The energetic basis of the urban heat island",
+  "author": [
+   {
+    "family": "Oke",
+    "given": "T. R."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1982
+    ]
+   ]
+  },
+  "container-title": "Quarterly Journal of the Royal Meteorological Society",
+  "DOI": "10.1002/qj.49710845502",
+  "URL": "https://doi.org/10.1002/qj.49710845502",
+  "x-study-design": "Theoretical / review of energy balance causes",
+  "x-evidence-class": "assessment",
+  "x-geography": "General (mid-latitude cities)",
+  "x-findings": "Findings not reviewed: no abstract was retrievable via OpenAlex, Crossref or Europe PMC and the full text was not read; cited only for its stated topic (title). Widely cited as the foundational statement of UHI energy-balance causation.",
+  "x-limitations": "Abstract not available to this review.",
+  "x-division": "urban-climatology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "arnfield2003-review",
+  "type": "article-journal",
+  "title": "Two decades of urban climate research: a review of turbulence, exchanges of energy and water, and the urban heat island",
+  "author": [
+   {
+    "family": "Arnfield",
+    "given": "A. John"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2003
+    ]
+   ]
+  },
+  "container-title": "International Journal of Climatology",
+  "DOI": "10.1002/joc.859",
+  "URL": "https://doi.org/10.1002/joc.859",
+  "x-study-design": "Narrative review",
+  "x-evidence-class": "assessment",
+  "x-geography": "Global",
+  "x-findings": "Reviews two decades of urban climatology: scale, heterogeneity, source areas for turbulent fluxes, roughness sublayer, energy and water exchange; explains that the diversity of UHIs depends on the medium sensed and the sensing technique.",
+  "x-limitations": "Narrative (non-systematic); pre-dates crowdsourced and ECOSTRESS-era data.",
+  "x-division": "urban-climatology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "stewart2012-lcz",
+  "type": "article-journal",
+  "title": "Local Climate Zones for Urban Temperature Studies",
+  "author": [
+   {
+    "family": "Stewart",
+    "given": "I. D."
+   },
+   {
+    "family": "Oke",
+    "given": "T. R."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "container-title": "Bulletin of the American Meteorological Society",
+  "DOI": "10.1175/bams-d-11-00019.1",
+  "URL": "https://doi.org/10.1175/bams-d-11-00019.1",
+  "x-study-design": "Classification framework",
+  "x-evidence-class": "assessment",
+  "x-geography": "Global",
+  "x-findings": "Introduces the Local Climate Zone (LCZ) system: 17 zone types at local scale (10^2 to 10^4 m), each defined by surface structure, cover and human activity, to replace the vague urban/rural dichotomy in UHI reporting.",
+  "x-limitations": "Classification standard, not an empirical test; LCZ mapping of real cities introduces its own classification error.",
+  "x-division": "urban-climatology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "oke2017-urban-climates",
+  "type": "book",
+  "title": "Urban Climates",
+  "author": [
+   {
+    "family": "Oke",
+    "given": "T. R."
+   },
+   {
+    "family": "Mills",
+    "given": "G."
+   },
+   {
+    "family": "Christen",
+    "given": "A."
+   },
+   {
+    "family": "Voogt",
+    "given": "J. A."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "container-title": "",
+  "DOI": "10.1017/9781139016476",
+  "URL": "https://doi.org/10.1017/9781139016476",
+  "x-study-design": "Textbook synthesis",
+  "x-evidence-class": "assessment",
+  "x-geography": "Global",
+  "x-findings": "First full synthesis of urban climate science: terminology built on scale and surface classification, physical principles of airflow, the heat island, precipitation modification and air pollution, and their application to urban design.",
+  "x-limitations": "Book; specific quantitative claims must be traced to chapters not read here.",
+  "x-division": "urban-climatology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "zhao2014-background-climate",
+  "type": "article-journal",
+  "title": "Strong contributions of local background climate to urban heat islands",
+  "author": [
+   {
+    "family": "Zhao",
+    "given": "Lei"
+   },
+   {
+    "family": "Lee",
+    "given": "Xuhui"
+   },
+   {
+    "family": "Smith",
+    "given": "Ronald B."
+   },
+   {
+    "family": "Oleson",
+    "given": "Keith"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "container-title": "Nature",
+  "DOI": "10.1038/nature13462",
+  "URL": "https://doi.org/10.1038/nature13462",
+  "x-study-design": "Climate-model attribution (factorization)",
+  "x-evidence-class": "primary",
+  "x-geography": "North America (65 cities)",
+  "x-findings": "For North American cities, geographic variation in daytime UHI (surface temperature) is largely explained by differences in convection efficiency between urban and rural surfaces; the convection effect raises daytime UHI by 3.0 +/- 0.3 K in humid climates and lowers it by 1.5 +/- 0.2 K in dry climates. Authors infer UHIs will exacerbate heatwave stress in wet climates and support albedo management.",
+  "x-limitations": "Model-based (CLM); surface-temperature UHI, not canopy air temperature; attribution later contested (see Manoli 2019, Venter 2021).",
+  "x-division": "urban-climatology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "manoli2019-uhi-climate-population",
+  "type": "article-journal",
+  "title": "Magnitude of urban heat islands largely explained by climate and population",
+  "author": [
+   {
+    "family": "Manoli",
+    "given": "Gabriele"
+   },
+   {
+    "family": "Fatichi",
+    "given": "Simone"
+   },
+   {
+    "family": "Schläpfer",
+    "given": "Markus"
+   },
+   {
+    "family": "Yu",
+    "given": "Kailiang"
+   },
+   {
+    "family": "Crowther",
+    "given": "Thomas W."
+   },
+   {
+    "family": "Meili",
+    "given": "Naika"
+   },
+   {
+    "family": "Burlando",
+    "given": "Paolo"
+   },
+   {
+    "family": "Katul",
+    "given": "Gabriel G."
+   },
+   {
+    "family": "Bou-Zeid",
+    "given": "Elie"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": "Nature",
+  "DOI": "10.1038/s41586-019-1512-9",
+  "URL": "https://doi.org/10.1038/s41586-019-1512-9",
+  "x-study-design": "Global satellite analysis plus coarse-grained model",
+  "x-evidence-class": "primary",
+  "x-geography": "Global",
+  "x-findings": "Summertime surface UHI increases nonlinearly with precipitation, controlled by water/energy limits on evapotranspiration, which modulates scaling with city size; urban-rural differences in evapotranspiration and convection efficiency are the main determinants. Implication: greening and albedo are more efficient in dry regions; cooling tropical cities needs other solutions.",
+  "x-limitations": "Surface (LST) UHI only; daytime summer; city-level, not intra-urban.",
+  "x-division": "urban-climatology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "li2013-uhi-heatwave-synergy",
+  "type": "article-journal",
+  "title": "Synergistic Interactions between Urban Heat Islands and Heat Waves: The Impact in Cities Is Larger than the Sum of Its Parts",
+  "author": [
+   {
+    "family": "Li",
+    "given": "Dan"
+   },
+   {
+    "family": "Bou-Zeid",
+    "given": "Elie"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "container-title": "Journal of Applied Meteorology and Climatology",
+  "DOI": "10.1175/jamc-d-13-02.1",
+  "URL": "https://doi.org/10.1175/jamc-d-13-02.1",
+  "x-study-design": "Observational plus WRF modelling",
+  "x-evidence-class": "primary",
+  "x-geography": "Baltimore-Washington, USA",
+  "x-findings": "Heat waves not only raise ambient temperature but intensify the urban-rural temperature difference (synergy), attributed to low urban surface moisture and low wind speed during heat waves.",
+  "x-limitations": "One region and event set; synergy magnitude is climate-dependent (see Zhao 2018).",
+  "x-division": "urban-climatology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "zhao2018-uhi-heatwave-interactions",
+  "type": "article-journal",
+  "title": "Interactions between urban heat islands and heat waves",
+  "author": [
+   {
+    "family": "Zhao",
+    "given": "Lei"
+   },
+   {
+    "family": "Oppenheimer",
+    "given": "Michael"
+   },
+   {
+    "family": "Zhu",
+    "given": "Qing"
+   },
+   {
+    "family": "Baldwin",
+    "given": "Jane W"
+   },
+   {
+    "family": "Ebi",
+    "given": "Kristie L"
+   },
+   {
+    "family": "Bou-Zeid",
+    "given": "Elie"
+   },
+   {
+    "family": "Guan",
+    "given": "Kaiyu"
+   },
+   {
+    "family": "Liu",
+    "given": "Xu"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "container-title": "Environmental Research Letters",
+  "DOI": "10.1088/1748-9326/aa9f73",
+  "URL": "https://doi.org/10.1088/1748-9326/aa9f73",
+  "x-study-design": "Climate-model experiment, 50 US cities",
+  "x-evidence-class": "primary",
+  "x-geography": "United States (50 cities)",
+  "x-findings": "Interaction between UHI and heat waves depends on background climate, time of day and warming scenario. Temperate cities show daytime synergy (avg +0.4 K for 2 m air UHI, +2.8 K for surface UHI during HWs) which diminishes in warmer futures; dry cities show none now but it emerges in future. Night synergy is similar across climates, driven by stored and anthropogenic heat.",
+  "x-limitations": "Model-based; surface UHI responds far more than 2 m air UHI, illustrating that metric choice changes conclusions.",
+  "x-division": "urban-climatology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "jiang2019-amplified-uhi-heatwave",
+  "type": "article-journal",
+  "title": "Amplified Urban Heat Islands during Heat Wave Periods",
+  "author": [
+   {
+    "family": "Jiang",
+    "given": "Shaojing"
+   },
+   {
+    "family": "Lee",
+    "given": "Xuhui"
+   },
+   {
+    "family": "Wang",
+    "given": "Jiankai"
+   },
+   {
+    "family": "Wang",
+    "given": "Kaicun"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": "Journal of Geophysical Research: Atmospheres",
+  "DOI": "10.1029/2018jd030230",
+  "URL": "https://doi.org/10.1029/2018jd030230",
+  "x-study-design": "Observational station analysis",
+  "x-evidence-class": "primary",
+  "x-geography": "Beijing, Shanghai, Guangzhou (China)",
+  "x-findings": "Station data (JJA 2013-2015) show UHIs intensified during heat waves by ~0.8-0.9 C (night in Beijing and Guangzhou, day in Shanghai). In coastal Shanghai, the diurnal UHI cycle reversed when rural coastal stations were used as reference, and heat-wave wind shifts replaced the cooling sea breeze, raising daytime UHI.",
+  "x-limitations": "Choice of rural reference stations changes the result; three cities only.",
+  "x-division": "urban-climatology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "venter2021-crowdsourced-cuhi",
+  "type": "article-journal",
+  "title": "Crowdsourced air temperatures contrast satellite measures of the urban heat island and its mechanisms",
+  "author": [
+   {
+    "family": "Venter",
+    "given": "Zander S."
+   },
+   {
+    "family": "Chakraborty",
+    "given": "Tirthankar"
+   },
+   {
+    "family": "Lee",
+    "given": "Xuhui"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "Science Advances",
+  "DOI": "10.1126/sciadv.abb9569",
+  "URL": "https://doi.org/10.1126/sciadv.abb9569",
+  "x-study-design": "Observational comparison: >50,000 citizen weather stations vs satellite LST",
+  "x-evidence-class": "primary",
+  "x-geography": "Europe (342 urban clusters), 2019 heatwave",
+  "x-findings": "Satellites produced a sixfold overestimate of UHI relative to station air temperature (mean surface UHI 1.45 C vs canopy UHI 0.26 C); SUHI exceeded CUHI in 96% of cities by day and 80% at night. Evaporative cooling had a stronger overall effect than roughness in this period. Authors caution against relying on satellite data for heat-risk assessment.",
+  "x-limitations": "Citizen stations have siting/radiation biases (quality-controlled); one heatwave; European climates, not humid subtropical.",
+  "x-division": "urban-climatology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "meier2017-citizen-weather-stations",
+  "type": "article-journal",
+  "title": "Crowdsourcing air temperature from citizen weather stations for urban climate research",
+  "author": [
+   {
+    "family": "Meier",
+    "given": "Fred"
+   },
+   {
+    "family": "Fenner",
+    "given": "Daniel"
+   },
+   {
+    "family": "Grassmann",
+    "given": "Tom"
+   },
+   {
+    "family": "Otto",
+    "given": "Marco"
+   },
+   {
+    "family": "Scherer",
+    "given": "Dieter"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "container-title": "Urban Climate",
+  "DOI": "10.1016/j.uclim.2017.01.006",
+  "URL": "https://doi.org/10.1016/j.uclim.2017.01.006",
+  "x-study-design": "Methods: crowdsourced station QC",
+  "x-evidence-class": "primary",
+  "x-geography": "Berlin, Germany",
+  "x-findings": "Findings not reviewed: no abstract was retrievable via OpenAlex, Crossref or Europe PMC and the full text was not read; cited only for its stated topic (title). Commonly cited as the reference quality-control approach for citizen weather station air temperature.",
+  "x-limitations": "Abstract not reviewed.",
+  "x-division": "urban-climatology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "shandas2019-ground-satellite",
+  "type": "article-journal",
+  "title": "Integrating Satellite and Ground Measurements for Predicting Locations of Extreme Urban Heat",
+  "author": [
+   {
+    "family": "Shandas",
+    "given": "Vivek"
+   },
+   {
+    "family": "Voelkel",
+    "given": "Jackson"
+   },
+   {
+    "family": "Williams",
+    "given": "Joseph"
+   },
+   {
+    "family": "Hoffman",
+    "given": "Jeremy"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": "Climate",
+  "DOI": "10.3390/cli7010005",
+  "URL": "https://doi.org/10.3390/cli7010005",
+  "x-study-design": "Mobile/ground traverses + satellite + machine learning",
+  "x-evidence-class": "primary",
+  "x-geography": "Baltimore MD, Richmond VA, Washington DC (USA)",
+  "x-findings": "On days above the 90th percentile of maximum air temperature, air temperature differed by up to 10 C between the coolest and warmest locations at the same time, driven mainly by landscape features; integrating satellite data with ground measures predicted temperatures accurately. Basis of community heat-mapping campaign methods.",
+  "x-limitations": "Few campaign days; model accuracy reported in-sample/cross-validated within the campaign; transfer to other days/cities not shown.",
+  "x-division": "urban-climatology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "martilli2020-uhi-relevance",
+  "type": "article-journal",
+  "title": "Is the Urban Heat Island intensity relevant for heat mitigation studies?",
+  "author": [
+   {
+    "family": "Martilli",
+    "given": "Alberto"
+   },
+   {
+    "family": "Krayenhoff",
+    "given": "E. Scott"
+   },
+   {
+    "family": "Nazarian",
+    "given": "Negin"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "Urban Climate",
+  "DOI": "10.1016/j.uclim.2019.100541",
+  "URL": "https://doi.org/10.1016/j.uclim.2019.100541",
+  "x-study-design": "Perspective/critique",
+  "x-evidence-class": "commentary",
+  "x-geography": "General",
+  "x-findings": "Findings not reviewed: no abstract was retrievable via OpenAlex, Crossref or Europe PMC and the full text was not read; cited only for its stated topic (title). Title poses whether UHI intensity (urban-rural difference) is the right metric for heat-mitigation studies.",
+  "x-limitations": "Abstract not reviewed; do not attribute specific arguments.",
+  "x-division": "urban-climatology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "zhang2023-urban-humid-heat",
+  "type": "article-journal",
+  "title": "Increased heat risk in wet climate induced by urban humid heat",
+  "author": [
+   {
+    "family": "Zhang",
+    "given": "Keer"
+   },
+   {
+    "family": "Cao",
+    "given": "Chang"
+   },
+   {
+    "family": "Chu",
+    "given": "Haoran"
+   },
+   {
+    "family": "Zhao",
+    "given": "Lei"
+   },
+   {
+    "family": "Zhao",
+    "given": "Jiayu"
+   },
+   {
+    "family": "Lee",
+    "given": "Xuhui"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "Nature",
+  "DOI": "10.1038/s41586-023-05911-1",
+  "URL": "https://doi.org/10.1038/s41586-023-05911-1",
+  "x-study-design": "Global station analysis + urban climate model",
+  "x-evidence-class": "primary",
+  "x-geography": "Global",
+  "x-findings": "Urban dry islands offset UHI for wet-bulb temperature (Tw) in dry and moderately wet climates, but in wet climates (summer precipitation > 570 mm) urban daytime Tw is 0.17 +/- 0.14 C higher than rural, enough for 2-6 extra dangerous heat-stress days per summer, mainly due to weaker dynamic mixing.",
+  "x-limitations": "Station-based urban/rural pairs; city-level not neighbourhood-level; Tw is one of several heat-stress metrics.",
+  "x-division": "urban-climatology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "chakraborty2022-urban-humidity",
+  "type": "article-journal",
+  "title": "Lower Urban Humidity Moderates Outdoor Heat Stress",
+  "author": [
+   {
+    "family": "Chakraborty",
+    "given": "T."
+   },
+   {
+    "family": "Venter",
+    "given": "Z. S."
+   },
+   {
+    "family": "Qian",
+    "given": "Y."
+   },
+   {
+    "family": "Lee",
+    "given": "X."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "container-title": "AGU Advances",
+  "DOI": "10.1029/2022av000729",
+  "URL": "https://doi.org/10.1029/2022av000729",
+  "x-study-design": "Observational: >40,000 crowdsourced stations, ~600 urban clusters",
+  "x-evidence-class": "primary",
+  "x-geography": "Europe, 2019 heatwave",
+  "x-findings": "Urban humidity reduction moderates outdoor heat stress: daytime urban-rural heat-index differences are weak; surface temperature is a poor proxy for intra-urban heat-index distribution in daytime; vegetation associations with heat index are ~1/6 as strong as with surface temperature.",
+  "x-limitations": "European climates; shaded-condition indices (no radiant load/mean radiant temperature).",
+  "x-division": "urban-climatology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "ziter2019-canopy-impervious",
+  "type": "article-journal",
+  "title": "Scale-dependent interactions between tree canopy cover and impervious surfaces reduce daytime urban heat during summer",
+  "author": [
+   {
+    "family": "Ziter",
+    "given": "Carly D."
+   },
+   {
+    "family": "Pedersen",
+    "given": "Eric J."
+   },
+   {
+    "family": "Kucharik",
+    "given": "Christopher J."
+   },
+   {
+    "family": "Turner",
+    "given": "Monica G."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": "Proceedings of the National Academy of Sciences",
+  "DOI": "10.1073/pnas.1817561116",
+  "URL": "https://doi.org/10.1073/pnas.1817561116",
+  "x-study-design": "Bicycle mobile traverses (every 5 m, 10 transects)",
+  "x-evidence-class": "primary",
+  "x-geography": "Madison, Wisconsin, USA",
+  "x-findings": "Daytime air temperature varied 3.5 C within the city; it decreased nonlinearly with canopy cover with greatest cooling above ~40% canopy, strongest at city-block scale (60-90 m). Impervious cover warmed linearly. Night variation 2.1 C, driven by impervious surface; canopy effects limited at night.",
+  "x-limitations": "One temperate mid-sized city, one summer; mobile sampling confounds time and space unless detrended.",
+  "x-division": "urban-climatology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "bowler2010-greening-sr",
+  "type": "article-journal",
+  "title": "Urban greening to cool towns and cities: A systematic review of the empirical evidence",
+  "author": [
+   {
+    "family": "Bowler",
+    "given": "Diana E."
+   },
+   {
+    "family": "Buyung-Ali",
+    "given": "Lisette"
+   },
+   {
+    "family": "Knight",
+    "given": "Teri M."
+   },
+   {
+    "family": "Pullin",
+    "given": "Andrew S."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "container-title": "Landscape and Urban Planning",
+  "DOI": "10.1016/j.landurbplan.2010.05.006",
+  "URL": "https://doi.org/10.1016/j.landurbplan.2010.05.006",
+  "x-study-design": "Systematic review",
+  "x-evidence-class": "systematic-review",
+  "x-geography": "Global",
+  "x-findings": "Findings not reviewed: no abstract was retrievable via OpenAlex, Crossref or Europe PMC and the full text was not read; cited only for its stated topic (title). Frequently cited systematic review of empirical evidence that urban greening cools.",
+  "x-limitations": "Abstract not reviewed; pre-2015.",
+  "x-division": "urban-climatology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "gunawardena2017-green-bluespace",
+  "type": "article-journal",
+  "title": "Utilising green and bluespace to mitigate urban heat island intensity",
+  "author": [
+   {
+    "family": "Gunawardena",
+    "given": "K.R."
+   },
+   {
+    "family": "Wells",
+    "given": "M.J."
+   },
+   {
+    "family": "Kershaw",
+    "given": "T."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "container-title": "Science of The Total Environment",
+  "DOI": "10.1016/j.scitotenv.2017.01.158",
+  "URL": "https://doi.org/10.1016/j.scitotenv.2017.01.158",
+  "x-study-design": "Review (authors call it a meta-analysis; appears to be a qualitative synthesis)",
+  "x-evidence-class": "assessment",
+  "x-geography": "Global",
+  "x-findings": "Evapotranspiration cooling from green and blue space is mainly relevant for canopy-layer conditions; tree-dominated greenspace gives the greatest heat-stress relief; boundary-layer cooling is mainly via increased roughness/convection; bluespace may warm at night when conditions are most oppressive.",
+  "x-limitations": "No quantitative pooling evident from the abstract; evidence grading not reported.",
+  "x-division": "urban-climatology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "heaviside2017-uhi-health",
+  "type": "article-journal",
+  "title": "The Urban Heat Island: Implications for Health in a Changing Environment",
+  "author": [
+   {
+    "family": "Heaviside",
+    "given": "Clare"
+   },
+   {
+    "family": "Macintyre",
+    "given": "Helen"
+   },
+   {
+    "family": "Vardoulakis",
+    "given": "Sotiris"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "container-title": "Current Environmental Health Reports",
+  "DOI": "10.1007/s40572-017-0150-3",
+  "URL": "https://doi.org/10.1007/s40572-017-0150-3",
+  "x-study-design": "Narrative review",
+  "x-evidence-class": "assessment",
+  "x-geography": "Global",
+  "x-findings": "UHI increases heat risk, especially during heat waves; studies show higher heat health risks in urban populations and disproportionate impacts on vulnerable groups; modelled mitigation could reduce heat health impacts; possible cold-season benefits of UHI.",
+  "x-limitations": "Narrative review; health impact estimates mostly modelled.",
+  "x-division": "urban-climatology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "deilami2018-uhi-sr",
+  "type": "article-journal",
+  "title": "Urban heat island effect: A systematic review of spatio-temporal factors, data, methods, and mitigation measures",
+  "author": [
+   {
+    "family": "Deilami",
+    "given": "Kaveh"
+   },
+   {
+    "family": "Kamruzzaman",
+    "given": "Md."
+   },
+   {
+    "family": "Liu",
+    "given": "Yan"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "container-title": "International Journal of Applied Earth Observation and Geoinformation",
+  "DOI": "10.1016/j.jag.2017.12.009",
+  "URL": "https://doi.org/10.1016/j.jag.2017.12.009",
+  "x-study-design": "Systematic review",
+  "x-evidence-class": "systematic-review",
+  "x-geography": "Global",
+  "x-findings": "Findings not reviewed: no abstract was retrievable via OpenAlex, Crossref or Europe PMC and the full text was not read; cited only for its stated topic (title). Systematic review of spatio-temporal factors, data, methods and mitigation measures for UHI.",
+  "x-limitations": "Abstract not reviewed.",
+  "x-division": "urban-climatology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "iungman2023-trees-mortality",
+  "type": "article-journal",
+  "title": "Cooling cities through urban green infrastructure: a health impact assessment of European cities",
+  "author": [
+   {
+    "family": "Iungman",
+    "given": "Tamara"
+   },
+   {
+    "family": "Cirach",
+    "given": "Marta"
+   },
+   {
+    "family": "Marando",
+    "given": "Federica"
+   },
+   {
+    "family": "Pereira Barboza",
+    "given": "Evelise"
+   },
+   {
+    "family": "Khomenko",
+    "given": "Sasha"
+   },
+   {
+    "family": "Masselot",
+    "given": "Pierre"
+   },
+   {
+    "family": "Quijal-Zamorano",
+    "given": "Marcos"
+   },
+   {
+    "family": "Mueller",
+    "given": "Natalie"
+   },
+   {
+    "family": "Gasparrini",
+    "given": "Antonio"
+   },
+   {
+    "family": "Urquiza",
+    "given": "José"
+   },
+   {
+    "family": "Heris",
+    "given": "Mehdi"
+   },
+   {
+    "family": "Thondoo",
+    "given": "Meelan"
+   },
+   {
+    "family": "Nieuwenhuijsen",
+    "given": "Mark"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "The Lancet",
+  "DOI": "10.1016/s0140-6736(22)02585-5",
+  "URL": "https://doi.org/10.1016/s0140-6736(22)02585-5",
+  "x-study-design": "Health impact assessment (modelled), 250 m grid",
+  "x-evidence-class": "primary",
+  "x-geography": "93 European cities, summer 2015",
+  "x-findings": "Population-weighted mean UHI was 1.5 C; ~6,700 premature deaths (4.33% of summer deaths) attributable to UHI; raising tree cover to 30% was estimated to cool cities by 0.4 C on average and prevent ~2,644 deaths (1.84%).",
+  "x-limitations": "Modelled, not observed, cooling and deaths; relies on exposure-response functions and modelled temperatures; European climates.",
+  "x-division": "urban-climatology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "li2020-density-morphology",
+  "type": "article-journal",
+  "title": "On the influence of density and morphology on the Urban Heat Island intensity",
+  "author": [
+   {
+    "family": "Li",
+    "given": "Yunfei"
+   },
+   {
+    "family": "Schubert",
+    "given": "Sebastian"
+   },
+   {
+    "family": "Kropp",
+    "given": "Jürgen P."
+   },
+   {
+    "family": "Rybski",
+    "given": "Diego"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "Nature Communications",
+  "DOI": "10.1038/s41467-020-16461-9",
+  "URL": "https://doi.org/10.1038/s41467-020-16461-9",
+  "x-study-design": "Urban climate simulations of synthetic cities",
+  "x-evidence-class": "primary",
+  "x-geography": "Idealised cities",
+  "x-findings": "Canopy-layer UHI intensity scales with log city area and log gross building volume (density) and an amplifying interaction between urban sites; proposes a rule of thumb for comparing development scenarios.",
+  "x-limitations": "Idealised simulations under one weather condition; not validated in subtropical coastal cities.",
+  "x-division": "urban-climatology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "muse2024-miami-lst-sat",
+  "type": "article-journal",
+  "title": "Daytime land surface temperature and its limits as a proxy for surface air temperature in a subtropical, seasonally wet region",
+  "author": [
+   {
+    "family": "Muse",
+    "given": "Nkosi"
+   },
+   {
+    "family": "Clement",
+    "given": "Amy"
+   },
+   {
+    "family": "Mach",
+    "given": "Katharine J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "PLOS Climate",
+  "DOI": "10.1371/journal.pclm.0000278",
+  "URL": "https://doi.org/10.1371/journal.pclm.0000278",
+  "x-study-design": "Observational: Landsat 8 LST vs weather-station air temperature, 2013-2022",
+  "x-evidence-class": "primary",
+  "x-geography": "Miami-Dade County, Florida",
+  "x-findings": "Surface UHI clearly present (mean SUHII 3.43 C), strongest in spring (4.09 C); LST peaks May/June while air temperature peaks in August. LST-air temperature correlation is strongest in winter (R=0.91), weaker in spring (0.59) and fall (0.40), and not significant in summer. LST has limits as a proxy for outdoor heat exposure in this seasonally wet subtropical region.",
+  "x-limitations": "Few weather stations; daytime (~11:00-12:00 local) overpass only; cloud-free scenes bias toward drier conditions.",
+  "x-division": "urban-climatology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "battles2019-miami-anoles",
+  "type": "article-journal",
+  "title": "Miami heat: Urban heat islands influence the thermal suitability of habitats for ectotherms",
+  "author": [
+   {
+    "family": "Battles",
+    "given": "Andrew C."
+   },
+   {
+    "family": "Kolbe",
+    "given": "Jason J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": "Global Change Biology",
+  "DOI": "10.1111/gcb.14509",
+  "URL": "https://doi.org/10.1111/gcb.14509",
+  "x-study-design": "Field operative temperature measurements",
+  "x-evidence-class": "primary",
+  "x-geography": "Miami-Dade County, Florida",
+  "x-findings": "Urban sites in Miami-Dade had more open canopies and higher operative temperatures than natural sites (4 urban vs 4 natural), affecting thermal suitability for two Anolis lizard species.",
+  "x-limitations": "Ecological, not human-exposure, study; small number of sites; shows local Miami UHI microclimate evidence only indirectly.",
+  "x-division": "urban-climatology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "kc2025-miami-planet-landsat",
+  "type": "article-journal",
+  "title": "Investigating Urban Heat Islands in Miami, Florida, Utilizing Planet and Landsat Satellite Data",
+  "author": [
+   {
+    "family": "K C",
+    "given": "Suraj"
+   },
+   {
+    "family": "Chiluwal",
+    "given": "Anuj"
+   },
+   {
+    "family": "Magar",
+    "given": "Lalit Pun"
+   },
+   {
+    "family": "Paudel",
+    "given": "Kabita"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "container-title": "Atmosphere",
+  "DOI": "10.3390/atmos16070880",
+  "URL": "https://doi.org/10.3390/atmos16070880",
+  "x-study-design": "Remote sensing case study (Planet + Landsat)",
+  "x-evidence-class": "primary",
+  "x-geography": "Miami, Florida",
+  "x-findings": "Built-up areas consistently showed higher LST and densely vegetated zones lower LST in Miami; authors discuss green space expansion and cool roofs.",
+  "x-limitations": "Surface temperature only; descriptive; journal/peer-review depth unknown; no air-temperature validation reported in abstract.",
+  "x-division": "urban-climatology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "hoffman2020-redlining-heat",
+  "type": "article-journal",
+  "title": "The Effects of Historical Housing Policies on Resident Exposure to Intra-Urban Heat: A Study of 108 US Urban Areas",
+  "author": [
+   {
+    "family": "Hoffman",
+    "given": "Jeremy S."
+   },
+   {
+    "family": "Shandas",
+    "given": "Vivek"
+   },
+   {
+    "family": "Pendleton",
+    "given": "Nicholas"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "Climate",
+  "DOI": "10.3390/cli8010012",
+  "URL": "https://doi.org/10.3390/cli8010012",
+  "x-study-design": "Cross-sectional spatial analysis (Landsat LST)",
+  "x-evidence-class": "primary",
+  "x-geography": "108 US urban areas",
+  "x-findings": "In 94% of 108 urban areas, formerly redlined areas had elevated summertime LST relative to non-redlined neighbours (up to 7 C; ~2.6 C nationally), partly attributable to more impervious cover and less tree canopy; Southeast and Western cities show largest differences.",
+  "x-limitations": "Single-date-style LST snapshots; surface not air temperature; ecological (area-level) design; causal language in abstract exceeds design.",
+  "x-division": "urban-climatology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "li2014-cool-green-roofs",
+  "type": "article-journal",
+  "title": "The effectiveness of cool and green roofs as urban heat island mitigation strategies",
+  "author": [
+   {
+    "family": "Li",
+    "given": "Dan"
+   },
+   {
+    "family": "Bou-Zeid",
+    "given": "Elie"
+   },
+   {
+    "family": "Oppenheimer",
+    "given": "Michael"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "container-title": "Environmental Research Letters",
+  "DOI": "10.1088/1748-9326/9/5/055002",
+  "URL": "https://doi.org/10.1088/1748-9326/9/5/055002",
+  "x-study-design": "WRF-PUCM model experiment during a heat wave",
+  "x-evidence-class": "primary",
+  "x-geography": "Baltimore-Washington, USA (June 2008)",
+  "x-findings": "Cool and green roofs reduce surface UHI significantly more than near-surface (2 m air) UHI; reductions are nearly linear with roof fraction; well-watered green roofs comparable to cool roofs with albedo 0.7; both increase urban humidity via advection.",
+  "x-limitations": "Modelled; one heat wave; humid-heat trade-off is relevant for humid subtropical cities.",
+  "x-division": "urban-climatology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "phelan2015-uhi-remedies",
+  "type": "article-journal",
+  "title": "Urban Heat Island: Mechanisms, Implications, and Possible Remedies",
+  "author": [
+   {
+    "family": "Phelan",
+    "given": "Patrick E."
+   },
+   {
+    "family": "Kaloush",
+    "given": "Kamil"
+   },
+   {
+    "family": "Miner",
+    "given": "Mark"
+   },
+   {
+    "family": "Golden",
+    "given": "Jay"
+   },
+   {
+    "family": "Phelan",
+    "given": "Bernadette"
+   },
+   {
+    "family": "Silva",
+    "given": "Humberto"
+   },
+   {
+    "family": "Taylor",
+    "given": "Robert A."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "container-title": "Annual Review of Environment and Resources",
+  "DOI": "10.1146/annurev-environ-102014-021155",
+  "URL": "https://doi.org/10.1146/annurev-environ-102014-021155",
+  "x-study-design": "Narrative review",
+  "x-evidence-class": "assessment",
+  "x-geography": "Global",
+  "x-findings": "UHI arises largely from absorption and storage of solar energy by built materials; impacts include air-conditioning load, air and water quality, pavement life and heat waves; a quantitative comparison suggests cool roofs are likely the most cost-effective mitigation.",
+  "x-limitations": "Narrative; cost-effectiveness claim depends on assumptions not reviewed here.",
+  "x-division": "urban-climatology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "schinasi2018-microclimate-meta",
+  "type": "article-journal",
+  "title": "Modification of the association between high ambient temperature and health by urban microclimate indicators: A systematic review and meta-analysis",
+  "author": [
+   {
+    "family": "Schinasi",
+    "given": "Leah H."
+   },
+   {
+    "family": "Benmarhnia",
+    "given": "Tarik"
+   },
+   {
+    "family": "De Roos",
+    "given": "Anneclaire J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "container-title": "Environmental Research",
+  "DOI": "10.1016/j.envres.2017.11.004",
+  "URL": "https://doi.org/10.1016/j.envres.2017.11.004",
+  "x-study-design": "Systematic review and random-effects meta-analysis (11 papers)",
+  "x-evidence-class": "meta-analysis",
+  "x-geography": "Multiple (mostly high-income countries)",
+  "x-findings": "People in hotter areas within cities (by LST or modelled air temperature) had 6% higher risk of heat-related mortality/morbidity than those in cooler areas (RRR 1.06, 95% CI 1.03-1.09); less-vegetated areas 5% higher (1.00-1.11).",
+  "x-limitations": "Only 11 studies; heterogeneous exposure metrics; area-level effect modification, not individual exposure.",
+  "x-division": "urban-climatology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ },
+ {
+  "id": "alonzo2025-trees-cooling-review",
+  "type": "article-journal",
+  "title": "Urban Trees and Cooling: A Review of the Recent Literature (2018 to 2024)",
+  "author": [
+   {
+    "family": "Alonzo",
+    "given": "Michael"
+   },
+   {
+    "family": "Ibsen",
+    "given": "Peter C."
+   },
+   {
+    "family": "Locke",
+    "given": "Dexter H."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "container-title": "Arboriculture & Urban Forestry",
+  "DOI": "10.48044/jauf.2025.023",
+  "URL": "https://doi.org/10.48044/jauf.2025.023",
+  "x-study-design": "Systematic mapping review (ROSES), 115 studies 2018-2024",
+  "x-evidence-class": "systematic-review",
+  "x-geography": "Global (skewed to North America and Asia)",
+  "x-findings": "Urban trees consistently outperform other vegetation types in cooling, especially in hot dry climates with water; conflicting conclusions arise from LST vs air temperature metrics; tropical and arid zones underrepresented; tree performance during extreme heat is a gap.",
+  "x-limitations": "Mapping review, not meta-analysis; no pooled effect size.",
+  "x-division": "urban-climatology",
+  "x-verified": "crossref",
+  "x-retrieved": "2026-12-10"
+ }
+]

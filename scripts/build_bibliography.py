@@ -47,6 +47,10 @@ def main():
             if key in by_key:
                 keep = by_key[key]
                 remap[it["id"]] = keep["id"]
+                if it["id"] != keep["id"]:
+                    keep.setdefault("x-aliases", [])
+                    if it["id"] not in keep["x-aliases"]:
+                        keep["x-aliases"].append(it["id"])
                 divs = keep["x-division"] if isinstance(keep["x-division"], list) else [keep["x-division"]]
                 if div and div not in divs:
                     divs.append(div)

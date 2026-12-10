@@ -1,0 +1,17 @@
+{
+  "source": "census-acs5-2024-variable-metadata",
+  "request_url": "https://api.census.gov/data/2024/acs/acs5/variables/B19013_001E.json",
+  "http_status": 200,
+  "retrieved": "2026-12-10",
+  "user_agent": "climate-observatory-research/0.1",
+  "note": "Keyless metadata confirms ACS 2020-2024 5-year vintage is published in the API.",
+  "sample": {
+    "name": "B19013_001E",
+    "label": "Estimate!!Median household income in the past 12 months (in 2024 inflation-adjusted dollars)",
+    "concept": "Median Household Income in the Past 12 Months (in 2024 Inflation-Adjusted Dollars)",
+    "predicateType": "int",
+    "group": "B19013",
+    "limit": 0,
+    "attributes": "B19013_001EA,B19013_001M,B19013_001MA"
+  }
+}

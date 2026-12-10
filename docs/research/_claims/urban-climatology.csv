@@ -1,0 +1,30 @@
+claim_id,division,claim,source_id,location,evidence_class,confidence
+urban-climatology-001,urban-climatology,Canopy-layer and boundary-layer urban heat islands are distinct phenomena and must not be conflated,oke1976-canopy-boundary,abstract,primary,high
+urban-climatology-002,urban-climatology,The magnitude of a UHI depends on the medium sensed and the sensing technique,arnfield2003-review,abstract,assessment,high
+urban-climatology-003,urban-climatology,The Local Climate Zone scheme defines 17 zone types at 10^2-10^4 m scale to replace the urban/rural dichotomy,stewart2012-lcz,abstract,assessment,high
+urban-climatology-004,urban-climatology,"In humid North American climates convection efficiency adds about 3.0 K to daytime surface UHI, while in dry climates it lowers it by about 1.5 K",zhao2014-background-climate,abstract,primary,moderate
+urban-climatology-005,urban-climatology,Summertime surface UHI rises nonlinearly with precipitation; greening and albedo are more efficient in dry regions and tropical cities need other solutions,manoli2019-uhi-climate-population,abstract,primary,moderate
+urban-climatology-006,urban-climatology,"Heat waves can intensify the urban-rural temperature difference (synergy), attributed to low urban moisture and low wind",li2013-uhi-heatwave-synergy,abstract,primary,moderate
+urban-climatology-007,urban-climatology,"UHI-heatwave synergy depends on background climate, day vs night and warming scenario; night synergy is driven by stored and anthropogenic heat",zhao2018-uhi-heatwave-interactions,abstract,primary,moderate
+urban-climatology-008,urban-climatology,During heat waves UHIs intensified by about 0.8-0.9 C in three Chinese megacities; in coastal Shanghai loss of sea breeze raised daytime UHI,jiang2019-amplified-uhi-heatwave,abstract,primary,moderate
+urban-climatology-009,urban-climatology,Choice of rural reference stations can reverse the diurnal UHI cycle in a coastal city,jiang2019-amplified-uhi-heatwave,abstract,primary,moderate
+urban-climatology-010,urban-climatology,Satellite surface UHI overestimated canopy-layer air-temperature UHI about sixfold across 342 European cities (1.45 C vs 0.26 C),venter2021-crowdsourced-cuhi,abstract,primary,high
+urban-climatology-011,urban-climatology,Urban humidity reduction weakens daytime urban-rural heat index differences and LST is a poor proxy for intra-urban heat index,chakraborty2022-urban-humidity,abstract,primary,high
+urban-climatology-012,urban-climatology,Vegetation associations with heat index are about one sixth as strong as with surface temperature,chakraborty2022-urban-humidity,abstract,primary,moderate
+urban-climatology-013,urban-climatology,"In wet climates (>570 mm summer precipitation) urban daytime wet-bulb temperature is ~0.17 C higher than rural, adding 2-6 dangerous heat-stress days per summer",zhang2023-urban-humid-heat,abstract,primary,moderate
+urban-climatology-014,urban-climatology,Intra-urban air temperature varied by up to 10 C between coolest and warmest locations at the same time on hot days in Mid-Atlantic campaigns,shandas2019-ground-satellite,abstract,primary,moderate
+urban-climatology-015,urban-climatology,Daytime air temperature cooling is nonlinear in tree canopy cover with greatest cooling above ~40% at 60-90 m scale,ziter2019-canopy-impervious,abstract,primary,moderate
+urban-climatology-016,urban-climatology,Night-time air temperature increases with impervious surface while canopy effects are limited at night,ziter2019-canopy-impervious,abstract,primary,moderate
+urban-climatology-017,urban-climatology,Canopy-layer UHI intensity scales with log city area and log building volume (density),li2020-density-morphology,abstract,primary,low
+urban-climatology-018,urban-climatology,"Miami-Dade mean Landsat surface UHI intensity was 3.43 C (2013-2022), strongest in spring",muse2024-miami-lst-sat,abstract,primary,moderate
+urban-climatology-019,urban-climatology,"In Miami-Dade, LST-air temperature correlation is high in winter (R=0.91) and not significant in summer",muse2024-miami-lst-sat,abstract,primary,moderate
+urban-climatology-020,urban-climatology,Miami-Dade urban sites had more open canopy and higher operative temperatures than natural sites,battles2019-miami-anoles,abstract,primary,low
+urban-climatology-021,urban-climatology,Cool and green roofs reduce surface UHI much more than 2 m air UHI and increase urban humidity,li2014-cool-green-roofs,abstract,primary,moderate
+urban-climatology-022,urban-climatology,Cool roofs are argued to be the most cost-effective UHI mitigation strategy,phelan2015-uhi-remedies,abstract,assessment,low
+urban-climatology-023,urban-climatology,Modelled: raising tree cover to 30% would cool 93 European cities by 0.4 C on average and prevent ~1.84% of summer deaths,iungman2023-trees-mortality,abstract,primary,moderate
+urban-climatology-024,urban-climatology,About 4.33% of summer deaths in 93 European cities were attributed to UHIs (modelled),iungman2023-trees-mortality,abstract,primary,moderate
+urban-climatology-025,urban-climatology,Living in hotter or less-vegetated intra-urban areas is associated with 5-6% higher heat-related mortality/morbidity risk (meta-analysis of 11 studies),schinasi2018-microclimate-meta,abstract,meta-analysis,moderate
+urban-climatology-026,urban-climatology,Urban trees outperform other vegetation for cooling but LST and air temperature metrics produce conflicting conclusions; tropical zones are underrepresented,alonzo2025-trees-cooling-review,abstract,systematic-review,moderate
+urban-climatology-027,urban-climatology,Evapotranspirative green/blue space cooling is mainly a canopy-layer effect and bluespace may warm at night,gunawardena2017-green-bluespace,abstract,assessment,low
+urban-climatology-028,urban-climatology,"Formerly redlined areas show ~2.6 C higher LST than non-redlined areas across 108 US cities (association, surface temperature)",hoffman2020-redlining-heat,abstract,primary,moderate
+urban-climatology-029,urban-climatology,UHI raises heat-health risk with disproportionate impact on vulnerable groups,heaviside2017-uhi-health,abstract,assessment,moderate

@@ -1,0 +1,50 @@
+{
+  "source": "crossref-works",
+  "request_url": "https://api.crossref.org/works?query=urban+heat+island+Miami&rows=2",
+  "http_status": 200,
+  "retrieved": "2026-12-10",
+  "user_agent": "climate-observatory-research/0.1",
+  "note": "Response headers: x-rate-limit-limit: 1, x-rate-limit-interval: 1s, x-api-pool: public-array (no mailto).",
+  "sample": {
+    "total-results": 1742054,
+    "items": [
+      {
+        "DOI": "10.1016/b978-0-323-85539-6.00009-3",
+        "title": [
+          "Urban heat island"
+        ],
+        "type": "book-chapter",
+        "container-title": [
+          "Global Urban Heat Island Mitigation"
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2022
+            ]
+          ]
+        },
+        "publisher": "Elsevier"
+      },
+      {
+        "DOI": "10.1007/978-981-96-3541-2_2",
+        "title": [
+          "Urban Heat Island Spatial Pattern and Urban Form Features of Different Heat Island Intensity Zones"
+        ],
+        "type": "book-chapter",
+        "container-title": [
+          "Urban Sustainability",
+          "Urban Form and Urban Heat Island"
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2025
+            ]
+          ]
+        },
+        "publisher": "Springer Nature Singapore"
+      }
+    ]
+  }
+}

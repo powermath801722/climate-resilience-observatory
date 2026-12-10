@@ -1,0 +1,1609 @@
+[
+ {
+  "id": "hersbach2020-era5",
+  "type": "article-journal",
+  "title": "The ERA5 global reanalysis",
+  "author": [
+   {
+    "family": "Hersbach",
+    "given": "Hans"
+   },
+   {
+    "family": "Bell",
+    "given": "Bill"
+   },
+   {
+    "family": "Berrisford",
+    "given": "Paul"
+   },
+   {
+    "family": "Hirahara",
+    "given": "Shoji"
+   },
+   {
+    "family": "Horányi",
+    "given": "András"
+   },
+   {
+    "family": "Muñoz‐Sabater",
+    "given": "Joaquín"
+   },
+   {
+    "family": "Nicolas",
+    "given": "Julien"
+   },
+   {
+    "family": "Peubey",
+    "given": "Carole"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "Quarterly Journal of the Royal Meteorological Society",
+  "DOI": "10.1002/qj.3803",
+  "URL": "https://doi.org/10.1002/qj.3803",
+  "x-verified": "crossref",
+  "x-study-design": "dataset description and evaluation (reanalysis)",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "global",
+  "x-findings": "ERA5 (ECMWF/C3S) reanalysis: hourly output, ~31 km horizontal resolution, ensemble-based uncertainty estimate; improved fit to radiosonde temperature/wind/humidity in the troposphere vs ERA-Interim; low-frequency variability well represented.",
+  "x-limitations": "Grid-cell averages (~31 km) cannot resolve urban heat islands or sea-breeze-scale gradients; quality varies with the observing system over time; evaluation in paper is largely global/upper-air.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "munozsabater2021-era5land",
+  "type": "article-journal",
+  "title": "ERA5-Land: a state-of-the-art global reanalysis dataset for land applications",
+  "author": [
+   {
+    "family": "Muñoz-Sabater",
+    "given": "Joaquín"
+   },
+   {
+    "family": "Dutra",
+    "given": "Emanuel"
+   },
+   {
+    "family": "Agustí-Panareda",
+    "given": "Anna"
+   },
+   {
+    "family": "Albergel",
+    "given": "Clément"
+   },
+   {
+    "family": "Arduini",
+    "given": "Gabriele"
+   },
+   {
+    "family": "Balsamo",
+    "given": "Gianpaolo"
+   },
+   {
+    "family": "Boussetta",
+    "given": "Souhail"
+   },
+   {
+    "family": "Choulga",
+    "given": "Margarita"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "Earth System Science Data",
+  "DOI": "10.5194/essd-13-4349-2021",
+  "URL": "https://doi.org/10.5194/essd-13-4349-2021",
+  "x-verified": "crossref",
+  "x-study-design": "dataset description (land reanalysis rerun)",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "global land",
+  "x-findings": "ERA5-Land reruns the ECMWF land surface model at higher resolution driven by downscaled ERA5 forcing with elevation correction of near-surface thermodynamic state; intended for land applications and trend/anomaly analysis.",
+  "x-limitations": "Still a model product driven by ERA5 atmosphere; no urban physics; coastal grid cells mix land and sea.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "eyring2016-cmip6-design",
+  "type": "article-journal",
+  "title": "Overview of the Coupled Model Intercomparison Project Phase 6 (CMIP6) experimental design and organization",
+  "author": [
+   {
+    "family": "Eyring",
+    "given": "Veronika"
+   },
+   {
+    "family": "Bony",
+    "given": "Sandrine"
+   },
+   {
+    "family": "Meehl",
+    "given": "Gerald A."
+   },
+   {
+    "family": "Senior",
+    "given": "Catherine A."
+   },
+   {
+    "family": "Stevens",
+    "given": "Bjorn"
+   },
+   {
+    "family": "Stouffer",
+    "given": "Ronald J."
+   },
+   {
+    "family": "Taylor",
+    "given": "Karl E."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "container-title": "Geoscientific Model Development",
+  "DOI": "10.5194/gmd-9-1937-2016",
+  "URL": "https://doi.org/10.5194/gmd-9-1937-2016",
+  "x-verified": "crossref",
+  "x-study-design": "experimental design paper",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "global",
+  "x-findings": "Describes the CMIP6 structure: DECK and historical simulations (1850-near present), common standards and infrastructure, and CMIP-Endorsed MIPs.",
+  "x-limitations": "Design document; no results on regional heat.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "oneill2016-scenariomip",
+  "type": "article-journal",
+  "title": "The Scenario Model Intercomparison Project (ScenarioMIP) for CMIP6",
+  "author": [
+   {
+    "family": "O'Neill",
+    "given": "Brian C."
+   },
+   {
+    "family": "Tebaldi",
+    "given": "Claudia"
+   },
+   {
+    "family": "van Vuuren",
+    "given": "Detlef P."
+   },
+   {
+    "family": "Eyring",
+    "given": "Veronika"
+   },
+   {
+    "family": "Friedlingstein",
+    "given": "Pierre"
+   },
+   {
+    "family": "Hurtt",
+    "given": "George"
+   },
+   {
+    "family": "Knutti",
+    "given": "Reto"
+   },
+   {
+    "family": "Kriegler",
+    "given": "Elmar"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "container-title": "Geoscientific Model Development",
+  "DOI": "10.5194/gmd-9-3461-2016",
+  "URL": "https://doi.org/10.5194/gmd-9-3461-2016",
+  "x-verified": "crossref",
+  "x-study-design": "experimental design paper",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "global",
+  "x-findings": "ScenarioMIP is the primary CMIP6 activity providing multi-model projections under alternative future emissions and land-use scenarios produced with integrated assessment models.",
+  "x-limitations": "Design document.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "riahi2017-ssps",
+  "type": "article-journal",
+  "title": "The Shared Socioeconomic Pathways and their energy, land use, and greenhouse gas emissions implications: An overview",
+  "author": [
+   {
+    "family": "Riahi",
+    "given": "Keywan"
+   },
+   {
+    "family": "van Vuuren",
+    "given": "Detlef P."
+   },
+   {
+    "family": "Kriegler",
+    "given": "Elmar"
+   },
+   {
+    "family": "Edmonds",
+    "given": "Jae"
+   },
+   {
+    "family": "O’Neill",
+    "given": "Brian C."
+   },
+   {
+    "family": "Fujimori",
+    "given": "Shinichiro"
+   },
+   {
+    "family": "Bauer",
+    "given": "Nico"
+   },
+   {
+    "family": "Calvin",
+    "given": "Katherine"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "container-title": "Global Environmental Change",
+  "DOI": "10.1016/j.gloenvcha.2016.05.009",
+  "URL": "https://doi.org/10.1016/j.gloenvcha.2016.05.009",
+  "x-verified": "crossref",
+  "x-study-design": "scenario framework overview (integrated assessment models)",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "global",
+  "x-findings": "The SSPs are five socio-economic narratives (sustainable development, regional rivalry, inequality, fossil-fuelled development, middle-of-the-road) with multi-model energy, land-use and emissions trajectories.",
+  "x-limitations": "Scenarios are not forecasts and carry no probabilities; likelihood of high-emission baselines is debated.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "haarsma2016-highresmip",
+  "type": "article-journal",
+  "title": "High Resolution Model Intercomparison Project (HighResMIP v1.0) for CMIP6",
+  "author": [
+   {
+    "family": "Haarsma",
+    "given": "Reindert J."
+   },
+   {
+    "family": "Roberts",
+    "given": "Malcolm J."
+   },
+   {
+    "family": "Vidale",
+    "given": "Pier Luigi"
+   },
+   {
+    "family": "Senior",
+    "given": "Catherine A."
+   },
+   {
+    "family": "Bellucci",
+    "given": "Alessio"
+   },
+   {
+    "family": "Bao",
+    "given": "Qing"
+   },
+   {
+    "family": "Chang",
+    "given": "Ping"
+   },
+   {
+    "family": "Corti",
+    "given": "Susanna"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "container-title": "Geoscientific Model Development",
+  "DOI": "10.5194/gmd-9-4185-2016",
+  "URL": "https://doi.org/10.5194/gmd-9-4185-2016",
+  "x-verified": "crossref",
+  "x-study-design": "experimental design paper",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "global",
+  "x-findings": "HighResMIP coordinates high-resolution (>=50 km atmosphere, 0.25 deg ocean) global simulations within CMIP6 to assess the robustness of climate response to resolution.",
+  "x-limitations": "Few models/members; high-resolution global runs still far coarser than urban scale.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "hausfather2022-hot-models",
+  "type": "article-journal",
+  "title": "Climate simulations: recognize the ‘hot model’ problem",
+  "author": [
+   {
+    "family": "Hausfather",
+    "given": "Zeke"
+   },
+   {
+    "family": "Marvel",
+    "given": "Kate"
+   },
+   {
+    "family": "Schmidt",
+    "given": "Gavin A."
+   },
+   {
+    "family": "Nielsen-Gammon",
+    "given": "John W."
+   },
+   {
+    "family": "Zelinka",
+    "given": "Mark"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "container-title": "Nature",
+  "DOI": "10.1038/d41586-022-01192-2",
+  "URL": "https://doi.org/10.1038/d41586-022-01192-2",
+  "x-verified": "crossref",
+  "x-study-design": "commentary",
+  "x-evidence-class": "commentary",
+  "x-geography": "global",
+  "x-findings": "Findings not reviewed: no abstract available via OpenAlex/Crossref/Europe PMC and publisher page not reachable from this environment; cited only for its existence/title. Title indicates the argument that some CMIP6 models run 'hot' (high climate sensitivity) and that this must be recognised when using projections.",
+  "x-limitations": "Commentary; findings not read in full.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "hawkins2009-uncertainty",
+  "type": "article-journal",
+  "title": "The Potential to Narrow Uncertainty in Regional Climate Predictions",
+  "author": [
+   {
+    "family": "Hawkins",
+    "given": "Ed"
+   },
+   {
+    "family": "Sutton",
+    "given": "Rowan"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2009
+    ]
+   ]
+  },
+  "container-title": "Bulletin of the American Meteorological Society",
+  "DOI": "10.1175/2009bams2607.1",
+  "URL": "https://doi.org/10.1175/2009bams2607.1",
+  "x-verified": "crossref",
+  "x-study-design": "multi-model uncertainty partitioning",
+  "x-evidence-class": "primary",
+  "x-geography": "global and regional",
+  "x-findings": "Separates projection uncertainty into internal variability, model uncertainty and scenario uncertainty; for decadal regional surface air temperature, uncertainty over the next few decades is dominated by model uncertainty and internal variability, with model uncertainty more important than internal variability.",
+  "x-limitations": "CMIP3-era models; partition depends on region, variable and lead time.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "deser2010-internal-variability",
+  "type": "article-journal",
+  "title": "Uncertainty in climate change projections: the role of internal variability",
+  "author": [
+   {
+    "family": "Deser",
+    "given": "Clara"
+   },
+   {
+    "family": "Phillips",
+    "given": "Adam"
+   },
+   {
+    "family": "Bourdette",
+    "given": "Vincent"
+   },
+   {
+    "family": "Teng",
+    "given": "Haiyan"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "container-title": "Climate Dynamics",
+  "DOI": "10.1007/s00382-010-0977-x",
+  "URL": "https://doi.org/10.1007/s00382-010-0977-x",
+  "x-verified": "crossref",
+  "x-study-design": "40-member initial-condition ensemble (CCSM3)",
+  "x-evidence-class": "primary",
+  "x-geography": "global",
+  "x-findings": "Internal variability is a major source of uncertainty in projected climate change, dominant at middle/high latitudes via annular modes; coupled ocean-atmosphere variability dominates in the tropics.",
+  "x-limitations": "Single model; SRES A1B forcing; 2000-2060.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "thrasher2022-nex-gddp-cmip6",
+  "type": "article-journal",
+  "title": "NASA Global Daily Downscaled Projections, CMIP6",
+  "author": [
+   {
+    "family": "Thrasher",
+    "given": "Bridget"
+   },
+   {
+    "family": "Wang",
+    "given": "Weile"
+   },
+   {
+    "family": "Michaelis",
+    "given": "Andrew"
+   },
+   {
+    "family": "Melton",
+    "given": "Forrest"
+   },
+   {
+    "family": "Lee",
+    "given": "Tsengdar"
+   },
+   {
+    "family": "Nemani",
+    "given": "Ramakrishna"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "container-title": "Scientific Data",
+  "DOI": "10.1038/s41597-022-01393-4",
+  "URL": "https://doi.org/10.1038/s41597-022-01393-4",
+  "x-verified": "crossref",
+  "x-study-design": "dataset description (statistical downscaling, daily BCSD)",
+  "x-evidence-class": "dataset",
+  "x-geography": "global (0.25 deg)",
+  "x-findings": "NEX-GDDP-CMIP6 provides daily bias-corrected, spatially disaggregated projections 1950-2100 at 0.25 deg for 35 CMIP6 models, historical plus SSP1-2.6, 2-4.5, 3-7.0, 5-8.5, eight variables.",
+  "x-limitations": "Statistical downscaling inherits GCM circulation errors, assumes stationary bias relationships, and at 0.25 deg does not resolve urban heat.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "stott2004-european-heatwave-2003",
+  "type": "article-journal",
+  "title": "Human contribution to the European heatwave of 2003",
+  "author": [
+   {
+    "family": "Stott",
+    "given": "Peter A."
+   },
+   {
+    "family": "Stone",
+    "given": "D. A."
+   },
+   {
+    "family": "Allen",
+    "given": "M. R."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2004
+    ]
+   ]
+  },
+  "container-title": "Nature",
+  "DOI": "10.1038/nature03089",
+  "URL": "https://doi.org/10.1038/nature03089",
+  "x-verified": "crossref",
+  "x-study-design": "probabilistic event attribution (detection/attribution with climate model)",
+  "x-evidence-class": "primary",
+  "x-geography": "Europe",
+  "x-findings": "Very likely (>90% confidence) that human influence at least doubled the risk of a European summer exceeding the 2003 mean-temperature threshold; framed as change in risk rather than deterministic causation.",
+  "x-limitations": "Single model and large-region seasonal mean; erratum published 2005 (10.1038/nature04099) noted by Crossref.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "philip2020-attribution-protocol",
+  "type": "article-journal",
+  "title": "A protocol for probabilistic extreme event attribution analyses",
+  "author": [
+   {
+    "family": "Philip",
+    "given": "Sjoukje"
+   },
+   {
+    "family": "Kew",
+    "given": "Sarah"
+   },
+   {
+    "family": "van Oldenborgh",
+    "given": "Geert Jan"
+   },
+   {
+    "family": "Otto",
+    "given": "Friederike"
+   },
+   {
+    "family": "Vautard",
+    "given": "Robert"
+   },
+   {
+    "family": "van der Wiel",
+    "given": "Karin"
+   },
+   {
+    "family": "King",
+    "given": "Andrew"
+   },
+   {
+    "family": "Lott",
+    "given": "Fraser"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "Advances in Statistical Climatology, Meteorology and Oceanography",
+  "DOI": "10.5194/ascmo-6-177-2020",
+  "URL": "https://doi.org/10.5194/ascmo-6-177-2020",
+  "x-verified": "crossref",
+  "x-study-design": "methods protocol (World Weather Attribution)",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "global",
+  "x-findings": "Documents the WWA protocol: event choice and definition, observational analysis, model evaluation, multi-model multi-method attribution, hazard synthesis, vulnerability and exposure analysis, communication.",
+  "x-limitations": "Results depend on event definition and on models passing evaluation; rapid studies are not always peer-reviewed at release.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "vanoldenborgh2021-attribution-pitfalls",
+  "type": "article-journal",
+  "title": "Pathways and pitfalls in extreme event attribution",
+  "author": [
+   {
+    "family": "van Oldenborgh",
+    "given": "Geert Jan"
+   },
+   {
+    "family": "van der Wiel",
+    "given": "Karin"
+   },
+   {
+    "family": "Kew",
+    "given": "Sarah"
+   },
+   {
+    "family": "Philip",
+    "given": "Sjoukje"
+   },
+   {
+    "family": "Otto",
+    "given": "Friederike"
+   },
+   {
+    "family": "Vautard",
+    "given": "Robert"
+   },
+   {
+    "family": "King",
+    "given": "Andrew"
+   },
+   {
+    "family": "Lott",
+    "given": "Fraser"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "Climatic Change",
+  "DOI": "10.1007/s10584-021-03071-7",
+  "URL": "https://doi.org/10.1007/s10584-021-03071-7",
+  "x-verified": "crossref",
+  "x-study-design": "lessons-learned methods paper",
+  "x-evidence-class": "commentary",
+  "x-geography": "global",
+  "x-findings": "Lessons from about two dozen WWA rapid attribution studies on event definition, observations, model evaluation and synthesis.",
+  "x-limitations": "Practitioner perspective from one group.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "otto2023-attribution-review",
+  "type": "article-journal",
+  "title": "Attribution of Extreme Events to Climate Change",
+  "author": [
+   {
+    "family": "Otto",
+    "given": "Friederike E.L."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "Annual Review of Environment and Resources",
+  "DOI": "10.1146/annurev-environ-112621-083538",
+  "URL": "https://doi.org/10.1146/annurev-environ-112621-083538",
+  "x-verified": "crossref",
+  "x-study-design": "narrative review",
+  "x-evidence-class": "systematic-review",
+  "x-geography": "global",
+  "x-findings": "Attribution studies became a line of evidence in IPCC AR6; differences between attribution methods are smaller than academic discourse suggests; open questions include formally combining conditional and probabilistic approaches and when new studies are needed.",
+  "x-limitations": "Narrative (not systematic) review; evidence-class label is approximate.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "ipcc2023-ar6-wg1",
+  "type": "report",
+  "title": "Climate Change 2021 – The Physical Science Basis",
+  "institution": "Intergovernmental Panel on Climate Change (IPCC)",
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "Cambridge University Press eBooks",
+  "DOI": "10.1017/9781009157896",
+  "URL": "https://doi.org/10.1017/9781009157896",
+  "x-verified": "crossref",
+  "x-study-design": "assessment report",
+  "x-evidence-class": "assessment",
+  "x-geography": "global and regional",
+  "x-findings": "IPCC AR6 WG1 assesses observations, drivers, human influence on climate in all regions, future change including extremes, and regional climate information.",
+  "x-limitations": "Literature cut-off ~2021; regional detail for South Florida limited; only the abstract was read here.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "ipcc2023-ar6-wg1-spm",
+  "type": "report",
+  "title": "Summary for Policymakers",
+  "institution": "Intergovernmental Panel on Climate Change (IPCC)",
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "Climate Change 2021 – The Physical Science Basis",
+  "DOI": "10.1017/9781009157896.001",
+  "URL": "https://doi.org/10.1017/9781009157896.001",
+  "x-verified": "crossref",
+  "x-study-design": "assessment summary",
+  "x-evidence-class": "assessment",
+  "x-geography": "global",
+  "x-findings": "Global surface temperature 2011-2020 was 1.09 [0.95-1.20] C above 1850-1900, with larger increases over land (1.59 C) than ocean (0.88 C); likely human-caused warming 1850-1900 to 2010-2019 of 0.8-1.3 C (best estimate 1.07 C).",
+  "x-limitations": "Only section A.1 text was available via OpenAlex; heat-extreme statements (section A.3) were not re-read here.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "ipcc2023-ar6-wg1-ch11",
+  "type": "report",
+  "title": "Weather and Climate Extreme Events in a Changing Climate",
+  "institution": "Intergovernmental Panel on Climate Change (IPCC)",
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "Climate Change 2021 – The Physical Science Basis",
+  "DOI": "10.1017/9781009157896.013",
+  "URL": "https://doi.org/10.1017/9781009157896.013",
+  "x-verified": "crossref",
+  "x-study-design": "assessment chapter",
+  "x-evidence-class": "assessment",
+  "x-geography": "global land regions",
+  "x-findings": "Chapter 11 assesses observed changes, attribution and projections of weather and climate extremes, including temperature extremes, presented at global warming levels (1.5-4 C).",
+  "x-limitations": "Only chapter abstract read; specific confidence statements not re-read here.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "ipcc2023-ar6-wg1-ch4",
+  "type": "report",
+  "title": "Future Global Climate: Scenario-based Projections and Near-term Information",
+  "institution": "Intergovernmental Panel on Climate Change (IPCC)",
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "Climate Change 2021 – The Physical Science Basis",
+  "DOI": "10.1017/9781009157896.006",
+  "URL": "https://doi.org/10.1017/9781009157896.006",
+  "x-verified": "crossref",
+  "x-study-design": "assessment chapter",
+  "x-evidence-class": "assessment",
+  "x-geography": "global",
+  "x-findings": "Chapter 4 assesses scenario-based future global climate for near term (2021-2040), mid-term (2041-2060) and long term (2081-2100), relative to 1995-2014 and 1850-1900.",
+  "x-limitations": "Only chapter abstract read.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "perkinskirkpatrick2020-heatwave-trends",
+  "type": "article-journal",
+  "title": "Increasing trends in regional heatwaves",
+  "author": [
+   {
+    "family": "Perkins-Kirkpatrick",
+    "given": "S. E."
+   },
+   {
+    "family": "Lewis",
+    "given": "S. C."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "Nature Communications",
+  "DOI": "10.1038/s41467-020-16970-7",
+  "URL": "https://doi.org/10.1038/s41467-020-16970-7",
+  "x-verified": "crossref",
+  "x-study-design": "observational trend analysis (Berkeley Earth gridded data)",
+  "x-evidence-class": "primary",
+  "x-geography": "global, regional",
+  "x-findings": "Heatwave frequency shows the most rapid and significant change in almost all regions; cumulative heat increased almost everywhere since the 1950s; trends in frequency, duration and cumulative heat have accelerated; regional trends should be assessed over multiple decades because of variability.",
+  "x-limitations": "Gridded station product; coarse resolution; regional aggregation hides local (urban/coastal) detail.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "barriopedro2023-heatwaves-review",
+  "type": "article-journal",
+  "title": "Heat Waves: Physical Understanding and Scientific Challenges",
+  "author": [
+   {
+    "family": "Barriopedro",
+    "given": "D."
+   },
+   {
+    "family": "García‐Herrera",
+    "given": "R."
+   },
+   {
+    "family": "Ordóñez",
+    "given": "C."
+   },
+   {
+    "family": "Miralles",
+    "given": "D. G."
+   },
+   {
+    "family": "Salcedo‐Sanz",
+    "given": "S."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "Reviews of Geophysics",
+  "DOI": "10.1029/2022rg000780",
+  "URL": "https://doi.org/10.1029/2022rg000780",
+  "x-verified": "crossref",
+  "x-study-design": "narrative review",
+  "x-evidence-class": "systematic-review",
+  "x-geography": "global",
+  "x-findings": "Observed increases in heat-wave frequency, intensity and duration are projected to continue; physical drivers (especially dynamical aspects, regional forcings and feedbacks) are not well understood.",
+  "x-limitations": "Narrative review; evidence-class label approximate.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "hoffman2023-nca5-southeast",
+  "type": "report",
+  "title": "Chapter 22 : Southeast. Fifth National Climate Assessment",
+  "author": [
+   {
+    "family": "Hoffman",
+    "given": "Jeremy S."
+   },
+   {
+    "family": "McNulty",
+    "given": "Steven G."
+   },
+   {
+    "family": "Brown",
+    "given": "Claudia"
+   },
+   {
+    "family": "Dello",
+    "given": "Kathie D."
+   },
+   {
+    "family": "Knox",
+    "given": "Pamela N."
+   },
+   {
+    "family": "Lascurain",
+    "given": "Aranzazu"
+   },
+   {
+    "family": "Mickalonis",
+    "given": "Carl"
+   },
+   {
+    "family": "Mitchum",
+    "given": "Gary T."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "DOI": "10.7930/nca5.2023.ch22",
+  "URL": "https://doi.org/10.7930/nca5.2023.ch22",
+  "x-verified": "crossref",
+  "x-study-design": "national assessment chapter",
+  "x-evidence-class": "assessment",
+  "x-geography": "Southeast USA",
+  "x-findings": "Findings not reviewed: no abstract available via OpenAlex/Crossref/Europe PMC and publisher page not reachable from this environment; cited only for its existence/title.",
+  "x-limitations": "Not read in this session (globalchange.gov blocked); do not cite for specific numbers until read.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "arguez2011-wmo-normals",
+  "type": "article-journal",
+  "title": "The Definition of the Standard WMO Climate Normal: The Key to Deriving Alternative Climate Normals",
+  "author": [
+   {
+    "family": "Arguez",
+    "given": "Anthony"
+   },
+   {
+    "family": "Vose",
+    "given": "Russell S."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2011
+    ]
+   ]
+  },
+  "container-title": "Bulletin of the American Meteorological Society",
+  "DOI": "10.1175/2010bams2955.1",
+  "URL": "https://doi.org/10.1175/2010bams2955.1",
+  "x-verified": "crossref",
+  "x-study-design": "methods article on climate normals",
+  "x-evidence-class": "technical-doc",
+  "x-geography": "USA/global",
+  "x-findings": "Findings not reviewed: no abstract available via OpenAlex/Crossref/Europe PMC and publisher page not reachable from this environment; cited only for its existence/title. Title indicates discussion of the WMO standard 30-year normal and alternative normals.",
+  "x-limitations": "Not read.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "cloutierbisbee2019-florida-heatwaves",
+  "type": "article-journal",
+  "title": "Heat Waves in Florida: Climatology, Trends, and Related Precipitation Events",
+  "author": [
+   {
+    "family": "Cloutier-Bisbee",
+    "given": "Shealynn R."
+   },
+   {
+    "family": "Raghavendra",
+    "given": "Ajay"
+   },
+   {
+    "family": "Milrad",
+    "given": "Shawn M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": "Journal of Applied Meteorology and Climatology",
+  "DOI": "10.1175/jamc-d-18-0165.1",
+  "URL": "https://doi.org/10.1175/jamc-d-18-0165.1",
+  "x-verified": "crossref",
+  "x-study-design": "observational climatology and trend analysis, 7 airports 1950-2016",
+  "x-evidence-class": "primary",
+  "x-geography": "Florida, USA",
+  "x-findings": "Heat waves (95th-percentile Tmax/Tmin/Tmean) show significant increases in frequency and duration at most stations, especially for mean and minimum temperature events; increases most prominent at Tallahassee, Tampa, Miami and Key West; central/southern Florida heat waves associated with continental ridge plus westward extension of the Bermuda-Azores high.",
+  "x-limitations": "Airport stations only; percentile thresholds from station climatology; no formal attribution.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "powell2015-southeast-extremes",
+  "type": "article-journal",
+  "title": "Trends in Daily Temperature and Precipitation Extremes for the Southeastern United States: 1948–2012",
+  "author": [
+   {
+    "family": "Powell",
+    "given": "Emily J."
+   },
+   {
+    "family": "Keim",
+    "given": "Barry D."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "container-title": "Journal of Climate",
+  "DOI": "10.1175/jcli-d-14-00410.1",
+  "URL": "https://doi.org/10.1175/jcli-d-14-00410.1",
+  "x-verified": "crossref",
+  "x-study-design": "observational trend analysis of 27 ETCCDI-style indices, 1948-2012",
+  "x-evidence-class": "primary",
+  "x-geography": "Southeastern USA",
+  "x-findings": "Region-wide warming in extreme minimum temperatures and cooling in extreme maximum temperatures; narrowing diurnal temperature range; Tmin warming most pronounced in summer.",
+  "x-limitations": "Ends 2012; station network; urbanization and land-use effects not separated.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "misra2012-southeast-trends",
+  "type": "article-journal",
+  "title": "Reconciling the Spatial Distribution of the Surface Temperature Trends in the Southeastern United States",
+  "author": [
+   {
+    "family": "Misra",
+    "given": "V."
+   },
+   {
+    "family": "Michael",
+    "given": "J.-P."
+   },
+   {
+    "family": "Boyles",
+    "given": "R."
+   },
+   {
+    "family": "Chassignet",
+    "given": "E. P."
+   },
+   {
+    "family": "Griffin",
+    "given": "M."
+   },
+   {
+    "family": "O’Brien",
+    "given": "J. J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "container-title": "Journal of Climate",
+  "DOI": "10.1175/jcli-d-11-00170.1",
+  "URL": "https://doi.org/10.1175/jcli-d-11-00170.1",
+  "x-verified": "crossref",
+  "x-study-design": "observational station trend analysis by land-use class",
+  "x-evidence-class": "primary",
+  "x-geography": "Southeastern USA incl. Florida",
+  "x-findings": "Tmin warming trends stronger at urban (~7 F/century) than rural (~5.5 F/century) stations; irrigation associated with weaker Tmax warming (or cooling) and stronger Tmin warming, especially in summer.",
+  "x-limitations": "Station classification and homogenisation issues; association not attribution.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "meehl2012-warming-hole",
+  "type": "article-journal",
+  "title": "Mechanisms Contributing to the Warming Hole and the Consequent U.S. East–West Differential of Heat Extremes",
+  "author": [
+   {
+    "family": "Meehl",
+    "given": "Gerald A."
+   },
+   {
+    "family": "Arblaster",
+    "given": "Julie M."
+   },
+   {
+    "family": "Branstator",
+    "given": "Grant"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "container-title": "Journal of Climate",
+  "DOI": "10.1175/jcli-d-11-00655.1",
+  "URL": "https://doi.org/10.1175/jcli-d-11-00655.1",
+  "x-verified": "crossref",
+  "x-study-design": "observations plus climate-model ensembles",
+  "x-evidence-class": "primary",
+  "x-geography": "USA",
+  "x-findings": "Late-20th-century 'warming hole' (slight cooling of annual mean temperature in the southeastern USA) shaped the east-west pattern of record highs/lows; in CCSM3 it arises mostly from internal decadal variability linked to the tropical Pacific.",
+  "x-limitations": "Model-dependent explanation; other papers attribute the warming hole partly to aerosols or land use.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "thomas2020-day-night-heatwaves",
+  "type": "article-journal",
+  "title": "Mechanisms Associated with Daytime and Nighttime Heat Waves over the Contiguous United States",
+  "author": [
+   {
+    "family": "Thomas",
+    "given": "Natalie P."
+   },
+   {
+    "family": "Bosilovich",
+    "given": "Michael G."
+   },
+   {
+    "family": "Marquardt Collow",
+    "given": "Allison B."
+   },
+   {
+    "family": "Koster",
+    "given": "Randal D."
+   },
+   {
+    "family": "Schubert",
+    "given": "Siegfried D."
+   },
+   {
+    "family": "Dezfuli",
+    "given": "Amin"
+   },
+   {
+    "family": "Mahanama",
+    "given": "Sarith P."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "Journal of Applied Meteorology and Climatology",
+  "DOI": "10.1175/jamc-d-20-0053.1",
+  "URL": "https://doi.org/10.1175/jamc-d-20-0053.1",
+  "x-verified": "crossref",
+  "x-study-design": "reanalysis-based composite analysis (MERRA-2), 1980-2018",
+  "x-evidence-class": "primary",
+  "x-geography": "contiguous USA",
+  "x-findings": "Increase in heat-wave days per summer was generally stronger for night-time than daytime heat waves; night-time heat waves typically associated with increased clouds, humidity and/or low-level warm advection, daytime ones with dry conditions and sensible heating.",
+  "x-limitations": "Reanalysis (MERRA-2) not station data; definitions of heat waves vary; regional mechanisms differ.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "mistry2022-station-vs-reanalysis",
+  "type": "article-journal",
+  "title": "Comparison of weather station and climate reanalysis data for modelling temperature-related mortality",
+  "author": [
+   {
+    "family": "Mistry",
+    "given": "Malcolm N."
+   },
+   {
+    "family": "Schneider",
+    "given": "Rochelle"
+   },
+   {
+    "family": "Masselot",
+    "given": "Pierre"
+   },
+   {
+    "family": "Royé",
+    "given": "Dominic"
+   },
+   {
+    "family": "Armstrong",
+    "given": "Ben"
+   },
+   {
+    "family": "Kyselý",
+    "given": "Jan"
+   },
+   {
+    "family": "Orru",
+    "given": "Hans"
+   },
+   {
+    "family": "Sera",
+    "given": "Francesco"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "container-title": "Scientific Reports",
+  "DOI": "10.1038/s41598-022-09049-4",
+  "URL": "https://doi.org/10.1038/s41598-022-09049-4",
+  "x-verified": "crossref",
+  "x-study-design": "multi-country comparison of temperature-mortality models using station vs reanalysis exposures",
+  "x-evidence-class": "primary",
+  "x-geography": "multi-country",
+  "x-findings": "ERA5-family reanalysis temperatures generally compare well with stations and give similar temperature-mortality risk estimates, but with indications of lower performance in tropical regions and likely underestimation of heat-related excess mortality.",
+  "x-limitations": "Correction published 2022 (10.1038/s41598-022-11769-6) per Crossref; city-level analysis; tropical sample small.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "clement2023-miami-hyperlocal",
+  "type": "article-journal",
+  "title": "Hyperlocal Observations Reveal Persistent Extreme Urban Heat in Southeast Florida",
+  "author": [
+   {
+    "family": "Clement",
+    "given": "Amy"
+   },
+   {
+    "family": "Troxler",
+    "given": "Tiffany"
+   },
+   {
+    "family": "Keefe",
+    "given": "Oaklin"
+   },
+   {
+    "family": "Arcodia",
+    "given": "Marybeth"
+   },
+   {
+    "family": "Cruz",
+    "given": "Mayra"
+   },
+   {
+    "family": "Hernandez",
+    "given": "Alyssa"
+   },
+   {
+    "family": "Moanga",
+    "given": "Diana"
+   },
+   {
+    "family": "Adefris",
+    "given": "Zelalem"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "Journal of Applied Meteorology and Climatology",
+  "DOI": "10.1175/jamc-d-22-0165.1",
+  "URL": "https://doi.org/10.1175/jamc-d-22-0165.1",
+  "x-verified": "crossref",
+  "x-study-design": "observational; low-cost sensor network vs NWS airport station, 2018-2021",
+  "x-evidence-class": "primary",
+  "x-geography": "Miami-Dade County, Florida, USA",
+  "x-findings": "Max temperatures at county sensor sites averaged 6 F (3.3 C) higher and max heat index 11 F (6.1 C) higher than at the Miami International Airport NWS station; many sites frequently exceeded the local heat-advisory heat-index threshold while few advisories were issued.",
+  "x-limitations": "Low-cost sensors (siting, radiation shielding and calibration uncertainty); non-random site selection; short record; airport station is not designed to represent residential exposure.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "vautard2023-europe-heat-faster",
+  "type": "article-journal",
+  "title": "Heat extremes in Western Europe increasing faster than simulated due to atmospheric circulation trends",
+  "author": [
+   {
+    "family": "Vautard",
+    "given": "Robert"
+   },
+   {
+    "family": "Cattiaux",
+    "given": "Julien"
+   },
+   {
+    "family": "Happé",
+    "given": "Tamara"
+   },
+   {
+    "family": "Singh",
+    "given": "Jitendra"
+   },
+   {
+    "family": "Bonnet",
+    "given": "Rémy"
+   },
+   {
+    "family": "Cassou",
+    "given": "Christophe"
+   },
+   {
+    "family": "Coumou",
+    "given": "Dim"
+   },
+   {
+    "family": "D’Andrea",
+    "given": "Fabio"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "Nature Communications",
+  "DOI": "10.1038/s41467-023-42143-3",
+  "URL": "https://doi.org/10.1038/s41467-023-42143-3",
+  "x-verified": "crossref",
+  "x-study-design": "observations vs 170 simulations from 32 models",
+  "x-evidence-class": "primary",
+  "x-geography": "Western Europe",
+  "x-findings": "Western European heat extremes increased faster than simulated; ~0.8 C of the 3.4 C per degree global warming trend is circulation-induced and no simulation reproduces a circulation-induced trend as large as observed; caution needed when using projections of heat extremes.",
+  "x-limitations": "Western Europe only; illustrates that models can underestimate regional heat trends, not a finding for Florida.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "brunner2024-extremes-pitfalls",
+  "type": "article-journal",
+  "title": "Pitfalls in diagnosing temperature extremes",
+  "author": [
+   {
+    "family": "Brunner",
+    "given": "Lukas"
+   },
+   {
+    "family": "Voigt",
+    "given": "Aiko"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "Nature Communications",
+  "DOI": "10.1038/s41467-024-46349-x",
+  "URL": "https://doi.org/10.1038/s41467-024-46349-x",
+  "x-verified": "crossref",
+  "x-study-design": "methods analysis of percentile-threshold definitions",
+  "x-evidence-class": "primary",
+  "x-geography": "global",
+  "x-findings": "Running seasonal windows used to compute percentile thresholds introduce a time-, region- and dataset-dependent bias that underestimates extreme frequency and can overestimate future heatwave changes by up to 30% in some regions; a simple correction is proposed.",
+  "x-limitations": "Applies to percentile-based definitions; absolute thresholds (e.g. 80 F nights) are not affected in the same way.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "mcallister2022-florida-summer-heat-stress",
+  "type": "article-journal",
+  "title": "The Heat Is On: Observations and Trends of Heat Stress Metrics during Florida Summers",
+  "author": [
+   {
+    "family": "McAllister",
+    "given": "Caitlyn"
+   },
+   {
+    "family": "Stephens",
+    "given": "Aaron"
+   },
+   {
+    "family": "Milrad",
+    "given": "Shawn M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "container-title": "Journal of Applied Meteorology and Climatology",
+  "DOI": "10.1175/jamc-d-21-0113.1",
+  "URL": "https://doi.org/10.1175/jamc-d-21-0113.1",
+  "x-verified": "crossref",
+  "x-study-design": "observational trend analysis; 8 Florida stations, summers 1950-2020; heat index and WBGT",
+  "x-evidence-class": "primary",
+  "x-geography": "Florida, USA (8 cities incl. Miami, Key West)",
+  "x-findings": "Increases in summer daily max/mean/min heat index and WBGT at most stations; daily minimum HI and WBGT increased significantly at all eight stations (night-time heat stress); largest increases at coastal central/southern Florida stations; 'danger' HI and high WBGT days now exceed 20% of summer days at coastal Peninsula/Keys sites, especially since 2000; no conclusive relationship with urbanization change.",
+  "x-limitations": "Airport station records (station moves/instrument changes possible); WBGT estimated from standard meteorological variables, not measured; trend attribution not performed.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "ennis2024-florida-autumn-heat-stress",
+  "type": "article-journal",
+  "title": "Man, it's a hot one: Trends and extremes in Florida autumn heat stress",
+  "author": [
+   {
+    "family": "Ennis",
+    "given": "Kelsey E."
+   },
+   {
+    "family": "Milrad",
+    "given": "Shawn M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "International Journal of Climatology",
+  "DOI": "10.1002/joc.8415",
+  "URL": "https://doi.org/10.1002/joc.8415",
+  "x-verified": "crossref",
+  "x-study-design": "observational trend analysis; WBGT at 8 Florida cities, autumn 1950s-2022",
+  "x-evidence-class": "primary",
+  "x-geography": "Florida, USA",
+  "x-findings": "Average autumn heat stress (WBGT) increased significantly across much of Florida, especially coastal Peninsula sites; night-time increases exceeded daytime increases in central/southern Florida; Peninsula and Keys sites gained >1.5 extreme autumn heat-stress days per decade; largest trends in urban coastal settings, suggesting links to urbanization and early-autumn SST warming.",
+  "x-limitations": "Station-based; WBGT estimated; links to urbanization/SST are associations, not formal attribution.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "raymond2020-humid-heat-emergence",
+  "type": "article-journal",
+  "title": "The emergence of heat and humidity too severe for human tolerance",
+  "author": [
+   {
+    "family": "Raymond",
+    "given": "Colin"
+   },
+   {
+    "family": "Matthews",
+    "given": "Tom"
+   },
+   {
+    "family": "Horton",
+    "given": "Radley M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "Science Advances",
+  "DOI": "10.1126/sciadv.aaw1838",
+  "URL": "https://doi.org/10.1126/sciadv.aaw1838",
+  "x-verified": "crossref",
+  "x-study-design": "observational analysis of global weather-station humid heat (wet-bulb) plus reanalysis comparison",
+  "x-evidence-class": "primary",
+  "x-geography": "global (coastal subtropics highlighted)",
+  "x-findings": "Some coastal subtropical stations have already reported wet-bulb temperatures of 35 C; extreme humid heat more than doubled in frequency since 1979; the most extreme humid heat is highly localized in space and time and is substantially underestimated in reanalysis products.",
+  "x-limitations": "Station humidity data quality and very short-duration peaks; 35 C threshold itself contested (see Vecellio 2022, Lu & Romps 2023).",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "diem2017-southeast-heat",
+  "type": "article-journal",
+  "title": "Heat in the southeastern United States: Characteristics, trends, and potential health impact",
+  "author": [
+   {
+    "family": "Diem",
+    "given": "Jeremy E."
+   },
+   {
+    "family": "Stauber",
+    "given": "Christine E."
+   },
+   {
+    "family": "Rothenberg",
+    "given": "Richard"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "container-title": "PLOS ONE",
+  "DOI": "10.1371/journal.pone.0177937",
+  "URL": "https://doi.org/10.1371/journal.pone.0177937",
+  "x-verified": "crossref",
+  "x-study-design": "synoptic climatology 1979-2015 plus downscaled multi-model projections",
+  "x-evidence-class": "primary",
+  "x-geography": "Southeastern USA",
+  "x-findings": "Summer apparent temperature did not increase significantly 1979-2015 across the Southeast, but is projected to increase substantially by mid-century so that much of the Southeast resembles present-day southern Florida; extreme heat days linked to ridging and moist tropical air masses.",
+  "x-limitations": "Regional average; downscaled projections inherit GCM biases; mid-century scenario details in full text not reviewed.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "ncei-us-climate-normals-1991-2020",
+  "type": "dataset",
+  "title": "U.S. Climate Normals",
+  "institution": "NOAA National Centers for Environmental Information",
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "URL": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals",
+  "x-verified": "url",
+  "x-study-design": "official station climate normals product",
+  "x-evidence-class": "official-report",
+  "x-geography": "USA (~15,000 stations)",
+  "x-findings": "Official 1991-2020 U.S. Climate Normals: 30-year averages and statistics from almost 15,000 stations, produced every 10 years per WMO/NWS requirements; first released May 2021 (v1.0.0), 23 sites reissued 2023 (v1.0.1); gridded monthly normals also available.",
+  "x-limitations": "Normals of a warming climate lag current conditions; page noted NCEI cloud migration causing data-access delays.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ },
+ {
+  "id": "openmeteo-historical-api",
+  "type": "dataset",
+  "title": "Open-Meteo Historical Weather API (ERA5)",
+  "institution": "Open-Meteo",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "URL": "https://open-meteo.com/en/docs/historical-weather-api",
+  "x-verified": "url",
+  "x-study-design": "reanalysis data API (ERA5 via models=era5)",
+  "x-evidence-class": "dataset",
+  "x-geography": "global",
+  "x-findings": "Queried live in this session for Miami (25.77, -80.19), 1991-2020 and 2024; returned grid cell centred 25.75N, 80.25W. See docs/research/samples/climate/.",
+  "x-limitations": "Grid-cell reanalysis values, not station observations; Open-Meteo documentation page (open-meteo.com) was not reachable here, so processing details were not confirmed; free tier hourly rate limits.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science",
+  "x-endpoint": "https://archive-api.open-meteo.com/v1/archive"
+ },
+ {
+  "id": "openmeteo-climate-api",
+  "type": "dataset",
+  "title": "Open-Meteo Climate Change API (CMIP6)",
+  "institution": "Open-Meteo",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "URL": "https://open-meteo.com/en/docs/climate-api",
+  "x-verified": "url",
+  "x-study-design": "CMIP6 climate projection API",
+  "x-evidence-class": "dataset",
+  "x-geography": "global",
+  "x-findings": "Queried live for model MRI_AGCM3_2_S (a HighResMIP model) at Miami; the API accepted dates only up to 2050-12-31 (a 2041-2060 request returned 'Invalid date').",
+  "x-limitations": "Scenario/forcing and any downscaling or bias correction applied by Open-Meteo not confirmed (docs page unreachable); one model only; grid-cell values.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science",
+  "x-endpoint": "https://climate-api.open-meteo.com/v1/climate"
+ },
+ {
+  "id": "thompson2026-wbgt-southeast",
+  "type": "article-journal",
+  "title": "A Climatology of Gridded Wet-Bulb Globe Temperature for the Southeastern United States",
+  "author": [
+   {
+    "family": "Thompson",
+    "given": "Derek T."
+   },
+   {
+    "family": "Brown",
+    "given": "Vincent M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "container-title": "Journal of Applied Meteorology and Climatology",
+  "DOI": "10.1175/jamc-d-25-0125.1",
+  "URL": "https://doi.org/10.1175/jamc-d-25-0125.1",
+  "x-verified": "crossref",
+  "x-study-design": "gridded climatology (ERA5-Land) validated against USCRN 1991-2020",
+  "x-evidence-class": "primary",
+  "x-geography": "Southeastern USA",
+  "x-findings": "ERA5-Land WBGT broadly commensurate with in-situ estimates despite a night-time warm bias; locations with most activity-restriction days shift from southern Texas and southern Florida in May to Louisiana/Arkansas/east Texas by August.",
+  "x-limitations": "Reanalysis; USCRN sites are rural so urban effects are not validated.",
+  "x-retrieved": "2026-12-10",
+  "x-division": "climate-science"
+ }
+]

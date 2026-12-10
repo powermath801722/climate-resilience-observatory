@@ -1,0 +1,98 @@
+{
+  "source": "nasa-power-daily",
+  "request_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M,T2M_MAX,RH2M,ALLSKY_SFC_SW_DWN&community=RE&longitude=-80.1918&latitude=25.7617&start=20240701&end=20240707&format=JSON",
+  "http_status": 200,
+  "retrieved": "2026-12-10",
+  "user_agent": "climate-observatory-research/0.1",
+  "note": "Full response (7 days, 4 parameters).",
+  "sample": {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -80.192,
+        25.762,
+        2.81
+      ]
+    },
+    "properties": {
+      "parameter": {
+        "T2M": {
+          "20240701": 28.4,
+          "20240702": 29.59,
+          "20240703": 29.61,
+          "20240704": 29.42,
+          "20240705": 29.45,
+          "20240706": 29.97,
+          "20240707": 30.25
+        },
+        "T2M_MAX": {
+          "20240701": 29.49,
+          "20240702": 30.6,
+          "20240703": 30.34,
+          "20240704": 30.54,
+          "20240705": 30.95,
+          "20240706": 31.28,
+          "20240707": 31.59
+        },
+        "RH2M": {
+          "20240701": 82.11,
+          "20240702": 79.87,
+          "20240703": 79.39,
+          "20240704": 80.21,
+          "20240705": 78.34,
+          "20240706": 68.66,
+          "20240707": 77.59
+        },
+        "ALLSKY_SFC_SW_DWN": {
+          "20240701": 5.0806,
+          "20240702": 6.8412,
+          "20240703": 7.0044,
+          "20240704": 6.9626,
+          "20240705": 6.45,
+          "20240706": 5.9251,
+          "20240707": 6.6314
+        }
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Daily Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Daily API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG",
+        "POWER"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "LST",
+      "start": "20240701",
+      "end": "20240707"
+    },
+    "messages": [],
+    "parameters": {
+      "T2M": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters"
+      },
+      "T2M_MAX": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters Maximum"
+      },
+      "RH2M": {
+        "units": "%",
+        "longname": "Relative Humidity at 2 Meters"
+      },
+      "ALLSKY_SFC_SW_DWN": {
+        "units": "kW-hr/m^2/day",
+        "longname": "All Sky Surface Shortwave Downward Irradiance"
+      }
+    },
+    "times": {
+      "data": 0.179,
+      "process": 0.01
+    }
+  }
+}

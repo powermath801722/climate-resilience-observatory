@@ -1,0 +1,22 @@
+{
+  "source": "nws-points",
+  "request_url": "https://api.weather.gov/points/25.7617,-80.1918",
+  "http_status": 200,
+  "retrieved": "2026-12-10",
+  "user_agent": "climate-observatory-research/0.1",
+  "note": "properties subset",
+  "sample": {
+    "gridId": "MFL",
+    "gridX": 110,
+    "gridY": 50,
+    "forecast": "https://api.weather.gov/gridpoints/MFL/110,50/forecast",
+    "forecastHourly": "https://api.weather.gov/gridpoints/MFL/110,50/forecast/hourly",
+    "forecastGridData": "https://api.weather.gov/gridpoints/MFL/110,50",
+    "observationStations": "https://api.weather.gov/gridpoints/MFL/110,50/stations",
+    "forecastZone": "https://api.weather.gov/zones/forecast/FLZ173",
+    "county": "https://api.weather.gov/zones/county/FLC086",
+    "fireWeatherZone": "https://api.weather.gov/zones/fire/FLZ173",
+    "timeZone": "America/New_York",
+    "radarStation": "KAMX"
+  }
+}

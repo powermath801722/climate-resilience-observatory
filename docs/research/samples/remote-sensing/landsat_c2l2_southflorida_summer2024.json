@@ -1,0 +1,1315 @@
+{
+ "query": {
+  "endpoint": "https://planetarycomputer.microsoft.com/api/stac/v1/search",
+  "collection": "landsat-c2-l2",
+  "bbox": [
+   -80.9,
+   25.1,
+   -80.0,
+   26.98
+  ],
+  "datetime": "2024-06-01T00:00:00Z/2024-08-31T23:59:59Z",
+  "filter": "eo:cloud_cover < 20"
+ },
+ "retrieved_utc": "2026-12-10T02:56:42Z",
+ "n_items": 19,
+ "items_by_platform": {
+  "landsat-9": 11,
+  "landsat-8": 8
+ },
+ "assets_union": [
+  "ang",
+  "atran",
+  "blue",
+  "cdist",
+  "coastal",
+  "drad",
+  "emis",
+  "emsd",
+  "green",
+  "lwir11",
+  "mtl.json",
+  "mtl.txt",
+  "mtl.xml",
+  "nir08",
+  "qa",
+  "qa_aerosol",
+  "qa_pixel",
+  "qa_radsat",
+  "red",
+  "rendered_preview",
+  "swir16",
+  "swir22",
+  "tilejson",
+  "trad",
+  "urad"
+ ],
+ "asset_metadata": {
+  "qa": {
+   "title": "Surface Temperature Quality Assessment Band",
+   "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+   "roles": [
+    "data"
+   ],
+   "eo:bands": null,
+   "raster:bands": [
+    {
+     "unit": "kelvin",
+     "scale": 0.01,
+     "nodata": -9999,
+     "data_type": "int16",
+     "spatial_resolution": 30
+    }
+   ]
+  },
+  "ang": {
+   "title": "Angle Coefficients File",
+   "type": "text/plain",
+   "roles": [
+    "metadata"
+   ],
+   "eo:bands": null,
+   "raster:bands": null
+  },
+  "red": {
+   "title": "Red Band",
+   "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+   "roles": [
+    "data",
+    "reflectance"
+   ],
+   "eo:bands": [
+    "OLI_B4"
+   ],
+   "raster:bands": [
+    {
+     "scale": 2.75e-05,
+     "nodata": 0,
+     "offset": -0.2,
+     "data_type": "uint16",
+     "spatial_resolution": 30
+    }
+   ]
+  },
+  "blue": {
+   "title": "Blue Band",
+   "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+   "roles": [
+    "data",
+    "reflectance"
+   ],
+   "eo:bands": [
+    "OLI_B2"
+   ],
+   "raster:bands": [
+    {
+     "scale": 2.75e-05,
+     "nodata": 0,
+     "offset": -0.2,
+     "data_type": "uint16",
+     "spatial_resolution": 30
+    }
+   ]
+  },
+  "drad": {
+   "title": "Downwelled Radiance Band",
+   "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+   "roles": [
+    "data"
+   ],
+   "eo:bands": null,
+   "raster:bands": [
+    {
+     "unit": "watt/steradian/square_meter/micrometer",
+     "scale": 0.001,
+     "nodata": -9999,
+     "data_type": "int16",
+     "spatial_resolution": 30
+    }
+   ]
+  },
+  "emis": {
+   "title": "Emissivity Band",
+   "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+   "roles": [
+    "data"
+   ],
+   "eo:bands": null,
+   "raster:bands": [
+    {
+     "unit": "emissivity coefficient",
+     "scale": 0.0001,
+     "nodata": -9999,
+     "data_type": "int16",
+     "spatial_resolution": 30
+    }
+   ]
+  },
+  "emsd": {
+   "title": "Emissivity Standard Deviation Band",
+   "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+   "roles": [
+    "data"
+   ],
+   "eo:bands": null,
+   "raster:bands": [
+    {
+     "unit": "emissivity coefficient",
+     "scale": 0.0001,
+     "nodata": -9999,
+     "data_type": "int16",
+     "spatial_resolution": 30
+    }
+   ]
+  },
+  "trad": {
+   "title": "Thermal Radiance Band",
+   "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+   "roles": [
+    "data"
+   ],
+   "eo:bands": null,
+   "raster:bands": [
+    {
+     "unit": "watt/steradian/square_meter/micrometer",
+     "scale": 0.001,
+     "nodata": -9999,
+     "data_type": "int16",
+     "spatial_resolution": 30
+    }
+   ]
+  },
+  "urad": {
+   "title": "Upwelled Radiance Band",
+   "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+   "roles": [
+    "data"
+   ],
+   "eo:bands": null,
+   "raster:bands": [
+    {
+     "unit": "watt/steradian/square_meter/micrometer",
+     "scale": 0.001,
+     "nodata": -9999,
+     "data_type": "int16",
+     "spatial_resolution": 30
+    }
+   ]
+  },
+  "atran": {
+   "title": "Atmospheric Transmittance Band",
+   "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+   "roles": [
+    "data"
+   ],
+   "eo:bands": null,
+   "raster:bands": [
+    {
+     "scale": 0.0001,
+     "nodata": -9999,
+     "data_type": "int16",
+     "spatial_resolution": 30
+    }
+   ]
+  },
+  "cdist": {
+   "title": "Cloud Distance Band",
+   "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+   "roles": [
+    "data"
+   ],
+   "eo:bands": null,
+   "raster:bands": [
+    {
+     "unit": "kilometer",
+     "scale": 0.01,
+     "nodata": -9999,
+     "data_type": "int16",
+     "spatial_resolution": 30
+    }
+   ]
+  },
+  "green": {
+   "title": "Green Band",
+   "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+   "roles": [
+    "data",
+    "reflectance"
+   ],
+   "eo:bands": [
+    "OLI_B3"
+   ],
+   "raster:bands": [
+    {
+     "scale": 2.75e-05,
+     "nodata": 0,
+     "offset": -0.2,
+     "data_type": "uint16",
+     "spatial_resolution": 30
+    }
+   ]
+  },
+  "nir08": {
+   "title": "Near Infrared Band 0.8",
+   "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+   "roles": [
+    "data",
+    "reflectance"
+   ],
+   "eo:bands": [
+    "OLI_B5"
+   ],
+   "raster:bands": [
+    {
+     "scale": 2.75e-05,
+     "nodata": 0,
+     "offset": -0.2,
+     "data_type": "uint16",
+     "spatial_resolution": 30
+    }
+   ]
+  },
+  "lwir11": {
+   "title": "Surface Temperature Band",
+   "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+   "roles": [
+    "data",
+    "temperature"
+   ],
+   "eo:bands": [
+    "TIRS_B10"
+   ],
+   "raster:bands": [
+    {
+     "unit": "kelvin",
+     "scale": 0.00341802,
+     "nodata": 0,
+     "offset": 149,
+     "data_type": "uint16",
+     "spatial_resolution": 30
+    }
+   ]
+  },
+  "swir16": {
+   "title": "Short-wave Infrared Band 1.6",
+   "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+   "roles": [
+    "data",
+    "reflectance"
+   ],
+   "eo:bands": [
+    "OLI_B6"
+   ],
+   "raster:bands": [
+    {
+     "scale": 2.75e-05,
+     "nodata": 0,
+     "offset": -0.2,
+     "data_type": "uint16",
+     "spatial_resolution": 30
+    }
+   ]
+  },
+  "swir22": {
+   "title": "Short-wave Infrared Band 2.2",
+   "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+   "roles": [
+    "data",
+    "reflectance"
+   ],
+   "eo:bands": [
+    "OLI_B7"
+   ],
+   "raster:bands": [
+    {
+     "scale": 2.75e-05,
+     "nodata": 0,
+     "offset": -0.2,
+     "data_type": "uint16",
+     "spatial_resolution": 30
+    }
+   ]
+  },
+  "coastal": {
+   "title": "Coastal/Aerosol Band",
+   "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+   "roles": [
+    "data",
+    "reflectance"
+   ],
+   "eo:bands": [
+    "OLI_B1"
+   ],
+   "raster:bands": [
+    {
+     "scale": 2.75e-05,
+     "nodata": 0,
+     "offset": -0.2,
+     "data_type": "uint16",
+     "spatial_resolution": 30
+    }
+   ]
+  },
+  "mtl.txt": {
+   "title": "Product Metadata File (txt)",
+   "type": "text/plain",
+   "roles": [
+    "metadata"
+   ],
+   "eo:bands": null,
+   "raster:bands": null
+  },
+  "mtl.xml": {
+   "title": "Product Metadata File (xml)",
+   "type": "application/xml",
+   "roles": [
+    "metadata"
+   ],
+   "eo:bands": null,
+   "raster:bands": null
+  },
+  "mtl.json": {
+   "title": "Product Metadata File (json)",
+   "type": "application/json",
+   "roles": [
+    "metadata"
+   ],
+   "eo:bands": null,
+   "raster:bands": null
+  },
+  "qa_pixel": {
+   "title": "Pixel Quality Assessment Band",
+   "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+   "roles": [
+    "cloud",
+    "cloud-shadow",
+    "snow-ice",
+    "water-mask"
+   ],
+   "eo:bands": null,
+   "raster:bands": [
+    {
+     "unit": "bit index",
+     "nodata": 1,
+     "data_type": "uint16",
+     "spatial_resolution": 30
+    }
+   ]
+  },
+  "tilejson": {
+   "title": "TileJSON with default rendering",
+   "type": "application/json",
+   "roles": [
+    "tiles"
+   ],
+   "eo:bands": null,
+   "raster:bands": null
+  },
+  "qa_radsat": {
+   "title": "Radiometric Saturation and Terrain Occlusion Quality Assessment Band",
+   "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+   "roles": [
+    "saturation"
+   ],
+   "eo:bands": null,
+   "raster:bands": [
+    {
+     "unit": "bit index",
+     "data_type": "uint16",
+     "spatial_resolution": 30
+    }
+   ]
+  },
+  "qa_aerosol": {
+   "title": "Aerosol Quality Assessment Band",
+   "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+   "roles": [
+    "data-mask",
+    "water-mask"
+   ],
+   "eo:bands": null,
+   "raster:bands": [
+    {
+     "unit": "bit index",
+     "nodata": 1,
+     "data_type": "uint8",
+     "spatial_resolution": 30
+    }
+   ]
+  },
+  "rendered_preview": {
+   "title": "Rendered preview",
+   "type": "image/png",
+   "roles": [
+    "overview"
+   ],
+   "eo:bands": null,
+   "raster:bands": null
+  }
+ },
+ "items": [
+  {
+   "id": "LC09_L2SP_016041_20240605_02_T1",
+   "datetime": "2024-06-05T15:55:10.677735Z",
+   "platform": "landsat-9",
+   "eo:cloud_cover": 12.93,
+   "landsat:cloud_cover_land": 13.65,
+   "landsat:wrs_path": "016",
+   "landsat:wrs_row": "041",
+   "landsat:collection_category": "T1",
+   "view:sun_elevation": 69.09793775,
+   "bbox": [
+    -82.81018029286741,
+    26.361014647445437,
+    -80.4624568200883,
+    28.483805352554562
+   ],
+   "assets": [
+    "ang",
+    "atran",
+    "blue",
+    "cdist",
+    "coastal",
+    "drad",
+    "emis",
+    "emsd",
+    "green",
+    "lwir11",
+    "mtl.json",
+    "mtl.txt",
+    "mtl.xml",
+    "nir08",
+    "qa",
+    "qa_aerosol",
+    "qa_pixel",
+    "qa_radsat",
+    "red",
+    "rendered_preview",
+    "swir16",
+    "swir22",
+    "tilejson",
+    "trad",
+    "urad"
+   ],
+   "lwir11_href_unsigned": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2024/016/041/LC09_L2SP_016041_20240605_20240611_02_T1/LC09_L2SP_016041_20240605_20240611_02_T1_ST_B10.TIF"
+  },
+  {
+   "id": "LC09_L2SP_016042_20240605_02_T1",
+   "datetime": "2024-06-05T15:55:34.572987Z",
+   "platform": "landsat-9",
+   "eo:cloud_cover": 9.68,
+   "landsat:cloud_cover_land": 7.68,
+   "landsat:wrs_path": "016",
+   "landsat:wrs_row": "042",
+   "landsat:collection_category": "T1",
+   "view:sun_elevation": 69.02549686,
+   "bbox": [
+    -83.15840849741028,
+    24.9184346240215,
+    -80.83850882166288,
+    27.0493853759785
+   ],
+   "assets": [
+    "ang",
+    "atran",
+    "blue",
+    "cdist",
+    "coastal",
+    "drad",
+    "emis",
+    "emsd",
+    "green",
+    "lwir11",
+    "mtl.json",
+    "mtl.txt",
+    "mtl.xml",
+    "nir08",
+    "qa",
+    "qa_aerosol",
+    "qa_pixel",
+    "qa_radsat",
+    "red",
+    "rendered_preview",
+    "swir16",
+    "swir22",
+    "tilejson",
+    "trad",
+    "urad"
+   ],
+   "lwir11_href_unsigned": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2024/016/042/LC09_L2SP_016042_20240605_20240611_02_T1/LC09_L2SP_016042_20240605_20240611_02_T1_ST_B10.TIF"
+  },
+  {
+   "id": "LC09_L2SP_014042_20240607_02_T1",
+   "datetime": "2024-06-07T15:43:12.078963Z",
+   "platform": "landsat-9",
+   "eo:cloud_cover": 14.25,
+   "landsat:cloud_cover_land": 21.58,
+   "landsat:wrs_path": "014",
+   "landsat:wrs_row": "042",
+   "landsat:collection_category": "T1",
+   "view:sun_elevation": 68.98226133,
+   "bbox": [
+    -80.03924850283144,
+    24.92616461009175,
+    -77.74004885839588,
+    27.043365389908253
+   ],
+   "assets": [
+    "ang",
+    "atran",
+    "blue",
+    "cdist",
+    "coastal",
+    "drad",
+    "emis",
+    "emsd",
+    "green",
+    "lwir11",
+    "mtl.json",
+    "mtl.txt",
+    "mtl.xml",
+    "nir08",
+    "qa",
+    "qa_aerosol",
+    "qa_pixel",
+    "qa_radsat",
+    "red",
+    "rendered_preview",
+    "swir16",
+    "swir22",
+    "tilejson",
+    "trad",
+    "urad"
+   ],
+   "lwir11_href_unsigned": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2024/014/042/LC09_L2SP_014042_20240607_20240612_02_T1/LC09_L2SP_014042_20240607_20240612_02_T1_ST_B10.TIF"
+  },
+  {
+   "id": "LC09_L2SP_014043_20240607_02_T1",
+   "datetime": "2024-06-07T15:43:35.978451Z",
+   "platform": "landsat-9",
+   "eo:cloud_cover": 6.39,
+   "landsat:cloud_cover_land": 24.19,
+   "landsat:wrs_path": "014",
+   "landsat:wrs_row": "043",
+   "landsat:collection_category": "T1",
+   "view:sun_elevation": 68.79931032,
+   "bbox": [
+    -80.37619684675015,
+    23.48770458129976,
+    -78.10823070490773,
+    25.60158541870024
+   ],
+   "assets": [
+    "ang",
+    "atran",
+    "blue",
+    "cdist",
+    "coastal",
+    "drad",
+    "emis",
+    "emsd",
+    "green",
+    "lwir11",
+    "mtl.json",
+    "mtl.txt",
+    "mtl.xml",
+    "nir08",
+    "qa",
+    "qa_aerosol",
+    "qa_pixel",
+    "qa_radsat",
+    "red",
+    "rendered_preview",
+    "swir16",
+    "swir22",
+    "tilejson",
+    "trad",
+    "urad"
+   ],
+   "lwir11_href_unsigned": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2024/014/043/LC09_L2SP_014043_20240607_20240612_02_T1/LC09_L2SP_014043_20240607_20240612_02_T1_ST_B10.TIF"
+  },
+  {
+   "id": "LC08_L2SP_016042_20240613_02_T2",
+   "datetime": "2024-06-13T15:55:18.192554Z",
+   "platform": "landsat-8",
+   "eo:cloud_cover": 12.64,
+   "landsat:cloud_cover_land": 16.81,
+   "landsat:wrs_path": "016",
+   "landsat:wrs_row": "042",
+   "landsat:collection_category": "T2",
+   "view:sun_elevation": 68.78885907,
+   "bbox": [
+    -83.10702849817574,
+    24.91913462318275,
+    -80.78708882070956,
+    27.04931537681725
+   ],
+   "assets": [
+    "ang",
+    "atran",
+    "blue",
+    "cdist",
+    "coastal",
+    "drad",
+    "emis",
+    "emsd",
+    "green",
+    "lwir11",
+    "mtl.json",
+    "mtl.txt",
+    "mtl.xml",
+    "nir08",
+    "qa",
+    "qa_aerosol",
+    "qa_pixel",
+    "qa_radsat",
+    "red",
+    "rendered_preview",
+    "swir16",
+    "swir22",
+    "tilejson",
+    "trad",
+    "urad"
+   ],
+   "lwir11_href_unsigned": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2024/016/042/LC08_L2SP_016042_20240613_20240628_02_T2/LC08_L2SP_016042_20240613_20240628_02_T2_ST_B10.TIF"
+  },
+  {
+   "id": "LC09_L2SP_016041_20240707_02_T1",
+   "datetime": "2024-07-07T15:55:08.753525Z",
+   "platform": "landsat-9",
+   "eo:cloud_cover": 17.89,
+   "landsat:cloud_cover_land": 17.72,
+   "landsat:wrs_path": "016",
+   "landsat:wrs_row": "041",
+   "landsat:collection_category": "T1",
+   "view:sun_elevation": 67.62746613,
+   "bbox": [
+    -82.81018029287127,
+    26.361014647445437,
+    -80.45939682008297,
+    28.483785352554563
+   ],
+   "assets": [
+    "ang",
+    "atran",
+    "blue",
+    "cdist",
+    "coastal",
+    "drad",
+    "emis",
+    "emsd",
+    "green",
+    "lwir11",
+    "mtl.json",
+    "mtl.txt",
+    "mtl.xml",
+    "nir08",
+    "qa",
+    "qa_aerosol",
+    "qa_pixel",
+    "qa_radsat",
+    "red",
+    "rendered_preview",
+    "swir16",
+    "swir22",
+    "tilejson",
+    "trad",
+    "urad"
+   ],
+   "lwir11_href_unsigned": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2024/016/041/LC09_L2SP_016041_20240707_20240708_02_T1/LC09_L2SP_016041_20240707_20240708_02_T1_ST_B10.TIF"
+  },
+  {
+   "id": "LC08_L2SP_016041_20240715_02_T1",
+   "datetime": "2024-07-15T15:55:18.367674Z",
+   "platform": "landsat-8",
+   "eo:cloud_cover": 18.53,
+   "landsat:cloud_cover_land": 19.78,
+   "landsat:wrs_path": "016",
+   "landsat:wrs_row": "041",
+   "landsat:collection_category": "T1",
+   "view:sun_elevation": 67.0991692,
+   "bbox": [
+    -82.7857202896326,
+    26.358604647077886,
+    -80.4379268158611,
+    28.486405352922116
+   ],
+   "assets": [
+    "ang",
+    "atran",
+    "blue",
+    "cdist",
+    "coastal",
+    "drad",
+    "emis",
+    "emsd",
+    "green",
+    "lwir11",
+    "mtl.json",
+    "mtl.txt",
+    "mtl.xml",
+    "nir08",
+    "qa",
+    "qa_aerosol",
+    "qa_pixel",
+    "qa_radsat",
+    "red",
+    "rendered_preview",
+    "swir16",
+    "swir22",
+    "tilejson",
+    "trad",
+    "urad"
+   ],
+   "lwir11_href_unsigned": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2024/016/041/LC08_L2SP_016041_20240715_20240722_02_T1/LC08_L2SP_016041_20240715_20240722_02_T1_ST_B10.TIF"
+  },
+  {
+   "id": "LC08_L2SP_016042_20240715_02_T1",
+   "datetime": "2024-07-15T15:55:42.258715Z",
+   "platform": "landsat-8",
+   "eo:cloud_cover": 15.26,
+   "landsat:cloud_cover_land": 6.82,
+   "landsat:wrs_path": "016",
+   "landsat:wrs_row": "042",
+   "landsat:collection_category": "T1",
+   "view:sun_elevation": 67.0752062,
+   "bbox": [
+    -83.13427849777342,
+    24.91876462364921,
+    -80.81430881758833,
+    27.05206537635079
+   ],
+   "assets": [
+    "ang",
+    "atran",
+    "blue",
+    "cdist",
+    "coastal",
+    "drad",
+    "emis",
+    "emsd",
+    "green",
+    "lwir11",
+    "mtl.json",
+    "mtl.txt",
+    "mtl.xml",
+    "nir08",
+    "qa",
+    "qa_aerosol",
+    "qa_pixel",
+    "qa_radsat",
+    "red",
+    "rendered_preview",
+    "swir16",
+    "swir22",
+    "tilejson",
+    "trad",
+    "urad"
+   ],
+   "lwir11_href_unsigned": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2024/016/042/LC08_L2SP_016042_20240715_20240722_02_T1/LC08_L2SP_016042_20240715_20240722_02_T1_ST_B10.TIF"
+  },
+  {
+   "id": "LC09_L2SP_015041_20240716_02_T1",
+   "datetime": "2024-07-16T15:49:05.034677Z",
+   "platform": "landsat-9",
+   "eo:cloud_cover": 17.25,
+   "landsat:cloud_cover_land": 22.0,
+   "landsat:wrs_path": "015",
+   "landsat:wrs_row": "041",
+   "landsat:collection_category": "T1",
+   "view:sun_elevation": 66.98779949,
+   "bbox": [
+    -81.2473802996429,
+    26.365584633891995,
+    -78.91835683245225,
+    28.479225366108004
+   ],
+   "assets": [
+    "ang",
+    "atran",
+    "blue",
+    "cdist",
+    "coastal",
+    "drad",
+    "emis",
+    "emsd",
+    "green",
+    "lwir11",
+    "mtl.json",
+    "mtl.txt",
+    "mtl.xml",
+    "nir08",
+    "qa",
+    "qa_aerosol",
+    "qa_pixel",
+    "qa_radsat",
+    "red",
+    "rendered_preview",
+    "swir16",
+    "swir22",
+    "tilejson",
+    "trad",
+    "urad"
+   ],
+   "lwir11_href_unsigned": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2024/015/041/LC09_L2SP_015041_20240716_20240717_02_T1/LC09_L2SP_015041_20240716_20240717_02_T1_ST_B10.TIF"
+  },
+  {
+   "id": "LC08_L2SP_014042_20240717_02_T1",
+   "datetime": "2024-07-17T15:43:23.162743Z",
+   "platform": "landsat-8",
+   "eo:cloud_cover": 17.96,
+   "landsat:cloud_cover_land": 46.84,
+   "landsat:wrs_path": "014",
+   "landsat:wrs_row": "042",
+   "landsat:collection_category": "T1",
+   "view:sun_elevation": 66.94395743,
+   "bbox": [
+    -80.02144849899196,
+    24.923074610208193,
+    -77.72192885912652,
+    27.043235389791807
+   ],
+   "assets": [
+    "ang",
+    "atran",
+    "blue",
+    "cdist",
+    "coastal",
+    "drad",
+    "emis",
+    "emsd",
+    "green",
+    "lwir11",
+    "mtl.json",
+    "mtl.txt",
+    "mtl.xml",
+    "nir08",
+    "qa",
+    "qa_aerosol",
+    "qa_pixel",
+    "qa_radsat",
+    "red",
+    "rendered_preview",
+    "swir16",
+    "swir22",
+    "tilejson",
+    "trad",
+    "urad"
+   ],
+   "lwir11_href_unsigned": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2024/014/042/LC08_L2SP_014042_20240717_20240723_02_T1/LC08_L2SP_014042_20240717_20240723_02_T1_ST_B10.TIF"
+  },
+  {
+   "id": "LC08_L2SP_014043_20240717_02_T1",
+   "datetime": "2024-07-17T15:43:47.058019Z",
+   "platform": "landsat-8",
+   "eo:cloud_cover": 6.71,
+   "landsat:cloud_cover_land": 27.52,
+   "landsat:wrs_path": "014",
+   "landsat:wrs_row": "043",
+   "landsat:collection_category": "T1",
+   "view:sun_elevation": 66.85311408,
+   "bbox": [
+    -80.36150684633165,
+    23.487374581390533,
+    -78.09026070205341,
+    25.604225418609467
+   ],
+   "assets": [
+    "ang",
+    "atran",
+    "blue",
+    "cdist",
+    "coastal",
+    "drad",
+    "emis",
+    "emsd",
+    "green",
+    "lwir11",
+    "mtl.json",
+    "mtl.txt",
+    "mtl.xml",
+    "nir08",
+    "qa",
+    "qa_aerosol",
+    "qa_pixel",
+    "qa_radsat",
+    "red",
+    "rendered_preview",
+    "swir16",
+    "swir22",
+    "tilejson",
+    "trad",
+    "urad"
+   ],
+   "lwir11_href_unsigned": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2024/014/043/LC08_L2SP_014043_20240717_20240723_02_T1/LC08_L2SP_014043_20240717_20240723_02_T1_ST_B10.TIF"
+  },
+  {
+   "id": "LC09_L2SP_016041_20240723_02_T1",
+   "datetime": "2024-07-23T15:55:14.834168Z",
+   "platform": "landsat-9",
+   "eo:cloud_cover": 18.16,
+   "landsat:cloud_cover_land": 18.89,
+   "landsat:wrs_path": "016",
+   "landsat:wrs_row": "041",
+   "landsat:collection_category": "T1",
+   "view:sun_elevation": 66.42704341,
+   "bbox": [
+    -82.79486029304464,
+    26.36120464721101,
+    -80.44406681988187,
+    28.483725352788987
+   ],
+   "assets": [
+    "ang",
+    "atran",
+    "blue",
+    "cdist",
+    "coastal",
+    "drad",
+    "emis",
+    "emsd",
+    "green",
+    "lwir11",
+    "mtl.json",
+    "mtl.txt",
+    "mtl.xml",
+    "nir08",
+    "qa",
+    "qa_aerosol",
+    "qa_pixel",
+    "qa_radsat",
+    "red",
+    "rendered_preview",
+    "swir16",
+    "swir22",
+    "tilejson",
+    "trad",
+    "urad"
+   ],
+   "lwir11_href_unsigned": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2024/016/041/LC09_L2SP_016041_20240723_20240724_02_T1/LC09_L2SP_016041_20240723_20240724_02_T1_ST_B10.TIF"
+  },
+  {
+   "id": "LC08_L2SP_015041_20240724_02_T1",
+   "datetime": "2024-07-24T15:49:15.016234Z",
+   "platform": "landsat-8",
+   "eo:cloud_cover": 14.89,
+   "landsat:cloud_cover_land": 25.41,
+   "landsat:wrs_path": "015",
+   "landsat:wrs_row": "041",
+   "landsat:collection_category": "T1",
+   "view:sun_elevation": 66.37499285,
+   "bbox": [
+    -81.22899029934473,
+    26.36532463385549,
+    -78.89997683281047,
+    28.47925536614451
+   ],
+   "assets": [
+    "ang",
+    "atran",
+    "blue",
+    "cdist",
+    "coastal",
+    "drad",
+    "emis",
+    "emsd",
+    "green",
+    "lwir11",
+    "mtl.json",
+    "mtl.txt",
+    "mtl.xml",
+    "nir08",
+    "qa",
+    "qa_aerosol",
+    "qa_pixel",
+    "qa_radsat",
+    "red",
+    "rendered_preview",
+    "swir16",
+    "swir22",
+    "tilejson",
+    "trad",
+    "urad"
+   ],
+   "lwir11_href_unsigned": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2024/015/041/LC08_L2SP_015041_20240724_20240801_02_T1/LC08_L2SP_015041_20240724_20240801_02_T1_ST_B10.TIF"
+  },
+  {
+   "id": "LC08_L2SP_015042_20240724_02_T1",
+   "datetime": "2024-07-24T15:49:38.907274Z",
+   "platform": "landsat-8",
+   "eo:cloud_cover": 19.73,
+   "landsat:cloud_cover_land": 26.12,
+   "landsat:wrs_path": "015",
+   "landsat:wrs_row": "042",
+   "landsat:collection_category": "T1",
+   "view:sun_elevation": 66.45219422,
+   "bbox": [
+    -81.57989850914963,
+    24.929324607464135,
+    -79.2780288260975,
+    27.040155392535862
+   ],
+   "assets": [
+    "ang",
+    "atran",
+    "blue",
+    "cdist",
+    "coastal",
+    "drad",
+    "emis",
+    "emsd",
+    "green",
+    "lwir11",
+    "mtl.json",
+    "mtl.txt",
+    "mtl.xml",
+    "nir08",
+    "qa",
+    "qa_aerosol",
+    "qa_pixel",
+    "qa_radsat",
+    "red",
+    "rendered_preview",
+    "swir16",
+    "swir22",
+    "tilejson",
+    "trad",
+    "urad"
+   ],
+   "lwir11_href_unsigned": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2024/015/042/LC08_L2SP_015042_20240724_20240801_02_T1/LC08_L2SP_015042_20240724_20240801_02_T1_ST_B10.TIF"
+  },
+  {
+   "id": "LC09_L2SP_014043_20240725_02_T1",
+   "datetime": "2024-07-25T15:43:39.613834Z",
+   "platform": "landsat-9",
+   "eo:cloud_cover": 7.25,
+   "landsat:cloud_cover_land": 38.68,
+   "landsat:wrs_path": "014",
+   "landsat:wrs_row": "043",
+   "landsat:collection_category": "T1",
+   "view:sun_elevation": 66.34852091,
+   "bbox": [
+    -80.34975684608594,
+    23.487214581422048,
+    -78.08138070571202,
+    25.601465418577952
+   ],
+   "assets": [
+    "ang",
+    "atran",
+    "blue",
+    "cdist",
+    "coastal",
+    "drad",
+    "emis",
+    "emsd",
+    "green",
+    "lwir11",
+    "mtl.json",
+    "mtl.txt",
+    "mtl.xml",
+    "nir08",
+    "qa",
+    "qa_aerosol",
+    "qa_pixel",
+    "qa_radsat",
+    "red",
+    "rendered_preview",
+    "swir16",
+    "swir22",
+    "tilejson",
+    "trad",
+    "urad"
+   ],
+   "lwir11_href_unsigned": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2024/014/043/LC09_L2SP_014043_20240725_20240726_02_T1/LC09_L2SP_014043_20240725_20240726_02_T1_ST_B10.TIF"
+  },
+  {
+   "id": "LC08_L2SP_016042_20240731_02_T1",
+   "datetime": "2024-07-31T15:55:49.665890Z",
+   "platform": "landsat-8",
+   "eo:cloud_cover": 19.05,
+   "landsat:cloud_cover_land": 27.9,
+   "landsat:wrs_path": "016",
+   "landsat:wrs_row": "042",
+   "landsat:collection_category": "T1",
+   "view:sun_elevation": 65.89191173,
+   "bbox": [
+    -83.1312584978175,
+    24.91880462360317,
+    -80.81127881752775,
+    27.05205537639683
+   ],
+   "assets": [
+    "ang",
+    "atran",
+    "blue",
+    "cdist",
+    "coastal",
+    "drad",
+    "emis",
+    "emsd",
+    "green",
+    "lwir11",
+    "mtl.json",
+    "mtl.txt",
+    "mtl.xml",
+    "nir08",
+    "qa",
+    "qa_aerosol",
+    "qa_pixel",
+    "qa_radsat",
+    "red",
+    "rendered_preview",
+    "swir16",
+    "swir22",
+    "tilejson",
+    "trad",
+    "urad"
+   ],
+   "lwir11_href_unsigned": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2024/016/042/LC08_L2SP_016042_20240731_20240807_02_T1/LC08_L2SP_016042_20240731_20240807_02_T1_ST_B10.TIF"
+  },
+  {
+   "id": "LC09_L2SP_014043_20240810_02_T1",
+   "datetime": "2024-08-10T15:43:48.791376Z",
+   "platform": "landsat-9",
+   "eo:cloud_cover": 4.13,
+   "landsat:cloud_cover_land": 17.62,
+   "landsat:wrs_path": "014",
+   "landsat:wrs_row": "043",
+   "landsat:collection_category": "T1",
+   "view:sun_elevation": 65.14100298,
+   "bbox": [
+    -80.35269684611573,
+    23.487214581408153,
+    -78.08138070567492,
+    25.601475418591846
+   ],
+   "assets": [
+    "ang",
+    "atran",
+    "blue",
+    "cdist",
+    "coastal",
+    "drad",
+    "emis",
+    "emsd",
+    "green",
+    "lwir11",
+    "mtl.json",
+    "mtl.txt",
+    "mtl.xml",
+    "nir08",
+    "qa",
+    "qa_aerosol",
+    "qa_pixel",
+    "qa_radsat",
+    "red",
+    "rendered_preview",
+    "swir16",
+    "swir22",
+    "tilejson",
+    "trad",
+    "urad"
+   ],
+   "lwir11_href_unsigned": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2024/014/043/LC09_L2SP_014043_20240810_20240811_02_T1/LC09_L2SP_014043_20240810_20240811_02_T1_ST_B10.TIF"
+  },
+  {
+   "id": "LC09_L2SP_014042_20240826_02_T1",
+   "datetime": "2024-08-26T15:43:37.793443Z",
+   "platform": "landsat-9",
+   "eo:cloud_cover": 19.45,
+   "landsat:cloud_cover_land": 62.5,
+   "landsat:wrs_path": "014",
+   "landsat:wrs_row": "042",
+   "landsat:collection_category": "T1",
+   "view:sun_elevation": 62.74247004,
+   "bbox": [
+    -80.03627850266979,
+    24.92603461011316,
+    -77.73400885859007,
+    27.043345389886838
+   ],
+   "assets": [
+    "ang",
+    "atran",
+    "blue",
+    "cdist",
+    "coastal",
+    "drad",
+    "emis",
+    "emsd",
+    "green",
+    "lwir11",
+    "mtl.json",
+    "mtl.txt",
+    "mtl.xml",
+    "nir08",
+    "qa",
+    "qa_aerosol",
+    "qa_pixel",
+    "qa_radsat",
+    "red",
+    "rendered_preview",
+    "swir16",
+    "swir22",
+    "tilejson",
+    "trad",
+    "urad"
+   ],
+   "lwir11_href_unsigned": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2024/014/042/LC09_L2SP_014042_20240826_20240827_02_T1/LC09_L2SP_014042_20240826_20240827_02_T1_ST_B10.TIF"
+  },
+  {
+   "id": "LC09_L2SP_014043_20240826_02_T1",
+   "datetime": "2024-08-26T15:44:01.692930Z",
+   "platform": "landsat-9",
+   "eo:cloud_cover": 5.18,
+   "landsat:cloud_cover_land": 11.89,
+   "landsat:wrs_path": "014",
+   "landsat:wrs_row": "043",
+   "landsat:collection_category": "T1",
+   "view:sun_elevation": 63.26443081,
+   "bbox": [
+    -80.37325684662919,
+    23.48759458131306,
+    -78.10226070505193,
+    25.60156541868694
+   ],
+   "assets": [
+    "ang",
+    "atran",
+    "blue",
+    "cdist",
+    "coastal",
+    "drad",
+    "emis",
+    "emsd",
+    "green",
+    "lwir11",
+    "mtl.json",
+    "mtl.txt",
+    "mtl.xml",
+    "nir08",
+    "qa",
+    "qa_aerosol",
+    "qa_pixel",
+    "qa_radsat",
+    "red",
+    "rendered_preview",
+    "swir16",
+    "swir22",
+    "tilejson",
+    "trad",
+    "urad"
+   ],
+   "lwir11_href_unsigned": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2024/014/043/LC09_L2SP_014043_20240826_20240827_02_T1/LC09_L2SP_014043_20240826_20240827_02_T1_ST_B10.TIF"
+  }
+ ],
+ "signing_check": {
+  "asset_href": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2024/016/041/LC09_L2SP_016041_20240605_20240611_02_T1/LC09_L2SP_016041_20240605_20240611_02_T1_ST_B10.TIF",
+  "unsigned_head_status": "error: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "sas_token_endpoint": "https://planetarycomputer.microsoft.com/api/sas/v1/token/landsat-c2-l2",
+  "sas_token_obtained": true,
+  "sas_token_expiry": "2026-12-10T03:11:43Z",
+  "signed_head_status": "error: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+ }
+}
