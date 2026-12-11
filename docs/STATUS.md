@@ -162,7 +162,7 @@ Iungman 2023 interval was restored and checked by the main session against the P
 - Visual tests 112/112.
 - E2E in Chromium (QA re-run): 523 ran, 521 passed. The 2 failures were an Explore chart axe finding, now fixed; see the
   final run line below. 77 tests use [mock] fixtures.
-- E2E final run on the last build (main session): running at the time of this commit; the result follows in the next commit.
+- *E2E final run on the last build (main session, Chromium, 2026-12-11): **523/523 passed**, 0 failed; 77 use [mock] fixtures; 0 CSP violations. The Explore axe finding is fixed. QA sign-off still needs WebKit and screen-reader runs, or your acceptance that they are deferred.
 - Not run: WebKit and Firefox (not installed; ADR-0008 needs WebKit); screen readers; service worker in a real browser;
   real Supabase sign-in; `netlify dev` (Netlify CLI not installed); live headers; the citation check
   (`verify_citations.py --strict` needs Crossref, so it runs in CI on push).
