@@ -4,8 +4,8 @@ route: /about/resources
 page_spec: P25 (docs/product/page-specs.md)
 status: draft, not published. A human publishes.
 author: research-director (Miriam), 2026-12-11
-revision: "2, 2026-12-11. Rev 1 after docs/research/audits/release1-content-audit-2026-12-11.md C18 (RS1) and A4 (heat-safety link). Rev 2 after docs/product/reviews/release1-flow-review-2026-12-11.md B-05: the '[Pending ...]' WCAG note moved to an HTML comment; no visible staff text remains."
-depends_on: "[nws-heat-safety] and [nws-heat-during] must exist in bibliography.json before release (evidence-librarian). Owner confirms the MCP API descriptions; security engineer reviews those two links."
+revision: "3, 2026-12-11. Rev 3 after docs/research/audits/release1-content-recheck-2026-12-11.md RC14 (adds nws-heat-illness). Rev 1 after docs/research/audits/release1-content-audit-2026-12-11.md C18 (RS1) and A4 (heat-safety link). Rev 2 after docs/product/reviews/release1-flow-review-2026-12-11.md B-05: the '[Pending ...]' WCAG note moved to an HTML comment; no visible staff text remains."
+depends_on: "[nws-heat-safety], [nws-heat-during] and [nws-heat-illness] must exist in bibliography.json before release (evidence-librarian). Owner confirms the MCP API descriptions; security engineer reviews those two links."
 reviewers: methodology-auditor (Ingrid); environmental-epidemiologist (Ruth)
 link_rules: "Every external link is labelled 'opens another site'. URLs are taken from docs/research/bibliography.json or docs/research/dataset-register.csv, or were given by the project owner; none was typed from memory. QA to run a link check before release."
 ---
@@ -22,6 +22,9 @@ Official documents, the project's own files, and the data providers' pages. Link
 - **National Weather Service, During a Heat Wave:**
   [weather.gov/safety/heat-during](https://www.weather.gov/safety/heat-during) (opens another site)
   [nws-heat-during]. How to stay safe during extreme heat.
+- **National Weather Service, Heat Cramps, Exhaustion, Stroke:**
+  [weather.gov/safety/heat-illness](https://www.weather.gov/safety/heat-illness) (opens another site)
+  [nws-heat-illness]. Heat cramps, exhaustion and stroke: signs and first aid.
 
 This is official guidance from the NWS, not a finding of this site. The Observatory has not graded whether following it
 reduces harm.

@@ -33,7 +33,7 @@ const DATA_EXT = /\.(?:json|geojson)$/;
  * .json, .geojson, README.md, or the extensionless CURRENT at the releases root (security review F1). Nothing is skipped silently.
  * @param {string} from @param {string} to @param {boolean} releasesRoot
  */
-function copyDir(from, to, releasesRoot, top = true) {
+function copyDir(from, to, releasesRoot, top = true, depth = 0) {
   if (!fs.existsSync(from)) return;
   const st0 = fs.lstatSync(from);
   if (!st0.isDirectory()) throw new Error(`data copy: ${from} is not a plain directory (symlink or special file not allowed)`);
@@ -43,10 +43,10 @@ function copyDir(from, to, releasesRoot, top = true) {
     if (name.startsWith('.') || !DATA_NAME.test(name) || name.includes('..')) throw new Error(`data copy: file name not allowed: ${a}`);
     const st = fs.lstatSync(a);
     if (st.isSymbolicLink()) throw new Error(`data copy: symlink not allowed: ${a}`);
-    if (st.isDirectory()) { copyDir(a, b, releasesRoot, false); continue; }
+    if (st.isDirectory()) { copyDir(a, b, releasesRoot, false, depth + 1); continue; }
     if (!st.isFile()) throw new Error(`data copy: special file not allowed: ${a}`);
     if (st.nlink > 1) throw new Error(`data copy: hardlink not allowed: ${a}`);
-    const ok = DATA_EXT.test(name) || name === 'README.md' || (releasesRoot && top && name === 'CURRENT');
+    const ok = DATA_EXT.test(name) || (name === 'README.md' && releasesRoot && depth === 1) || (releasesRoot && top && depth === 0 && name === 'CURRENT');
     if (!ok) throw new Error(`data copy: file type not allowed (only .json, .geojson, README.md, and CURRENT at the releases root): ${a}`);
     fs.copyFileSync(a, b);
   }

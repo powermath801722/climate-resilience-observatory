@@ -31,7 +31,7 @@ test('Atlas order: summary, table link, lookup, picker, legend, counts, map; zoo
   const d = doc(by('/atlas'));
   const order = ['atlas-summary', 'table-link', 'tract-lookup', 'layer-picker', 'legend-slot', 'count-slot', 'map-slot'].map((id) => d.indexOf(`id="${id}"`));
   assert.ok(order.every((x) => x > 0) && order.every((x, i) => i === 0 || x > order[i - 1]), String(order));
-  assert.match(d, /Surface, not air temperature/); assert.match(d, /no address or place search/); assert.doesNotMatch(d, /Search places/);
+  assert.match(d, /Surface, not air temperature/); assert.match(d, /no address or place search; do not type an address here/); assert.doesNotMatch(d, /Search places/);
 });
 test('P27: record count comes from the library, evidence index lists every record, certainty is "Not graded"', () => {
   const d = doc(by('/evidence'));
@@ -56,7 +56,7 @@ test('P28: hostile bibliography fields are escaped and unsafe URLs are never lin
 });
 test('Adapt: seven interventions, each with a "Certainty of evidence" badge, no ordering words, costs only with a source', () => {
   const d = doc(by('/adapt'));
-  const rows = ctx.adapt.flatMap((i) => i.evidence).filter((e) => !e.card_text).length;
+  const rows = ctx.adapt.flatMap((i) => i.evidence).filter((e) => /^(high|moderate|low|very low)/i.test(e.certainty)).length;
   assert.equal((d.match(/class="certainty"/g) || []).length, rows); // every row shows its own grade (Wren B-02)
   for (const it of ctx.adapt) for (const e of it.evidence) assert.ok(d.includes(esc(e.outcome.replace(/,?\s*row [0-9a-z]+/gi, '')).slice(0, 25)), e.outcome); assert.doesNotMatch(d, /\b(best|top|winner)\b/i);
   const t = doc(by('/adapt/tree-canopy')); assert.match(t, /No sourced cost|USD per cubic yard/); assert.match(t, /Measured|Modelled/);

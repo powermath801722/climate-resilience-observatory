@@ -18,15 +18,22 @@
       },
       "grade_ref": "intervention-grades-2026-12-10#1a",
       "grade_framework": "GRADE-style, project rule",
-      "n_studies": 6,
-      "n_studies_note": "One meta-analysis of 6 case-control studies (1,065 deaths in total).",
+      "n_studies": 1,
+      "n_studies_label": "Sources used for this grade",
+      "n_studies_verified": false,
+      "n_studies_note": "One source: a meta-analysis of 6 case-control studies (1,065 deaths in total).",
       "measured_or_modelled": "Measured (meta-analysis of 6 case-control studies)",
       "place_climate": "Mostly USA and Europe, temperate cities",
       "effect": "Home AC odds ratio 0.23 for heat-wave death (6 case-control studies, individual level; interval and study years not in the project record). Confounding by health and wealth may explain much of this; the audit judges it biases the estimate away from the null.",
-      "sources": ["bouchama2007-prognostic"],
+      "sources": [
+        "bouchama2007-prognostic"
+      ],
       "contested": true,
       "contested_reason": "Evidence is from other climates (governance section 4). The audit records a borderline call: a reviewer could argue for moderate because of the large effect; the audit does not adopt it because confounding plausibly biases away from the null. The grade and the card wording are under owner decision D1 and are not settled.",
-      "display_sentence": "[D1 PLACEHOLDER: claim wording for working home air conditioning and individual heat-wave death, to be filled from the owner's D1 choice. Not yet written.] Data shown with it: odds ratio 0.23 in a meta-analysis of 6 case-control studies, mostly from the USA and Europe (interval and study years not in the project record); confounding by health and wealth may explain much of this. Audited grade: low. Contested, pending owner decision D1 (evidence from other climates). GRADE-style, project rule."
+      "display_sentence": "[D1 PLACEHOLDER: claim wording for working home air conditioning and individual heat-wave death, to be filled from the owner's D1 choice. Not yet written.] Data shown with it: odds ratio 0.23 in a meta-analysis of 6 case-control studies, mostly from the USA and Europe (interval and study years not in the project record); confounding by health and wealth may explain much of this. Audited grade: low. Contested, pending owner decision D1 (evidence from other climates). GRADE-style, project rule.",
+      "contested_decision_by": "project owner (D1, pending)",
+      "contested_decision_date": null,
+      "contested_decision_ref": "docs/research/audits/contested-rows-decisions-2026-12-11.md"
     },
     {
       "outcome": "Population AC prevalence vs heat-mortality risk (direction)",
@@ -35,14 +42,22 @@
       "grade_ref": "intervention-grades-2026-12-10#1b",
       "grade_framework": "GRADE-style, project rule",
       "n_studies": 2,
+      "n_studies_label": "Sources used for this grade",
+      "n_studies_verified": false,
       "n_studies_note": null,
       "measured_or_modelled": "Measured (ecological: historical state-month panel; multi-country time series)",
       "place_climate": "USA 1900-2004; Canada, Japan, Spain and USA 1972-2009. Historical AC diffusion is not the South Florida question, where AC is already near-universal.",
       "effect": null,
-      "sources": ["barreca2016-ac-mortality-decline", "sera2020-airconditioning"],
+      "sources": [
+        "barreca2016-ac-mortality-decline",
+        "sera2020-airconditioning"
+      ],
       "contested": true,
       "contested_reason": "Evidence is from other places and periods (governance section 4). Direction is consistent across both studies; magnitude is graded in the next row.",
-      "display_sentence": "In a US state-month panel (1900-2004) and a multi-country time series (311 locations in Canada, Japan, Spain and the USA, 1972-2009), higher area-level air-conditioning prevalence was associated with lower heat-mortality risk (ecological; intervals not in the project record). Certainty of evidence: low, contested (other places and periods). GRADE-style, project rule."
+      "display_sentence": "In a US state-month panel (1900-2004) and a multi-country time series (311 locations in Canada, Japan, Spain and the USA, 1972-2009), higher area-level air-conditioning prevalence was associated with lower heat-mortality risk (ecological; intervals not in the project record). Certainty of evidence: low, contested (other places and periods). GRADE-style, project rule.",
+      "contested_decision_by": "research-director (Miriam)",
+      "contested_decision_date": "2026-12-11",
+      "contested_decision_ref": "docs/research/audits/contested-rows-decisions-2026-12-11.md"
     },
     {
       "outcome": "Share of the historical mortality decline explained by AC (magnitude)",
@@ -51,14 +66,23 @@
       "grade_ref": "intervention-grades-2026-12-10#1c",
       "grade_framework": "GRADE-style, project rule",
       "n_studies": 3,
+      "n_studies_label": "Sources used for this grade",
+      "n_studies_verified": false,
       "n_studies_note": null,
       "measured_or_modelled": "Measured (ecological)",
       "place_climate": "USA, and multi-country (Canada, Japan, Spain, USA)",
-      "effect": "Position A: AC explains essentially the entire decline (US state-month panel, 1900-2004) [barreca2016-ac-mortality-decline]. Position B: AC explains about 14-20% (16.7% in the USA) (311 locations, 1972-2009) [sera2020-airconditioning]. Position C: no significant evidence that US cities with larger AC increases had larger declines (105 cities, 1987-2005) [bobb2014-adaptation]. Intervals not reported in the project records.",
-      "sources": ["barreca2016-ac-mortality-decline", "sera2020-airconditioning", "bobb2014-adaptation"],
+      "effect": "Position A: AC explains essentially the entire decline (US state-month panel, 1900-2004) [barreca2016-ac-mortality-decline]. Position B: AC explains about 14-20% (16.7% in the USA) (311 locations, 1972-2009) [sera2020-airconditioning]. Position C: found no clear evidence (the authors' test; estimate not in the project record) that US cities with larger AC increases had larger declines (105 cities, 1987-2005) [bobb2014-adaptation]. Intervals not reported in the project records.",
+      "sources": [
+        "barreca2016-ac-mortality-decline",
+        "sera2020-airconditioning",
+        "bobb2014-adaptation"
+      ],
       "contested": true,
       "contested_reason": "Three credible studies disagree on the magnitude (governance section 4 test). Both positions are shown; none is chosen. The app should not say AC explains most of the decline.",
-      "display_sentence": "Three studies disagree on how much of the historical fall in heat-related mortality air conditioning explains: essentially all of it (US, 1900-2004), about 14-20% (16.7% in the USA; 311 locations, 1972-2009), or no significant evidence that cities with larger AC increases had larger declines (105 US cities, 1987-2005); intervals not in the project records. Certainty of evidence: very low, contested (all three positions shown; none chosen). GRADE-style, project rule."
+      "display_sentence": "Three studies disagree on how much of the historical fall in heat-related mortality air conditioning explains: essentially all of it (US, 1900-2004), about 14-20% (16.7% in the USA; 311 locations, 1972-2009), or no clear evidence that cities with larger AC increases had larger declines (105 US cities, 1987-2005; the authors' test, estimate not in the project record); intervals not in the project records. Certainty of evidence: very low, contested (all three positions shown; none chosen). GRADE-style, project rule.",
+      "contested_decision_by": "research-director (Miriam)",
+      "contested_decision_date": "2026-12-11",
+      "contested_decision_ref": "docs/research/audits/contested-rows-decisions-2026-12-11.md"
     },
     {
       "outcome": "AC access or subsidy programmes in South Florida",
@@ -68,14 +92,18 @@
       "grade_ref": "intervention-grades-2026-12-10#1d",
       "grade_framework": "GRADE-style, project rule",
       "n_studies": 0,
-      "n_studies_note": "No programme evaluation found. One modelling study (Japan) is shown as context and is not used to set a grade.",
-      "measured_or_modelled": "None (modelled support only, capped at low and not a programme evaluation)",
+      "n_studies_label": "Sources used for this grade",
+      "n_studies_verified": false,
+      "n_studies_note": "No programme evaluation found. One modelling study (Japan) is listed for context and is not counted.",
+      "measured_or_modelled": "None (a modelling study is listed as context; not a programme evaluation)",
       "place_climate": "No evaluation found for South Florida. Modelled support is from seven Japanese cities.",
       "effect": "Modelled only: a model estimated that AC use averted about 36-47% of heat-related deaths in seven Japanese cities (study period not stated in the project record; interval not reported); different housing stock and country; not a programme evaluation [chua2023-ac-net-mortality].",
-      "sources": ["chua2023-ac-net-mortality"],
+      "sources": [
+        "chua2023-ac-net-mortality"
+      ],
       "contested": false,
       "contested_reason": null,
-      "display_sentence": "Certainty of evidence that AC access or subsidy programmes in South Florida change deaths or illness: no outcome evaluation found. Modelled estimates exist (Japan); not a programme evaluation. GRADE-style, project rule."
+      "display_sentence": "Certainty of evidence that AC access or subsidy programmes in South Florida change deaths or illness: no outcome evaluation found. Modelled estimates exist (Japan); not a programme evaluation."
     },
     {
       "outcome": "Electric fans above 35 °C air temperature",
@@ -84,11 +112,15 @@
       "grade_ref": "intervention-grades-2026-12-10#10",
       "grade_framework": "GRADE-style, project rule",
       "n_studies": 1,
-      "n_studies_note": "One critical review; the number and periods of the underlying studies are not in the project record.",
+      "n_studies_label": "Sources used for this grade",
+      "n_studies_verified": false,
+      "n_studies_note": "One source: a critical review; the number and periods of the underlying studies are not in the project record.",
       "measured_or_modelled": "Measured (critical review; underlying study designs not reviewed)",
       "place_climate": "Global laboratory and field evidence; humidity interaction and Florida conditions not quantified",
       "effect": "Fans improve sweat evaporation, but the benefit is insufficient to meaningfully reduce core temperature above 35 °C; no numeric effect or interval in the project record.",
-      "sources": ["meade2024-fans-critical-review"],
+      "sources": [
+        "meade2024-fans-critical-review"
+      ],
       "contested": false,
       "contested_reason": null,
       "display_sentence": "Above 35 °C air temperature, fans gave no meaningful core-temperature benefit in laboratory and field studies (global; periods and intervals not in the project record). Certainty of evidence: low (no meaningful benefit). The precautionary advice not to rely on a fan in that heat stands. GRADE-style, project rule."
@@ -112,9 +144,13 @@
     "That modelled blackout or indoor-temperature results are observed South Florida outcomes.",
     "That any energy or cost saving applies to a South Florida home."
   ],
-  "display_sentence": "[D1 PLACEHOLDER: claim wording for working home air conditioning and individual heat-wave death, to be filled from the owner's D1 choice. Not yet written.] Audited grade for that claim: low, contested, pending owner decision D1 (evidence from other climates). GRADE-style, project rule. For the share of the historical fall in heat deaths explained by air conditioning, three studies disagree. Certainty of evidence: very low, contested. GRADE-style, project rule. For AC access or subsidy programmes in South Florida: no outcome evaluation found; modelled estimates exist (Japan), not a programme evaluation. GRADE-style, project rule. Above 35 °C air temperature, fans gave no meaningful core-temperature benefit in laboratory and field studies. Certainty of evidence: low (no meaningful benefit). GRADE-style, project rule.",
+  "display_sentence": "[D1 PLACEHOLDER: claim wording for working home air conditioning and individual heat-wave death, to be filled from the owner's D1 choice. Not yet written.] Audited grade for that claim: low, contested, pending owner decision D1 (evidence from other climates). GRADE-style, project rule. For the share of the historical fall in heat deaths explained by air conditioning, three studies disagree. Certainty of evidence: very low, contested. GRADE-style, project rule. For AC access or subsidy programmes in South Florida: no outcome evaluation found; modelled estimates exist (Japan), not a programme evaluation. Above 35 °C air temperature, fans gave no meaningful core-temperature benefit in laboratory and field studies. Certainty of evidence: low (no meaningful benefit). GRADE-style, project rule.",
   "last_reviewed": "2026-12-11",
   "revision": "Revision 1, 2026-12-11, after the Release 1 content audit (findings B1-B6, X1-X5). Row 1a and the card-level wording await owner decision D1 (audit A3).",
-  "authors": ["infrastructure-resilience-engineer"],
-  "review": { "methodology_auditor": "pending" }
+  "authors": [
+    "infrastructure-resilience-engineer"
+  ],
+  "review": {
+    "methodology_auditor": "pending"
+  }
 }

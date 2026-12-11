@@ -18,6 +18,7 @@ async function check(userAction) {
   if (ok) { lastGood = result; lastCheckedIso = result.fetched_at; } else if (!lastCheckedIso) lastCheckedIso = null;
   const v = alertDisplay({ result: ok ? result : null, lastGood, online: navigator.onLine, nowMs: Date.now(), allZones: true });
   setHtml($('#alert-text').parentElement, html`<div id="alert-text">${alertHtml(v)}</div>`);
+  const he = document.getElementById('heat-emergency'); if (he) he.hidden = !!document.querySelector('#alert-strip [data-guidance="G2"]'); // show G2 once: in the strip when it is there
   $('#alert-last').textContent = lastCheckedIso ? `Last checked ${new Date(lastCheckedIso).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}` : 'Last checked: not yet on this device';
   if (userAction && previousKind !== null && previousKind !== v.state) say.polite(`Alert status changed: ${v.entries[0]?.line1 ?? ''}`);
   previousKind = v.state;

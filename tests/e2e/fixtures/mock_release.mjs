@@ -1,4 +1,5 @@
-// [mock] Fake data release for e2e tests. NOT real data: every value, tract and hash here is invented by the QA suite.
+// [mock] Fake data release. lst_mock declares NO display_breaks (table-only layer); canopy_mock declares them (map layer).
+//  for e2e tests. NOT real data: every value, tract and hash here is invented by the QA suite.
 // Built in memory so that SHA-256 values always match the bytes (the "wrong hash" variants alter one value on purpose).
 import crypto from 'node:crypto';
 
@@ -15,7 +16,7 @@ const j = (o) => JSON.stringify(o);
 function prov(id, title, extra) {
   return { layer_id: id, title, layer_type: 'data', units: extra.units, quantity_kind: extra.quantity_kind, variable_kind: extra.variable_kind,
     temporal_coverage: '2099-06-01 to 2099-08-31 [mock]', source_version: '[mock] fake source v0', attribution: '[mock] invented data', n_unique_dates: 12,
-    geography_vintage: '2020 [mock]', status_flags: extra.flags ?? [], display_group: extra.group, primary_metric: extra.metric };
+    geography_vintage: '2020 [mock]', status_flags: extra.flags ?? [], display_group: extra.group, primary_metric: extra.metric, ...(extra.breaks ? { display_breaks: extra.breaks, display_breaks_basis: '[mock] fixed breaks invented for tests' } : {}) };
 }
 const sq = (x, y) => ({ type: 'Polygon', coordinates: [[[x, y], [x + 0.01, y], [x + 0.01, y + 0.01], [x, y + 0.01], [x, y]]] });
 
@@ -34,7 +35,7 @@ export function buildMockRelease({ wrongManifestSha = false, wrongLayerSha = fal
     'layers/lst_mock.json': j({ layer_id: 'lst_mock', release_version: MOCK_VERSION, metrics: lstRows }),
     'layers/lst_mock.provenance.json': j(prov('lst_mock', '[mock] Land surface temperature', { units: 'degC', quantity_kind: 'land_surface_temperature', variable_kind: 'satellite_retrieval', group: 'Hazard', metric: 'lst_mean_c', flags: ['single_season_snapshot'] })),
     'layers/canopy_mock.json': j({ layer_id: 'canopy_mock', release_version: MOCK_VERSION, metrics: canRows }),
-    'layers/canopy_mock.provenance.json': j(prov('canopy_mock', '[mock] Tree canopy', { units: 'percent', quantity_kind: 'tree_canopy_cover', variable_kind: 'model_based_estimate', group: 'Context', metric: 'canopy_pct' })),
+    'layers/canopy_mock.provenance.json': j(prov('canopy_mock', '[mock] Tree canopy', { units: 'percent', quantity_kind: 'tree_canopy_cover', variable_kind: 'model_based_estimate', group: 'Context', metric: 'canopy_pct', breaks: [20, 40, 60, 80] })),
   };
   const geometry = j({ type: 'FeatureCollection', features: [[TRACT_OK, -80.30, 25.70], [TRACT_NULL, -80.29, 25.70], [TRACT_SUPPRESSED, -80.20, 26.10], [TRACT_LOW, -80.10, 26.70]].map(([g, x, y]) => ({ type: 'Feature', properties: { GEOID: g }, geometry: sq(x, y) })) });
   const geoPath = 'data/geometry/mock_tracts.geojson';

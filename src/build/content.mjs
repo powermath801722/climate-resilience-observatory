@@ -28,6 +28,7 @@ const A11Y_AREAS = ['automated', 'keyboard', 'screen_reader', 'reflow', 'colour'
 
 /** @param {{release: null | {version:string, manifest_sha256:string, manifest:any, sidecars:Record<string,any>}, sourceCount:number}} ctx */
 export function resolvePlaceholder(key, ctx) {
+  if (/^release\.layers\.[a-z0-9_]+\.uncertainty$/.test(key)) { const v = ctx.release?.sidecars?.[key.split('.')[2]]?.uncertainty; return v == null || v === '' ? 'not quantified' : String(v); }
   if (key === 'site.contact') return SITE_CONTACT;
   if (key === 'release.source_count') return String(ctx.sourceCount);
   if (Object.hasOwn(DEFAULTS, key)) return DEFAULTS[key];
@@ -58,7 +59,17 @@ export function resolvePlaceholder(key, ctx) {
   throw new BuildError(`unknown placeholder {{${key}}}`);
 }
 
+/** Before a release exists, sentences that would carry a release value mid-clause are replaced by clean wording (page build_rule). */
+export function noReleaseSentences(t) {
+  return t
+    .replace(/using the\s+`\{\{release\.geography_vintage\}\}`\s+tract boundaries/g, 'using the tract boundaries named in the release')
+    .replace(/clear-sky scenes, `\{\{release\.layers\.lst\.temporal_coverage\}\}`; late-morning overpass, observed between\s+`\{\{release\.layers\.lst\.overpass_local_min\}\}` and `\{\{release\.layers\.lst\.overpass_local_max\}\}` local time\./g, 'clear-sky scenes, late-morning overpass; the period and the observed times are stated on each layer once a release exists.')
+    .replace(/from\s+`\{\{release\.layers\.lst\.n_clear_sky_dates\}\}` clear-sky dates\./g, 'from the clear-sky dates behind each tract value (the count is shown with the value once a release exists).');
+}
+
 export function fillPlaceholders(text, ctx) {
+  if (!ctx.release) text = noReleaseSentences(text);
+  if (!ctx.release) text = text.replace(/Release `\{\{release\.version\}\}` covers/g, 'No data release has been published yet; the first release will cover');
   const plain = (k) => !/manifest_sha256|pipeline_commit_sha|actions_run_url/.test(k);
   text = text.replace(/`\{\{\s*([A-Za-z0-9_.*<>-]+)\s*\}\}`/g, (m, k) => (plain(k) ? `{{${k}}}` : m));
   return text.replace(/\{\{\s*([A-Za-z0-9_.*<>-]+)\s*\}\}/g, (_, k) => resolvePlaceholder(k, ctx).replace(/\s*\(default:[^)]*\)/g, ''));
@@ -77,7 +88,7 @@ function inline(text, ctx) {
     if (m[1]) { const inner = m[1].slice(1, -1); out += /^(?:docs|knowledge|design)\/[A-Za-z0-9_.\/-]+\.(?:md|json|csv|py)$/.test(inner) ? repoLink(inner) : `<code>${esc(inner)}</code>`; }
     else if (m[2]) {
       const href = safeUrl(m[3]); const ext = /^https?:/.test(href);
-      out += `<a href="${esc(href)}"${ext ? ' rel="noopener noreferrer"' : ''}>${esc(m[2])}${ext ? '<span class="visually-hidden"> (opens another site)</span>' : ''}</a>`;
+      out += `<a href="${esc(href)}"${ext ? ' rel="noopener noreferrer"' : ''}>${esc(m[2])}${ext && !/opens another site/i.test(m[2]) ? '<span class="visually-hidden"> (opens another site)</span>' : ''}</a>`;
     } else if (m[4]) {
       if (!ctx.ids.has(m[4])) { ctx.errors.push(`unknown [source-id] ${m[4]}`); out += esc(m[0]); }
       else { const lab = ctx.labels?.get(m[4]) ?? m[4]; out += `<a href="/evidence/${esc(m[4])}/"${lab !== m[4] ? ` title="${esc(m[4])}"` : ''}>${esc(lab)}</a>`; }

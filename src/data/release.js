@@ -137,7 +137,7 @@ export async function loadRelease(deps) {
       return { state: 'ok', geojson: p.json };
     },
     layerIds() {
-      return manifest.outputs.map((o) => /^layers\/([a-z0-9_.-]+)\.json$/.exec(o.path)?.[1]).filter((x) => x && !x.endsWith('.provenance'));
+      return manifest.outputs.map((o) => /^layers\/([a-z0-9][a-z0-9_-]{0,63})\.json$/.exec(o.path)?.[1]).filter(Boolean);
     },
   };
 }

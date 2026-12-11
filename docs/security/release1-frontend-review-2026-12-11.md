@@ -2,7 +2,8 @@
 
 - **Reviewer:** Vera (security-engineer). **Date:** 2026-12-11. **Requested by:** Kai (orchestrator).
 - **Independence:** I wrote none of the reviewed files. I wrote only the tests in `tests/security/frontend/`.
-- **Verdict:**
+- **Update 2026-12-11 23:34 UTC (§9 delta re-check): F3 is resolved, so the blocker is lifted. F1, F2, M3 and N9 are resolved; F4 is resolved pending the browser CSP gate. See §9.**
+- **Verdict (original, 23:28 UTC):**
   - **Front end: SIGN-OFF WITH CONDITIONS.** One blocker, **F3**: the **first production deploy that serves `/sign-in`** is
     blocked until F3 is fixed and I have re-checked it. The rest of the site may deploy once F3 is fixed. F1 must be
     fixed before any `data/releases/**` or `data/geometry/**` content is merged.
@@ -214,3 +215,49 @@ W1 and W2 evidence (before the first pipeline dispatch). A delta check of any fi
 New tests: `tests/security/frontend/frontend.security.test.mjs` (16 tests; with `DIST=dist`, 10 pass and 6 `[open]`
 fail as expected), `tests/security/frontend/probe_data_copy.sh` (exit 1 today). Neither is in `npm test` or `ci.yml`.
 Once F1-F4 are fixed, the owner should add them to `ci.yml` (`.github/` is owner-only).
+
+## 9. Delta re-check, 2026-12-11 23:30-23:34 UTC (main at a9f0029 plus working tree)
+
+Requested by Kai after fixes for F1-F4, M3, N8 and N9 landed. I re-ran everything myself. The only working-tree
+change on top of a9f0029 is `tests/pwa/policy.test.mjs` (`Array.from` in one assertion). My test files are unchanged
+since I wrote them.
+
+**Commands run, with results**
+
+| Command | Result |
+|---|---|
+| `VITE_SUPABASE_URL=https://placeholder.supabase.co VITE_SUPABASE_PUBLISHABLE_KEY=sb_publishable_placeholder npm run build` | `prerender: 455 pages; release none`, `built in 3.99s` |
+| `npm run scan:secrets` | `no secret-looking strings found` |
+| `npm test` | **280 pass, 0 fail** (the builder's count is reproduced) |
+| `DIST=dist node --test tests/security/frontend/frontend.security.test.mjs` | **16 pass, 0 fail** |
+| `bash tests/security/frontend/probe_data_copy.sh` | exit 0: `PASS: build refused the planted files` |
+| Single-item copy probes on a scratch copy (one planted item per build) | **Build fails** (exit 1) for each of: file symlink, directory symlink, dotfile, `.csv`, `CURRENT` in `data/geometry`, `CURRENT` nested in a release folder, `CURRENT` itself a symlink, and `data/geometry` itself a symlink. Clean `.json` and `.geojson` are copied. **`README.md` nested in `data/geometry/g1/` was copied** |
+| Adversarial `validateSaveRelease` probes (vm-loaded `policy.js`) | `../`, `%2e%2e`, cross-origin, `//host`, `?code=`, `#access_token=`, other version, `javascript:` all rejected; only `/data/releases/2026.12.1/a.json` accepted |
+| `grep` of the forms in `dist/{sign-in,sign-up,reset-password,auth/reset}/index.html` | Every form is `method="post" action="#"`; no input has `name=`; every submit button is `disabled` |
+
+**Verdicts**
+
+| Item | Verdict | Evidence |
+|---|---|---|
+| **F3** | **Resolved. It no longer blocks serving `/sign-in`.** | Built forms as above. In `account.js`, line 20 enables the submit buttons only after the four `submit` handlers (lines 15-19) are attached, and only when the auth client was created (the catch path at line 10 keeps them disabled). A form whose default button is disabled cannot be implicitly submitted (HTML behaviour I have not re-read; Quinn's Playwright run should confirm Enter does nothing before the script runs). Even if a form were submitted, `method=post` keeps the fields out of the URL, and with no `name` attributes no fields are sent at all |
+| **F1** | **Resolved.** One minor item below | `vite.config.mjs:36-52` uses `lstat` and fails on symlinks, special files, hardlinks (`nlink > 1`), dotfiles and names outside `^[A-Za-z0-9._-]+$`. It allows `.json` and `.geojson`, `CURRENT` only at the releases root, and `README.md`. Nothing is skipped silently: the build fails |
+| F1 ruling on `README.md` | **Accepted, with minor F1-a.** The code allows `README.md` **at any depth in both trees**, not only at the releases root as reported. It is inert text from a reviewed PR, served with `nosniff`. **F1-a:** restrict it to the `data/releases/` root as described (`releasesRoot && top`), or stop publishing it at all; nobody needs it on the public site. Not a gate |
+| **F2** | **Resolved** | `prerender.mjs` `loadRelease` runs `validateCurrent` before `path.join`, verifies the hash, then runs `validateManifest`. The sidecar id regex is `^[a-z0-9][a-z0-9_-]{0,63}$` (no dots). Note F2-a: the browser's `layerIds()` (`release.js:140`) and `LAYER_RE` still allow dots. This does not open a hole: manifest paths already exclude `..`, and every fetch is hash-checked against the manifest. Align the two regexes for consistency |
+| **F4** | **Resolved in code and in the built HTML; browser confirmation pending** | `offline.html` now links `/offline.css`, which is precached in `sw.js:7`. No `<style>` remains in `dist`. `plot.js:10,18` removes Plot's `<style>` before `replaceChildren`. Whether that leaves zero CSP reports is still for Quinn's Playwright gate |
+| **M3** | **Resolved** | `policy.js:112-125` requires the version regex and that every file resolves through `decide()` to `release-<version>` cache-first. `sw.js:50-59` validates before `saveRelease` and passes only the normalised URLs on. Probes above |
+| **N9** | **Resolved in the file; deploy evidence pending** | `public/_headers:31-32`: `/pwa/policy.js` `Cache-Control: no-cache`. Record the response header on the first deploy (C2) |
+| N8 | Noted, not re-checked in Supabase | The READMEs list exact redirect URLs. The setting itself lives in the Supabase dashboard: owner evidence |
+
+**Front-end verdict:** **SIGN-OFF WITH CONDITIONS; no blocker remains.**
+- The first production deploy, including `/sign-in`, may proceed on security grounds.
+- Still open, none of them blocking:
+  - F1-a and F2-a (minor);
+  - N1-N7 and N10-N11 from §3;
+  - Quinn's browser CSP gate (F4 confirmation);
+  - C2 header evidence on the deploy.
+- Pipeline items W1 and W2 are unchanged: required before the first pipeline dispatch.
+
+Delta file hashes (sha256, first 12 hex): `src/vite.config.mjs` 2e823372f6fc, `src/build/prerender.mjs` 88b3c8f666ed,
+`src/build/pages.mjs` 948d43116c41, `src/client/account.js` 722d73bb0d6c, `src/charts/plot.js` 26f3a9fff39d,
+`public/offline.html` a27a8897af60, `public/offline.css` 36af5ac2620e, `public/_headers` eb6ab0b42519,
+`src/pwa/policy.js` 6433e1d0a187, `src/pwa/sw.js` 3d307059813e.

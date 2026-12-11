@@ -17,19 +17,20 @@ export const SITE_DIR = path.join(SRC, '_site');
 const APP = path.join(ROOT, 'docs/research/app-content');
 
 const ADAPT_KEYS = new Set(['revision', 'costs_source', 'id', 'title', 'summary_plain', 'mechanism', 'evidence', 'costs', 'tradeoffs', 'uncertainty', 'does_not_say', 'display_sentence', 'what_was_evaluated_not_advice', 'official_guidance_link', 'official_guidance_link_during', 'official_guidance_source_ids', 'official_guidance_link_note', 'last_reviewed', 'authors', 'review']);
-const EVID_KEYS = new Set(['outcome', 'metric', 'certainty', 'grade_ref', 'measured_or_modelled', 'place_climate', 'effect', 'sources', 'contested', 'contested_reason', 'grade_framework', 'n_studies', 'n_studies_note', 'grade_note', 'display_sentence', 'card_text', 'measured_or_modelled_token', 'sources_modelled_not_used_for_grade', 'contested_state', 'certainty_state', 'owner_decision']);
+const EVID_KEYS = new Set(['outcome', 'metric', 'certainty', 'grade_ref', 'measured_or_modelled', 'place_climate', 'effect', 'sources', 'contested', 'contested_reason', 'grade_framework', 'n_studies', 'n_studies_note', 'grade_note', 'display_sentence', 'card_text', 'measured_or_modelled_token', 'sources_modelled_not_used_for_grade', 'contested_state', 'certainty_state', 'owner_decision', 'n_studies_verified', 'n_studies_label', 'sources_context_not_used_for_grade', 'contested_decision_by', 'contested_decision_date', 'contested_decision_ref']);
 const DECISION_KEYS = new Set(['id', 'status', 'fills', 'placeholder']);
 const ID_RE = /^[a-z0-9][a-z0-9-]{0,63}$/;
 /** Controlled rendering of an owner-decision placeholder: only a marker whose decision id is declared on the same card is replaced, with a
  *  visible state. Any other "[... PLACEHOLDER" or "[WORDING" text is left in place and fails the page check in generate(). */
 export function resolveDecisionMarkers(card) {
   const ids = new Set((card.evidence || []).map((e) => e.owner_decision?.id).filter(Boolean));
-  const walk = (v) => (typeof v === 'string' ? v.replace(/\[([A-Za-z0-9]+) PLACEHOLDER[^\]]*\]/g, (m, id) => (ids.has(id) ? `Contested, pending owner decision ${id}. Wording not yet decided.` : m))
+  const subject = new Map((card.evidence || []).filter((e) => e.owner_decision?.id).map((e) => [e.owner_decision.id, e.outcome]));
+  const walk = (v) => (typeof v === 'string' ? v.replace(/\[([A-Za-z0-9]+) PLACEHOLDER[^\]]*\]/g, (m, id) => (ids.has(id) ? `${subject.get(id)}: wording not yet decided (owner decision ${id}).` : m))
     : Array.isArray(v) ? v.map(walk) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, walk(x)])) : v);
   return walk(card);
 }
 /** Staff text must never reach a public page (Wren B-05). The build fails on any of these in the generated HTML. */
-export const STAFF_TEXT = /\[Pending|\[Sol\b|\[Vera\b|\[Nico\b|\[set by|\[to be set|\(default:|Not yet written|pending a clinical check|PLACEHOLDER|\[WORDING|Until then this section is not shipped|<strong>Pending:<\/strong>|<strong>Owner:<\/strong>/;
+export const STAFF_TEXT = /\[Pending|\[Sol\b|\[Vera\b|\[Nico\b|\[set by|\[to be set|\(default:|Not yet written|pending a clinical check|PLACEHOLDER|\[WORDING|auditor has not confirmed|Until then this section is not shipped|<strong>Pending:<\/strong>|<strong>Owner:<\/strong>/;
 export const UNRESOLVED_MARKER = /\[[A-Za-z0-9 ]*PLACEHOLDER|\[WORDING/;
 const readJson = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
 const sha = (/** @type {any} */ b) => crypto.createHash('sha256').update(b).digest('hex');

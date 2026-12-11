@@ -52,7 +52,7 @@ export const TEXT = Object.freeze({
 // (G1's drinking line must not appear without G2's "Do not give fluids"). Guidance, not evidence that it reduces harm.
 const G1 = Object.freeze({
   id: 'G1',
-  heading: 'From NWS guidance, "During a Heat Wave" (shortened):',
+  heading: 'From NWS guidance, "During a Heat Wave" (shortened; some words simplified):',
   items: Object.freeze([
     'Reduce, eliminate or reschedule strenuous activities until the coolest time of the day.',
     "Drink plenty of water, non-alcoholic and decaffeinated fluids, even if you don't feel thirsty. If you are on a fluid-restrictive diet or have a problem with fluid retention, ask a doctor before drinking more.",
@@ -63,13 +63,15 @@ const G1 = Object.freeze({
   source: 'nws-heat-during',
   link: LINKS.heatDuring,
 });
-// G2 is final in §1.2 (clinical review by the environmental-epidemiologist recorded there, 2026-12-11): the cooling
-// sentence comes before the fluids sentence, "or bath" is deliberately omitted. Change it only with a revised §1.2.
+// G2 as in §1.2 after auditor re-check RC6 / ruling Q4 (2026-12-11): order is 911 sentence, then cooling sentence, then
+// fluids sentence; "or bath" is cut; the earlier waiting-for-help lead-in was removed. Attribution rule: inside a "From NWS guidance" block
+// only cuts and simplified words are allowed, never Observatory words (framing, sequencing, reasons). Change it only
+// with a revised §1.2.
 const G2 = Object.freeze({
   id: 'G2',
-  heading: 'From NWS guidance, "Heat Cramps, Exhaustion, Stroke" (shortened):',
+  heading: 'From NWS guidance, "Heat Cramps, Exhaustion, Stroke" (shortened; some words simplified):',
   items: null,
-  text: 'Heat stroke is a severe medical emergency. Signs include confusion, slurred speech, fainting or loss of consciousness, and hot, red, dry or damp skin. Call 911 or get the person to a hospital immediately. While you wait, move the person to a cooler place, preferably air-conditioned, and cool them with cool cloths. Do not give fluids to someone with heat stroke.',
+  text: 'Heat stroke is a severe medical emergency. Signs include confusion, slurred speech, fainting or loss of consciousness, and hot, red, dry or damp skin. Call 911 or get the person to a hospital immediately. Move the person to a cooler place, preferably air-conditioned, and cool them with cool cloths. Do not give fluids to someone with heat stroke.',
   source: 'nws-heat-illness',
   link: LINKS.heatIllness,
 });

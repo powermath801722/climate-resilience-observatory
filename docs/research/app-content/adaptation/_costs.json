@@ -40,7 +40,7 @@
     },
     "building-efficiency": {
       "costs": [],
-      "reason": "No source in the bibliography reports a retrofit, weatherisation or AC-upgrade cost; jones2023-phoenix-energy-burden gives a modelled consumption cut of up to 70% (Phoenix), which is a saving in energy, not a cost, and is not converted."
+      "reason": "No source in the bibliography reports a retrofit, weatherisation or AC-upgrade cost; jones2023-phoenix-energy-burden gives a modelled upper bound of up to 70% for the cut in cooling electricity consumption from air-conditioning efficiency upgrades for vulnerable groups, in Phoenix, Arizona only (hot-dry climate, one utility service area); it is a share of cooling consumption, not of total electricity use or of cost, and the record does not state the baseline or the upgrade assumed. The projections cover 2020-2070 (smart-meter-derived household temperature response functions coupled with climate projections; the record does not say which year or scenario the 70% refers to). Uncertainty not quantified in the project record; the record notes that projections depend on scenario. It is a saving in energy, not a cost, it is not evidence for Florida, and it is not converted."
     },
     "cooling-centres": {
       "costs": [],

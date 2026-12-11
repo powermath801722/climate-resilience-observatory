@@ -27,6 +27,7 @@ export function measuredTag(kind, place) {
 /** C4(c): "Certainty of evidence: <grade>". The words Evidence grade, Quality, Strength, Confidence never label it. */
 export function certainty(grade, question, framework) {
   if (!GRADES.includes(grade)) throw new Error(`unknown grade: ${grade}`);
+  if (grade === 'Not graded') return html`<span class="t-footnote">Certainty of evidence: Not graded</span>`; // plain text: no bar, no framework label
   const n = { High: 4, Moderate: 3, Low: 2, 'Very low': 1, 'Not graded': 0 }[grade];
   const segs = [1, 2, 3, 4].map((i) => html`<span class="certainty__seg" data-filled="${String(i <= n)}"></span>`);
   return html`<span class="certainty"><span>Certainty of evidence: ${grade}${question ? html` that ${question}` : ''}</span><span class="certainty__bar" aria-hidden="true">${segs}</span><span class="certainty__framework">${framework ?? 'GRADE-style, project rule'}</span></span>`;

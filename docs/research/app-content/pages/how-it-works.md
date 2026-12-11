@@ -4,7 +4,7 @@ route: /about/how-it-works
 page_spec: P21 (docs/product/page-specs.md)
 status: draft, not published. A human publishes.
 author: research-director (Miriam), 2026-12-11
-revision: "1, 2026-12-11, after docs/research/audits/release1-content-audit-2026-12-11.md C12 (H1-H3) and A2."
+revision: "2, 2026-12-11. Rev 1 after docs/research/audits/release1-content-audit-2026-12-11.md C12 (H1-H3) and A2. Rev 2 after docs/research/audits/release1-content-recheck-2026-12-11.md RC15 (step 2: web pages checked by whether the address loads)."
 reviewers: methodology-auditor (Ingrid); environmental-epidemiologist (Ruth)
 note: "The enforcement paragraph in step 4 must be re-checked against ADR-0020 and decision D at every release build."
 ---
@@ -31,8 +31,9 @@ From a question to an answer on this site, in four steps.
 - Automated checks block a release if a layer lacks units, sources, uncertainty, or uses a vague label such as
   "temperature" without saying which kind (knowledge/data-pipeline-engineer/docs/02-provenance-sidecar-and-manifest.md,
   section 2).
-- Every citation is checked by a script against scholarly registries such as Crossref. That check confirms the
-  **citation details** (title, authors, year, DOI). It does **not** confirm that a finding is true
+- Every citation is checked by a script against scholarly registries such as Crossref, or, for web pages, that the
+  address loads. That check confirms the **citation details** (title, authors, year, DOI) or that the page exists. It
+  does **not** confirm that a finding is true
   (docs/research/audits/red-team.md, item 7).
 - A statistician checks numbers, models and map summaries. An independent methodology auditor checks research
   statements against the project's rules and can block them (docs/research-governance.md, sections 1 and 5).

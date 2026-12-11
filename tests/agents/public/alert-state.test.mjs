@@ -82,13 +82,30 @@ test('drift: G1 and G2 match the §1.2 blockquotes verbatim (heading, every line
   const g2 = quote(GUIDANCE.G2.heading);
   assert.equal(g2.length, 1);
   assert.equal(g2[0], `> **${GUIDANCE.G2.heading}** ${GUIDANCE.G2.text}`, 'G2 differs from §1.2');
-  // G2 as finalised after clinical review: cooling sentence before the fluids sentence; no "bath".
-  assert.match(GUIDANCE.G2.text, /cool them with cool cloths\. Do not give fluids to someone with heat stroke\.$/);
-  assert.ok(!/bath/i.test(GUIDANCE.G2.text));
+  // RC6 / ruling Q4: both headings say the NWS wording was shortened and simplified.
+  for (const g of [GUIDANCE.G1, GUIDANCE.G2]) assert.match(g.heading, /\(shortened; some words simplified\):$/);
   assert.equal(GUIDANCE.G1.source, 'nws-heat-during');
   assert.equal(GUIDANCE.G2.source, 'nws-heat-illness');
   assert.equal(GUIDANCE.G1.link, LINKS.heatDuring);
   assert.equal(GUIDANCE.G2.link, LINKS.heatIllness);
+});
+
+test('G2 sentence order (clinical condition): 911, then cooling, then fluids; nothing else in between', () => {
+  const sentences = GUIDANCE.G2.text.split(/(?<=\.) /);
+  const i911 = sentences.indexOf('Call 911 or get the person to a hospital immediately.');
+  const iCool = sentences.indexOf('Move the person to a cooler place, preferably air-conditioned, and cool them with cool cloths.');
+  const iFluids = sentences.indexOf('Do not give fluids to someone with heat stroke.');
+  assert.ok(i911 >= 0 && iCool >= 0 && iFluids >= 0, 'G2 is missing the 911, cooling or fluids sentence');
+  assert.equal(iCool, i911 + 1, 'the cooling sentence must come directly after the 911 sentence');
+  assert.equal(iFluids, iCool + 1, 'the fluids sentence must come directly after the cooling sentence');
+  assert.equal(iFluids, sentences.length - 1, 'the fluids sentence is the last sentence of G2');
+});
+
+test('RC6 attribution rule: no Observatory framing or sequencing words inside the NWS-attributed blocks', () => {
+  const inside = [...GUIDANCE.G1.items, GUIDANCE.G2.text].join(' ');
+  for (const w of [/while you wait/i, /\bbath\b/i, /drowning/i, /\bObservatory\b/, /\bthen\b/i, /\bafter that\b/i, /\buntil help\b/i]) {
+    assert.ok(!w.test(inside), `guidance block contains ${w}`);
+  }
 });
 
 test('drift: NWS links match §1.2 rows and bibliography.json', () => {
@@ -112,7 +129,7 @@ test('removed strings are gone: no NWS-attributed fallback, no generic 911 claus
   const exported = JSON.stringify({ TEXT, LINKS, GUIDANCE });
   for (const gone of [
     'Extremely dangerous heat', 'Dangerous heat is expected', 'Dangerous heat is possible', 'This is the time to prepare',
-    'search summary', 'seems seriously ill', 'rest in shade', 'Limit hard activity', 'NWS heat safety guidance',
+    'search summary', 'seems seriously ill', 'While you wait', 'rest in shade', 'Limit hard activity', 'NWS heat safety guidance',
   ]) {
     assert.ok(!exported.includes(gone), `exported strings still contain "${gone}"`);
     assert.ok(!MODULE_SRC.includes(gone), `alert-state.mjs still contains "${gone}"`);

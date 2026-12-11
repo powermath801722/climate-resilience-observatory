@@ -6,6 +6,7 @@ import { SHARED } from '../data/data-states.js';
 import { TEXT, LINE, LINKS, GUIDANCE } from '../ui/alert-view.js';
 import { COUNTIES } from '../ui/url-state.js';
 import { renderContentPage, BuildError, NO_RELEASE_WORDING } from './content.mjs';
+import { COMPARE_ROWS } from '../ui/compare-rows.js';
 
 /** Public "not yet published" card: what, why, one next step. No owner names and no "Pending" rows (Wren F-07). */
 const unpublished = (what, why, next, level = 2) => C.stateCard('unpublished', `Not yet published: ${what}`, html`<p>${why}</p>${next ? html`<p><strong>What you can do now:</strong> ${next}</p>` : ''}`, undefined, level);
@@ -52,26 +53,26 @@ ${ALERT_SHELL}
 <p class="cluster"><button type="button" id="alert-check">Check again</button><span class="t-footnote" id="alert-last">Last checked: not yet on this device</span></p>
 <p class="t-body-s">Where the Miami office's experimental criteria apply, they are dated and sourced <a href="/evidence/nws-mfl2024-heat-criteria/">NWS Miami 2024 heat criteria</a>; whether they became official after 2024 is not verified.</p></section>
 <section aria-labelledby="c-h"><h2 id="c-h">Current conditions and short forecast</h2>${unpublished('current conditions and forecast', 'This page does not show current conditions or a forecast yet.', html`Use the forecast from the ${ext(LINKS.weatherGov)}, or read the alert section above.`, 3)}</section>
-<section aria-labelledby="e-h"><h2 id="e-h">Heat emergency</h2><div class="notice"><div><p><strong>${GUIDANCE.G2.heading}</strong></p><p>${GUIDANCE.G2.text}</p><p class="t-footnote">${ext(LINKS.heatIllness)}</p></div></div></section>
-<section aria-labelledby="n-h"><h2 id="n-h">What this page cannot tell you</h2><ul>${P02.b5_what_this_page_cannot_tell_you.required_statements.map((s) => html`<li>${s.replace(/\s*\(companion line.*$/, '')}</li>`)}</ul></section>` });
+<section id="heat-emergency" aria-labelledby="e-h"><h2 id="e-h">Heat emergency</h2><div class="notice"><div><p><strong>${GUIDANCE.G2.heading}</strong></p><p>${GUIDANCE.G2.text}</p><p class="t-footnote">${ext(LINKS.heatIllness)}</p></div></div></section>
+<section aria-labelledby="n-h"><h2 id="n-h">What this page cannot tell you</h2><ul>${P02.b5_what_this_page_cannot_tell_you.required_statements.map((s) => html`<li>${s.replace(/\s*\(companion line[^)]*\)\.?$/, '.')}</li>`)}</ul></section>` });
 
   // ---- P03 Climate Past
   const P03 = ctx.dash.P03.blocks;
   const hn = P03.b5_hot_nights.gate.unpublished_text;
   add({ route: '/climate/past', name: 'Climate: Past', section: 'Climate', script: 'past', noscript: noReleaseNoscript(ctx),
     body: html`${segmented('/climate/past')}${C.caveatStrip('Weather is not climate: one year is weather. A 30-year normal lags a warming climate.')}${srcLink(ctx)}
-<section aria-labelledby="b-h"><h2 id="b-h">Baseline</h2><p>Baseline: 1991-2020 (current standard normal). A 30-year normal is the standard comparison for whether a year is unusual; it lags a warming climate.</p></section>
+<section aria-labelledby="b-h"><h2 id="b-h">Baseline</h2><p>Baseline: ${P03.b2_baseline_picker.default_option}. ${refs(P03.b2_baseline_picker.one_line_reason, ctx)}</p></section>
 ${island('past', 'station trend chart')}
 <section aria-labelledby="hn-h"><h2 id="hn-h">Hot nights</h2>${C.stateCard('unpublished', 'Not yet published: hot nights', html`<p>${hn.line_1}</p><p>${hn.why}</p><p><strong>What you can do now:</strong> read the baseline and the weather-is-not-climate note on this page, or see <a href="/about/limitations">Limitations</a>.</p>`, undefined, 3)}</section>
-<section aria-labelledby="w-h"><h2 id="w-h">Weather is not climate</h2><p>One year is weather; climate statements need a 30-year baseline or a stated trend method. This page does not say what caused any single year. No attribution study of a South Florida year is on record <a href="/evidence/philip2020-attribution-protocol/">Philip et al. 2020</a>.</p>
-<p>Florida night-time heat index and WBGT have risen significantly at the stations studied, most at southern coastal sites <a href="/evidence/mcallister2022-florida-summer-heat-stress/">McAllister et al. 2022</a> (station data, 1950-2020, exposure trend only, no health link).</p></section>` });
+<section aria-labelledby="w-h"><h2 id="w-h">Weather is not climate</h2><p>One year is weather; climate statements need a 30-year baseline or a stated trend method. ${refs(P03.b6_weather_is_not_climate.required_caveats[0], ctx)}</p>
+<ul>${P03.b3_station_trend_and_recent_years.required_caveats.map((c) => html`<li>${refs(c, ctx)}</li>`)}</ul></section>` });
 
   // ---- P04 Climate Future
   const fu = ctx.dash.P04.blocks.b2_projection_range.gate.unpublished_text;
   add({ route: '/climate/future', name: 'Climate: Future', section: 'Climate',
     body: html`${segmented('/climate/future')}<p>${C.statusBadge('not yet published')} ${C.chip('projection')}</p>${C.caveatStrip('A projection is not a forecast.')}${C.sourcesLink('/about/methodology', null)}
-${C.stateCard('unpublished', 'Not yet published: projection ranges', html`<p>${fu.line_1}</p><p>${fu.why.replace(/\s*\[openmeteo-climate-api\]/, '')} <a href="/evidence/openmeteo-climate-api/">Open-Meteo climate API record</a></p><p><strong>A range needs:</strong></p><ul>${fu.what_a_range_needs.map((x) => html`<li>${x}</li>`)}</ul><p><strong>What you can do now:</strong> see the observed record on <a href="/climate/past">Climate: Past</a>.</p>`)}
-<p>${ctx.dash.P04.blocks.b3_not_a_forecast.text}</p>` });
+${C.stateCard('unpublished', 'Not yet published: projection ranges', html`<p>${fu.line_1}</p><p>${refs(fu.why, ctx)}</p><p><strong>A range needs:</strong></p><ul>${fu.what_a_range_needs.map((x) => html`<li>${x}</li>`)}</ul><p><strong>What you can do now:</strong> see the observed record on <a href="/climate/past">Climate: Past</a>.</p>`)}
+<p>${refs(ctx.dash.P04.blocks.b3_not_a_forecast.text, ctx)}</p>` });
 
   // ---- P05 Atlas
   add({ route: '/atlas', name: 'Atlas', script: 'atlas', noscript: noReleaseNoscript(ctx), skipExtra: C.sourcesLink && html`<a class="skip-link" href="#table-link">Skip to the table link</a>`,
@@ -79,7 +80,7 @@ ${C.stateCard('unpublished', 'Not yet published: projection ranges', html`<p>${f
 <div id="atlas-root" data-island="atlas" data-state="loading">
 <section aria-labelledby="sum-h"><h2 id="sum-h" class="visually-hidden">Summary of the active layer</h2><p id="atlas-summary" role="status">${SHARED.loading('layers')}</p></section>
 <p class="cluster" id="table-link"><a href="/atlas/table" id="table-link-a">View as table</a><button type="button" id="atlas-download" hidden>Download with provenance</button></p>
-<form id="tract-lookup" class="stack-s" novalidate><label for="geoid">Open a census tract by its 11-digit ID</label><p class="t-footnote" id="geoid-help">This site has no address or place search, so no address is ever typed here or stored. It looks up a tract only by its 11-digit ID, which starts with 12086 (Miami-Dade), 12011 (Broward) or 12099 (Palm Beach).</p><input id="geoid" name="geoid" inputmode="numeric" autocomplete="off" aria-describedby="geoid-help geoid-err" maxlength="11"><button type="submit">Open this tract</button><p id="geoid-err" role="alert"></p>
+<form id="tract-lookup" class="stack-s" novalidate><label for="geoid">Open a census tract by its 11-digit ID</label><p class="t-footnote" id="geoid-help">This site has no address or place search; do not type an address here. It looks up a tract only by its 11-digit ID, which starts with 12086 (Miami-Dade), 12011 (Broward) or 12099 (Palm Beach).</p><input id="geoid" name="geoid" inputmode="numeric" autocomplete="off" aria-describedby="geoid-help geoid-err" maxlength="11"><button type="submit">Open this tract</button><p id="geoid-err" role="alert"></p>
 <p class="t-footnote">No ID? <a href="https://geocoding.geo.census.gov/geocoder/geographies/address?form" rel="noopener noreferrer">Find your tract ID from an address on the U.S. Census Bureau geocoder<span class="visually-hidden"> (opens another site)</span></a>. The Observatory does not see the address you type there. Or use the map, or the table filtered by county.</p></form>
 <div id="offline-slot"></div>
 <div id="layer-picker" class="stack-s"></div>
@@ -125,7 +126,7 @@ ${C.stateCard('unpublished', 'Not yet published: projection ranges', html`<p>${f
 <form id="compare-form" class="stack-s"><fieldset><legend>Interventions to compare (two or three)</legend>${items.map((it) => html`<label><input type="checkbox" name="ids" value="${it.id}"> ${it.title}</label><br>`)}</fieldset></form>
 <div id="compare-out" role="region" aria-live="polite" aria-label="Comparison table"></div>
 <noscript>${compareTable(ctx, items)}</noscript>` });
-  ctx.compareData = Object.fromEntries(items.map((it) => [it.id, { title: it.title, mechanism: it.mechanism, evidence: it.evidence.map((e) => ({ outcome: e.outcome, certainty: e.certainty, mm: e.measured_or_modelled, place: e.place_climate })), uncertainty: it.uncertainty, costs: costsFor(ctx, it.id).length }]));
+  ctx.compareData = Object.fromEntries(items.map((it) => [it.id, compareEntry(ctx, it)]));
 
   // ---- Content pages (md)
   const fileFor = (route) => ctx.contentFiles.find((f) => f.meta.route === route);
@@ -210,15 +211,31 @@ const gradeOf = (s) => { const t = String(s).toLowerCase(); return t.startsWith(
 /** Text with [source-id] tokens turned into evidence links; an unknown id fails the build. */
 function refs(text, ctx) {
   if (text == null) return '';
-  return html`${String(text).split(/(\[[a-z0-9][a-z0-9._-]*\])/).map((p) => { const m = /^\[([a-z0-9][a-z0-9._-]*)\]$/.exec(p); if (!m) return p; if (!ctx.ids.has(m[1])) throw new BuildError(`unknown [source-id] ${m[1]}`); return raw(`<a href="/evidence/${esc(m[1])}/" title="${esc(m[1])}">${esc(ctx.labels?.get(m[1]) ?? m[1])}</a>`); })}`;
+  let t = String(text)
+    .replace(/\[([a-z0-9][a-z0-9._-]*(?:\s*[;,]\s*[a-z0-9][a-z0-9._-]*)+)\]/g, (m, l) => (l.split(/\s*[;,]\s*/).every((x) => ctx.ids.has(x)) ? l.split(/\s*[;,]\s*/).map((x) => `[${x}]`).join(' ') : m))
+    .replace(/(?<![\[\w-])([a-z]+\d{4}[a-z0-9]*(?:-[a-z0-9]+)+)(?![\w\]-])/g, (m, id) => (ctx.ids.has(id) ? `[${id}]` : m)) // a bare source id becomes a citation
+    .replace(/\.\.(?!\.)/g, '.');
+  const link = (id) => raw(`<a href="/evidence/${esc(id)}/"${ctx.labels?.get(id) && ctx.labels.get(id) !== id ? ` title="${esc(id)}"` : ''}>${esc(ctx.labels?.get(id) ?? id)}</a>`);
+  return html`${t.split(/(\[[a-z0-9][a-z0-9._-]*\])/).map((p) => { const m = /^\[([a-z0-9][a-z0-9._-]*)\]$/.exec(p); if (!m) return p; if (!ctx.ids.has(m[1])) throw new BuildError(`unknown [source-id] ${m[1]}`); return link(m[1]); })}`;
 }
-/** Grade line for one evidence row. A "no outcome evaluation found" row shows its card_text instead of a grade (audit). */
+/** The three states that are not grades (claim-provenance 1d): shown as the state itself, with its own glyph, no bar and no framework label. */
+const stateOf = (e) => (gradeOf(e.certainty) === 'Not graded' ? String(e.certainty).trim() : null);
+const GLYPH = (t) => (/^process/i.test(t) ? '\u25C7' : '\u25CB'); // diamond for process evidence, circle for no outcome evaluation
+/** Grade (or state) line for one evidence row, always with its contested flag. */
 function certFor(e) {
   if (!e) return C.certainty('Not graded');
-  if (e.card_text) return html`<span>${pub(e.card_text)}</span>`;
+  const flag = e.contested ? html` ${C.flagBadge(e.contested_state || 'Contested')}` : '';
+  const st = stateOf(e);
+  if (st) return html`<span class="status-badge"><span aria-hidden="true">${GLYPH(st)} </span>${pub(st)}</span>${flag}`;
   const g = gradeOf(e.certainty);
   const same = String(e.certainty).trim().toLowerCase() === g.toLowerCase();
-  return html`${C.certainty(g, undefined, e.grade_framework)}${e.certainty_state ? html` <span class="t-footnote">${e.certainty_state}</span>` : ''}${e.contested_state ? html` ${C.flagBadge(e.contested_state)}` : ''}${same || e.certainty_state ? '' : html`<br><span class="t-footnote">Detail: ${pub(e.certainty)}</span>`}`;
+  return html`${C.certainty(g, undefined, e.grade_framework)}${e.certainty_state ? html` <span class="t-footnote">${e.certainty_state}</span>` : ''}${flag}${same ? '' : html`<br><span class="t-footnote">Detail: ${pub(e.certainty)}</span>`}`;
+}
+/** "Sources used for this grade: n" only when the card marks the count as verified (auditor ruling Q1); otherwise no count is shown. */
+function countLine(e, ctx) {
+  if (e.n_studies_verified !== true || e.n_studies == null) return '';
+  const label = `${e.n_studies_label || (stateOf(e) ? 'Sources (process evidence)' : 'Sources used for this grade')}: ${e.n_studies}`;
+  return html`<p><strong>${label}</strong>${e.n_studies_note ? html`. ${refs(e.n_studies_note, ctx)}` : ''}</p>`;
 }
 const mmTag = (e) => {
   const s = e.measured_or_modelled; const place = e.place_climate;
@@ -226,6 +243,7 @@ const mmTag = (e) => {
   const k = /^modelled/i.test(s) ? 'Modelled' : /^measured/i.test(s) ? 'Measured' : null;
   return k ? C.measuredTag(k, place) : html`<span class="t-footnote">${s}</span>`;
 };
+const dot = (t) => String(t ?? '').replace(/[.\s]+$/, ''); // no doubled full stops where a field's own full stop meets ours
 const costsFor = (ctx, id) => ctx.costs.interventions?.[id]?.costs ?? [];
 
 function srcList(ids, ctx) {
@@ -236,30 +254,37 @@ function guidanceLinks(ctx, it) {
   const urls = [it.official_guidance_link, it.official_guidance_link_during].filter(Boolean);
   const ids = it.official_guidance_source_ids || [];
   for (const u of urls) if (!/^https:\/\/www\.weather\.gov\//.test(u)) throw new BuildError(`${it.id}: official guidance link is not a weather.gov https URL`);
-  return html`<section><h2>Official guidance (opens another site)</h2><ul>${urls.map((u, i) => { const id = ids[i]; if (id && !ctx.ids.has(id)) throw new BuildError(`unknown source id ${id}`); const r = id ? ctx.bib.find((b) => b.id === id) : null; return html`<li><a href="${safeUrl(u)}" rel="noopener noreferrer">${r ? r.title : u}<span class="visually-hidden"> (opens another site)</span></a> ${id ? html`<span class="t-footnote">[<a href="/evidence/${id}/">${id}</a>]</span>` : ''}</li>`; })}</ul>${it.official_guidance_link_note ? html`<p class="t-footnote">${refs(it.official_guidance_link_note, ctx)}</p>` : ''}</section>`;
+  return html`<section><h2>Official heat guidance</h2><ul>${urls.map((u, i) => { const id = ids[i]; if (id && !ctx.ids.has(id)) throw new BuildError(`unknown source id ${id}`); const r = id ? ctx.bib.find((b) => b.id === id) : null; return html`<li><a href="${safeUrl(u)}" rel="noopener noreferrer">Official guidance: ${r ? r.title : u} (opens another site)</a> ${id ? html`<span class="t-footnote">[<a href="/evidence/${id}/">${id}</a>]</span>` : ''}</li>`; })}</ul>${it.official_guidance_link_note ? html`<p class="t-footnote">${refs(it.official_guidance_link_note, ctx)}</p>` : ''}</section>`;
 }
 function adaptPage(ctx, it) {
   const costs = costsFor(ctx, it.id);
   const own = ctx.costs.interventions?.[it.id];
-  const R = (t) => refs(t, ctx);
-  return html`${C.caveatStrip('This page summarises published studies. It is not advice, and land-cover association is not an intervention effect.')}${C.sourcesLink('/about/methodology', null)}
+  const R = (t) => refs(pub(t), ctx); // audit row references never reach the public page
+  return html`${C.caveatStrip('This page summarises published studies. It is not advice. An association is not an intervention effect.')}${C.sourcesLink('/about/methodology', null)}
 <p>${R(it.summary_plain)}</p><p class="t-body-s"><strong>${R(it.display_sentence)}</strong></p>
 <section><h2>Mechanism</h2><p>${R(it.mechanism)}</p></section>
-<section><h2>Evidence</h2>${it.evidence.map((e) => html`<article class="card-state"><h3>${pub(e.outcome)}</h3><p>${certFor(e)} ${mmTag(e)}</p>${e.card_text ? '' : html`<p>${R(e.display_sentence)}</p>`}${e.n_studies != null ? html`<p><strong>Studies in this row:</strong> ${e.n_studies}${e.n_studies_note ? html`. ${R(e.n_studies_note)}` : ''}</p>` : ''}${e.grade_note ? html`<p><strong>Grade note:</strong> ${R(e.grade_note)}</p>` : ''}<p><strong>Metric:</strong> ${e.metric}</p><p><strong>Place and climate:</strong> ${e.place_climate}</p>${e.effect ? html`<p><strong>Reported effect range:</strong> ${R(e.effect)}</p>` : html`<p>No effect range reported in studies in this library.</p>`}${e.contested ? html`<p>${C.flagBadge('Contested')} ${R(e.contested_reason)}</p>` : ''}${e.sources_modelled_not_used_for_grade?.length ? html`<p><strong>Modelled sources not used for the grade:</strong> ${srcList(e.sources_modelled_not_used_for_grade, ctx)}</p>` : ''}<p>Sources: ${srcList(e.sources, ctx)}</p></article>`)}</section>
-<section><h2>Costs</h2>${costs.length ? costs.map((c) => html`<p>${c.value} ${c.unit} (${c.price_year}). Included: ${c.what_is_included}. Place: ${c.place}. Source: ${srcList([].concat(c.source), ctx)}. Limits: ${R(c.limits)}</p>`) : html`<p>No sourced cost. ${own?.reason ?? ''}</p>`}<p class="t-footnote">${ctx.costs._meta.required_label}</p></section>
+<section><h2>Evidence</h2>${it.evidence.map((e) => html`<article class="card-state"><h3>${pub(e.outcome)}</h3><p>${certFor(e)} ${/^none/i.test(e.measured_or_modelled) ? '' : mmTag(e)}</p>${e.card_text ? html`<p>${R(e.card_text)}</p>` : ''}<p>${R(e.display_sentence)}</p>${countLine(e, ctx)}${e.grade_note && !/erratum/i.test(e.grade_note) && !/\baudit row\b|\brow [0-9]+[a-z]?\b/i.test(e.grade_note) ? html`<p><strong>Grade note:</strong> ${R(e.grade_note)}</p>` : ''}<p><strong>Metric:</strong> ${e.metric}</p>${/^not applicable/i.test(e.place_climate) ? '' : html`<p><strong>Place and climate:</strong> ${e.place_climate}</p>`}${e.effect ? html`<p><strong>Reported effect range:</strong> ${R(e.effect)}</p>` : html`<p>No effect range reported in studies in this library.</p>`}${e.contested ? html`<p>${C.flagBadge('Contested')} ${R(e.contested_reason)}</p>` : ''}${e.sources_context_not_used_for_grade?.length ? html`<p><strong>Context, not used for this grade:</strong> ${srcList(e.sources_context_not_used_for_grade, ctx)}</p>` : ''}${e.sources_modelled_not_used_for_grade?.length ? html`<p><strong>Modelled sources not used for the grade:</strong> ${srcList(e.sources_modelled_not_used_for_grade, ctx)}</p>` : ''}${e.sources?.length ? html`<p>Sources: ${srcList(e.sources, ctx)}</p>` : ''}</article>`)}</section>
+<section><h2>Costs</h2>${costs.length ? costs.map((c) => html`<p>${c.value} ${R(c.unit)} (${R(c.price_year)}). Included: ${R(dot(c.what_is_included))}. Place: ${R(dot(c.place))}. Source: ${srcList([].concat(c.source), ctx)}. Limits: ${R(c.limits)}</p>`) : html`<p>No sourced cost. ${R(own?.reason ?? '')}</p>`}<p class="t-footnote">${ctx.costs._meta.required_label}</p></section>
 <section><h2>Trade-offs</h2><ul>${it.tradeoffs.map((t) => typeof t === 'string' ? html`<li>${R(t)}</li>` : html`<li><strong>${t.topic}:</strong> ${R(t.text)} ${srcList(t.sources, ctx)}</li>`)}</ul></section>
 <section><h2>Uncertainty</h2><p>${R(it.uncertainty)}</p></section>
 <section><h2>What this does not say</h2><ul>${it.does_not_say.map((x) => html`<li>${R(x)}</li>`)}</ul></section>
 ${it.what_was_evaluated_not_advice ? html`<section><h2>What was evaluated (not advice)</h2><p>${R(it.what_was_evaluated_not_advice)}</p></section>` : ''}
 ${guidanceLinks(ctx, it)}
-<p class="t-footnote">Last reviewed ${it.last_reviewed}. Methodology auditor review: ${it.review?.methodology_auditor ?? 'pending'}.</p>`;
+<p class="t-footnote">Last reviewed ${it.last_reviewed}.</p>`;
+}
+/** Plain data the compare view needs (shared with src/client/compare.js through adapt-compare.json). */
+function compareEntry(ctx, it) {
+  const labels = {};
+  for (const m of `${it.mechanism} ${it.uncertainty}`.matchAll(/\[([a-z0-9][a-z0-9._-]*)\]/g)) { if (!ctx.ids.has(m[1])) throw new BuildError(`unknown [source-id] ${m[1]}`); labels[m[1]] = ctx.labels?.get(m[1]) ?? m[1]; }
+  return { title: it.title, mechanism: it.mechanism, uncertainty: it.uncertainty, labels, costs: costsFor(ctx, it.id).length,
+    framework: it.evidence[0]?.grade_framework ?? 'GRADE-style, project rule',
+    evidence: it.evidence.map((e) => ({ outcome: pub(e.outcome), token: pub(String(e.certainty).trim()), graded: gradeOf(e.certainty) !== 'Not graded', contested: !!e.contested, mm: pub(e.measured_or_modelled), place: e.place_climate, sentence: pub(e.display_sentence), cardText: e.card_text ? pub(e.card_text) : null })) };
 }
 function compareTable(ctx, items) {
-  const rows = ['Mechanism', 'Certainty of evidence', 'Measured or modelled, and place', 'Costs', 'Uncertainty'];
+  const data = Object.fromEntries(items.map((i) => [i.id, compareEntry(ctx, i)]));
   return html`<p>All interventions (select two or three with JavaScript).</p>${C.dataTable({ id: 'cmp-nojs', caption: 'Interventions side by side', rowHeader: 'row', columns: [{ key: 'row', label: 'Row' }, ...items.map((i) => ({ key: i.id, label: i.title }))],
-    rows: rows.map((r) => ({ row: r, ...Object.fromEntries(items.map((i) => [i.id, r === 'Mechanism' ? i.mechanism : r === 'Certainty of evidence' ? i.evidence.map((e) => e.certainty).join('; ') : r.startsWith('Measured') ? [...new Set(i.evidence.map((e) => e.measured_or_modelled))].join('; ') : r === 'Costs' ? (costsFor(ctx, i.id).length ? 'See page' : 'No sourced cost') : i.uncertainty])) })) })}`;
+    rows: COMPARE_ROWS.map(([name, f]) => ({ row: name, ...Object.fromEntries(items.map((i) => [i.id, f(data[i.id])])) })) })}`;
 }
-
 function evidenceIndex(ctx) {
   const n = ctx.bib.length;
   const classes = [...new Set(ctx.bib.map((r) => r['x-evidence-class']))].sort();

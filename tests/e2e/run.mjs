@@ -14,7 +14,7 @@ const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '../..');
-const DIST = path.join(ROOT, 'dist');
+const DIST = process.env.E2E_DIST ? path.resolve(process.env.E2E_DIST) : path.join(ROOT, 'dist'); // E2E_DIST lets a run use a private copy of the build
 const ART = path.join(HERE, 'artifacts');
 const PORT = 4175;
 const BASE = `http://localhost:${PORT}`;
@@ -36,7 +36,7 @@ const server = http.createServer((req, res) => {
   if (!fs.existsSync(f)) { f = path.join(DIST, '404.html'); status = 404; }
   const h = { ...globalHeaders, 'Content-Type': MIME[path.extname(f)] || 'application/octet-stream' };
   if (/^\/assets\//.test(p)) h['Cache-Control'] = 'public, max-age=31536000, immutable';
-  res.writeHead(status, h); fs.createReadStream(f).pipe(res);
+  res.writeHead(status, h); const st = fs.createReadStream(f); st.on('error', () => res.destroy()); st.pipe(res);
 });
 await new Promise((r) => server.listen(PORT, '127.0.0.1', r));
 
@@ -196,6 +196,7 @@ async function keyboardChecks(label, url, vp, setup) {
 for (const vp of ['phone', 'desktop']) {
   await keyboardChecks(`${vp} /atlas (real no_release)`, '/atlas/', vp);
   await keyboardChecks(`${vp} /atlas (ok [mock])`, '/atlas/', vp, { opts: { mockRelease: buildMockRelease() } });
+  await keyboardChecks(`${vp} /atlas with map, canopy layer (ok [mock])`, '/atlas/?layer=canopy_mock', vp, { opts: { mockRelease: buildMockRelease() } });
   await keyboardChecks(`${vp} /atlas/table (ok [mock])`, '/atlas/table/', vp, { opts: { mockRelease: buildMockRelease() } });
   for (const a of ['/adapt/', ...fs.readdirSync(path.join(DIST, 'adapt'), { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => `/adapt/${e.name}/`)]) await keyboardChecks(`${vp} ${a}`, a, vp);
 }
@@ -231,7 +232,7 @@ for (const vp of ['phone', 'desktop']) {
     await check(`axe on ok [mock] tract page: ${vp}`, page, async () => { const a = await new AxeBuilder({ page }).withTags(WCAG_TAGS).analyze(); if (a.violations.length) throw new Error(a.violations.map((v) => `${v.id} (${v.nodes.length}; ${v.nodes[0].target.join(' ')})`).join('\n')); }, { mock: true });
     await page.goto('/atlas/table/'); await settle(page);
     await check(`axe on ok [mock] table page: ${vp}`, page, async () => { const a = await new AxeBuilder({ page }).withTags(WCAG_TAGS).analyze(); if (a.violations.length) throw new Error(a.violations.map((v) => `${v.id} (${v.nodes.length}; ${v.nodes[0].target.join(' ')})`).join('\n')); }, { mock: true });
-    await page.goto('/atlas/'); await settle(page); await page.waitForTimeout(800);
+    await page.goto('/atlas/?layer=canopy_mock'); await settle(page); await page.waitForTimeout(800);
     await check(`axe on ok [mock] atlas page (with map): ${vp}`, page, async () => { const a = await new AxeBuilder({ page }).withTags(WCAG_TAGS).analyze(); if (a.violations.length) throw new Error(a.violations.map((v) => `${v.id} (${v.nodes.length}; ${v.nodes[0].target.join(' ')})`).join('\n')); const un = unexplained(log, 'ok atlas ' + vp); if (un.length) throw new Error('console: ' + un.join(' | ')); }, { mock: true });
     await ctx.close();
   }
@@ -334,7 +335,7 @@ const MAPRE = /maplibre|atlas-map/i;
     await ctx.close();
   }
   { // WebGL available, ok release: map module loads only after release verified
-    const { ctx, page, log } = await newPage('desktop', { mockRelease: buildMockRelease() }); await page.goto('/atlas/', { waitUntil: 'domcontentloaded' });
+    const { ctx, page, log } = await newPage('desktop', { mockRelease: buildMockRelease() }); await page.goto('/atlas/?layer=canopy_mock', { waitUntil: 'domcontentloaded' });
     const before = mapReq(log).length; await settle(page); await page.waitForTimeout(1500);
     await check('lazy map [mock]: with WebGL and an ok release the map chunk loads after page start (not in initial requests) and a canvas appears', page, async () => {
       if (before) throw new Error('map code requested before the release was verified'); if (!mapReq(log).length) throw new Error('map chunk never requested');
@@ -342,8 +343,15 @@ const MAPRE = /maplibre|atlas-map/i;
     }, { mock: true });
     await ctx.close();
   }
+  { // layer without declared breaks: table only, no map code
+    const { ctx, page, log } = await newPage('desktop', { mockRelease: buildMockRelease() }); await page.goto('/atlas/?layer=lst_mock'); await settle(page); await page.waitForTimeout(500);
+    await check('lazy map [mock]: layer with no declared breaks is table-only: message shown, map code never loaded', page, async () => {
+      if (mapReq(log).length) throw new Error('map code requested'); const n = await page.locator('#map-note').innerText(); if (!/No map is drawn for this layer/.test(n)) throw new Error('message: ' + n);
+    }, { mock: true });
+    await ctx.close();
+  }
   { // no WebGL
-    const { ctx, page, log } = await newPage('phone', { webgl: false, mockRelease: buildMockRelease() }); await page.goto('/atlas/'); await settle(page); await page.waitForTimeout(500);
+    const { ctx, page, log } = await newPage('phone', { webgl: false, mockRelease: buildMockRelease() }); await page.goto('/atlas/?layer=canopy_mock'); await settle(page); await page.waitForTimeout(500);
     await check('no WebGL (simulated by stubbing getContext) [mock]: map code never loaded; fallback message links to the table', page, async () => {
       if (mapReq(log).length) throw new Error('map code requested: ' + mapReq(log).join(', '));
       const n = await page.locator('#map-note').innerText(); if (!/The map could not load/.test(n)) throw new Error('fallback text missing: ' + n); if (!(await page.locator('#map-note a[href^="/atlas/table"]').count())) throw new Error('no table link');
@@ -357,6 +365,89 @@ const MAPRE = /maplibre|atlas-map/i;
     await ctx.close();
   }
 }
+
+// ---------- 6b. re-run additions (2026-12-11): resources page, alert guidance, Explore chart, sign-in forms, Adapt evidence rows ----------
+const manifestSite = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/_site/_manifest.json'), 'utf8'));
+for (const vp of ['phone', 'tablet']) {
+  const { ctx, page } = await newPage(vp); await page.goto('/about/resources/'); await settle(page);
+  await check(`/about/resources: axe target-size and all WCAG 2.2 AA rules: ${vp}`, page, async () => { const a = await new AxeBuilder({ page }).withTags(WCAG_TAGS).analyze(); if (a.violations.length) throw new Error(a.violations.map((v) => `${v.id} (${v.nodes.length}; ${v.nodes[0].target.join(' ')})`).join('\n')); });
+  await check(`/about/resources: no horizontal page scroll at 320 px; table sits in a scrollable, keyboard-reachable region: ${vp}`, page, async () => {
+    await page.setViewportSize({ width: 320, height: 640 }); await page.waitForTimeout(150);
+    const o = await page.evaluate(() => { const t = document.querySelector('table'); let r = t?.parentElement; while (r && r !== document.body && getComputedStyle(r).overflowX === 'visible') r = r.parentElement; return { sw: document.documentElement.scrollWidth, cw: document.documentElement.clientWidth, region: r && r !== document.body ? { ox: getComputedStyle(r).overflowX, tab: r.getAttribute('tabindex'), role: r.getAttribute('role'), label: r.getAttribute('aria-label') || r.getAttribute('aria-labelledby') } : null }; });
+    if (o.sw > o.cw + 1) throw new Error(`page scrollWidth ${o.sw} > ${o.cw}`);
+    if (!o.region) throw new Error('table has no overflow container');
+    if (o.region.tab !== '0') throw new Error('scroll region not focusable (tabindex=' + o.region.tab + ')');
+    return JSON.stringify(o.region);
+  });
+  await ctx.close();
+}
+// alert strip: guidance blocks and link uniqueness
+const GUIDE_CASES = [
+  ['N1 (no active alert)', (r) => r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(mockAlerts('empty')) })],
+  ['fallback: API HTTP 500', (r) => r.fulfill({ status: 500, contentType: 'application/json', body: '{}' })],
+  ['active alert', (r) => r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(mockAlerts('active')) })],
+];
+for (const vp of ['phone', 'desktop']) for (const [name, h] of GUIDE_CASES) {
+  const { ctx, page } = await newPage(vp, { alerts: h }); await page.goto('/', { waitUntil: 'domcontentloaded' }); await page.waitForTimeout(2500);
+  await check(`alert strip [mock] ${name}: G1 then G2 when guidance is shown, each link once: ${vp}`, page, async () => {
+    const d = await page.evaluate(() => { const st = document.querySelector('#alert-strip'); return { ids: [...st.querySelectorAll('[data-guidance]')].map((e) => e.dataset.guidance), hrefs: [...st.querySelectorAll('a[href]')].map((a) => a.href), text: st.innerText }; });
+    if (/N1/.test(name) && JSON.stringify(d.ids) !== '["G1","G2"]') throw new Error('N1 guidance blocks: ' + JSON.stringify(d.ids));
+    if (d.ids.length && JSON.stringify(d.ids) !== '["G1","G2"]') throw new Error('order/membership: ' + JSON.stringify(d.ids));
+    const dup = d.hrefs.filter((x, i) => d.hrefs.indexOf(x) !== i); if (dup.length) throw new Error('link repeated: ' + dup.join(', '));
+    return `guidance=${JSON.stringify(d.ids)}, ${d.hrefs.length} links`;
+  }, { mock: true });
+  await ctx.close();
+}
+// Explore chart (Plot): any CSP violation fails (security F4)
+for (const vp of ['phone', 'desktop']) {
+  const { ctx, page, log } = await newPage(vp, { mockRelease: buildMockRelease() }); await page.goto('/explore/'); await settle(page); await page.waitForTimeout(1500);
+  await check(`Explore [mock] renders the Plot chart and reports ZERO CSP violations (F4): ${vp}`, page, async () => {
+    const un = unexplained(log, 'explore ' + vp); const csp = un.filter((x) => /CSPV|Content Security Policy|Refused to/.test(x)); if (csp.length) throw new Error('CSP: ' + csp.join(' | '));
+    if (un.length) throw new Error('console: ' + un.join(' | '));
+    if (!(await page.locator('#ex-chart svg').count())) throw new Error('no <svg> inside #ex-chart; main: ' + (await page.locator('main').innerText()).slice(0, 300));
+    if (await page.locator('#ex-chart svg style').count()) throw new Error('Plot <style> element left in the chart');
+    const lab = await page.locator('#ex-chart svg').first().getAttribute('aria-label'); if (!lab) throw new Error('chart svg has no aria-label');
+    if (!(await page.locator('#ex-table tbody tr').count())) throw new Error('data table missing');
+  }, { mock: true });
+  await check(`Explore [mock] axe with chart: ${vp}`, page, async () => { const a = await new AxeBuilder({ page }).withTags(WCAG_TAGS).analyze(); if (a.violations.length) throw new Error(a.violations.map((v) => `${v.id} (${v.nodes.length}; ${v.nodes[0].target.join(' ')})`).join('\n')); }, { mock: true });
+  await ctx.close();
+}
+// sign-in, sign-up, reset forms
+for (const [u, form] of [['/sign-in/', '#f-signin'], ['/sign-up/', '#f-signup'], ['/reset-password/', '#f-reset']]) {
+  const { ctx, page } = await newPage('phone');
+  let release; const held = new Promise((r) => { release = r; });
+  await page.route('**/assets/account-*.js', async (r) => { await held; await r.continue(); });
+  await page.route('https://placeholder.supabase.co/**', (r) => r.abort());
+  const navs = []; page.on('framenavigated', (f) => { if (f === page.mainFrame()) navs.push(f.url()); }); const posts = []; page.on('request', (r) => { if (r.method() === 'POST' && r.isNavigationRequest()) posts.push(r.url()); });
+  await page.goto(u, { waitUntil: 'commit' }); await page.waitForTimeout(1200);
+  await check(`form ${u}: submit button is disabled until account.js attaches; Enter in a field does not submit`, page, async () => {
+    const dis = await page.locator(`${form} button[type=submit]`).isDisabled(); if (!dis) throw new Error('submit button enabled before account.js loaded');
+    await page.locator(`${form} #email`).fill('qa@example.invalid'); const pw = page.locator(`${form} #password`); if (await pw.count()) await pw.fill('correct horse battery'); await page.keyboard.press('Enter'); await page.waitForTimeout(400);
+    if (page.url().replace(/#$/, '') !== BASE + u) throw new Error('URL changed: ' + page.url()); if (posts.length) throw new Error('navigation POST: ' + posts.join(','));
+  });
+  release(); await page.waitForTimeout(800);
+  await check(`form ${u}: button enabled after attach; submit does not navigate to a URL containing "password" or put credentials in the URL`, page, async () => {
+    if (await page.locator(`${form} button[type=submit]`).isDisabled()) throw new Error('still disabled after account.js loaded');
+    await page.locator(`${form} button[type=submit]`).click(); await page.waitForTimeout(1200);
+    const bad = [page.url(), ...navs].filter((x) => /password|qa%40example|qa@example|correct/i.test(x.replace(/\/(reset-)?password\/?$/, '')) || /\?/.test(x));
+    if (bad.length) throw new Error('URL carries data: ' + bad.join(' | ')); if (posts.length) throw new Error('navigation POST: ' + posts.join(','));
+    if (u === '/reset-password/') return 'note: the path itself is /reset-password; checked for credentials/query, not the word in the path';
+  });
+  await ctx.close();
+}
+// Adapt cards: every evidence row, D1 text
+for (const [id, c] of Object.entries(manifestSite.compare)) for (const vp of ['phone', 'desktop']) {
+  const { ctx, page } = await newPage(vp); await page.goto(`/adapt/${id}/`); await settle(page);
+  await check(`Adapt /${id}: shows all ${c.evidence.length} evidence rows, no raw PLACEHOLDER text: ${vp}`, page, async () => {
+    const n = await page.locator('main section:has(> h2:text-is("Evidence")) article').count(); if (n !== c.evidence.length) throw new Error(`rows shown ${n}, expected ${c.evidence.length}`);
+    const t = await page.locator('main').innerText(); if (/PLACEHOLDER/.test(t)) throw new Error('raw placeholder text visible');
+  });
+  if (id === 'building-efficiency') await check(`Adapt /${id}: D1 row shows "Contested, pending owner decision D1" inside an evidence row: ${vp}`, page, async () => {
+    const n = await page.locator('main section:has(> h2:text-is("Evidence")) article', { hasText: 'Contested, pending owner decision D1' }).count(); if (!n) throw new Error('no evidence row contains the D1 text');
+  });
+  await ctx.close();
+}
+for (const vp of ['phone', 'desktop']) { const { ctx, page } = await newPage(vp); await page.goto('/adapt/compare/'); await settle(page); await page.check('input[value="building-efficiency"]'); await page.check('input[value="cool-roofs"]'); await page.waitForTimeout(300); await check(`Adapt /compare (building efficiency vs cool roofs): table shows the D1 contested wording and no raw PLACEHOLDER: ${vp}`, page, async () => { const t = await page.locator('main').innerText(); if (!/pending owner decision D1/.test(t)) throw new Error('D1 wording missing from the comparison table'); if (/PLACEHOLDER/.test(t)) throw new Error('raw placeholder'); }); await ctx.close(); }
 
 // ---------- 7. CSP is enforced by this server and the monitor can see violations (control test) ----------
 {

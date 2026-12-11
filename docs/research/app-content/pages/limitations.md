@@ -4,7 +4,7 @@ route: /about/limitations
 page_spec: P22 (docs/product/page-specs.md)
 status: draft, not published. A human publishes.
 author: research-director (Miriam), 2026-12-11
-revision: "2, 2026-12-11. Rev 1 after docs/research/audits/release1-content-audit-2026-12-11.md C16 (LI1-LI3). Rev 2 corrects item 22: Release 1 has no place search; tract-ID lookup only, with a link to the Census Bureau address lookup."
+revision: "3, 2026-12-11. Rev 3 after docs/research/audits/release1-content-recheck-2026-12-11.md RC14 (item 13 links both NWS pages) and RC15 (item 18, web pages checked by address). Rev 1 after docs/research/audits/release1-content-audit-2026-12-11.md C16 (LI1-LI3). Rev 2 corrects item 22: Release 1 has no place search; tract-ID lookup only, with a link to the Census Bureau address lookup."
 depends_on: "[nws-heat-safety] must exist in bibliography.json before release (evidence-librarian; audit A4)."
 sources: docs/research/research-gaps.md (Tier 1-3 and "Gaps in this research itself"); docs/research/audits/red-team.md (items 1-10)
 reviewers: methodology-auditor (Ingrid); environmental-epidemiologist (Ruth)
@@ -82,7 +82,8 @@ Applies to: [Climate: Future](/climate/future).
 again"; it does not update on its own. If the site is down, check the National Weather Service directly. **No alert
 does not mean safe.** Heat can harm people before an alert is issued [clement2023-miami-hyperlocal]
 [hondula2022-nws-heat-alerts] [nws-mfl2024-heat-criteria]. For what to do in hot weather, see the National Weather
-Service's [heat safety guidance](https://www.weather.gov/safety/heat) (opens another site) [nws-heat-safety].
+Service's guidance: [Heat Safety Tips and Resources](https://www.weather.gov/safety/heat) [nws-heat-safety] and
+[During a Heat Wave](https://www.weather.gov/safety/heat-during) [nws-heat-during] (both open another site).
 Applies to: [Climate: Now](/climate), [Home](/).
 
 ## About the evidence on what works
@@ -117,7 +118,7 @@ gap 3). Applies to: [Adapt](/adapt).
 ## About this project's own research
 
 **18. "Verified" means the citation, not the finding.** Every source's details (title, authors, year, DOI) were checked
-against scholarly registries. Whether the summary of its findings is correct is a separate question, checked by review,
+against scholarly registries, or, for web pages, that the address loads. Whether the summary of its findings is correct is a separate question, checked by review,
 not by that script (docs/research/audits/red-team.md, item 7).
 
 **19. Not everything was read in full.** Some official pages could not be reached and were not read in full, including

@@ -4,7 +4,7 @@ route: /about/data-sources
 page_spec: P18 (docs/product/page-specs.md)
 status: draft, not published. A human publishes.
 author: research-director (Miriam), 2026-12-11
-revision: "2, 2026-12-11. Rev 1 after docs/research/audits/release1-content-audit-2026-12-11.md C14 (DS1-DS3). Rev 2 removes the tract-boundaries clause about finding 'the tract a place falls in' (Release 1 has no place lookup)."
+revision: "3, 2026-12-11. Rev 3 applies docs/research/audits/release1-content-recheck-2026-12-11.md RC15 to the matching 'What verified means' line (not named in RC15; same wording issue). Rev 1 after docs/research/audits/release1-content-audit-2026-12-11.md C14 (DS1-DS3). Rev 2 removes the tract-boundaries clause about finding 'the tract a place falls in' (Release 1 has no place lookup)."
 reviewers: methodology-auditor (Ingrid); environmental-epidemiologist (Ruth); data-pipeline-engineer (Dev) for placeholder names
 ---
 
@@ -211,8 +211,8 @@ A hot-night count needs a comparison with station records and an agreed definiti
 ## Evidence library
 
 - **Source:** the project's bibliography of `{{release.source_count}}` records (docs/research/bibliography.json).
-- **What "verified" means:** citation metadata (title, authors, year, DOI) matched a scholarly registry. **Findings were
-  not checked by that step** (docs/research/audits/red-team.md, item 7).
+- **What "verified" means:** citation metadata (title, authors, year, DOI) matched a scholarly registry, or, for web
+  pages, the address loads. **Findings were not checked by that step** (docs/research/audits/red-team.md, item 7).
 
 ---
 

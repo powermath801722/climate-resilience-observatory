@@ -1,6 +1,6 @@
 /* View state that carries between pages lives in the query (ADR-0021 item 4): public selectors only. */
 export const COUNTIES = Object.freeze({ '12086': 'Miami-Dade', '12011': 'Broward', '12099': 'Palm Beach' });
-const LAYER_RE = /^[a-z0-9][a-z0-9_.-]{0,63}$/;
+const LAYER_RE = /^[a-z0-9][a-z0-9_-]{0,63}$/; // no dots: the same rule as the build's layer ids
 const GEOID_RE = /^12(086|011|099)\d{6}$/;
 const ID_RE = /^[a-z0-9][a-z0-9-]{0,63}$/;
 

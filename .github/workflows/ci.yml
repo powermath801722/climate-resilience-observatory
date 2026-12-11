@@ -33,6 +33,12 @@ jobs:
         run: npm run build
       - name: Bundle secret scan (value prefixes; never prints matches)
         run: npm run scan:secrets
+      - name: Front-end security tests on the built site (security review 2026-12-11)
+        env:
+          DIST: dist
+        run: node --test tests/security/frontend/frontend.security.test.mjs
+      - name: Build data-copy probe (security F1)
+        run: bash tests/security/frontend/probe_data_copy.sh
 
   database:
     name: Database policies (pgTAP on local Postgres 16 + Supabase shim), mutants, security probes

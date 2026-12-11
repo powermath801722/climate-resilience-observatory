@@ -1,6 +1,6 @@
 # Status
 
-Updated 2026-12-10 (step 11).
+Updated 2026-12-11 (step 12A, Release 1 built; not deployed).
 
 | Guide step | State | Where |
 |---|---|---|
@@ -16,7 +16,8 @@ Updated 2026-12-10 (step 11).
 | 9 Brains and personalities | Done: model IDs verified; 7 Opus (high), 20 Sonnet (10 high, 10 medium); personalities written for independence | `docs/agent-brains.md`, `docs/agent-personalities.md`, `docs/model-selection-policy.md` |
 | 10 Interviews | Done: rounds A, B, C and red team; every output independently reviewed, one revision each, all blocks cleared on re-check. Nothing built | `docs/research/interviews/round-a/`, `docs/research/scientific-design-review.md`, `docs/architecture/design-review.md`, ADR-0012..0019, `docs/product/`, `docs/qa/`, `design/`, `docs/research/audits/red-team.md` |
 | 11 Login and roles | Done: migrations applied to the live Supabase project on 2026-12-10 with the owner's approval; live smoke test passed; full suite on the real stack (K1) still to do | `supabase/`, `src/auth/`, `netlify/functions/_auth/`, `tests/auth/`, `docs/security/step11-security-review-2026-12-10.md`, `docs/qa/step11-test-report-2026-12-10.md` |
-| 12 Build | Next: waits for the owner's go | `docs/BUILD-PLAN.md` |
+| 12A Release 1 | Built, reviewed and pushed; **not deployed** (waits for the owner's go). Scientific release blocked only by owner decisions A1, A2, A3/D1, A6 | `src/`, `pipeline/`, `netlify/`, `public/`, `docs/research/app-content/`, reviews listed in the step 12A record below |
+| 12B Release 2 | Next: waits for the owner's go | `docs/BUILD-PLAN.md` |
 
 ## Step 6 review record
 
@@ -103,6 +104,99 @@ Wave 4 (nested orchestrator runs were handed back early by the platform; their p
 - Proposals waiting for the owner (owner-only files): `docs/roster/proposals/2026-12-10-step10-skill-updates.md`
   (secure-development step 2, remote-sensing step 8); warnings/cooling-centre claim rule
   (`docs/research/warnings-cooling-wording-proposal.md`); red-team claim-rule edits.
+
+## Step 12A record (Release 1, 2026-12-11)
+
+**What was built (all in the repo; nothing deployed).**
+- Front end (ADR-0021, geospatial-viz-engineer): Vite multi-page static site, 455 generated pages (411 evidence pages),
+  release read path with four states (no_release, ok, offline_cached, error) and SHA-256 plus schema checks; Atlas
+  (tract-ID lookup, table first, lazy MapLibre only for layers whose sidecar declares `display_breaks`), Atlas table,
+  tract pages, layer pages, Explore (lazy Plot), Adapt (7 cards plus compare), Climate (now, past, future), Evidence
+  library, 11 transparency pages, account pages. No data release exists yet, so data pages show "No data release has
+  been published yet."
+- Pipeline (data-pipeline-engineer): `pipeline/` fetch, QA, provenance sidecars, release builder and verifier; hash-locked
+  `pipeline/requirements.lock`; `.github/workflows/pipeline.yml` installed from the reviewed spec.
+- PWA (pwa-mobile-engineer): manifest, service worker with default-deny caching policy, offline page; auth and account
+  routes are network-only; `SAVE_RELEASE` validates every file (M3).
+- Netlify (netlify-engineer): `netlify.toml`, `_headers` (strict CSP, no inline script or style), `_redirects`,
+  `docs/deploy/README.md` with deploy steps and the environment-variable table.
+- Alerts (agent-console-engineer): `/api/alerts` function; strip strings come from one module that a drift test checks
+  word for word against `docs/research/heat-stress-step10-answers.md` §1.2.
+- Content: 8 adaptation files, climate dashboard, 11 pages, alert strings. Two audit rounds plus a final re-check.
+- CI (`ci.yml`, main session): node tests, node mutants, build, bundle secret scan, front-end security tests, data-copy
+  probe; database (pgTAP) job; pipeline pytest job.
+
+**What ran in parallel and the hand-offs.** Wave 1: stack ADR (software-architect), pipeline, styles (Sable), PWA, Netlify
+config, alerts function, content (research authors), all at once. Wave 2: front-end build, plus pipeline reviews by the
+remote-sensing specialist, statistician and heat-stress scientist; security config review; content audit. Wave 3: content
+fixes by 8 authors in parallel, security front-end review, QA browser run, Sable visual and Wren flow reviews. Wave 4:
+renderer fixes; content re-audit; security delta check; QA re-run; final re-check. Every hand-off went through the main
+session (orchestrator).
+
+**Official pages read by the main session** (agents could not resolve weather.gov or cdc.gov):
+`docs/research/searches/nws-heat-safety-read-2026-12-11.md`, which covers the NWS heat-safety, during-a-heat-wave and
+heat-illness pages, the CDC heat-health page, and the Census geocoder (a link target only). New records:
+`nws-heat-safety`, `nws-heat-during`, `nws-heat-illness`, `cdc-heat-health-about` (bibliography now 411 sources). The
+Iungman 2023 interval was restored and checked by the main session against the PubMed abstract (PMID 36736334).
+
+**Reviews and verdicts.**
+- Security (Vera): `docs/security/release1-config-review-2026-12-11.md` and `release1-frontend-review-2026-12-11.md`.
+  Blockers B1, B2 and F3 (a password could reach a URL) fixed. Delta re-check: **sign-off with conditions; no blocker**.
+  Pipeline P1–P4 lifted. W1 (action SHAs) recorded by the main session in
+  `docs/security/w1-action-sha-evidence-2026-12-11.md`; W2 is owner evidence.
+- Methodology audit (Ingrid): `docs/research/audits/release1-content-audit-2026-12-11.md` (0 pass, 13 fix, 8 block), then
+  `release1-content-recheck-2026-12-11.md` (section J is current): **block only on owner decisions A1, A2, A3/D1, A6**.
+  Every agent-side blocker is closed.
+- Clinical (Ruth): G2 heat-stroke block reviewed in writing,
+  `docs/plans/12a-reviews/g2-clinical-review-environmental-epidemiologist-2026-12-11.md`.
+- Contested rows (research director): `docs/research/audits/contested-rows-decisions-2026-12-11.md`. 10 rows decided
+  (show both sides); row 1a goes to the owner (D1).
+- Visual (Sable): `design/reviews/release1-visual-review-2026-12-11.md`. Blocks B-1..B-3 fixed. LST breaks
+  30/33/36/39 °C are provisional and come from each layer's sidecar.
+- Flow (Wren): `docs/product/reviews/release1-flow-review-2026-12-11.md`. Blocks B-01..B-05 fixed.
+- QA (Quinn): `docs/qa/release1-e2e-2026-12-11.md`. See the test results below.
+
+**Tests that ran (real counts, main session reproduced the starred ones).**
+- *`npm test` 297/297; *front-end security tests 16/16; *build OK (455 pages, about 8 MB); *bundle secret scan clean;
+  *`tsc` 0 errors; *pipeline pytest 107 passed, 1 skipped; *validate_agents and validate_knowledge OK.
+- Visual tests 112/112.
+- E2E in Chromium (QA re-run): 523 ran, 521 passed. The 2 failures were an Explore chart axe finding, now fixed; see the
+  final run line below. 77 tests use [mock] fixtures.
+- E2E final run on the last build (main session): running at the time of this commit; the result follows in the next commit.
+- Not run: WebKit and Firefox (not installed; ADR-0008 needs WebKit); screen readers; service worker in a real browser;
+  real Supabase sign-in; `netlify dev` (Netlify CLI not installed); live headers; the citation check
+  (`verify_citations.py --strict` needs Crossref, so it runs in CI on push).
+
+**Not done / open.**
+- Not deployed. The first Netlify deploy waits for your go-ahead (15 credits each production deploy).
+- No data release exists: the pipeline has not been dispatched (needs W2 and `CENSUS_API_KEY` in the `pipeline`
+  Environment).
+- Guard gaps to record: the data-pipeline engineer ran one `git ls-remote` from its shell; the environmental
+  epidemiologist wrote outside its allowed paths (`docs/plans/12a-reviews/`). The guard did not stop either.
+- Minor items: F1-a, F2-a closed; N1–N7, N10, N11 open (security); O11 full-text reads of six climate citations;
+  Wren F-04, F-15, F-16, F-18, F-19; geography/design evidence filters; flag icons, county outlines, "high on both"
+  filter, rank bands (wait for ruling 1j).
+
+## Decisions raised in step 12A
+
+1. **A1:** schedule the D2 amendment record. The auditor then runs the `grade_ref` mapping check and verifies the source
+   counts. No grade or count is final before that.
+2. **A2:** apply the claim-rule edits to `docs/research/scientific-uncertainty.md` (line 35 still says "Residential AC
+   strongly protects against heat death") and decide on the proposed §4 rule about heeding warnings.
+3. **A3 / D1:** grade and wording for row 1a (air conditioning and heat-wave death), and whether it is shown as contested.
+4. **A6:** is the evidence library (`/evidence/*`, about 400 pages of research notes) inside the scientific release gate,
+   or labelled as unaudited notes and kept out of Release 1 navigation?
+5. **First deploy:** say go when ready. Before that, in Supabase: Site URL plus the three exact redirect URLs (no `/**`;
+   N8); Google client if wanted; then sign up and run `promote-super-admin.sql`.
+6. **O1:** may anyone sign up publicly? Also: a private way to request account deletion (issues are public).
+7. **W2:** confirm the GitHub Environments `pipeline` and `publish` deploy from `main` only, and that `pipeline` holds
+   only `CENSUS_API_KEY`. Then the pipeline may be dispatched.
+8. **WebKit and screen readers:** run them (on a Mac or in CI), or accept them as deferred for Release 1.
+9. **Decision 13** (any future address search), **D21** (bibliography merge keeps the first record's findings; a script
+   change is proposed), the evidence-class choice for the Iungman record, the release-gate seed policy, and the five
+   tabs plus Menu versus seven top links.
+10. Your step-11 items stand: nobody self-reviews and MFA stays required for super_admin writes (kept as built); the
+    leaked-key scan is now in CI; D (branch protection) is still open.
 
 ## Step 11 record
 

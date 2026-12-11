@@ -1,7 +1,7 @@
 {
   "id": "cool-pavements",
   "title": "Cool pavements",
-  "summary_plain": "Reflective pavement coatings make the pavement surface cooler. Whether they make people on the pavement feel cooler is disputed: two field studies in Los Angeles found opposite results for the radiant heat on a person. There is no health evidence.",
+  "summary_plain": "In two Los Angeles field studies, reflective coatings made the pavement surface cooler (low certainty, contested). Whether they make people on the pavement feel cooler is disputed: the two studies found opposite results for the radiant heat on a person. No outcome evaluation of health effects was found in the Observatory's evidence base (no logged literature search yet).",
   "mechanism": "A reflective surface absorbs less sunlight, so the pavement surface cools. It also reflects more of that sunlight upward, onto people and buildings. Mean radiant temperature (MRT) is the radiant heat load on a body. It can rise even while the surface cools.",
   "evidence": [
     {
@@ -11,14 +11,22 @@
       "grade_ref": "intervention-grades-2026-12-10#5a",
       "grade_framework": "GRADE-style, project rule",
       "n_studies": 2,
+      "n_studies_label": "Sources used for this grade",
+      "n_studies_verified": false,
       "n_studies_note": null,
       "measured_or_modelled": "Measured (field studies)",
       "place_climate": "Los Angeles area (Mediterranean, dry summer); two neighbourhoods, one summer day in one study",
       "effect": "4-6 °C cooler surface in one study (one summer day); 2.6-4.9 °C cooler in the other (study period not stated in the project record); interval not reported",
-      "sources": ["middel2020-reflective-pavement-mrt", "taha2024-pacoima-cool-pavement"],
+      "sources": [
+        "middel2020-reflective-pavement-mrt",
+        "taha2024-pacoima-cool-pavement"
+      ],
       "contested": true,
       "contested_reason": "Two field studies in one metropolitan area and one climate; the Pacoima project was installed by the coating manufacturer, a possible conflict of interest not yet checked in full text.",
-      "display_sentence": "Reflective pavement coatings lowered pavement surface temperature by 4-6 °C in one Los Angeles field study (one summer day) and by 2.6-4.9 °C in another (study period not stated in the project record; intervals not reported). Certainty of evidence: low, contested (two studies in one area; possible conflict of interest in one). GRADE-style, project rule."
+      "display_sentence": "Reflective pavement coatings lowered pavement surface temperature by 4-6 °C in one Los Angeles field study (one summer day) and by 2.6-4.9 °C in another (study period not stated in the project record; intervals not reported). Certainty of evidence: low, contested (two studies in one area; possible conflict of interest in one). GRADE-style, project rule.",
+      "contested_decision_by": "research-director (Miriam)",
+      "contested_decision_date": "2026-12-11",
+      "contested_decision_ref": "docs/research/audits/contested-rows-decisions-2026-12-11.md"
     },
     {
       "outcome": "Near-surface air temperature",
@@ -27,14 +35,22 @@
       "grade_ref": "intervention-grades-2026-12-10#5b",
       "grade_framework": "GRADE-style, project rule",
       "n_studies": 2,
+      "n_studies_label": "Sources used for this grade",
+      "n_studies_verified": false,
       "n_studies_note": null,
       "measured_or_modelled": "Measured (field studies)",
       "place_climate": "Los Angeles area (Mediterranean, dry summer)",
       "effect": "About 0.5 °C lower in the afternoon in one study (one summer day); 0.2 °C lower (real-time comparison) and 1.2 °C lower (difference-of-difference) in the other (study period not stated in the project record); interval not reported",
-      "sources": ["middel2020-reflective-pavement-mrt", "taha2024-pacoima-cool-pavement"],
+      "sources": [
+        "middel2020-reflective-pavement-mrt",
+        "taha2024-pacoima-cool-pavement"
+      ],
       "contested": true,
       "contested_reason": "Small effects from two short single-area campaigns; the two studies use different comparison designs and one has a possible conflict of interest.",
-      "display_sentence": "Near-surface air temperature was about 0.5 °C lower in the afternoon over reflective pavement in one Los Angeles field study (one summer day), and 0.2 °C lower (real-time comparison) or 1.2 °C lower (difference-of-difference) in another (study period not stated in the project record; intervals not reported). Certainty of evidence: very low, contested (small effects from two short campaigns with different designs; possible conflict of interest in one). GRADE-style, project rule."
+      "display_sentence": "Near-surface air temperature was about 0.5 °C lower in the afternoon over reflective pavement in one Los Angeles field study (one summer day), and 0.2 °C lower (real-time comparison) or 1.2 °C lower (difference-of-difference) in another (study period not stated in the project record; intervals not reported). Certainty of evidence: very low, contested (small effects from two short campaigns with different designs; possible conflict of interest in one). GRADE-style, project rule.",
+      "contested_decision_by": "research-director (Miriam)",
+      "contested_decision_date": "2026-12-11",
+      "contested_decision_ref": "docs/research/audits/contested-rows-decisions-2026-12-11.md"
     },
     {
       "outcome": "Pedestrian mean radiant temperature (thermal comfort)",
@@ -43,14 +59,22 @@
       "grade_ref": "intervention-grades-2026-12-10#5c",
       "grade_framework": "GRADE-style, project rule",
       "n_studies": 2,
+      "n_studies_label": "Sources used for this grade",
+      "n_studies_verified": false,
       "n_studies_note": null,
       "measured_or_modelled": "Measured (field studies)",
       "place_climate": "Los Angeles area (Mediterranean, dry summer)",
       "effect": "Position A: MRT about 4 °C higher at midday, with reflected shortwave about +118 W/m² on average (+168 W/m² at noon), one summer day [middel2020-reflective-pavement-mrt]. Position B: MRT 0.9-1.3 °C lower, with large variability; study period not stated in the project record [taha2024-pacoima-cool-pavement]. Intervals not reported.",
-      "sources": ["middel2020-reflective-pavement-mrt", "taha2024-pacoima-cool-pavement"],
+      "sources": [
+        "middel2020-reflective-pavement-mrt",
+        "taha2024-pacoima-cool-pavement"
+      ],
       "contested": true,
       "contested_reason": "Two credible measured studies disagree on the direction. Possible reasons, none tested: coating albedo, street geometry, measurement position, period, funding source, and different comparison designs. Both positions are shown; neither is chosen.",
-      "display_sentence": "Two Los Angeles field studies disagree on the radiant heat on pedestrians (mean radiant temperature, MRT). One found MRT about 4 °C higher at midday over reflective pavement (one summer day); the other found MRT 0.9-1.3 °C lower, with large variability (study period not stated in the project record). Intervals not reported. Certainty of evidence: very low, contested (the two positions are shown; neither is chosen). GRADE-style, project rule."
+      "display_sentence": "Two Los Angeles field studies disagree on the radiant heat on pedestrians (mean radiant temperature, MRT). One found MRT about 4 °C higher at midday over reflective pavement (one summer day); the other found MRT 0.9-1.3 °C lower, with large variability (study period not stated in the project record). Intervals not reported. Certainty of evidence: very low, contested (the two positions are shown; neither is chosen). GRADE-style, project rule.",
+      "contested_decision_by": "research-director (Miriam)",
+      "contested_decision_date": "2026-12-11",
+      "contested_decision_ref": "docs/research/audits/contested-rows-decisions-2026-12-11.md"
     },
     {
       "outcome": "Health outcomes",
@@ -60,6 +84,8 @@
       "grade_ref": "intervention-grades-2026-12-10#5d",
       "grade_framework": "GRADE-style, project rule",
       "n_studies": 0,
+      "n_studies_label": "Sources used for this grade",
+      "n_studies_verified": false,
       "n_studies_note": null,
       "measured_or_modelled": "None",
       "place_climate": "Not applicable",
@@ -67,7 +93,7 @@
       "sources": [],
       "contested": false,
       "contested_reason": null,
-      "display_sentence": "Certainty of evidence for health outcomes of cool pavements: no outcome evaluation found. Searched: the Observatory's evidence base, as of 2026-12-10 (audit row 5d). No logged literature search yet. GRADE-style, project rule."
+      "display_sentence": "Certainty of evidence for health outcomes of cool pavements: no outcome evaluation found. Searched: the Observatory's evidence base, as of 2026-12-10 (audit row 5d). No logged literature search yet."
     }
   ],
   "costs": [],
@@ -80,11 +106,15 @@
     "That cool pavements improve pedestrian comfort or reduce the radiant heat people feel. This is a forbidden claim and the evidence conflicts.",
     "That pavement surface cooling is air cooling or a health benefit.",
     "That the Los Angeles figures apply to Miami-Dade, Broward or Palm Beach.",
-    "That cool pavements reduce heat illness or deaths. No health evidence was found."
+    "That cool pavements reduce heat illness or deaths. No outcome evaluation of health effects was found in the Observatory's evidence base."
   ],
   "display_sentence": "Reflective pavement coatings lowered pavement surface temperature by 4-6 °C in one Los Angeles field study (one summer day) and by 2.6-4.9 °C in another (study period not stated in the project record; intervals not reported). Certainty of evidence: low, contested (two studies in one area; possible conflict of interest in one). GRADE-style, project rule. Two Los Angeles field studies disagree on the radiant heat on pedestrians (mean radiant temperature, MRT): one found about 4 °C higher at midday, the other 0.9-1.3 °C lower. Certainty of evidence: very low, contested (both positions shown; neither chosen). GRADE-style, project rule. For health outcomes: no outcome evaluation found (searched: the Observatory's evidence base, as of 2026-12-10; no logged literature search yet).",
   "last_reviewed": "2026-12-11",
   "revision": "Revision 1, 2026-12-11, after the Release 1 content audit (findings P1-P3, X1-X5).",
-  "authors": ["infrastructure-resilience-engineer"],
-  "review": { "methodology_auditor": "pending" }
+  "authors": [
+    "infrastructure-resilience-engineer"
+  ],
+  "review": {
+    "methodology_auditor": "pending"
+  }
 }

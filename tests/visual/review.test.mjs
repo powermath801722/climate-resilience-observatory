@@ -27,11 +27,11 @@ test('schema (revision 1 content): every adaptation card loads with the new fiel
 });
 test('D1 placeholder: never shown raw; the audited grade shows with the contested, pending state', () => {
   const d = doc(by('/adapt/building-efficiency'));
-  assert.doesNotMatch(d, /PLACEHOLDER|\[D1/); assert.match(d, /Contested, pending owner decision D1\. Wording not yet decided\./);
-  assert.match(d, /Certainty of evidence: Low/); assert.match(doc(by('/adapt')), /Contested, pending owner decision D1\. Wording not yet decided\./);
+  assert.doesNotMatch(d, /PLACEHOLDER|\[D1/); assert.match(d, /Working home AC vs individual heat-wave death: wording not yet decided \(owner decision D1\)\./);
+  assert.match(d, /Certainty of evidence: Low/); assert.match(doc(by('/adapt')), /Contested, pending owner decision D1/);
   const card = { evidence: [{ owner_decision: { id: 'D1' } }], t: '[D1 PLACEHOLDER: x]', u: '[D2 PLACEHOLDER: y]' };
   const r = resolveDecisionMarkers(card);
-  assert.match(r.t, /^Contested, pending owner decision D1/); assert.ok(UNRESOLVED_MARKER.test(r.u)); // a marker with no declared decision stays and fails the page check
+  assert.match(r.t, /wording not yet decided \(owner decision D1\)/); assert.ok(UNRESOLVED_MARKER.test(r.u)); // a marker with no declared decision stays and fails the page check
 });
 test('staff-text scan: the closed pattern list matches, and no generated public page contains any', () => {
   for (const t of ['[Pending: x]', '(default: y)', 'pending a clinical check', '[D1 PLACEHOLDER', '[WORDING pending]', 'Not yet written', '[set by']) assert.ok(STAFF_TEXT.test(t), t);
@@ -40,10 +40,10 @@ test('staff-text scan: the closed pattern list matches, and no generated public 
 test('adapt rows: outcome, grade, framework and Measured/Modelled tag per row, card_text in place of a grade, no audit row ids', () => {
   const d = doc(by('/adapt/cool-pavements'));
   assert.match(d, /Searched: the Observatory&#39;s evidence base, as of 2026-12-10/); assert.doesNotMatch(d, /audit row|row 5d/i);
-  assert.match(d, /GRADE-style, project rule/); assert.match(d, /Studies in this row:/);
+  assert.match(d, /GRADE-style, project rule/); assert.doesNotMatch(d, /Studies in this row:|Sources used for this grade|auditor has not/); // counts show only when the card marks them verified
   assert.match(doc(by('/adapt/tree-canopy')), /Measured and modelled \(mixed\)/);
   assert.doesNotMatch(doc(by('/adapt/cooling-centres')), /\[[a-z0-9]+\d{4}-[a-z0-9-]+\]/); // no raw [source-id] text
-  assert.match(doc(by('/adapt/heat-warnings')), /Official guidance \(opens another site\)/); assert.match(doc(by('/adapt/heat-warnings')), /weather\.gov\/safety\/heat-during/);
+  assert.match(doc(by('/adapt/heat-warnings')), /Official guidance: [^<]+ \(opens another site\)/); assert.match(doc(by('/adapt/heat-warnings')), /weather\.gov\/safety\/heat-during/);
 });
 test('adapt index lists every evidence row, not one card-level grade', () => {
   const d = doc(by('/adapt')); const tree = ctx.adapt.find((a) => a.id === 'tree-canopy');
@@ -140,4 +140,86 @@ test('content: repo paths become GitHub links; "(default: ...)" never reaches th
 });
 test('no-release atlas states and next steps are in the client; table-only layers are handled', () => {
   const a = read('src/client/atlas.js'); assert.match(a, /Meanwhile:/); assert.match(a, /tableOnly/); assert.match(a, /Problem:/);
+});
+
+test('RC1: no-evaluation and process-evidence rows show the state itself, card_text and display_sentence; no bar, no framework label, no "Not graded"', () => {
+  const pav = doc(by('/adapt/cool-pavements'));
+  const row = pav.slice(pav.indexOf('No outcome evaluation found'), pav.indexOf('</article>', pav.indexOf('No outcome evaluation found')));
+  assert.ok(row.length > 30); assert.doesNotMatch(row, /certainty__bar|certainty__framework|Not graded/); assert.match(row, /Searched: the Observatory/);
+  const heat = doc(by('/adapt/heat-warnings'));
+  assert.match(heat, /Process evidence only \(not an outcome grade\)/); assert.doesNotMatch(heat, /Certainty of evidence: Not graded/);
+  for (const r of ['/adapt', '/adapt/cooling-centres', '/adapt/building-efficiency']) assert.doesNotMatch(doc(by(r)), /Certainty of evidence: Not graded/);
+});
+test('RC2: every contested row shows "Contested" on the index', () => {
+  const n = ctx.adapt.flatMap((i) => i.evidence).filter((e) => e.contested).length;
+  assert.ok(n >= 10); assert.ok((doc(by('/adapt')).match(/class="flag"/g) || []).length >= n);
+});
+test('RC3: compare lists outcome, grade or state, contested flag and the framework label per column, never a bare grade list', async () => {
+  const { COMPARE_ROWS } = await import('../../src/ui/compare-rows.js');
+  const d = doc(by('/adapt/compare'));
+  assert.match(d, /Certainty of evidence, by outcome/); assert.match(d, /<strong>[^<]+:<\/strong> (Moderate|Low|Very low)/); assert.match(d, /, contested/); assert.match(d, /GRADE-style, project rule/);
+  assert.doesNotMatch(d, /Moderate; Very low|Very low; Very low/); assert.equal(COMPARE_ROWS.length, 5);
+});
+test('RC4: no source count and no staff note on screen while no card marks its count verified; the label comes from the card when verified', () => {
+  assert.ok(ctx.adapt.flatMap((i) => i.evidence).every((e) => e.n_studies_verified === false)); // true today (auditor verifies after A1)
+  for (const it of ctx.adapt) assert.doesNotMatch(doc(by(`/adapt/${it.id}`)), /Sources used for this grade|auditor has not confirmed/);
+  const fake = structuredClone(ctx); fake.adapt.find((a) => a.id === 'cooling-centres').evidence[0].n_studies_verified = true;
+  assert.match(doc(buildPages(fake).find((p) => p.route === '/adapt/cooling-centres')), /Sources used for this grade: \d/);
+});
+test('grade notes: errata and audit-row notes are left out; context sources have their own label; review and revision never render', () => {
+  const tree = doc(by('/adapt/tree-canopy')); assert.doesNotMatch(tree, /Erratum|erratum/); assert.doesNotMatch(tree, /Methodology auditor review|Revision 1/);
+  assert.match(doc(by('/adapt/building-efficiency')) + doc(by('/adapt/tree-canopy')) + doc(by('/adapt/cool-roofs')), /Context, not used for this grade|Modelled sources not used for the grade/);
+});
+test('RC7: placeholder carries its subject; RC8: /climate/past reads dashboard.json (citation, no old attribution sentence); RC10: no raw ids; RC17: full stop; RC19: generic caveat', () => {
+  assert.match(doc(by('/adapt/building-efficiency')), /wording not yet decided \(owner decision D1\)\. Audited grade for that claim/); // the subject comes before "that claim"
+  const past = doc(by('/climate/past')); assert.doesNotMatch(past, /No attribution study of a South Florida year is on record/); assert.match(past, /NOAA|normals period/); assert.match(past, /no attribution study of a South Florida heat event is in this library/i);
+  for (const r of ['/adapt/tree-canopy', '/adapt/heat-warnings', '/climate/future']) { const d = doc(by(r)); assert.doesNotMatch(d.replace(/<a [^>]*>[^<]*<\/a>|href="[^"]*"|title="[^"]*"/g, ''), /\[[a-z0-9]+\d{4}[a-z0-9-]*\]|\bjones2023-phoenix-energy-burden\b/); assert.doesNotMatch(d, /\.\.(?!\.)/); }
+  assert.match(doc(by('/climate')), /It is not a statement about your personal risk\.<\/li><li>An alert covers a whole forecast zone\.<\/li>/);
+  assert.doesNotMatch(doc(by('/adapt/heat-warnings')), /land-cover association/); assert.match(doc(by('/adapt/heat-warnings')), /An association is not an intervention effect\./);
+});
+test('RC16: no-release About text says "not quantified" in the uncertainty slot and does not say "Release no data release yet"', () => {
+  const d = doc(by('/about')); assert.doesNotMatch(d, /Release no data release yet/); assert.match(d, /Sampling: not quantified/);
+});
+test('QA: no visible "(opens another site)" is paired with a hidden duplicate in one link', () => {
+  for (const r of ['/adapt/heat-warnings', '/adapt/cooling-centres', '/about/resources']) assert.doesNotMatch(doc(by(r)), /\(opens another site\)[^<]*<span class="visually-hidden"> \(opens another site\)/);
+  assert.match(doc(by('/adapt/heat-warnings')), /<h2>Official heat guidance<\/h2>/);
+});
+test('F1-a and F2-a: README.md only inside a release folder; browser layer ids and URL layer selector disallow dots', async () => {
+  assert.match(read('src/vite.config.mjs'), /name === 'README\.md' && releasesRoot && depth === 1/);
+  const { loadRelease } = await import('../../src/data/release.js'); assert.equal(typeof loadRelease, 'function');
+  assert.match(read('src/data/release.js'), /layers\\\/\(\[a-z0-9\]\[a-z0-9_-\]\{0,63\}\)/); assert.match(read('src/ui/url-state.js'), /LAYER_RE = \/\^\[a-z0-9\]\[a-z0-9_-\]\{0,63\}\$\//);
+  const { parseState } = await import('../../src/ui/url-state.js'); assert.equal(parseState('?layer=a.b').layer, null); assert.equal(parseState('?layer=ab_c').layer, 'ab_c');
+});
+
+test('RC10 compare: [id] citations are links in the no-JavaScript table too', () => {
+  const d = doc(by('/adapt/compare')); const noscript = d.slice(d.indexOf('<noscript>', d.indexOf('cmp-nojs') - 2000));
+  assert.doesNotMatch(d.replace(/<a [^>]*>[^<]*<\/a>/g, ''), /\[[a-z0-9]+\d{4}[a-z0-9-]*\]/); assert.ok(noscript.includes('href="/evidence/'));
+});
+test('RC16: About before a release has no "no data release yet" inside a sentence', () => {
+  const d = doc(by('/about')); const main = d.slice(d.indexOf('<main'), d.indexOf('</main>'));
+  assert.doesNotMatch(main.replace(/<span class="t-secondary">\(no data release yet\)<\/span>/, ''), /no data release yet/);
+  assert.match(main, /using the tract boundaries named in the release/); assert.match(main, /once a release exists/);
+});
+test('RC21: Atlas help matches privacy revision 4', () => {
+  const d = doc(by('/atlas')); assert.match(d, /This site has no address or place search; do not type an address here\./); assert.doesNotMatch(d, /ever typed here or stored/);
+});
+test('RC1 evidence: "Not graded" is plain text with no bar and no framework label', () => {
+  const ok = ctx.bib.find((r) => r['x-verified'] === 'crossref'); const d = doc(by(`/evidence/${ok.id}`));
+  assert.match(d, /Certainty of evidence: Not graded/); assert.doesNotMatch(d, /certainty__bar|certainty__framework|GRADE-style/);
+});
+test('RC17: the Heat emergency block is hidden by script while the strip shows G2, so G2 is shown once', () => {
+  assert.match(doc(by('/climate')), /<section id="heat-emergency"/); assert.match(read('src/client/home.js'), /heat-emergency[\s\S]{0,160}data-guidance=\\?"G2/);
+});
+
+test('chart a11y: no element without a role keeps an aria-label after tidy; the plot frame is hidden from assistive technology; both charts tidy', async () => {
+  const { stripProhibitedAria } = await import('../../src/charts/plot.js');
+  const mk = (tag, attrs) => ({ tag, attrs: { ...attrs }, hasAttribute(k) { return k in this.attrs; }, removeAttribute(k) { delete this.attrs[k]; } });
+  const els = [mk('svg', { role: 'img', 'aria-label': 'Scatter' }), mk('rect', { 'aria-label': 'frame', 'aria-hidden': 'true' }), mk('g', { 'aria-label': 'dot' }), mk('circle', { 'aria-label': 'Tract 12086000107' }), mk('g', { 'aria-label': 'x-axis', role: 'presentation' })];
+  const root = { querySelectorAll: () => els.filter((e) => 'aria-label' in e.attrs) };
+  assert.equal(stripProhibitedAria(root), 3);
+  for (const e of els) assert.ok(!('aria-label' in e.attrs) || 'role' in e.attrs, e.tag);
+  assert.equal(els[0].attrs['aria-label'], 'Scatter'); // the chart itself keeps its name
+  const src = read('src/charts/plot.js');
+  assert.match(src, /Plot\.frame\(\{[^}]*ariaHidden: 'true'/); assert.equal((src.match(/stripProhibitedAria\(chart\)/g) || []).length, 2);
+  assert.match(read('node_modules/@observablehq/plot/src/style.js'), /mark\.ariaHidden = string\(ariaHidden\)/); // installed Plot 0.6.17 supports the option
 });

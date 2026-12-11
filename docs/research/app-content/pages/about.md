@@ -4,7 +4,7 @@ route: /about
 page_spec: P17 (docs/product/page-specs.md)
 status: draft, not published. A human publishes.
 author: research-director (Miriam), 2026-12-11
-revision: "2, 2026-12-11. Rev 1 after docs/research/audits/release1-content-audit-2026-12-11.md C11 (AB1, AB2). Rev 2 after docs/product/reviews/release1-flow-review-2026-12-11.md F-05 (removed 'keeps the page you were on') and B-05 (no '(default: ...)' text); contact set to the GitHub issues URL site-wide."
+revision: "3, 2026-12-11. Rev 3 after docs/research/audits/release1-content-recheck-2026-12-11.md RC14 (links both nws-heat-safety and nws-heat-during). Rev 1 after docs/research/audits/release1-content-audit-2026-12-11.md C11 (AB1, AB2). Rev 2 after docs/product/reviews/release1-flow-review-2026-12-11.md F-05 (removed 'keeps the page you were on') and B-05 (no '(default: ...)' text); contact set to the GitHub issues URL site-wide."
 build_rule: "If `release.layers.lst.uncertainty` is absent, the build renders the plain words 'not quantified'."
 reviewers: methodology-auditor (Ingrid); environmental-epidemiologist (Ruth)
 placeholders: "{{release.*}} values are filled from the release manifest at build time (see data-sources.md header). `n_clear_sky_dates` is a proposed sidecar field name; the data-pipeline-engineer confirms it."
@@ -33,7 +33,8 @@ divided, the page says so.
   go to the NWS.
 - **No alert does not mean safe.** Heat can harm people before an alert is issued [clement2023-miami-hyperlocal]
   [hondula2022-nws-heat-alerts] [nws-mfl2024-heat-criteria]. For what to do in hot weather, see the National Weather
-  Service's [heat safety guidance](https://www.weather.gov/safety/heat) (opens another site) [nws-heat-safety].
+  Service's guidance: [Heat Safety Tips and Resources](https://www.weather.gov/safety/heat) [nws-heat-safety] and
+  [During a Heat Wave](https://www.weather.gov/safety/heat-during) [nws-heat-during] (both open another site).
 - **Not personal or medical advice.** The site does not know your health, your home or where you are.
 - **Not a measure of your street or your home.** Maps describe census tracts, small statistical areas defined by the US
   Census Bureau. A tract value is not a fact about any person or household in it (docs/research/scientific-uncertainty.md, section 4).

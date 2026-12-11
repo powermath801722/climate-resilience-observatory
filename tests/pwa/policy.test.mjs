@@ -137,7 +137,7 @@ test('[M3] validateSaveRelease accepts only release files for the stated version
   const v = (m) => P.validateSaveRelease(m, ctx);
   const ok = v({ version: '2026.1', files: ['/data/releases/2026.1/manifest.json', 'https://obs.example/data/releases/2026.1/tracts.json'] });
   assert.equal(ok.ok, true);
-  assert.deepEqual(ok.files, ['https://obs.example/data/releases/2026.1/manifest.json', 'https://obs.example/data/releases/2026.1/tracts.json']);
+  assert.deepEqual(Array.from(ok.files), ['https://obs.example/data/releases/2026.1/manifest.json', 'https://obs.example/data/releases/2026.1/tracts.json']);
   for (const bad of ['', '../x', 'a/b', 'a b', 'v1?x', null, 5, undefined]) assert.equal(v({ version: bad, files: ['/data/releases/v1/a.json'] }).ok, false, String(bad));
   const f = (files) => v({ version: '2026.1', files }).ok;
   assert.equal(f(['/data/releases/2026.2/a.json']), false, 'other version');

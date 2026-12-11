@@ -1,7 +1,7 @@
 {
   "id": "shade-structures",
   "title": "Shade structures, including transit-stop shade",
-  "summary_plain": "At bus stops in Phoenix, shade strongly lowered a thermal index (PET) that combines radiant heat with other measured inputs. That was measured in one hot, dry city over one summer, so the size does not transfer to humid South Florida. Whether stop shade helps riders' health or ridership is not shown.",
+  "summary_plain": "At bus stops in Phoenix, shade lowered a thermal index (PET) that combines radiant heat with other measured inputs (low certainty, contested). That was measured in one hot, dry city over one summer, so the size does not transfer to humid South Florida. Whether stop shade helps riders' health or ridership is not shown.",
   "mechanism": "Shade blocks direct sunlight, lowering the radiant heat load on a person and the temperature of the surfaces they touch. It does not remove humidity or air temperature. The thermal index used (PET) combines several measured inputs and is a derived value, not a thermometer reading.",
   "evidence": [
     {
@@ -11,14 +11,21 @@
       "grade_ref": "intervention-grades-2026-12-10#3a",
       "grade_framework": "GRADE-style, project rule",
       "n_studies": 1,
+      "n_studies_label": "Sources used for this grade",
+      "n_studies_verified": false,
       "n_studies_note": null,
       "measured_or_modelled": "Measured inputs to a derived thermal index",
       "place_climate": "Phoenix, Arizona (hot desert); one summer (year not stated in the project record), bus stops of varying design",
-      "effect": "PET 19 °C lower on average under shade; interval not reported. A vegetated awning gave no statistically significant afternoon reduction. The 19 °C figure is very low certainty as a South Florida magnitude.",
-      "sources": ["dzyuban2021-phoenix-transit-heat"],
+      "effect": "PET 19 °C lower on average under shade; interval not reported. A vegetated awning showed no clear afternoon reduction (the authors' test; estimate not in the project record). The 19 °C figure is very low certainty as a South Florida magnitude.",
+      "sources": [
+        "dzyuban2021-phoenix-transit-heat"
+      ],
       "contested": true,
       "contested_reason": "Single city, single summer and a hot-dry climate. In humid South Florida, more diffuse radiation and higher humidity would likely shrink the benefit expressed as PET (inference, not measured). The effect also depends on the design of the shade.",
-      "display_sentence": "At Phoenix bus stops, shade lowered PET (a thermal index derived from measured inputs) by 19 °C on average over one summer; interval not reported. Certainty of evidence: low, contested (one city, one summer, hot-dry climate). GRADE-style, project rule. The size is very low certainty for South Florida."
+      "display_sentence": "At Phoenix bus stops, shade lowered PET (a thermal index derived from measured inputs) by 19 °C on average over one summer; interval not reported. Certainty of evidence: low, contested (one city, one summer, hot-dry climate). GRADE-style, project rule. The size is very low certainty for South Florida.",
+      "contested_decision_by": "research-director (Miriam)",
+      "contested_decision_date": "2026-12-11",
+      "contested_decision_ref": "docs/research/audits/contested-rows-decisions-2026-12-11.md"
     },
     {
       "outcome": "Ridership or rider health",
@@ -27,11 +34,15 @@
       "grade_ref": "intervention-grades-2026-12-10#3b",
       "grade_framework": "GRADE-style, project rule",
       "n_studies": 1,
+      "n_studies_label": "Sources used for this grade",
+      "n_studies_verified": false,
       "n_studies_note": null,
       "measured_or_modelled": "Measured (associational)",
       "place_climate": "Austin, Texas (humid subtropical); 2,271 bus stops, one weather station for temperature; study period not stated in the project record",
       "effect": "Shelters did not moderate the effect of high temperatures on ridership. Each 1% more tree canopy was associated with a slightly smaller ridership decrease in high heat (1.6% vs 1.7%); interval not reported.",
-      "sources": ["lanza2021-bus-stop-shade"],
+      "sources": [
+        "lanza2021-bus-stop-shade"
+      ],
       "contested": false,
       "contested_reason": null,
       "display_sentence": "In Austin, Texas (2,271 bus stops; study period not stated in the project record), shelters did not moderate the effect of high temperatures on ridership, and each 1% more tree canopy was associated with a slightly smaller ridership decrease in high heat (1.6% vs 1.7%; interval not reported). This is ridership, not rider heat exposure or health. Certainty of evidence: very low. GRADE-style, project rule. Effects of stop shade on rider health are not shown."
@@ -52,6 +63,10 @@
   "display_sentence": "At Phoenix bus stops, shade lowered PET (a thermal index derived from measured inputs) by 19 °C on average over one summer; interval not reported. Certainty of evidence: low, contested (one city, one summer, hot-dry climate). GRADE-style, project rule. The size is very low certainty for South Florida. For ridership in Austin, Texas, shelters did not moderate the effect of high temperatures, and each 1% more tree canopy was associated with a slightly smaller ridership decrease in high heat (1.6% vs 1.7%). This is ridership, not rider heat exposure or health. Certainty of evidence: very low. GRADE-style, project rule.",
   "last_reviewed": "2026-12-11",
   "revision": "Revision 1, 2026-12-11, after the Release 1 content audit (findings S1, S2, X1-X5).",
-  "authors": ["infrastructure-resilience-engineer"],
-  "review": { "methodology_auditor": "pending" }
+  "authors": [
+    "infrastructure-resilience-engineer"
+  ],
+  "review": {
+    "methodology_auditor": "pending"
+  }
 }

@@ -907,8 +907,8 @@
   "x-study-design": "Health impact assessment (modelled), 250 m grid",
   "x-evidence-class": "primary",
   "x-geography": "93 European cities, summer 2015",
-  "x-findings": "Population-weighted mean UHI was 1.5 C; ~6,700 premature deaths (4.33% of summer deaths) attributable to UHI; raising tree cover to 30% was estimated to cool cities by 0.4 C on average and prevent ~2,644 deaths (1.84%).",
-  "x-limitations": "Modelled, not observed, cooling and deaths; relies on exposure-response functions and modelled temperatures; European climates.",
+  "x-findings": "A health impact model estimated that the population-weighted mean city temperature increase due to UHI was 1.5 C (SD 0.5; range 0.5-3.0), and that 6,700 (95% CI 5,254-8,162) premature deaths could be attributable to UHIs (about 4.33% [95% CI 3.37-5.28] of all summer deaths). It estimated that raising tree cover to 30% would cool cities by a mean 0.4 C (SD 0.2; range 0.0-1.3) and that 2,644 (95% CI 2,444-2,824) premature deaths could be prevented (1.84% [1.69-1.97] of summer deaths). Abstract (Findings) read via PubMed E-utilities, PMID 36736334, 2026-12-11.",
+  "x-limitations": "Modelled, not observed, cooling and deaths; a counterfactual, not an observed intervention effect; relies on exposure-response functions and modelled temperatures; European climates (93 cities, summer 2015, adults 20+); intervals reflect Monte Carlo propagation of input uncertainty, not structural model uncertainty. Not a South Florida estimate.",
   "x-division": "urban-climatology",
   "x-verified": "crossref",
   "x-retrieved": "2026-12-10"
