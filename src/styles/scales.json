@@ -1,0 +1,46 @@
+{
+  "_note": "Mirrors design/visualization-standards.md sections 2, 4, 5.2, 7.11, 7.14 and design/tools/check_palette.py. Ramps are identical in light and dark. Low to high = index 0 to 4. Hex values are proposals until check_palette.py is rerun and a CVD simulation is done.",
+  "ramps": {
+    "ember": { "use": "land surface temperature (LST) and surface-derived heat magnitudes only", "classes": ["#fff3d6", "#fdc98a", "#f39a5a", "#d4613a", "#8f2d1f"] },
+    "plum": { "use": "air temperature, heat index, WBGT, UTCI, station, reanalysis or model heat", "classes": ["#f3effa", "#cfc3ea", "#a692d6", "#7658b8", "#3f2a7a"] },
+    "teal": { "use": "non-heat magnitudes (rates, counts, index scores, canopy, ACS measures)", "classes": ["#eef7f6", "#b9e0dc", "#78c0ba", "#2f8f8c", "#0f5456"] }
+  },
+  "mapGround": "#ffffff",
+  "noData": { "fill": "#a7adb5", "use": "no data and suppressed tracts only; in no ramp" },
+  "categorical": {
+    "max": 5,
+    "light": ["#009E73", "#0072B2", "#D55E00", "#CC79A7", "#000000"],
+    "dark": ["#009E73", "#0072B2", "#D55E00", "#CC79A7", "#f2f4f7"],
+    "note": "Hex values unverified against a cited source (evidence-librarian to verify). #D55E00 sits in heat colour space: use last."
+  },
+  "inks": {
+    "dark": "#1f1f1f",
+    "light": "#ffffff",
+    "rule": "dark ink where fill luminance is above about 0.209, else white",
+    "perClass": {
+      "ember": ["dark", "dark", "dark", "dark", "light"],
+      "plum": ["dark", "dark", "dark", "light", "light"],
+      "teal": ["dark", "dark", "dark", "dark", "light"],
+      "noData": "dark"
+    }
+  },
+  "patterns": {
+    "caution": { "kind": "dots", "dotPx": 3, "gridPx": 8 },
+    "suppressed": { "kind": "hatch", "linePx": 1.5, "angleDeg": 45, "spacingPx": 6, "ink": "#1f1f1f", "onFill": "#a7adb5" },
+    "noData": { "kind": "plain", "outline": "1px dashed ink-outline" },
+    "increasedContrast": "density doubles"
+  },
+  "outline": {
+    "swatchFrame": { "light": "#1f1f1f", "dark": "#d0d6df", "widthPx": 1 },
+    "tractBoundary": { "strokes": [{ "color": "#1f1f1f", "widthPx": 1 }, { "color": "#ffffff", "widthPx": 1 }] },
+    "countyBoundary": { "color": "#1f1f1f", "widthPx": 1.5 }
+  },
+  "selection": {
+    "casingPx": 2,
+    "ringPx": 3,
+    "ring": "#1f1f1f",
+    "casing": "#ffffff",
+    "note": "casing, ring, casing = 7 px centred on the boundary; same in both themes (standards 7.11). Control focus ring is a separate token."
+  },
+  "labelText": { "dark": "#1b1f24", "light": "#f2f4f7" }
+}

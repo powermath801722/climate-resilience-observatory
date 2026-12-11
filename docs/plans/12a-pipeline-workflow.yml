@@ -1,0 +1,149 @@
+# Workflow SPEC for .github/workflows/pipeline.yml (main session installs it; .github is owner-only). Step 12A.
+# ADR-0014 item 3 / Vera S2, S3, U1, U3: `build` is read-only and holds only CENSUS_API_KEY; `publish` holds NO secrets,
+# does not install the pipeline package, runs nothing from the artifact, verifies hashes received over a separate channel
+# (job outputs) and opens the release PR plus a DRAFT release. data/releases/CURRENT changes only when a human merges that PR.
+# P1 (security): every `uses:` is pinned to a full commit SHA (looked up by the main session with git ls-remote on 2026-12-11; tag in the comment).
+# UNVERIFIED: whether a PR opened with GITHUB_TOKEN
+# triggers pull_request CI (it may not; with a ruleset requiring checks the PR then cannot merge: fails closed; see decision D).
+name: pipeline
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Release version YYYY.MM.N"
+        required: true
+      svi_url:
+        description: "Verified SVI CSV URL on svi2.cdc.gov (optional; omitted = no SVI layer)"
+        required: false
+      nri_url:
+        description: "Verified NRI tract CSV URL on www.fema.gov (optional; omitted = no NRI layer)"
+        required: false
+concurrency:
+  group: pipeline
+  cancel-in-progress: false
+permissions: {}
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    environment: pipeline            # deployment branches limited to main (owner evidence); holds CENSUS_API_KEY only
+    timeout-minutes: 350
+    permissions:
+      contents: read
+    outputs:
+      version: ${{ steps.meta.outputs.version }}
+      artifact_sha256: ${{ steps.hash.outputs.artifact_sha256 }}
+      manifest_sha256: ${{ steps.hash.outputs.manifest_sha256 }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683  # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065  # v5.6.0
+        with:
+          python-version: "3.13"
+      - name: Validate inputs
+        id: meta
+        env:
+          VERSION: ${{ inputs.version }}
+        run: |
+          [[ "$VERSION" =~ ^[0-9]{4}\.(0[1-9]|1[0-2])\.[0-9]+$ ]] || { echo "bad version"; exit 1; }
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+      - name: Install (no secrets in this step)
+        run: pip install --require-hashes -r pipeline/requirements.lock   # P4: lockfile (from requirements.in) not generated yet; fails closed until it is
+      - name: Tests (mock fixtures, no secrets, no network)
+        run: python -m pytest pipeline/tests -q
+        env:
+          PYTHONPATH: pipeline/src
+      - name: Build release (only step with a secret)
+        env:
+          PYTHONPATH: pipeline/src
+          CENSUS_API_KEY: ${{ secrets.CENSUS_API_KEY }}
+          VERSION: ${{ steps.meta.outputs.version }}
+          SVI_URL: ${{ inputs.svi_url }}
+          NRI_URL: ${{ inputs.nri_url }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          args=(--config data/regions/south-florida.json --out build/data --raw build/raw --version "$VERSION" \
+                --commit "$GITHUB_SHA" --run-url "$RUN_URL")
+          [ -n "$SVI_URL" ] && args+=(--svi-url "$SVI_URL")
+          [ -n "$NRI_URL" ] && args+=(--nri-url "$NRI_URL")
+          python -m observatory_pipeline build "${args[@]}"
+      - name: Token scan of every text file (U3)
+        env:
+          PYTHONPATH: pipeline/src
+          CENSUS_API_KEY: ${{ secrets.CENSUS_API_KEY }}
+        run: |
+          python - <<'PY'
+          import os, sys
+          from observatory_pipeline.qa import scan_secrets
+          hits = scan_secrets("build", [os.environ.get("CENSUS_API_KEY", "")])
+          for p, n in hits: print("HIT", n, p)   # never prints the match
+          sys.exit(1 if hits else 0)
+          PY
+      - name: Package and hash (separate-channel hashes, U1)
+        id: hash
+        env:
+          VERSION: ${{ steps.meta.outputs.version }}
+        run: |
+          tar -C build/data -czf release.tgz releases/"$VERSION" proposed_CURRENT.json
+          echo "artifact_sha256=$(sha256sum release.tgz | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+          echo "manifest_sha256=$(sha256sum build/data/releases/$VERSION/manifest.json | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02  # v4.6.2
+        with:
+          name: release-${{ steps.meta.outputs.version }}
+          path: release.tgz
+          retention-days: 14
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02  # v4.6.2 ; raw archive, not read by publish
+        with:
+          name: raw-${{ steps.meta.outputs.version }}
+          path: build/raw
+          retention-days: 14
+  publish:
+    needs: build
+    runs-on: ubuntu-24.04
+    environment: publish              # no secrets
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683  # v4.2.2; base ref only
+        with:
+          persist-credentials: false   # P2: no token in .git/config while the artifact is read
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093  # v4.3.0
+        with:
+          name: release-${{ needs.build.outputs.version }}
+      - name: Safe extract (Python tarfile, regular files only; never tar -x) and verify against build job outputs
+        env:
+          VERSION: ${{ needs.build.outputs.version }}
+          ART_SHA: ${{ needs.build.outputs.artifact_sha256 }}
+          MAN_SHA: ${{ needs.build.outputs.manifest_sha256 }}
+        run: |
+          [ "$(sha256sum release.tgz | cut -d' ' -f1)" = "$ART_SHA" ] || { echo "artifact hash mismatch"; exit 1; }
+          python3 pipeline/publish/safe_extract.py release.tgz x
+          python3 pipeline/publish/verify_artifact.py --archive release.tgz --archive-sha256 "$ART_SHA" \
+            --manifest-sha256 "$MAN_SHA" --release-dir "x/releases/$VERSION" --version "$VERSION" \
+            --proposed-current x/proposed_CURRENT.json
+      - name: Commit release (CURRENT is written from the VERIFIED job outputs, not copied from the artifact)
+        env:
+          VERSION: ${{ needs.build.outputs.version }}
+          MAN_SHA: ${{ needs.build.outputs.manifest_sha256 }}
+        run: |
+          set -e
+          git config user.name "observatory-pipeline"; git config user.email "pipeline@users.noreply.github.com"
+          git checkout -b "data/$VERSION"
+          mkdir -p data/releases && cp -r --no-dereference "x/releases/$VERSION" data/releases/
+          if find data/releases/"$VERSION" -type l | grep -q .; then echo "symlink in release"; exit 1; fi
+          printf '{"manifest_sha256":"%s","version":"%s"}\n' "$MAN_SHA" "$VERSION" > data/releases/CURRENT
+          git add data/releases && git commit -m "data: release $VERSION (candidate)"
+      - name: Push and open PR (the only step that receives the token)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ needs.build.outputs.version }}
+        run: |
+          set -e
+          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0="http.https://github.com/.extraheader"
+          export GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          git push origin "data/$VERSION"
+          gh pr create --base main --head "data/$VERSION" --title "Data release $VERSION (candidate)" \
+            --body "Candidate release. Review qa_report.json and the diff. Merging bumps data/releases/CURRENT. Pipeline never merges."
+          gh release create "data-$VERSION" --draft --title "Data $VERSION" --notes "Draft. Raw archive attached after review."

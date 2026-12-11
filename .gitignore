@@ -9,3 +9,6 @@ node_modules/
 # Raw API responses: re-fetch with pipeline/fetch/*; provenance sidecars (*.meta.json) are committed
 data/raw/**/*.json
 !data/raw/**/*.meta.json
+dist/
+src/_site/
+tests/e2e/artifacts/

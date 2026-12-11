@@ -1,0 +1,35 @@
+{
+  "compilerOptions": {
+    "checkJs": true,
+    "allowJs": true,
+    "noEmit": true,
+    "strict": false,
+    "noImplicitAny": false,
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": [
+      "ES2023",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "skipLibCheck": true,
+    "types": [],
+    "baseUrl": ".",
+    "paths": {
+      "maplibre-gl/dist/maplibre-gl-csp.js": [
+        "../node_modules/maplibre-gl/dist/maplibre-gl.d.ts"
+      ]
+    }
+  },
+  "include": [
+    "**/*.js",
+    "**/*.mjs",
+    "types/**/*.d.ts"
+  ],
+  "exclude": [
+    "_site",
+    "pwa/sw.js",
+    "pwa/policy.js"
+  ]
+}

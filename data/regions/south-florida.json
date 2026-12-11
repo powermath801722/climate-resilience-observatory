@@ -1,0 +1,11 @@
+{
+  "region_id": "south-florida",
+  "state_fips": "12",
+  "counties": {"12086": "Miami-Dade", "12011": "Broward", "12099": "Palm Beach"},
+  "geography_vintage": "TIGER/Line 2025 tracts (2020 tract vintage)",
+  "acs": {"vintage": 2024, "period": "2020-2024"},
+  "places": {"measures": ["CASTHMA", "COPD", "CHD", "DIABETES", "MHLTH", "KIDNEY"], "expected_tract_count_crosscheck": 1477},
+  "lst": {"summers": [2021, 2022, 2023, 2024, 2025], "months": [6, 7, 8]},
+  "climate": {"era5_range": ["1991-01-01", "2025-12-31"], "models": ["CMCC_CM2_VHR4", "FGOALS_f3_H", "HiRAM_SIT_HR", "MRI_AGCM3_2_S", "EC_Earth3P_HR", "MPI_ESM1_2_XR", "NICAM16_8S"]},
+  "tract_metrics_published": ["acs5_2020_2024_tract", "places_2025_tract"]
+}

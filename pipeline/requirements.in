@@ -1,0 +1,11 @@
+# Inputs for the hash-pinned lockfile pipeline/requirements.lock (generated 2026-12-11 by the main session with pip-tools 7.7.0
+# on Python 3.13.18 from the public package index; never write hashes by hand). Generate on a secret-free machine or a job
+# without secrets:  pip-compile --generate-hashes --allow-unsafe -o pipeline/requirements.lock pipeline/requirements.in
+# The workflow installs with `pip install --require-hashes -r pipeline/requirements.lock`, so it fails closed until then.
+numpy==2.5.3          # version the 100+ tests ran on (2026-12-11)
+pytest==9.1.1         # dev; version the tests ran on
+# Untested here (no network, not installable): exact versions to be resolved by pip-compile in the secret-free job.
+rasterio
+pyproj
+pyshp
+shapely

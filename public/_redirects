@@ -1,0 +1,6 @@
+# Syntax: https://docs.netlify.com/manage/routing/redirects/overview/ (first match wins).
+# ADR-0021: no catch-all rewrite. Unknown paths and a missing data/releases/CURRENT return the real 404 (served from 404.html,
+# which the front-end build must provide). No /api/* rules here: each public function sets its own route with
+# config.path in code (security review B2; list in PUBLIC_FUNCTIONS, netlify/functions/_lib/public-scope.mjs).
+# One pre-rendered shell for every tract page; the GEOID is read client-side.
+/atlas/tract/*        /atlas/tract/index.html      200

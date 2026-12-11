@@ -1,0 +1,101 @@
+{
+  "id": "heat-warnings",
+  "title": "Heat warnings and heat action plans",
+  "summary_plain": "Studied: whether issuing heat alerts changes deaths. The best study found little or no difference in deaths among US adults aged 65 and over, with low certainty (contested: an earlier single-city study reported fewer deaths but has a weaker design). Not studied here: whether acting on an alert protects the person who acts. No outcome evaluation of Miami-Dade's heat action plan was found.",
+  "mechanism": "A warning system aims to prompt protective action and public-health responses before or during dangerous heat. A programme-level result averages over everyone in a county, including people who did not act. Our reading, not a finding of the studies: an alert-day comparison can show little difference if the alert does not change what people do, or if many people already protect themselves on hot days with or without an alert [toloo2013-hws-systematic-review]. Heat action plans are bundles of actions, so their components cannot be separated.",
+  "evidence": [
+    {
+      "outcome": "Heat warnings alone: mortality (health outcome), row 7a",
+      "metric": "Relative risk of death on alert days vs matched non-alert days; Medicare adults 65+; 2,817 US counties, 2006-2016",
+      "certainty": "Low (little or no effect)",
+      "grade_framework": "GRADE-style, project rule",
+      "n_studies": 1,
+      "n_studies_note": "One national study sets the grade [weinberger2021-heat-alerts-medicare]. One single-city study and one systematic review are shown as the second position; counts taken from this row's source list, not confirmed by the auditor.",
+      "grade_ref": "intervention-grades-2026-12-10#7a",
+      "grade_note": "Low certainty of little or no mortality reduction in US adults 65+; very low certainty for any claim of benefit (audit row 7a). Earlier wording on this field: \"Low certainty of little or no mortality reduction in US adults 65+; very low for any benefit claim\". Wording set to the chip token by the Release 1 content audit, 2026-12-11 (X1).",
+      "measured_or_modelled": "Measured",
+      "place_climate": "USA nationwide (all climates, including Florida counties); Philadelphia (humid continental). Alert criteria pre-date the lower experimental criteria used by NWS Miami for Miami-Dade (since 2023) and Broward (from 1 July 2024), per a 2024 NWS Miami notice; whether those criteria are still in force has not been verified.",
+      "effect": "RR 1.005 (95% CI 0.997-1.013), alert days vs matched days without an alert; Medicare adults 65+, 2,817 US counties, 2006-2016",
+      "display_sentence": "Certainty of evidence: low that issuing heat alerts made little or no difference to deaths among US adults 65 and over (2,817 counties, 2006-2016); very low for any claim of benefit; contested. GRADE-style, project rule. Not studied here: whether acting on an alert protects you.",
+      "sources": ["weinberger2021-heat-alerts-medicare", "ebi2004-philadelphia-hhws", "toloo2013-hws-systematic-review", "nws-mfl2024-heat-criteria"],
+      "contested": true,
+      "contested_reason": "Single-study and single-city positions differ. The authors of an earlier Philadelphia study (1995-98) estimated about 2.6 fewer deaths per warning day from a regression with a trend-line counterfactual; interval not in the project record. Single city, no control group: the Observatory does not treat this as an effect estimate, and the audit rates it at serious risk of bias and gives it less weight [ebi2004-philadelphia-hhws]. The systematic review found limited evidence, mostly before-and-after designs [toloo2013-hws-systematic-review]. Only 54.6% of alert days could be matched in the better study, and alerts are bundled with other actions [weinberger2021-heat-alerts-medicare]."
+    },
+    {
+      "outcome": "Heat warnings alone: heat-related hospitalisation (health outcome), row 7b",
+      "metric": "Hospital admissions for heat stroke and for fluid and electrolyte disorders on alert days vs matched days; Medicare adults 65+; 2006-2016",
+      "certainty": "Low (increase; meaning uncertain)",
+      "grade_framework": "GRADE-style, project rule",
+      "n_studies": 1,
+      "n_studies_note": "Counted from this row's source list; the auditor has not confirmed the count",
+      "grade_ref": "intervention-grades-2026-12-10#7b",
+      "grade_note": null,
+      "measured_or_modelled": "Measured",
+      "place_climate": "USA nationwide, 2006-2016",
+      "effect": null,
+      "display_sentence": "On alert days there were more admissions for heat stroke and for fluid and electrolyte disorders among US adults 65 and over (2006-2016). Certainty of evidence: low; the meaning is uncertain and may reflect people seeking care. GRADE-style, project rule.",
+      "sources": ["weinberger2021-heat-alerts-medicare"],
+      "contested": false,
+      "contested_reason": null
+    },
+    {
+      "outcome": "Heat action plans: heat-related mortality (health outcome), row 6a",
+      "metric": "Heat-related mortality before vs after a plan, in Montreal (difference-in-differences) and Ahmedabad (pre/post, no control city); study periods not stated in the project record",
+      "certainty": "Low",
+      "grade_framework": "GRADE-style, project rule",
+      "n_studies": 2,
+      "n_studies_note": "One difference-in-differences study and one pre/post study (audit row 6a)",
+      "grade_ref": "intervention-grades-2026-12-10#6a",
+      "grade_note": null,
+      "measured_or_modelled": "Measured",
+      "place_climate": "Montreal (humid continental) and Ahmedabad (hot semi-arid); neither resembles humid subtropical, highly air-conditioned South Florida",
+      "effect": null,
+      "display_sentence": "Certainty of evidence that heat action plans changed heat-related deaths: low, contested (one difference-in-differences study in Montreal and one before-and-after study in Ahmedabad with no control city; neither climate resembles South Florida; study periods not stated in the project record). GRADE-style, project rule.",
+      "sources": ["benmarhnia2016-montreal-hap", "hess2018-ahmedabad-hap", "toloo2013-hws-systematic-review"],
+      "contested": true,
+      "contested_reason": "Single cities in different climates. The Montreal upgrade is conditional: parallel-trends checks have not been read in full text. Ahmedabad has no control city, so secular trends such as AC uptake may confound it. The Ahmedabad estimate of deaths avoided is not shown here as an effect."
+    },
+    {
+      "outcome": "Heat action plans: Miami-Dade plan outcomes (health outcome), row 6b",
+      "metric": "Not applicable; no outcome measured",
+      "certainty": "Process evidence only (not an outcome grade)",
+      "grade_framework": "GRADE-style, project rule",
+      "n_studies": 0,
+      "n_studies_note": "No outcome study found. The sources listed describe the plan and the county's programme (process evidence).",
+      "grade_ref": "intervention-grades-2026-12-10#6b",
+      "grade_note": "Audit row 6b: no outcome evaluation; process evidence only. No outcome evaluation of a Miami-Dade heat action plan was found in the Observatory's evidence base as of 2026-12-10; no logged literature search yet. Wording set to the chip token by the Release 1 content audit, 2026-12-11 (X1).",
+      "measured_or_modelled": "None",
+      "place_climate": "Miami-Dade County, Florida (humid subtropical)",
+      "effect": null,
+      "display_sentence": "No outcome evaluation of a Miami-Dade heat action plan was found in this library; what exists is process evidence, which is not an outcome grade.",
+      "sources": ["uejio2024-miami-dade-heat-action-plan", "miamidade-extreme-heat-page", "nws-mfl2024-heat-criteria"],
+      "contested": false,
+      "contested_reason": null
+    }
+  ],
+  "costs": [],
+  "tradeoffs": [
+    "One systematic review reports that the cost of protective actions, such as running air conditioning, was a concern for people on low incomes [toloo2013-hws-systematic-review].",
+    "On alert days there were more admissions for heat stroke and for fluid and electrolyte disorders [weinberger2021-heat-alerts-medicare]. This may reflect people seeking care; its meaning is uncertain."
+  ],
+  "uncertainty": "Every reading is at abstract level; the full text of the main alert study has not been read. For row 7b the point estimates are RR 1.094 (heat stroke) and RR 1.040 (fluid and electrolyte disorders), alert vs matched days, Medicare adults 65+, 2006-2016; intervals are not in the project record and the meaning is uncertain [weinberger2021-heat-alerts-medicare]. Whether the lower NWS Miami thresholds changed outcomes has not been evaluated. Plain-language wording has not been tested with readers.",
+  "does_not_say": [
+    "That heat warnings do not work, or that there is no point heeding one.",
+    "That heat warnings, heat action plans or Miami-Dade's Heat Season reduce deaths or harm.",
+    "That heat alerts cause illness or hospital admissions.",
+    "That the absence of an alert means conditions are safe.",
+    "Anything about what a particular person should do, or about a person's risk."
+  ],
+  "display_sentence": "Certainty of evidence: low that issuing heat alerts made little or no difference to deaths among US adults 65 and over (2,817 counties, 2006-2016); very low for any claim of benefit; contested. GRADE-style, project rule. Not studied here: whether acting on an alert protects you.",
+  "what_was_evaluated_not_advice": "Heat alerts and deaths (row 7a). What was evaluated: whether days with an NWS heat alert (2,817 US counties, 2006-2016) had fewer deaths among Medicare adults aged 65 and over than matched days without an alert [weinberger2021-heat-alerts-medicare]. It did not test whether acting on an alert protects the person who acts. Heat alerts and hospital admissions (row 7b). What was evaluated: whether those alert days had different numbers of hospital admissions for heat stroke and for fluid and electrolyte disorders in the same population. More admissions may reflect people seeking care. It did not test whether acting on an alert protects the person who acts. This is not advice. It does not know your health, your home or where you are. For what to do in a heat wave, see official guidance from the National Weather Service [nws-heat-safety] [nws-heat-during].",
+  "official_guidance_link": "https://www.weather.gov/safety/heat",
+  "official_guidance_link_during": "https://www.weather.gov/safety/heat-during",
+  "official_guidance_source_ids": ["nws-heat-safety", "nws-heat-during"],
+  "official_guidance_link_note": "Official National Weather Service pages, cited only for what the guidance says, never for an effect of following it. Page 'Heat Safety Tips and Resources' (created 15 May 2026) and page 'During a Heat Wave' (created 11 August 2025), read 2026-12-11; the verbatim text is recorded in docs/research/searches/nws-heat-safety-read-2026-12-11.md. The Observatory links to this guidance and does not write heat-safety instructions of its own.",
+  "revision": "Release 1 revision 2026-12-11, after the methodology auditor's content audit (findings A4, X1, X2, X3, X5, C7: W1 to W6; K1 sits in _costs.json).",
+  "last_reviewed": "2026-12-11",
+  "authors": ["policy-programme-researcher"],
+  "review": {
+    "methodology_auditor": "pending"
+  }
+}

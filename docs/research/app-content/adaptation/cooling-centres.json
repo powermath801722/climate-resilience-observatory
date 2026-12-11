@@ -1,0 +1,67 @@
+{
+  "id": "cooling-centres",
+  "title": "Cooling centres",
+  "summary_plain": "No study in this library measured whether cooling-centre programmes change deaths or illness. That is a gap in the studies, not a finding that cooling sites do not help. Studies that exist describe who can reach centres, which is process evidence and not an outcome.",
+  "mechanism": "A cooling centre offers a cool indoor place during dangerous heat, so people without working or affordable air conditioning can reduce their exposure. Whether it does so depends on who can reach it. Studies report that reaching a cooling site can be out of reach for financial, physical or cultural reasons [sampson2013-cooling-behaviors].",
+  "evidence": [
+    {
+      "outcome": "Cooling-centre programmes: mortality or morbidity (health outcome), row 8a",
+      "metric": "Odds of heat-wave death for people who visited cool places vs those who did not (any cool place, not a cooling-centre programme); 6 case-control studies; study years not in the project record",
+      "certainty": "Very low",
+      "grade_framework": "GRADE-style, project rule",
+      "n_studies": 6,
+      "n_studies_note": "6 case-control studies pooled in one meta-analysis [bouchama2007-prognostic]",
+      "grade_ref": "intervention-grades-2026-12-10#8a",
+      "grade_note": null,
+      "measured_or_modelled": "Measured, indirect (\"visiting cool places\")",
+      "place_climate": "Mostly USA and Europe; not humid subtropical South Florida",
+      "effect": null,
+      "display_sentence": "Certainty of evidence that cooling-centre programmes change deaths or illness: very low (indirect evidence only; no study here evaluated a cooling-centre programme). GRADE-style, project rule. That is a gap in the studies, not a finding that they do not help.",
+      "sources": ["bouchama2007-prognostic"],
+      "contested": false,
+      "contested_reason": null
+    },
+    {
+      "outcome": "Cooling centres: reach and access (process), row 8b",
+      "metric": "Visitor profile, share of population within walking distance, reported barriers; descriptive, not an outcome",
+      "certainty": "Process evidence only (not an outcome grade)",
+      "grade_framework": "GRADE-style, project rule",
+      "n_studies": 3,
+      "n_studies_note": "Counted from this row's source list; the auditor has not confirmed the count",
+      "grade_ref": "intervention-grades-2026-12-10#8b",
+      "grade_note": "Earlier wording: \"Process evidence; not graded as an outcome\" (audit row 8b, clarified). Wording set to the chip token by the Release 1 content audit, 2026-12-11 (X1).",
+      "measured_or_modelled": "Measured (process)",
+      "place_climate": "Phoenix area (hot desert), New York State outside the city, and four US cities; none humid subtropical",
+      "effect": null,
+      "display_sentence": "Studies of cooling centres describe who can reach them. That is process evidence, not an outcome grade, and none of the places is humid subtropical.",
+      "sources": ["berisha2016-maricopa-cooling-centers", "nayak2019-cooling-center-access", "sampson2013-cooling-behaviors"],
+      "contested": false,
+      "contested_reason": null
+    }
+  ],
+  "costs": [],
+  "tradeoffs": [
+    "Access depends on distance, transport, mobility and cost. Interviews in four US cities found cooling resources often out of reach for financial, physical or cultural reasons [sampson2013-cooling-behaviors].",
+    "In New York State outside the city, about a third of people live within a half-mile walk of a centre [nayak2019-cooling-center-access]."
+  ],
+  "uncertainty": "The only outcome-linked figure (odds ratio 0.34 for visiting cool places, 6 case-control studies; interval not in the project record) is indirect and confounded: people well enough to go out are also less likely to die, so it can overstate any benefit [bouchama2007-prognostic]. Miami-Dade publishes a Heat Season protocol (1 May to 31 October) and links cooling sites, but reports no evaluation and none was found; the county page's figures are not independently verified [miamidade-extreme-heat-page]. No logged literature search stands behind 'no study in this library'. Readings are abstract-level. Plain-language wording has not been tested with readers.",
+  "does_not_say": [
+    "That cooling centres do not work, or that there is no evidence they help.",
+    "That cooling centres reduce deaths or illness.",
+    "That a cooling-centre count means protection was delivered.",
+    "That a person can skip a cooling site because of a programme-level result.",
+    "Anything about a named site's hours or availability, or about a person's risk."
+  ],
+  "display_sentence": "Certainty of evidence that cooling-centre programmes change deaths or illness: very low (indirect evidence only; no study here evaluated a cooling-centre programme). GRADE-style, project rule. That is a gap in the studies, not a finding that they do not help.",
+  "what_was_evaluated_not_advice": "What was evaluated: no cooling-centre programme. The only outcome evidence compares people who visited any cool place with people who did not (6 case-control studies, mostly USA and Europe; study years not in the project record) [bouchama2007-prognostic]. It is very low certainty because people well enough to go out are also less likely to die. A very low certainty result does not mean that going to a cooling site fails to help the person who does it. This is not advice. It does not know your health, your home or where you are. For what to do in a heat wave, see official guidance from the National Weather Service [nws-heat-safety] [nws-heat-during].",
+  "official_guidance_link": "https://www.weather.gov/safety/heat",
+  "official_guidance_link_during": "https://www.weather.gov/safety/heat-during",
+  "official_guidance_source_ids": ["nws-heat-safety", "nws-heat-during"],
+  "official_guidance_link_note": "Official National Weather Service pages, cited only for what the guidance says, never for an effect of following it. Page 'Heat Safety Tips and Resources' (created 15 May 2026) and page 'During a Heat Wave' (created 11 August 2025), read 2026-12-11; the verbatim text is recorded in docs/research/searches/nws-heat-safety-read-2026-12-11.md. The Observatory links to this guidance and does not write heat-safety instructions of its own.",
+  "revision": "Release 1 revision 2026-12-11, after the methodology auditor's content audit (findings A4, X1, X2, X3, C1 to C4).",
+  "last_reviewed": "2026-12-11",
+  "authors": ["policy-programme-researcher"],
+  "review": {
+    "methodology_auditor": "pending"
+  }
+}

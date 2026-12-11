@@ -1,0 +1,184 @@
+{
+  "id": "tree-canopy",
+  "title": "Tree canopy and urban greening",
+  "summary_plain": "In studies of hundreds of cities, more tree cover goes with cooler daytime surfaces as a satellite sees them (land surface temperature, LST). LST is not the air temperature people feel. How much trees cool the air, and how much they reduce humid heat stress (heat index), has not been measured in South Florida. Trees add moisture to the air, so the heat-index benefit may be smaller here than the surface cooling suggests. Night-time effects are small or unclear. Greening has been associated with gentrification in other US cities; this release has no displacement-risk layer.",
+  "mechanism": "Shade lowers the temperature of the surfaces beneath a canopy. Transpiration cools the air only while trees have water and open stomata, and it adds water vapour, which can offset part of the air-temperature gain in the heat index [meili2021-tree-effects-partition] [chakraborty2022-urban-humidity]. The mechanism-partitioning study is modelled (Phoenix, Singapore, Melbourne, Zurich); it explains why air-temperature evidence from other climates is indirect, and is not used as effect evidence.",
+  "evidence": [
+    {
+      "outcome": "Daytime land surface temperature (LST): direction and gradient",
+      "metric": "Surface temperature (satellite-retrieved LST), not air temperature",
+      "certainty": "Moderate",
+      "grade_ref": "intervention-grades-2026-12-10#2a",
+      "grade_framework": "GRADE-style, project rule",
+      "n_studies": 4,
+      "n_studies_note": "Count of records listed in sources (three multi-city studies and one review); each counts once, whatever it pooled.",
+      "measured_or_modelled": "Measured (satellite retrieval, cross-sectional); an association, not a planting experiment",
+      "place_climate": "293 European cities; 510 cities worldwide; 229 cities in four climate zones. Tropical zones are under-represented; no humid subtropical US city is singled out.",
+      "effect": "About 0.063 °C lower daytime LST per 1% tree cover (global mean, 510 cities) [yang2022-global-tree-cooling-efficiency]; 0.25 °C lower per 10% tree cover (229 cities) [yu2025-tree-cooling-229-cities]; interval not reported in the records read. Treeless green space cooled 2-4 times less than trees in 293 European cities [schwaab2021-urban-trees-lst]. Study periods not stated in the project record. Applies to the direction only (more canopy, lower daytime LST).",
+      "display_sentence": "Certainty of evidence: moderate that more tree canopy goes with cooler daytime land surface temperature (LST; satellite surface skin temperature, not air temperature). Measured, cross-sectional association in 510 cities worldwide and 293 in Europe; study period not stated in the project record; interval not reported. GRADE-style, project rule.",
+      "sources": ["schwaab2021-urban-trees-lst", "yang2022-global-tree-cooling-efficiency", "yu2025-tree-cooling-229-cities", "alonzo2025-trees-cooling-review"],
+      "contested": false,
+      "contested_reason": null
+    },
+    {
+      "outcome": "Daytime LST cooling per % canopy in South Florida: magnitude",
+      "metric": "Surface temperature (satellite-retrieved LST), not air temperature",
+      "certainty": "Very low",
+      "grade_ref": "intervention-grades-2026-12-10#2b",
+      "grade_framework": "GRADE-style, project rule",
+      "n_studies": 2,
+      "n_studies_note": "Count of records listed in sources; both are from other climates.",
+      "grade_note": "Erratum 1, 2026-12-10: first recorded as low, corrected to very low.",
+      "measured_or_modelled": "Measured (satellite retrieval), other climates",
+      "place_climate": "Global and European samples; no South Florida coefficient exists in the evidence reviewed.",
+      "effect": null,
+      "display_sentence": "Certainty of evidence for the size of daytime surface cooling in South Florida: very low, contested (other climates; studies disagree). GRADE-style, project rule.",
+      "sources": ["yang2022-global-tree-cooling-efficiency", "yu2025-tree-cooling-229-cities"],
+      "contested": true,
+      "contested_reason": "Two multi-city studies disagree on whether hot, dry cities [yang2022-global-tree-cooling-efficiency] or humid regions [yu2025-tree-cooling-229-cities] get more daytime cooling per unit canopy; different samples, periods and models may explain it. Both are LST-based. Any per-tract LST figure for Miami-Dade may only be shown as a labelled scenario."
+    },
+    {
+      "outcome": "Night-time land surface temperature",
+      "metric": "Surface temperature (satellite-retrieved LST), not air temperature",
+      "certainty": "Very low",
+      "grade_ref": "intervention-grades-2026-12-10#2c",
+      "grade_framework": "GRADE-style, project rule",
+      "n_studies": 2,
+      "n_studies_note": "Count of records listed in sources.",
+      "measured_or_modelled": "Measured (satellite retrieval)",
+      "place_climate": "510 cities worldwide; 229 cities in four climate zones",
+      "effect": "About 0.007 °C lower night-time LST per 1% tree cover [yang2022-global-tree-cooling-efficiency]; 0.04 °C per 10% [yu2025-tree-cooling-229-cities]; interval not reported; study periods not stated in the project record. Bivariate regressions overestimated cooling efficiency, especially at night [yang2022-global-tree-cooling-efficiency]. Relevant because the South Florida heat trend is strongest at night.",
+      "display_sentence": "Certainty of evidence: very low that more tree canopy goes with cooler night-time land surface temperature (LST, not air temperature; measured in 510 cities worldwide and 229 cities; about 0.007 °C per 1% cover; study period not stated in the project record; interval not reported). GRADE-style, project rule.",
+      "sources": ["yang2022-global-tree-cooling-efficiency", "yu2025-tree-cooling-229-cities"],
+      "contested": false,
+      "contested_reason": null
+    },
+    {
+      "outcome": "Daytime air temperature (sensor height not recorded)",
+      "metric": "Air temperature",
+      "certainty": "Low",
+      "grade_ref": "intervention-grades-2026-12-10#2d",
+      "grade_framework": "GRADE-style, project rule",
+      "n_studies": 3,
+      "n_studies_note": "Count of measured records in sources (a traverse study, a review and a tropical park study). The modelled record is shown separately and is not counted.",
+      "grade_note": "Outcome label corrected by erratum 2, 2026-12-10.",
+      "measured_or_modelled": "Measured (bicycle traverses; meta-analysis of mostly measured studies; one humid tropical park). A modelled study is listed separately below and was not used to set the grade.",
+      "place_climate": "Madison, Wisconsin (temperate continental); mainly temperate studies; Singapore Botanic Gardens (humid tropical). No measured South Florida canopy air-temperature study was found.",
+      "effect": "Air under trees on average 0.8 °C cooler than comparison areas, with treed areas sometimes warmer at night (systematic review, mostly temperate; study period not stated in the project record) [knight2021-urban-greening-review]; interval not reported in the record. In Madison, daytime air temperature varied 3.5 °C within the city and fell non-linearly with canopy, one summer [ziter2019-canopy-impervious].",
+      "display_sentence": "Certainty of evidence: low that air under trees is cooler by day than in comparison areas (air temperature; measured, mostly temperate studies, one summer in Madison; study period of the review not stated in the project record; no measured South Florida study). GRADE-style, project rule.",
+      "sources": ["ziter2019-canopy-impervious", "knight2021-urban-greening-review", "chow2016-tropical-urban-forest-comfort"],
+      "sources_modelled_not_used_for_grade": ["meili2021-tree-effects-partition"],
+      "contested": false,
+      "contested_reason": null
+    },
+    {
+      "outcome": "Night-time air temperature",
+      "metric": "Air temperature",
+      "certainty": "Very low",
+      "grade_ref": "intervention-grades-2026-12-10#2e",
+      "grade_framework": "GRADE-style, project rule",
+      "n_studies": 2,
+      "n_studies_note": "Count of records listed in sources.",
+      "measured_or_modelled": "Measured",
+      "place_climate": "Madison, Wisconsin (temperate); mainly temperate studies",
+      "effect": null,
+      "display_sentence": "Certainty of evidence for any night-time air-temperature benefit of tree canopy: very low (air temperature; measured in temperate studies; no South Florida study). GRADE-style, project rule.",
+      "sources": ["ziter2019-canopy-impervious", "knight2021-urban-greening-review"],
+      "contested": false,
+      "contested_reason": null
+    },
+    {
+      "outcome": "About 40% canopy as a threshold for air-temperature cooling",
+      "metric": "Air temperature",
+      "certainty": "Very low",
+      "grade_ref": "intervention-grades-2026-12-10#2f",
+      "grade_framework": "GRADE-style, project rule",
+      "n_studies": 3,
+      "n_studies_note": "Count of records listed in sources; only one (Madison) reports a threshold.",
+      "measured_or_modelled": "Measured (one city)",
+      "place_climate": "Madison, Wisconsin, block scale (60-90 m), one summer. The multi-city LST studies report roughly linear per-percent slopes, not a threshold.",
+      "effect": null,
+      "display_sentence": "Certainty of evidence that about 40% canopy is a threshold for air-temperature cooling: very low, contested (one temperate city, one summer). It is a hypothesis to test locally, not a target. GRADE-style, project rule.",
+      "sources": ["ziter2019-canopy-impervious", "yang2022-global-tree-cooling-efficiency", "yu2025-tree-cooling-229-cities"],
+      "contested": true,
+      "contested_reason": "The threshold rests on one temperate mid-sized city and one summer. Whether a threshold exists in subtropical South Florida, at tract scale, or for heat index is unknown. It is a hypothesis to test locally, not a target."
+    },
+    {
+      "outcome": "Heat index / humid heat stress",
+      "metric": "Heat index (humid heat stress)",
+      "certainty": "Very low",
+      "grade_ref": "intervention-grades-2026-12-10#2g",
+      "grade_framework": "GRADE-style, project rule",
+      "n_studies": 2,
+      "n_studies_note": "Count of records listed in sources.",
+      "measured_or_modelled": "Measured (Europe, crowdsourced stations) plus a modelled mechanism",
+      "place_climate": "About 600 European urban clusters, 2019 heatwave; one humid tropical park (Singapore). Not humid subtropical.",
+      "effect": "Vegetation's association with heat index was about one sixth of its association with surface temperature [chakraborty2022-urban-humidity]; interval not reported. The Singapore study found humidity the most uncomfortable variable but did not quantify a canopy effect on heat index [chow2016-tropical-urban-forest-comfort].",
+      "display_sentence": "Certainty of evidence for relief of humid heat (heat index) by tree canopy: very low (measured in Europe during the 2019 heatwave; not humid subtropical). GRADE-style, project rule.",
+      "sources": ["chakraborty2022-urban-humidity", "chow2016-tropical-urban-forest-comfort"],
+      "contested": false,
+      "contested_reason": null
+    },
+    {
+      "outcome": "Heat-related mortality",
+      "metric": "Health outcome (heat-related deaths; area level)",
+      "certainty": "Very low",
+      "grade_ref": "intervention-grades-2026-12-10#2h",
+      "grade_framework": "GRADE-style, project rule",
+      "n_studies": 5,
+      "n_studies_note": "Count of records listed in sources: three measured (an effect-modification study, a multi-city mortality study and a greenspace meta-analysis) and two modelled.",
+      "measured_or_modelled": "Measured ecological effect modification, plus a separate modelled health impact assessment. Not an intervention evaluation.",
+      "measured_or_modelled_token": "Mixed",
+      "place_climate": "452 locations in 24 countries (effect modification); 340 cities (a second study); 93 European cities, summer 2015 (modelled); 97 US cities (modelled valuation)",
+      "effect": "Measured association: heat-mortality RR 1.19 (95% CI 1.13-1.25) in high-greenspace cities vs 1.46 (1.31-1.62) in low-greenspace cities; study period not stated in the project record; the authors state causality was not assessed, and a corrigendum exists [choi2022-greenness-heat-mortality]. Modelled scenario, not observed: a health impact model estimated that raising tree cover to 30% would cool 93 European cities by a mean 0.4 °C, with about 2,644 fewer summer deaths (1.84%; 95% CI 2,444-2,824), summer 2015 [iungman2023-trees-mortality]. It does not describe South Florida. Modelled US valuation: a model estimated that existing tree cover avoids 245-346 deaths a year across 97 US cities (period not stated in the project record; interval not reported), with value falling as air conditioning spread [mcdonald2019-tree-cover-value].",
+      "display_sentence": "Certainty of evidence for heat deaths: very low (mixed measured and modelled evidence; no study in South Florida). GRADE-style, project rule.",
+      "sources": ["choi2022-greenness-heat-mortality", "sera2019-urban", "rojasrueda2019-greenspace-mortality-meta", "iungman2023-trees-mortality", "mcdonald2019-tree-cover-value"],
+      "contested": false,
+      "contested_reason": null
+    }
+  ],
+  "costs": [],
+  "costs_source": "Rendered from _costs.json (interventions.tree-canopy), not duplicated here, so its required_label and limits show verbatim. Pending decision of which file renders (audit T7).",
+  "tradeoffs": [
+    {
+      "topic": "Humidity and heat index",
+      "text": "Transpiration adds water vapour. In humid climates the air-temperature gain may be partly offset in the heat index, and surface (LST) cooling overstates heat-stress relief. This is the main open question for Miami-Dade and has not been measured here.",
+      "sources": ["chakraborty2022-urban-humidity", "meili2021-tree-effects-partition", "chow2016-tropical-urban-forest-comfort"]
+    },
+    {
+      "topic": "Night-time heat",
+      "text": "Night-time heat tracks impervious surface and built mass more than canopy. Greening alone is not expected to remove it (very low certainty either way).",
+      "sources": ["ziter2019-canopy-impervious"]
+    },
+    {
+      "topic": "Establishment and maintenance (not graded in the audit)",
+      "text": "Cooling depends on trees surviving. In a review of 56 studies (not described as systematic in the abstract; study periods not stated in the project record), median annual mortality of planting cohorts was about 4.4-6.5%, highest in the first five years; stewardship and maintenance were the most cited human factors. Few studies were subtropical.",
+      "sources": ["hilbert2019-urban-tree-mortality-review"]
+    },
+    {
+      "topic": "Species and hurricanes (not graded in the audit)",
+      "text": "Post-storm surveys in Florida report relative survival rankings (for example palms survived better than other trees in Hurricanes Jeanne and Charley, 2004). These rankings are relative, not survival probabilities. That palms give less shade is an inference; shade was not measured in these studies.",
+      "sources": ["duryea2007-hurricanes-urban-forest-1", "duryea2007-hurricanes-urban-forest-2"]
+    },
+    {
+      "topic": "Displacement and equity",
+      "text": "Greening is not equity-neutral. In 10 US cities, new parks of some types and locations (greenways, sites near downtown) were associated with later gentrification of nearby tracts (parks opened in two periods, 2000-2008 and 2008-2015); displacement itself was not measured, and no Florida city was included [rigolon2019-green-gentrification-parks]. Tree canopy is unequally distributed by income in US urbanized areas [mcdonald2021-tree-cover-income]. No greening opportunity map or displacement-risk layer is in this release. When one is added, it will be shown beside displacement-risk context.",
+      "sources": ["rigolon2019-green-gentrification-parks", "mcdonald2021-tree-cover-income"]
+    }
+  ],
+  "uncertainty": "No measured South Florida (Miami-Dade, Broward, Palm Beach) canopy study of air temperature, heat index or health was found, so every local effect size must be a labelled scenario or a cited estimate from another place [muse2024-miami-lst-sat]. The only moderate grade is for the direction of daytime LST; it does not transfer to air temperature or heat stress. Cross-sectional city regressions are associations and may be confounded by income, density and water. Records were read at abstract level, so all risk-of-bias judgements are provisional. A local test (LST, air temperature and heat index against canopy at tract and block scale) is specified but has not been run.",
+  "does_not_say": [
+    "That planting N trees in a tract will lower temperature by Y degrees or prevent Z deaths. No calibrated local model exists.",
+    "That 40% canopy is a proven threshold or target for South Florida.",
+    "That LST differences equal air-temperature or heat-stress differences.",
+    "That tract-level greenness and health associations show a benefit for any person or household, or cause the outcome.",
+    "That European or global modelled figures describe Miami-Dade, Broward or Palm Beach.",
+    "That greening is equity-neutral."
+  ],
+  "display_sentence": "Certainty of evidence: moderate that more tree canopy goes with cooler daytime land surface temperature (satellite surface skin temperature, not air temperature; measured, 510 cities worldwide and 293 in Europe; study period not stated in the project record). GRADE-style, project rule. Certainty of evidence for the size of daytime surface cooling in South Florida: very low, contested (other climates; studies disagree). GRADE-style, project rule. Certainty of evidence for relief of humid heat (heat index): very low. GRADE-style, project rule. Certainty of evidence for heat deaths: very low (mixed measured and modelled evidence; no study here). GRADE-style, project rule.",
+  "last_reviewed": "2026-12-11",
+  "authors": ["urban-ecologist"],
+  "review": {
+    "methodology_auditor": "pending"
+  }
+}

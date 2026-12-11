@@ -1,0 +1,136 @@
+/* Design tokens. Spec: design/visual-direction.md sections 3-5, design/visualization-standards.md.
+   Light default; dark via prefers-color-scheme; [data-theme="light"|"dark"] on <html> overrides the OS.
+   Colour is reserved for data. Ramps are identical in both themes. System fonts only (no download, CSP-safe). */
+
+:root {
+  color-scheme: light dark;
+
+  /* Neutral UI, light (visual-direction 5.1) */
+  --surface: #ffffff;
+  --canvas: #f5f6f8;
+  --surface-chip: #eef1f5;
+  --border-subtle: #d5dae1;
+  --border-strong: #6b7686;
+  --text-primary: #1b1f24;
+  --text-secondary: #4a5563;
+  --accent: #1a5fd0;
+  --accent-label: #ffffff;
+  --focus-ring: #0b5fff;
+  --ink-outline: #1f1f1f;
+  --ink-light: #ffffff;
+  --casing: #ffffff;
+  --selection-ring: #1f1f1f;
+  --selection-casing: #ffffff;
+  --sheet-shadow: 0 2px 10px rgb(0 0 0 / 0.18);
+
+  /* Data ramps, identical in both themes (visualization-standards 2) */
+  --ember-1: #fff3d6; --ember-2: #fdc98a; --ember-3: #f39a5a; --ember-4: #d4613a; --ember-5: #8f2d1f;
+  --plum-1: #f3effa;  --plum-2: #cfc3ea;  --plum-3: #a692d6;  --plum-4: #7658b8;  --plum-5: #3f2a7a;
+  --teal-1: #eef7f6;  --teal-2: #b9e0dc;  --teal-3: #78c0ba;  --teal-4: #2f8f8c;  --teal-5: #0f5456;
+  --no-data: #a7adb5;
+  --pattern-ink-dark: #1f1f1f;
+  --pattern-ink-light: #ffffff;
+
+  /* Categorical, max 5 (standards 4) */
+  --cat-1: #009e73; --cat-2: #0072b2; --cat-3: #d55e00; --cat-4: #cc79a7; --cat-5: #000000;
+
+  /* Typography (visual-direction 3). System stack; sizes in rem so user settings scale them. */
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --fs-caption: 0.75rem;   --lh-caption: 1rem;       /* 12/16 */
+  --fs-footnote: 0.8125rem; --lh-footnote: 1.125rem; /* 13/18 */
+  --fs-body-s: 0.9375rem;  --lh-body-s: 1.375rem;    /* 15/22 */
+  --fs-body: 1.0625rem;    --lh-body: 1.625rem;      /* 17/26 */
+  --fs-label: 0.9375rem;   --lh-label: 1.25rem;      /* 15/20 */
+  --fs-title-3: 1.25rem;   --lh-title-3: 1.75rem;    /* 20/28 */
+  --fs-title-2: 1.5rem;    --lh-title-2: 2rem;       /* 24/32 */
+  --fs-title-1: 1.875rem;  --lh-title-1: 2.375rem;   /* 30/38 */
+  --fs-figure: 2.125rem;   --lh-figure: 2.5rem;      /* 34/40 */
+  --fs-figure-unit: 1.0625rem; --lh-figure-unit: 1.5rem; /* 17/24 */
+  --fw-regular: 400; --fw-medium: 500; --fw-semibold: 600;
+
+  /* Spacing (visual-direction 4) */
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;
+  --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px;
+
+  /* Radii: 0 for tags and method-warning chips so they differ from data-type chips */
+  --radius-0: 0; --radius-chip: 6px; --radius-card: 10px; --radius-sheet: 14px;
+
+  /* Targets */
+  --target-touch: 44px;
+  --target-min: 24px;
+  --focus-width: 2px;
+  --focus-offset: 2px;
+
+  /* Layout */
+  --content-max: 72rem;
+  --gutter: var(--space-4);
+  --bp-columns: 900px; /* documentation only: media queries cannot read custom properties */
+
+  /* Motion (visual-direction 7) */
+  --dur-fast: 120ms;
+  --dur-mid: 200ms;
+  --ease: ease-out;
+}
+
+@media (min-width: 600px) { :root { --gutter: var(--space-5); } }
+
+/* Dark neutrals (visual-direction 5.2). Ramps are not redefined. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --surface: #111418;
+    --canvas: #0b0e11;
+    --surface-chip: #1a1f26;
+    --border-subtle: #2a313b;
+    --border-strong: #8a95a5;
+    --text-primary: #f2f4f7;
+    --text-secondary: #aab4c3;
+    --accent: #6ea8ff;
+    --accent-label: #0b0e11;
+    --focus-ring: #8ab4ff;
+    --ink-outline: #d0d6df;
+    --casing: #111418;
+    --cat-5: #f2f4f7;
+    --sheet-shadow: 0 2px 10px rgb(0 0 0 / 0.6);
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --surface: #111418;
+  --canvas: #0b0e11;
+  --surface-chip: #1a1f26;
+  --border-subtle: #2a313b;
+  --border-strong: #8a95a5;
+  --text-primary: #f2f4f7;
+  --text-secondary: #aab4c3;
+  --accent: #6ea8ff;
+  --accent-label: #0b0e11;
+  --focus-ring: #8ab4ff;
+  --ink-outline: #d0d6df;
+  --casing: #111418;
+  --cat-5: #f2f4f7;
+  --sheet-shadow: 0 2px 10px rgb(0 0 0 / 0.6);
+}
+:root[data-theme="light"] { color-scheme: light; }
+
+/* Reduced motion (visual-direction 7): all transitions instant. In-app setting: data-motion="reduce". */
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-fast: 0ms; --dur-mid: 0ms; }
+}
+:root[data-motion="reduce"] { --dur-fast: 0ms; --dur-mid: 0ms; }
+
+/* Increased contrast (visual-direction 5.3). Pattern density doubles: see map.css. */
+@media (prefers-contrast: more) {
+  :root:root { --text-secondary: var(--text-primary); --border-subtle: var(--border-strong); }
+}
+
+/* Forced colors (visual-direction 5.3): system colours; borders and icons carry meaning. */
+@media (forced-colors: active) {
+  :root {
+    --surface: Canvas; --canvas: Canvas; --surface-chip: Canvas;
+    --border-subtle: ButtonBorder; --border-strong: ButtonBorder;
+    --text-primary: CanvasText; --text-secondary: CanvasText;
+    --accent: LinkText; --accent-label: ButtonText;
+    --focus-ring: Highlight; --ink-outline: CanvasText; --casing: Canvas;
+  }
+}

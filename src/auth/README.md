@@ -19,8 +19,10 @@ Tests: `node --test tests/auth/client.test.mjs tests/auth/authorize.test.mjs` (M
 1. Supabase: new project (tick "Enable RLS on new tables automatically"); SQL Editor: paste each file in
    `supabase/migrations/` in order; run `supabase/manual/promote-super-admin.sql` after you have signed up and
    confirmed your email.
-2. Authentication > URL Configuration: Site URL = your Netlify address. Redirect URLs: `https://your-site.netlify.app/**`
-   and `http://localhost:8888/**`.
+2. Authentication > URL Configuration: Site URL = your Netlify address. Redirect URLs: the three exact paths only, no
+   `/**` wildcard (security review N8, 2026-12-11): `https://your-site.netlify.app/auth/confirm`, `/auth/reset` and
+   `/auth/callback` on that origin. The same three on `http://localhost:8888` are optional, for local checks only (see
+   docs/deploy/README.md).
 3. Sign In / Providers > Google: copy the Callback URL. Google Cloud > Google Auth Platform > Get started > External;
    Clients > Web application with your two origins and that callback.
 4. Paste the Client ID and secret into Supabase's Google panel and enable it. Add your Gmail under Audience > Test users.

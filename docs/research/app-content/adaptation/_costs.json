@@ -1,0 +1,54 @@
+{
+  "_meta": {
+    "file": "docs/research/app-content/adaptation/_costs.json",
+    "owner": "environmental-economist",
+    "status": "ready for review (not published)",
+    "drafted": "2026-12-11",
+    "rule": "A cost is listed only if a source in docs/research/bibliography.json reports that dollar figure. Nothing is converted, inflated, annualised, inferred from a percentage saving, or turned into a payback. No payback or net-benefit claim is made anywhere in this file because no sourced analysis with a stated discount rate and a place-matched effect exists in the bibliography for any of the seven interventions.",
+    "required_label": "Modelled or reported figures from the cited source; not an observed heat cost for Miami-Dade, Broward or Palm Beach.",
+    "checked_against": "bibliography.json x-findings fields searched for dollar amounts, cost, saving, subsidy, price, planting, maintenance, installation (2026-12-11). Only abstract-level records were available; full texts were not read.",
+    "benefits_not_costs": "Benefit or damage figures (for example mcdonald2019-tree-cover-value US$21-49 per capita per year; barreca2016-ac-mortality-decline consumer surplus US$85-185 billion, 2012 dollars) are not costs of an intervention and are deliberately excluded here. Percentage energy savings (cool roofs, green roofs, AC upgrades) are not costs and are not converted to dollars."
+  },
+  "interventions": {
+    "tree-canopy": {
+      "costs": [
+        {
+          "intervention": "tree-canopy",
+          "value": 21.5,
+          "unit": "USD per cubic yard of urban tree debris removed (average)",
+          "price_year": "2004-2005 as reported; the source record says not adjusted to present costs, and real or nominal is not stated",
+          "what_is_included": "Removal of urban tree debris after the 2004 and 2005 Florida hurricane seasons. The same source reports average debris of 488 cubic yards per street mile. It does not include tree planting, watering, pruning, maintenance, tree replacement or any benefit.",
+          "place": "Sampled communities in Florida counties affected by the 2004 and 2005 hurricanes. Not specific to Miami-Dade, Broward or Palm Beach. The source says cost per cubic yard was higher in southeast Florida; the record gives no figure for it.",
+          "discount_rate": null,
+          "source": "staudhammer2009-florida-hurricane-debris",
+          "limits": "This is a storm-cleanup cost of existing trees, not the cost of adding canopy for heat. Random sample of communities; technical note; 2004-2005 prices not updated here, so do not compare with current prices. Not a heat cost. Hurricane losses to canopy are otherwise not included in the tree-value studies [mcdonald2019-tree-cover-value; mcdonald2024-tree-inequality]. Abstract-level record only; full text not read."
+        }
+      ],
+      "reason": "No planting or maintenance cost per tree is reported by any source in the bibliography. mcdonald2024-tree-inequality states that planting and maintenance costs exceed modelled benefits in many neighbourhoods, except low-canopy (often majority-POC) areas (modelled; costs generalised, per the record), but its record gives no cost figure; so no payback or net-benefit statement is shown."
+    },
+    "cool-roofs": {
+      "costs": [],
+      "reason": "No source in the bibliography reports a dollar cost for cool roofs; only percentage energy savings and temperature effects are reported, and those are not converted."
+    },
+    "cool-pavements": {
+      "costs": [],
+      "reason": "No source in the bibliography reports a dollar cost for cool or reflective pavements; middel2020-reflective-pavement-mrt reports temperature and radiation effects only."
+    },
+    "shade-structures": {
+      "costs": [],
+      "reason": "No source in the bibliography reports a dollar cost for shade structures."
+    },
+    "building-efficiency": {
+      "costs": [],
+      "reason": "No source in the bibliography reports a retrofit, weatherisation or AC-upgrade cost; jones2023-phoenix-energy-burden gives a modelled consumption cut of up to 70% (Phoenix), which is a saving in energy, not a cost, and is not converted."
+    },
+    "cooling-centres": {
+      "costs": [],
+      "reason": "No source in the bibliography reports a cost or cost-effectiveness figure for cooling centres; the evidence is rated very low and thin."
+    },
+    "heat-warnings": {
+      "costs": [],
+      "reason": "No source in the bibliography reports a dollar cost for heat warnings; [ebi2004-philadelphia-hhws] says only that costs are small relative to the value of life, with no figure, so none is shown."
+    }
+  }
+}

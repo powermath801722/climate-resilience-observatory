@@ -1,0 +1,29 @@
+{
+  "name": "climate-resilience-observatory",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Climate Resilience and Urban Heat Intelligence Observatory (static multi-page PWA, ADR-0021)",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "prebuild": "node src/build/prerender.mjs",
+    "build": "vite build --config src/vite.config.mjs",
+    "preview": "vite preview --config src/vite.config.mjs --port 4173 --strictPort",
+    "typecheck": "tsc --noEmit -p src/jsconfig.json",
+    "test": "node --test tests/auth/client.test.mjs tests/auth/authorize.test.mjs tests/pwa/*.test.mjs tests/agents/public/*.test.mjs tests/visual/*.test.mjs",
+    "test:e2e": "node tests/e2e/run.mjs",
+    "scan:secrets": "node tests/auth/bundle_secret_scan.mjs dist"
+  },
+  "dependencies": {
+    "@observablehq/plot": "0.6.17",
+    "@supabase/supabase-js": "2.49.4",
+    "maplibre-gl": "5.6.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.10.1",
+    "typescript": "5.8.3",
+    "vite": "6.3.5"
+  }
+}

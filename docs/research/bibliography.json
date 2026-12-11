@@ -2402,6 +2402,30 @@
   "x-retrieved": "2026-12-10"
  },
  {
+  "id": "cdc-heat-health-about",
+  "type": "webpage",
+  "title": "About Heat and Your Health",
+  "institution": "CDC National Center for Environmental Health",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     7,
+     17
+    ]
+   ]
+  },
+  "URL": "https://www.cdc.gov/heat-health/about/index.html",
+  "x-verified": "url",
+  "x-study-design": "official public-health guidance page",
+  "x-evidence-class": "official-report",
+  "x-geography": "USA (national page; not specific to South Florida)",
+  "x-findings": "Advises using fans only if indoor temperatures are below 90 F (above 90 F a fan can increase body temperature); using air conditioning or finding a location that has it by dialing 2-1-1 or contacting the local health department or emergency management agency; and checking on family, friends and neighbours, especially those with chronic medical problems or who live alone. Symptom list: muscle cramping, unusually heavy sweating, shortness of breath, dizziness, headaches, weakness, nausea. Lines read as excerpts only.",
+  "x-limitations": "Guidance, not evidence that following it reduces harm; cite only for what official guidance says. No 911 statement on the lines read. Read as excerpts only, not the full page. Its 90 F indoor fan rule differs in wording from the NWS pages; do not merge them. Verified as the orchestrator's read on 2026-12-11 via live fetch (HTTP 200); the requested URL cdc.gov/extreme-heat/signs-symptoms/index.html redirected here. Evidence in docs/research/searches/nws-heat-safety-read-2026-12-11.md. Page published 17 July 2024, updated and reviewed 20 July 2026.",
+  "x-retrieved": "2026-12-11",
+  "x-division": "atmospheric-science"
+ },
+ {
   "id": "cdc-heat-health-tracker",
   "type": "webpage",
   "title": "Heat & Health Tracker",
@@ -12001,6 +12025,54 @@
   "x-retrieved": "2026-12-10"
  },
  {
+  "id": "nws-heat-during",
+  "type": "webpage",
+  "title": "During a Heat Wave",
+  "institution": "NOAA National Weather Service",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     8,
+     11
+    ]
+   ]
+  },
+  "URL": "https://www.weather.gov/safety/heat-during",
+  "x-verified": "url",
+  "x-study-design": "official public-safety guidance page",
+  "x-evidence-class": "official-report",
+  "x-geography": "USA (national page; not specific to South Florida)",
+  "x-findings": "Section \"How to Stay Safe During Extreme Heat Events\" advises: monitor local radio, television (including NOAA Weather Radio) and internet for updates; reduce, eliminate or reschedule strenuous activity to the coolest time of day; vulnerable groups should stay in the coolest available place, not necessarily indoors; wear lightweight, loose-fitting, light-coloured clothing; minimise direct sun exposure; drink plenty of water and non-alcoholic, decaffeinated fluids even if not thirsty (consult a physician first if on a fluid-restrictive diet or with fluid retention); do not take salt tablets unless a physician specifies; use air conditioning or spend time in air-conditioned places such as malls and libraries; use portable fans to exhaust hot air or draw in cooler air, but do not direct fan flow at yourself when room temperature is above 90 F (NWS wording: dry blowing air dehydrates faster); take a cool bath or shower; check on older, sick or frail people and keep children, disabled persons and pets safe. Refers readers to CDC for more heat health tips. An outdoor-worker excerpt names Wet Bulb Globe Temperature as a good measure of heat stress and advises drinking water often and resting in shade.",
+  "x-limitations": "Guidance, not evidence that following it reduces harm; cite only for what official guidance says. The 90 F fan rule is NWS wording and has not been graded by the Observatory. No 911 statement on this page; nothing read mentions 911 or cooling centres by name. Not fetchable by agents (www.weather.gov does not resolve from agent sessions); verified as the orchestrator's read on 2026-12-11 via Firecrawl scrape (HTTP 200, copy cached 2026-12-11T11:45Z), evidence in docs/research/searches/nws-heat-safety-read-2026-12-11.md. Page metadata: DC.date.created 11 August 2025; publisher NOAA's National Weather Service. Outdoor-worker section read as an excerpt only.",
+  "x-retrieved": "2026-12-11",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "nws-heat-illness",
+  "type": "webpage",
+  "title": "Heat Cramps, Exhaustion, Stroke",
+  "institution": "NOAA National Weather Service",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     2,
+     25
+    ]
+   ]
+  },
+  "URL": "https://www.weather.gov/safety/heat-illness",
+  "x-verified": "url",
+  "x-study-design": "official public-safety guidance page",
+  "x-evidence-class": "official-report",
+  "x-geography": "USA (national page; not specific to South Florida)",
+  "x-findings": "Lists symptoms and first aid for three conditions. Heat cramps: painful muscle cramps and spasms usually in legs and abdomen, heavy sweating; apply firm pressure or gently massage, give sips of water unless nauseated; seek immediate medical attention if cramps last longer than 1 hour. Heat exhaustion: heavy sweating, weakness or tiredness, cool pale clammy skin, fast weak pulse, muscle cramps, dizziness, nausea or vomiting, headache, fainting; move to a cooler (preferably air-conditioned) place, loosen clothing, apply cool wet cloths or a cool bath, offer sips of water; seek immediate medical attention if the person vomits or symptoms worsen or last longer than 1 hour. Heat stroke: throbbing headache, confusion, slurred speech, nausea, dizziness, body temperature above 103 F, hot red dry or damp skin, rapid strong pulse, fainting, loss of consciousness; \"Call 911 or get the victim to a hospital immediately\", described as a severe medical emergency where delay can be fatal; move to a cooler place, cool with cloths or bath, do not give fluids. The page says it lists some of the CDC's warning signs and first-aid steps.",
+  "x-limitations": "Guidance, not evidence that following it reduces harm; cite only for what official guidance says. Its fan advice (use a fan if heat index is below the high 90s) differs from the NWS During a Heat Wave page (room temperature above 90 F) and from the CDC page (indoor temperature below 90 F); do not merge the three. The CDC NIOSH page it relies on (cdc.gov/niosh/heat-stress/about/illnesses.html) was not read. Not fetchable by agents (www.weather.gov does not resolve from agent sessions); verified as the orchestrator's read on 2026-12-11 via Firecrawl scrape (HTTP 200, live fetch), evidence in docs/research/searches/nws-heat-safety-read-2026-12-11.md. Page metadata: DC.date.created 25 February 2025; publisher NOAA's National Weather Service.",
+  "x-retrieved": "2026-12-11",
+  "x-division": "atmospheric-science"
+ },
+ {
   "x-verified": "url",
   "x-retrieved": "2026-12-10",
   "id": "nws-heat-index-equation",
@@ -12013,6 +12085,30 @@
   "x-geography": "United States",
   "x-findings": "Gives the Rothfusz regression, its low- and high-humidity adjustments, and the simple formula used below about 80 F; the page's rule for when to switch formulas can be read two ways (see knowledge/heat-stress-scientist).",
   "x-limitations": "Read via Firecrawl on 2026-12-10; publication date not recorded.",
+  "x-division": "atmospheric-science"
+ },
+ {
+  "id": "nws-heat-safety",
+  "type": "webpage",
+  "title": "Heat Safety Tips and Resources",
+  "institution": "NOAA National Weather Service",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     15
+    ]
+   ]
+  },
+  "URL": "https://www.weather.gov/safety/heat",
+  "x-verified": "url",
+  "x-study-design": "official public-safety guidance page",
+  "x-evidence-class": "official-report",
+  "x-geography": "USA (national page; not specific to South Florida)",
+  "x-findings": "Names groups the page describes as particularly vulnerable to heat, citing the US Global Change Research Program health assessment: young children and infants, older adults (especially with pre-existing disease, certain medications, living alone or limited mobility), people with chronic medical conditions, and pregnant women (extreme heat events associated with adverse birth outcomes). Advises checking in with friends and relatives in these groups, especially without air conditioning. States it is never safe to leave a child, disabled person or pet locked in a car. Links to Watches and Warnings, Heat Forecast Tools, During a Heat Wave, Heat Related Illnesses and Heat.gov (linked pages not read here).",
+  "x-limitations": "Guidance, not evidence that following it reduces harm; cite only for what official guidance says. Page gives no specific hydration or cooling advice (see nws-heat-during), no thresholds, no NWS Miami criteria and no effect of warnings on health. No 911 statement on this page. Not fetchable by agents (www.weather.gov does not resolve from agent sessions); verified as the orchestrator's read on 2026-12-11 via Firecrawl scrape (HTTP 200), evidence in docs/research/searches/nws-heat-safety-read-2026-12-11.md. Page metadata: DC.date.created 15 May 2026; publisher NOAA's National Weather Service.",
+  "x-retrieved": "2026-12-11",
   "x-division": "atmospheric-science"
  },
  {

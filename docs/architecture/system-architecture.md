@@ -111,7 +111,7 @@ climate-resilience-observatory/
     proposal-pr-background.mts
     job-dispatcher.mts      schedule: "*/5 * * * *"
     _lib/                   auth.ts, rateLimit.ts, allowlist.ts, github.ts, anthropic.ts, audit.ts
-  src/                      PWA source (framework TBD by front-end agent)
+  src/                      PWA source: Vite multi-page, plain ESM + JSDoc, no framework (ADR-0021, proposed)
     agents/prompts/         versioned system prompts per agent (reviewed like code)
     map/ charts/ evidence/
   public/
@@ -165,6 +165,7 @@ climate-resilience-observatory/
 | [0018](decisions/ADR-0018-postgis-lookup-geometry.md) | PostGIS lookup-grade geometry; `near_boundary` on lookups (proposed) |
 | [0019](decisions/ADR-0019-report-citation-precheck.md) | Report citation pre-check in the worker; CI authoritative; no `workflow_dispatch` from the app (proposed) |
 | [0020](decisions/ADR-0020-publish-enforcement.md) | Only a human `super_admin`, through audited per-table RPCs, sets public `review_status` states; trigger rejects secret-key code paths (not a deliberate key holder or the owner's SQL editor); pgTAP proof; PR-based publishing blocked until decision D plus a GitHub App or second code owner (proposed; Vera: approve with conditions C1-C10) |
+| [0021](decisions/ADR-0021-front-end-stack-multi-page-vite.md) | Front end: Vite multi-page static site, plain ESM type-checked by `tsc`, no framework; MapLibre and Plot lazy; content and evidence generated at build; run-time data via `CURRENT` with a `no_release` state; `node:test` + Playwright/axe (proposed) |
 
 ## 8. Open decisions for the human
 

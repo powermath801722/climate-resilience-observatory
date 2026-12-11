@@ -1,0 +1,117 @@
+/* Base: reset, typography, focus ring, skip link, layout grid, 320 px reflow.
+   Spec: visual-direction 3, 4, 6.10; WCAG 2.4.7, 2.4.11, 2.5.8, 1.4.10. */
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--canvas);
+  color: var(--text-primary);
+  font: var(--fw-regular) var(--fs-body)/var(--lh-body) var(--font-sans);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: break-word;
+  min-width: 0;
+}
+img, svg, video, canvas { max-width: 100%; height: auto; }
+h1, h2, h3, h4, p, ul, ol, dl, dd, figure, blockquote { margin: 0; }
+ul, ol { padding-inline-start: 1.25em; }
+button, input, select, textarea { font: inherit; color: inherit; }
+table { border-collapse: collapse; }
+
+h1 { font-size: var(--fs-title-1); line-height: var(--lh-title-1); font-weight: var(--fw-semibold); }
+h2 { font-size: var(--fs-title-2); line-height: var(--lh-title-2); font-weight: var(--fw-semibold); }
+h3 { font-size: var(--fs-title-3); line-height: var(--lh-title-3); font-weight: var(--fw-semibold); }
+h4 { font-size: var(--fs-label); line-height: var(--lh-label); font-weight: var(--fw-semibold); }
+small, .t-caption { font-size: var(--fs-caption); line-height: var(--lh-caption); }
+.t-footnote { font-size: var(--fs-footnote); line-height: var(--lh-footnote); }
+.t-body-s { font-size: var(--fs-body-s); line-height: var(--lh-body-s); }
+.t-label { font-size: var(--fs-label); line-height: var(--lh-label); font-weight: var(--fw-semibold); }
+.t-secondary { color: var(--text-secondary); }
+code, kbd, samp, .geoid { font-family: var(--font-mono); font-size: 0.9em; }
+
+a { color: var(--accent); text-decoration: underline; text-underline-offset: 0.15em; }
+a:hover { text-decoration-thickness: 2px; }
+
+/* Focus ring (6.10): 2 px, 2 px offset, every interactive element, never hidden by sticky bars. */
+:focus { outline: none; }
+:focus-visible {
+  outline: var(--focus-width) solid var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+[tabindex="-1"]:focus:not(:focus-visible) { outline: none; }
+:target, [id] { scroll-margin-top: 5rem; scroll-margin-bottom: 5rem; } /* 2.4.11: not under sticky UI */
+
+/* Skip link */
+.skip-link {
+  position: absolute;
+  inset-inline-start: var(--space-2);
+  inset-block-start: var(--space-2);
+  z-index: 1000;
+  padding: var(--space-3) var(--space-4);
+  min-height: var(--target-touch);
+  background: var(--surface);
+  color: var(--text-primary);
+  border: 2px solid var(--text-primary);
+  border-radius: var(--radius-chip);
+  transform: translateY(-200%);
+}
+.skip-link:focus, .skip-link:focus-visible { transform: none; }
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px; margin: -1px; padding: 0; border: 0;
+  overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+}
+
+/* Layout grid. One column (320 px reflow); two columns from 900 px: furniture left, map right. */
+.page { max-width: var(--content-max); margin-inline: auto; padding: var(--space-4) var(--gutter) var(--space-7); }
+.stack > * + * { margin-block-start: var(--space-4); }
+.stack-s > * + * { margin-block-start: var(--space-2); }
+.cluster { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; }
+.grid-2 { display: grid; gap: var(--space-4); grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 900px) {
+  .grid-2 { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-5); }
+  .layout-atlas { display: grid; grid-template-columns: minmax(18rem, 24rem) minmax(0, 1fr); gap: var(--space-5); align-items: start; }
+}
+
+/* Reflow at 320 px and 200 % zoom: no horizontal scroll except inside labelled table wrappers. */
+.table-scroll { overflow-x: auto; max-width: 100%; }
+.table-scroll:focus-visible { outline-offset: -2px; }
+@media (max-width: 359px) {
+  .page { padding-inline: var(--space-3); }
+  h1 { font-size: 1.625rem; line-height: 2rem; }
+}
+
+/* Touch targets: 44 px on coarse pointers, never below 24 px (2.5.8). */
+button, [role="button"], select, input:not([type="checkbox"]):not([type="radio"]) { min-height: var(--target-min); }
+@media (pointer: coarse) {
+  button, [role="button"], select, input:not([type="checkbox"]):not([type="radio"]) { min-height: var(--target-touch); }
+}
+
+/* Motion: purpose only; instant under reduced motion (tokens set durations to 0ms). */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
+}
+
+@media (forced-colors: active) {
+  :focus-visible { outline-color: Highlight; }
+}
+
+/* Form controls and navigation (Sable F-6; Wren F-01). Tokens only. */
+button, select, input:not([type="checkbox"]):not([type="radio"]) {
+  background: var(--surface-chip); color: var(--text-primary);
+  border: 1px solid var(--border-strong); border-radius: var(--radius-chip);
+  padding: var(--space-1) var(--space-3); min-block-size: var(--target-min);
+}
+@media (pointer: coarse) { button, select, input:not([type="checkbox"]):not([type="radio"]) { min-block-size: var(--target-touch); } }
+nav a[aria-current="page"] { font-weight: var(--fw-semibold); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+ul.cluster, ol.cluster { list-style: none; padding: 0; margin: 0; }
+header.page a, nav[aria-label] a, footer.page a { display: inline-flex; align-items: center; min-block-size: var(--target-min); padding-inline: var(--space-2); }
+@media (pointer: coarse) { header.page a, nav[aria-label] a, footer.page a { min-block-size: var(--target-touch); } }
+
+/* Reflow at 320 px (1.4.10): flex and grid children may shrink, and a wide table scrolls inside its own labelled region */
+.stack > *, .page > *, main > * { min-inline-size: 0; }
+.table-scroll { inline-size: 100%; min-inline-size: 0; }
+/* Target size (2.5.8): links inside tables get at least a 24 px target */
+.data-table a { display: inline-flex; align-items: center; min-block-size: var(--target-min); }
+@media (pointer: coarse) { .data-table a { min-block-size: var(--target-touch); } }

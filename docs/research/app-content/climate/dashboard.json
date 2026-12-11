@@ -1,0 +1,482 @@
+{
+  "schema_version": "0.1",
+  "content_id": "climate-dashboard",
+  "pages": ["P02", "P03", "P04"],
+  "author": "climatologist (Cyrus)",
+  "date": "2026-12-11",
+  "status": "ready_for_review_not_published",
+  "needs_review_by": ["heat-stress-scientist (Leila)", "statistician (Theo)", "methodology-auditor (Ingrid)"],
+  "basis": [
+    "docs/product/page-specs.md P02-P04, 1.2.1, 1.3",
+    "docs/research/interviews/round-a/climatologist.md (revised Round A answer)",
+    "docs/research/audits/round-a-answers-recheck-2026-12-10.md (C-r1 to C-r4)",
+    "docs/research/audits/step10-rulings-2026-12-10.md (ruling 2: HeatRisk chip Forecast, alert strip no chip and no hazard value; no ninth data type)",
+    "docs/research/scientific-design-review.md AM-C1 to AM-C9, V2 to V5, D14a to D14f, DG-5 to DG-7",
+    "docs/research/heat-stress-step10-answers.md (alerts, zone matching, freshness: referenced, not restated)",
+    "docs/research/scientific-uncertainty.md sections 1, 2, 4, 6"
+  ],
+  "global": {
+    "five_labels_rule": "Every number shown carries metric, data type, place and scale, time (local or UTC) and uncertainty (interval, model spread, or the words 'not quantified'). None may be blank.",
+    "data_type_chips": {
+      "station_observation": {"label": "Station observation", "variable_kind": "observation"},
+      "reanalysis": {"label": "Reanalysis (grid cell, not a station)", "variable_kind": "reanalysis_model_estimate"},
+      "forecast": {"label": "Forecast", "variable_kind": "not in the ADR-0014 vocabulary; live NWS feed, not a release row", "style": "dashed border"},
+      "projection": {"label": "Projection", "variable_kind": "projection"}
+    },
+    "vocabulary_note": "Heat alerts carry no data-type chip (auditor ruling 2). No ninth data type. 'Single-model simulation (not a projection)' is not a chip until the owner decides D14f.",
+    "unpublished_state": {
+      "state": "S-unpublished",
+      "heading": "Not yet published, and why",
+      "required_parts": ["why (one plain sentence)", "what is pending", "who owns it", "what would let it appear"],
+      "never": ["a number", "a placeholder chart", "'coming soon' without the reason"]
+    },
+    "words_never_on_screen": [
+      "forecast (for a projection)", "record-breaking as a climate claim", "caused by climate change (for any single year)",
+      "Miami's temperature (for an ERA5 value)", "heat index (for apparent temperature)", "your neighbourhood", "hottest",
+      "the normal (for a reanalysis or project-computed mean)"
+    ],
+    "no_attribution_line": "This page does not say what caused any single year. No attribution study of a South Florida heat event is in this library (no logged search). Attribution needs a defined method [philip2020-attribution-protocol].",
+    "values_never_displayed": {
+      "reason": "Single-model, single-run illustration values from the step 10 sample. Methods or about-the-data pages only, and only if the owner allows (D14e). Never on the dashboard.",
+      "list": ["101.4 (one-run 2041-2050 hot-night mean)", "+75.2 and +66 to +75 days per year (one-run change)", "26.2 (one-run 1991-2020 mean)", "any ERA5 hot-night count (31.1, 44, 83) until V3 passes"]
+    },
+    "release_fields_all_climate_rows": [
+      "release_version", "dataset_version_id", "source_version", "source_last_modified", "retrieved_at", "licence", "attribution",
+      "variable_kind", "quantity_kind", "unit", "spatial_support", "time_basis (local or UTC, day definition)",
+      "uncertainty_text (required, 'not quantified' allowed)", "processing_steps", "status_flags[]", "manifest_sha256", "input sha256 list"
+    ],
+    "pending_sources_for_librarian": [
+      "WMO Knowledge Hub page on climatological normals (read 2026-12-10, not yet in bibliography.json); no on-screen text may cite it until added",
+      "NEX-GDDP-CMIP6 technical note (bias-correction reference, licence terms)",
+      "Open-Meteo Climate API documentation (scenario, forcing, day boundary, licence) for V2"
+    ]
+  },
+
+  "P02": {
+    "route": "/climate",
+    "title": "Climate: Now",
+    "release_data_needed": false,
+    "release_data_note": "P02 is a live feed through the proxy, not a release bundle. The proxy must supply the fields listed per block.",
+    "blocks": {
+      "b1_segmented_control": {
+        "page_block": 1,
+        "title": "Now / Past / Future",
+        "summary_template": "Now: {data_types_now}. Past: {data_types_past}. Future: {data_types_future}.",
+        "fixed_text": {
+          "now": "Station observation and forecast",
+          "past": "Station observation and reanalysis",
+          "future": "Projection"
+        },
+        "data_type": "labels only",
+        "baseline_wording": "none",
+        "required_caveats": [],
+        "gate": {"state": "open", "conditions": []},
+        "release_fields": []
+      },
+      "b2_alert_strip": {
+        "page_block": 2,
+        "title": "Active NWS heat alerts",
+        "owner_of_content": "heat-stress-scientist (Leila); layout Wren",
+        "content_reference": "docs/research/heat-stress-step10-answers.md sections 1.2 (strings A1 to S0), 1.3 (zone matching), 1.4 (freshness)",
+        "climatologist_position": "Not restated or changed here. Those strings are 'ready for review, not published' and the 15-minute freshness value N is a proposal awaiting the owner. Until adopted, page-specs 1.2.1 strings stand.",
+        "data_type": "none: a categorical issued statement, no chip, no hazard value, no heat index figure (auditor ruling 2)",
+        "baseline_wording": "none",
+        "required_caveats": [
+          "Issuer and product, expiry with time zone, link to the full alert",
+          "Where the Miami office's experimental criteria apply, 'About alerts' names them, dated and sourced [nws-mfl2024-heat-criteria]; post-2024 status is unverified"
+        ],
+        "gate": {"state": "gated_elsewhere", "conditions": ["Owner approves N (freshness)", "Red-team item 1 fixed line under 'No active alerts' adopted", "NWS and CDC pages re-read by an agent with access"]},
+        "release_fields": [],
+        "proxy_fields": ["fetched_at (upstream fetch time, not browser time)", "event", "senderName", "ends or expires", "geocode.UGC", "zone ids queried"]
+      },
+      "b3a_current_conditions": {
+        "page_block": 3,
+        "title": "Current conditions",
+        "summary_template": "At {station_name} ({station_id}): air temperature {temperature_c} C ({temperature_f} F), relative humidity {rh_pct} %, observed {observed_at_local} {tz}. Station observation at one point, not the air temperature on your street.",
+        "metrics": [
+          {"id": "air_temperature_2m", "name": "Air temperature", "unit": "C and F", "definition": "Latest reported air temperature at the named NWS observing station", "uncertainty": "not quantified (instrument error not stated in the feed)"},
+          {"id": "relative_humidity", "name": "Relative humidity", "unit": "%", "definition": "Latest reported value at the same station", "uncertainty": "not quantified"},
+          {"id": "heat_index_nws", "name": "Heat index", "optional": true, "definition": "Only a value the NWS supplies, with the algorithm named [nws-heat-index-equation]; never computed from Open-Meteo apparent temperature", "owner_of_wording": "heat-stress-scientist", "uncertainty": "not quantified"}
+        ],
+        "five_labels": {
+          "metric": "air temperature (or heat index, NWS algorithm, if shown)",
+          "data_type": "station observation",
+          "place_scale": "point: the named station, not the user's location",
+          "time": "observation time with time zone, local",
+          "uncertainty": "not quantified"
+        },
+        "data_type": "station_observation",
+        "baseline_wording": "none (an instantaneous value; no comparison to a normal is made on this page)",
+        "required_caveats": [
+          "One station is a point, usually at an airport. It does not describe your street, home or personal risk.",
+          "Apparent temperature is not the NWS heat index and is not shown as such."
+        ],
+        "freshness": {
+          "interval_minutes": null,
+          "status": "not set. No verified observation cadence is in the project records, and I will not infer one. Until a cadence is measured from the pipeline log, the block shows 'Observed <time>' and 'Last checked <time>' and makes no 'current' claim (page-specs 1.2.1).",
+          "owner": "heat-stress-scientist with netlify-engineer; measurement by the pipeline"
+        },
+        "gate": {"state": "open_with_states", "conditions": ["S-error, S-offline and S-stale per page-specs 1.2.1"]},
+        "release_fields": [],
+        "proxy_fields": ["station_id", "station_name", "observed_at (with tz)", "fetched_at", "temperature_c", "relative_humidity", "source_url", "http_status"]
+      },
+      "b3b_forecast": {
+        "page_block": 3,
+        "title": "Short forecast",
+        "summary_template": "NWS forecast for {grid_label}, issued {issued_at_local} {tz}: {period_name}, {temperature} {unit}, {short_forecast}. A forecast, not an observation.",
+        "metrics": [
+          {"id": "forecast_air_temperature", "name": "Forecast air temperature", "unit": "F as issued by NWS, C converted", "definition": "NWS gridpoint forecast text value for the period named", "uncertainty": "not quantified in the product"}
+        ],
+        "five_labels": {
+          "metric": "air temperature (forecast)",
+          "data_type": "forecast",
+          "place_scale": "NWS forecast grid cell for the place, as displayed",
+          "time": "forecast period with issue time and time zone, local",
+          "uncertainty": "not quantified"
+        },
+        "data_type": "forecast",
+        "baseline_wording": "none",
+        "required_caveats": ["A forecast is not a projection and not an observation.", "It describes a grid cell, not a street."],
+        "freshness": {"interval_minutes": null, "status": "Leila's 60 minutes for forecast text is a proposal and unverified; not adopted here.", "owner": "heat-stress-scientist; netlify-engineer"},
+        "gate": {"state": "open_with_states", "conditions": ["S-error, S-offline and S-stale per page-specs 1.2.1"]},
+        "release_fields": [],
+        "proxy_fields": ["gridId, gridX, gridY", "issued_at", "fetched_at", "period name and temperature", "forecast URL"]
+      },
+      "b3c_heatrisk_card": {
+        "page_block": 3,
+        "title": "HeatRisk (optional card)",
+        "shown_only_if": "a machine-readable NWS HeatRisk feed is read and verified. The project holds docs-only records and has not read the product page [nws-heatrisk].",
+        "summary_template": "HeatRisk level {level} (0-4, relative to local climate) for {place_as_displayed}, forecast for {forecast_day}, issued {issue_time} {tz}. Experimental NWS and CDC index score. Not an observed health outcome.",
+        "metric_definition": "index score (HeatRisk level 0-4, relative to local climate)",
+        "data_type": "forecast",
+        "chip": "Forecast (dashed border) plus status badge 'experimental'",
+        "issuer": "NWS with CDC",
+        "uncertainty": "not quantified",
+        "baseline_wording": "relative to local climate (the product's own reference; not our 1991-2020 baseline)",
+        "required_caveats": ["Never called a risk or a hazard value.", "Observed or retrospective HeatRisk is not planned; if added it returns to the methodology-auditor."],
+        "gate": {"state": "unpublished", "unpublished_text": {"why": "The HeatRisk feed has not been read or tested by the project.", "pending": "Read the NWS product documentation and test the feed.", "owner": "evidence-librarian with a web-enabled agent; data-pipeline engineer"}},
+        "release_fields": [],
+        "proxy_fields": ["level", "forecast_day", "issued_at", "cell or zone id", "fetched_at"]
+      },
+      "b4_heat_emergency_line": {
+        "page_block": 4,
+        "owner_of_wording": "heat-stress-scientist",
+        "content_reference": "heat-stress-step10-answers.md 1.2 (N1 final sentence, 911 clause) and section 5 (CDC page to be read)",
+        "climatologist_position": "No climate content. The generic 911 clause awaits a clinical check (Ruth) and a read of the CDC page.",
+        "gate": {"state": "gated_elsewhere", "conditions": ["CDC and NWS pages read; clause approved"]},
+        "release_fields": []
+      },
+      "b5_what_this_page_cannot_tell_you": {
+        "page_block": 5,
+        "title": "What this page cannot tell you",
+        "owner_of_wording": "heat-stress-scientist",
+        "required_statements": [
+          "It is not the air temperature on your street.",
+          "It is not a statement about your personal risk.",
+          "An alert covers a whole forecast zone (companion line, heat-stress-step10-answers.md 1.3)."
+        ],
+        "gate": {"state": "open", "conditions": []},
+        "release_fields": []
+      },
+      "b6_sources_and_caveats": {
+        "page_block": 6,
+        "content": "Issuer, product, retrieval time per feed; links to official products; the climatologist adds: 'Station observations are points; forecasts are grid-cell values; neither is a projection.'",
+        "gate": {"state": "open", "conditions": []},
+        "release_fields": []
+      }
+    }
+  },
+
+  "P03": {
+    "route": "/climate/past",
+    "title": "Climate: Past",
+    "stations": [
+      {"id": "USW00012839", "name": "Miami Intl"},
+      {"id": "USW00012849", "name": "Fort Lauderdale Intl"},
+      {"id": "USW00012844", "name": "Palm Beach Intl"}
+    ],
+    "blocks": {
+      "b2_baseline_picker": {
+        "page_block": 2,
+        "title": "Baseline",
+        "default_option": "1991-2020 (current standard normal)",
+        "other_options": [
+          {"label": "2011-2020 (latest full decade)", "status": "shown beside the normal as a comparison, unranked, labelled 'comparison, not a normal'; which comparator is primary is owner decision D14d (AM-C8 proposes 1991-2020 primary)"}
+        ],
+        "one_line_reason": "1991-2020 is NOAA's current 30-year normals period [ncei-us-climate-normals-1991-2020]. A 30-year normal lags a warming climate, so it answers 'is this year unusual against recent decades', not 'how much has the climate changed'.",
+        "baseline_wording": "State the baseline in the time label of every number: '1991-2020 mean'. Say 'NOAA 1991-2020 normal' only for NOAA's published normal; a mean the pipeline computes itself reads '1991-2020 mean computed by the Observatory from station daily records'. A reanalysis mean never reads 'the normal'.",
+        "gate": {"state": "open", "conditions": ["D14d decides the primary comparator; default stands until then"]},
+        "release_fields": ["baseline_years", "normal_source ('ncei_published_normal' or 'observatory_computed')", "completeness rule applied"]
+      },
+      "b3_station_trend_and_recent_years": {
+        "page_block": 3,
+        "title": "Summer heat at three airport stations: 1991-2020 normal and recent years",
+        "summary_template": "{station_name} ({station_id}), {metric_name}, June to August: {year} was {value} {unit}, {diff_signed} {unit} against the 1991-2020 mean of {normal} {unit}. {position_text}. Station observation at one airport point. One year is weather.",
+        "position_text_options": [
+          "within the range of the 30 years 1991-2020",
+          "above the highest of the 30 years 1991-2020",
+          "below the lowest of the 30 years 1991-2020"
+        ],
+        "position_text_note": "Positions only. No rank number, no 'record' headline.",
+        "metrics": [
+          {"id": "jja_mean_tmax", "name": "June-August mean of daily maximum air temperature", "unit": "C and F", "definition": "Mean over days June 1 to August 31 of the station's daily maximum; requires at least 90 % of days present, else the station-season is excluded and shown as 'Fewer than <n> years of data; not shown' or 'excluded: completeness'"},
+          {"id": "jja_mean_tmin", "name": "June-August mean of daily minimum air temperature", "unit": "C and F", "definition": "Same rule, daily minimum"},
+          {"id": "days_tmax_ge_90f", "name": "Days with daily maximum at or above 90 F", "status": "candidate, not in the first release", "reason": "Neighbouring thresholds are required beside any absolute-threshold count (AM-C2) and the county-cited rise in such days has no published method (open question 9)."}
+        ],
+        "five_labels": {
+          "metric": "air temperature (daily max or min, seasonal mean)",
+          "data_type": "station observation",
+          "place_scale": "point: the named airport station",
+          "time": "June-August of each year, station day definition stated, local standard time as the source defines it",
+          "uncertainty": "instrument error and homogeneity not quantified; completeness shown per season"
+        },
+        "data_type": "station_observation",
+        "baseline_wording": "against the 1991-2020 mean (30 years); decade means shown in text; no fitted trend line is shown",
+        "trend_rule": "Annual values and decade means only. No slope, no percent change, no 'rising at X per decade' until the statistician approves a method (V5) and the line carries its interval.",
+        "required_caveats": [
+          "A 30-year normal lags a warming climate.",
+          "One record year is weather, not climate.",
+          "Airport stations do not represent neighbourhoods.",
+          "Station moves and instrument changes are checked before any trend is read from the series; flags are shown (limitation 9).",
+          "Florida night-time heat index and WBGT have risen significantly at the stations studied, most at southern coastal sites [mcallister2022-florida-summer-heat-stress] (station data, 1950-2020, exposure trend only, no health link)."
+        ],
+        "accessibility": "Table of annual values with units beside the chart; decade means in text.",
+        "gate": {
+          "state": "gated",
+          "conditions": [
+            "Pipeline pull of GHCN-Daily for the three stations (NCEI Access Data Service), cached with sha256",
+            "Completeness at least 90 % of days per station-season, recorded per season",
+            "Homogeneity flags (station move, instrument change) recorded",
+            "Climatologist and statistician review of the computed means",
+            "normal_source field filled"
+          ],
+          "unpublished_text": {
+            "heading": "Not yet published, and why",
+            "why": "The station series have not yet been pulled, checked for completeness and reviewed.",
+            "pending": "Station data pull and quality check.",
+            "owner": "data-pipeline engineer (pull); climatologist (analysis); statistician (review)"
+          }
+        },
+        "release_fields": [
+          "station_id, station_name, latitude, longitude, period_of_record",
+          "per station-season: year, n_days_present, n_days_expected, completeness_pct, included (bool)",
+          "annual JJA mean Tmax and Tmin (C), 1991-2020 mean, decade means",
+          "baseline_years, normal_source",
+          "station_day_definition",
+          "homogeneity_flags[] (move, instrument change, none known)",
+          "n_years_in_series"
+        ]
+      },
+      "b4_reanalysis_chart": {
+        "page_block": 4,
+        "title": "Reanalysis: ERA5 grid cell",
+        "summary_template": "ERA5 reanalysis, grid cell {served_lat} N, {served_lon} W (about 31 km resolution [hersbach2020-era5]), June-August mean of daily {minmax}, {period}: {value} {unit}. A reanalysis grid cell, not a station.",
+        "data_type": "reanalysis",
+        "five_labels": {
+          "metric": "air temperature (2 m, daily max or min, seasonal mean)",
+          "data_type": "reanalysis (ERA5, model pinned, not best_match)",
+          "place_scale": "grid cell, requested and served coordinates both stated; not a tract",
+          "time": "June-August, local days (America/New_York)",
+          "uncertainty": "station bias for daily maxima: about 2 C cooler than Miami airport on 1-7 July 2024 (seven days, one site; docs/research/dataset-inventory.md); for night-time minima: not quantified"
+        },
+        "baseline_wording": "ERA5 1991-2020 mean (reanalysis grid cell). Never 'the normal'.",
+        "required_caveats": [
+          "ERA5 is not station data and is never called Miami's temperature.",
+          "Where station and reanalysis appear together the bias statement above is printed with them.",
+          "ERA5 quality varies with the observing system over time [hersbach2020-era5].",
+          "Late-year values may be preliminary (ERA5T); the release flags them.",
+          "No reanalysis value goes on a tract map."
+        ],
+        "gate": {
+          "state": "gated",
+          "conditions": ["ERA5 full-period pull with models=era5 pinned and sha256 sidecars", "Apparent temperature, if charted, labelled 'apparent temperature, formula unconfirmed', never heat index"],
+          "unpublished_text": {"heading": "Not yet published, and why", "why": "The reanalysis series has not been pulled for release.", "pending": "Pipeline pull.", "owner": "data-pipeline engineer; climatologist"}
+        },
+        "release_fields": ["model ('era5')", "requested_lat, requested_lon, served_lat, served_lon", "timezone", "annual and JJA values", "source_version and ERA5T flag by date", "licence and attribution ('Weather data by Open-Meteo.com', CC BY 4.0 as recorded, not re-verified)"]
+      },
+      "b5_hot_nights": {
+        "page_block": 5,
+        "title": "Hot nights",
+        "definition_status": "pending owner decision D14c (absolute 80 F, percentile, or hourly night excess). The text below assumes the project default: calendar days with daily minimum 2 m air temperature at or above 26.67 C (80 F). Thresholds 26.0 and 27.0 C are climate descriptors with no health anchor.",
+        "summary_template_when_published": "{series_label}, {period}: {value} calendar days a year with a daily minimum at or above {threshold_c} C ({threshold_f} F). Neighbouring thresholds: {value_low} days at {t_low} C, {value_high} days at {t_high} C. {bias_sentence} Compared with the 1991-2020 mean of {normal}, {year} was {diff_signed} days. One year is weather.",
+        "bias_sentence_options": [
+          "Station bias for night-time minima: not quantified.",
+          "Reanalysis minus station, night-time minima, {season}: {bias} C (interval {low} to {high}) at {station}."
+        ],
+        "metrics": [
+          {"id": "hot_night_days", "name": "Hot nights (calendar days with daily minimum at or above threshold)", "unit": "days per year", "wording_rule": "The words 'calendar days with a daily minimum' appear once in the headline until V4 compares night-window minima (AM-C9)."},
+          {"id": "hot_night_days_neighbours", "name": "Same count at the neighbouring thresholds", "unit": "days per year", "thresholds_c": [26.0, 26.67, 27.0], "required": true}
+        ],
+        "five_labels": {
+          "metric": "count of days with daily minimum air temperature at or above the threshold",
+          "data_type": "station observation (airport stations) or reanalysis (ERA5 cell), each labelled and never merged",
+          "place_scale": "point (station) or grid cell with coordinates; not a tract",
+          "time": "calendar year, local day as defined for the series; baseline 1991-2020",
+          "uncertainty": "threshold sensitivity (neighbouring counts); station bias interval from V3, or 'not quantified'"
+        },
+        "baseline_wording": "1991-2020 is the primary comparison for 'is this year unusual'. The latest-decade mean may appear beside it, unranked (AM-C8, D14d). A fitted trend appears only after V5, with its method and interval.",
+        "required_caveats": [
+          "The count is threshold-sensitive: the ERA5 June-August mean daily minimum at the sample cell sits just below 26.67 C, so small biases swing counts (climate-science.md caveat 2).",
+          "Bias evidence for ERA5 comes from daytime maxima only; for night-time minima the sign is unknown (DG-5). Do not call ERA5 counts a lower bound.",
+          "One year is weather; this page makes no statement about what caused it. No attribution study of a South Florida heat event is in this library (no logged search). Attribution needs a defined method [philip2020-attribution-protocol].",
+          "A 30-year normal lags a warming climate.",
+          "The thresholds are climate descriptors, not health thresholds."
+        ],
+        "gate": {
+          "state": "unpublished",
+          "blocks": "Any published hot-night number, station-based or ERA5-based",
+          "conditions": [
+            "V3 passed: ERA5 Tmin vs MIA, FLL, PBI, 1991-2020, by season, at least 90 % completeness per station-season, bias and trend difference with intervals (climatologist analyses, statistician reviews)",
+            "D14c: owner chooses the hot-night definition",
+            "V5 passed before any trend statement; otherwise annual values and decade means only",
+            "V4 before the word 'night' drops its calendar-day qualifier",
+            "Methodology auditor audits the published wording"
+          ],
+          "unpublished_text": {
+            "state": "S-unpublished",
+            "heading": "Not yet published, and why",
+            "line_1": "Not yet published: station comparison pending.",
+            "why": "Hot-night counts change sharply with small shifts in the threshold or in the data. We have not yet compared the reanalysis with the Miami, Fort Lauderdale and Palm Beach airport records for night-time minima, and the definition of a hot night is not yet chosen.",
+            "pending": ["Station comparison (V3)", "Hot-night definition (owner decision)", "Trend method (statistician)"],
+            "owner": "climatologist (comparison); statistician (review); owner (definition)",
+            "no_number_shown": true
+          },
+          "single_model_values": "Not on the dashboard (Ingrid and Cyrus agree). Whether a labelled one-run illustration may appear on a methods page is owner decision D14e."
+        },
+        "release_fields": [
+          "series_id and type (station or ERA5)",
+          "definition_id and threshold_c list",
+          "annual counts per threshold with n_days_present and completeness",
+          "1991-2020 mean per threshold, decade means",
+          "V3 result: bias mean, interval, trend difference, interval, station-season exclusions",
+          "V4 result when run",
+          "V5 trend method id, estimate and interval (null until passed)",
+          "ERA5 served cell coordinates, ERA5T flag, station day definition",
+          "uncertainty_text"
+        ]
+      },
+      "b6_weather_is_not_climate": {
+        "page_block": 6,
+        "title": "Weather is not climate",
+        "summary_template": "{year} is one year. The chart shows it beside the {baseline_years} record. A single year is weather; climate statements need a 30-year baseline or a stated trend method.",
+        "data_type": "same as the chart it sits under",
+        "required_caveats": ["No attribution statement is made. No attribution study of a South Florida heat event is in this library (no logged search). Attribution needs a defined method [philip2020-attribution-protocol]."],
+        "gate": {"state": "open", "conditions": []},
+        "release_fields": []
+      },
+      "b7_sources_and_caveats": {
+        "page_block": 7,
+        "content": "Station ids and period of record, NCEI source and retrieval date, ERA5 source_version, baseline definition, completeness rule, list of known limits (airport siting, homogeneity unresolved [mcallister2022-florida-summer-heat-stress] [ennis2024-florida-autumn-heat-stress] [misra2012-southeast-trends]).",
+        "gate": {"state": "open", "conditions": []},
+        "release_fields": ["manifest link"]
+      }
+    }
+  },
+
+  "P04": {
+    "route": "/climate/future",
+    "title": "Climate: Future",
+    "page_badge": "Projection",
+    "blocks": {
+      "b2_projection_range": {
+        "page_block": 2,
+        "title": "Projected change as a range across models and scenarios",
+        "summary_template_when_published": "Projection (statistically downscaled CMIP6, 0.25 degree grid cell near {place}), change in {metric}, {future_window} compared with each model's own {baseline_years}: median {median} {unit}, range {min} to {max} {unit} across {n_models} models, scenario {scenario}. Not a forecast.",
+        "layout": "Scenarios side by side, never pooled or averaged. Median marked, minimum to maximum bar, n printed on every bar. Table beside the chart with minimum, median, maximum and n per scenario. P10-P90 only if n is at least 5.",
+        "metrics": [
+          {"id": "delta_jja_tmax", "name": "Change in June-August mean daily maximum air temperature", "unit": "C", "definition": "Each model's future-window mean minus the same model's own historical mean; then summarised across models per scenario", "primary": true},
+          {"id": "delta_jja_tmin", "name": "Change in June-August mean daily minimum air temperature", "unit": "C", "definition": "As above", "primary": true},
+          {"id": "delta_hot_night_days", "name": "Change in hot-night days per year", "unit": "days per year (a difference, never a ratio)", "primary": false, "extra_gates": ["V3 and D14c passed", "Open question 6 (what the bias correction treats as observed) answered, because the correction interacts with an absolute threshold", "Neighbouring thresholds shown (AM-C2)"]}
+        ],
+        "five_labels": {
+          "metric": "air temperature (seasonal mean of daily max or min) or count of days",
+          "data_type": "projection",
+          "place_scale": "grid cell, 0.25 degree (cell id and coordinates stated); not urban, not a tract",
+          "time": "future window of at least 20 years vs each model's own historical period, local or UTC stated by the product",
+          "uncertainty": "range across N models, per scenario (minimum to maximum); for decadal regional surface air temperature over the next few decades, model uncertainty and internal variability dominate [hawkins2009-uncertainty] (a global and regional partition from CMIP3-era models, not a South Florida result)"
+        },
+        "data_type": "projection",
+        "baseline_wording": "Each model's own historical period, printed (proposed default 1995-2014, the AR6 reference period [ipcc2023-ar6-wg1-ch4], chapter abstract only read; the pipeline records the exact years and the experiment that supplies them; whether the historical experiment covers 1991-2020 is not verified here). A model future is never differenced against ERA5 or a station (AM-C1).",
+        "required_caveats": [
+          "A projection is not a forecast. Scenarios carry no probabilities [riahi2017-ssps].",
+          "For decadal regional surface air temperature over the next few decades, model uncertainty and internal variability dominate the uncertainty [hawkins2009-uncertainty] (CMIP3-era models; the partition depends on region, variable and lead time). Internal variability is a major source of uncertainty in projected change, so one run shows only one realisation of it [deser2010-internal-variability] (one model, one scenario; not a South Florida result).",
+          "Statistical downscaling inherits model circulation errors, assumes stationary bias relationships and at 0.25 degrees does not resolve urban heat [thrasher2022-nex-gddp-cmip6].",
+          "HELD, not on screen: 'Some models run warm [hausfather2022-hot-models].' The bibliography record says findings not reviewed (title only), so no on-screen sentence cites it until the librarian extends the record. The hot-model check (gate G6) is still required.",
+          "Models dropped for lacking the variable are listed and the reduced ensemble size printed.",
+          "No statement about a station, neighbourhood or person."
+        ],
+        "gate": {
+          "state": "unpublished",
+          "blocks": "Any projection number or chart",
+          "conditions": [
+            "G1: D14a approved and the request spec run by the data-pipeline engineer (NEX-GDDP-CMIP6, all models with the variable, at least SSP2-4.5 and SSP5-8.5, window of at least 20 years, each model's own historical baseline)",
+            "G2: access tested; responses cached with sha256",
+            "G3: bias-correction reference and licence terms read and added to the bibliography (open question 6)",
+            "G4: at least two scenarios present",
+            "G5: n models printed per scenario; minimum n set by the statistician before first release (value not set here; release fails closed while null)",
+            "G6: hot-model check recorded (open question 5: owner and statistician choose screening or warming-level framing); range with and without flagged models supplied",
+            "G7: change computed per model against its own history",
+            "G8: methodology auditor audits the projection framing"
+          ],
+          "unpublished_text": {
+            "state": "S-unpublished",
+            "heading": "Not yet published, and why",
+            "line_1": "Projection ranges are not yet available: they need many models and at least two scenarios.",
+            "why": "The only projection we have tested is one model run whose scenario is not confirmed and which accepted no dates after 2050 [openmeteo-climate-api]. One run is not a range: models differ and each run has its own natural variability [hawkins2009-uncertainty] [deser2010-internal-variability].",
+            "what_a_range_needs": ["Many models", "At least two scenarios, shown side by side", "Each model compared with its own history", "The number of models printed"],
+            "pending": "A multi-model, multi-scenario product; the candidate is NEX-GDDP-CMIP6 [thrasher2022-nex-gddp-cmip6], access untested.",
+            "owner": "owner (D14a); data-pipeline engineer; climatologist; statistician",
+            "no_number_shown": true
+          },
+          "single_run_fallback": {
+            "allowed": false,
+            "decision": "D14e (owner). Cyrus and Ingrid agree: not on the dashboard. Page-specs allows it only as below if the owner overrules.",
+            "text_if_owner_allows": "Illustration: one model, one run, scenario unconfirmed. No headline number.",
+            "labels_if_allowed": "AM-C2: count definition; single-model simulation (MRI_AGCM3_2_S via Open-Meteo; scenario, forcing and day boundary unconfirmed); model grid point near 25.80 N, 80.20 W; 2041-2050 mean minus the same model's 1991-2020 mean; one run, no model spread, uncertainty not quantified. V2 unresolved."
+          }
+        },
+        "release_fields": [
+          "product id, dataset source_version, licence, attribution",
+          "scenario list with SSP names",
+          "per scenario: n_models, model list, dropped models with reason",
+          "baseline_years, experiment supplying each, future_window",
+          "grid cell id and coordinates",
+          "bias_correction_reference (text)",
+          "per model and scenario: change values (table rows)",
+          "per scenario: median, min, max; p10 and p90 only if n >= 5",
+          "hot_model_check: criterion, flagged_models[], range_all, range_screened",
+          "min_n_models_rule (set by statistician)",
+          "uncertainty_text, processing_steps, sha256 of every cached response"
+        ]
+      },
+      "b3_not_a_forecast": {
+        "page_block": 3,
+        "title": "A projection is not a forecast",
+        "owner_of_wording": "climatologist with Wren for reading level",
+        "text": "A projection shows what climate models simulate under a stated emissions scenario. It does not say what will happen in a given year. The range across models and scenarios, not any single line, is the result.",
+        "gate": {"state": "shown with the unpublished state", "conditions": []},
+        "release_fields": []
+      },
+      "b4_sources_and_caveats": {
+        "page_block": 4,
+        "content": "Dataset, version, models, scenarios, baseline, grid, bias-correction reference, licence; the limits above.",
+        "gate": {"state": "open", "conditions": []},
+        "release_fields": ["manifest link"]
+      }
+    }
+  },
+
+  "open_items": [
+    {"id": "O1", "item": "D14a to D14f owner decisions are open (STATUS item 7)", "owner": "owner"},
+    {"id": "O2", "item": "V2: Open-Meteo scenario, forcing, day boundary, licence unconfirmed (C-r1)", "owner": "web-enabled agent via orchestrator"},
+    {"id": "O3", "item": "WMO normals statements not in the bibliography (C-r2)", "owner": "evidence-librarian"},
+    {"id": "O4", "item": "CMIP6 sidecar licence template (C-r3)", "owner": "data-pipeline engineer"},
+    {"id": "O5", "item": "Trend method V5 (C-r4)", "owner": "statistician"},
+    {"id": "O6", "item": "Observation freshness interval has no verified cadence", "owner": "heat-stress-scientist; netlify-engineer"},
+    {"id": "O7", "item": "Minimum model count and hot-model screening rule", "owner": "statistician; owner"},
+    {"id": "O8", "item": "'forecast' is not in the ADR-0014 variable_kind vocabulary; P02 numbers come from the live proxy, not a release row", "owner": "data-pipeline engineer; software-architect"},
+    {"id": "O9", "item": "No script was run for this specification; no new numbers were computed. Numbers quoted come from the saved step 10 output and the project samples.", "owner": "climatologist"},
+    {"id": "O10", "item": "Release 1 audit D3: this file states ERA5 resolution as about 31 km [hersbach2020-era5] (unchanged, already consistent with climate-science.md). docs/research/app-content/pages/data-sources.md line 192 says about 25 km. Change it to about 31 km [hersbach2020-era5] or state that the two figures describe different grids. That file is outside the climatologist's write paths.", "owner": "owner of pages/data-sources.md, via the orchestrator"},
+    {"id": "O11", "item": "Release 1 audit section F: the six climate caveat citations (hawkins2009-uncertainty, deser2010-internal-variability, riahi2017-ssps, thrasher2022-nex-gddp-cmip6, ipcc2023-ar6-wg1-ch4, hausfather2022-hot-models) were re-checked here against their bibliography records only, at abstract or record level, not against full texts. hausfather2022-hot-models has findings not reviewed, so its sentence is held off screen.", "owner": "evidence-librarian (full-text or abstract read); methodology-auditor (re-check)"}
+  ]
+}

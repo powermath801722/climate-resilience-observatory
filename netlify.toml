@@ -1,0 +1,38 @@
+# Netlify build configuration (step 12A). Owner-reviewed human PR only; on the in-app agents' deny-list.
+# NO secrets here: values in this file are public (public repo), override UI values, and functions cannot read them.
+# Secrets and config variables are set in the Netlify UI. See docs/deploy/README.md.
+#
+# Credit impact: editing this file triggers one production deploy when merged (15 credits). Batch with other changes.
+
+[build]
+  # The command: build, then fail the deploy on a bad Supabase URL, an unreplaced placeholder in _headers,
+  # or any secret-looking content in dist/ (Vera S1 in-build scan, K8). The check runs inside the Netlify build,
+  # where the secrets are set, so it can compare exact secret values in-process (never printed).
+  command = '''
+npm run build && node -e '
+const fs=require("fs"),p=require("path");
+const bad=m=>{console.error("BUILD CHECK FAILED: "+m);process.exit(1)};
+const u=process.env.VITE_SUPABASE_URL||"";let h="";
+try{const x=new URL(u);if(x.protocol==="https:"&&/^[a-z0-9]+\.supabase\.co$/.test(x.host))h=x.host}catch(e){}
+if(!h)bad("VITE_SUPABASE_URL must be https://<project-ref>.supabase.co");
+const f="dist/_headers";let t=fs.readFileSync(f,"utf8");
+if(!t.includes("__SUPABASE_HOST__"))bad("placeholder __SUPABASE_HOST__ missing from dist/_headers");
+t=t.split("__SUPABASE_HOST__").join(h);
+if(t.includes("__SUPABASE"))bad("a placeholder is still present in dist/_headers");
+fs.writeFileSync(f,t);
+const pats=["sb_"+"secret_","sk-"+"ant-","github_"+"pat_","ghp_"+""];
+const vals=["SUPABASE_SECRET_KEY","ANTHROPIC_API_KEY","GITHUB_TOKEN_AGENT","INVOCATION_HMAC_KEY","CENSUS_API_KEY"].map(k=>process.env[k]).filter(v=>v&&v.length>=8);
+const jwt=/eyJ[A-Za-z0-9_-]{10,}\.eyJ[A-Za-z0-9_-]{10,}\./;
+const walk=d=>{for(const n of fs.readdirSync(d)){const q=p.join(d,n);if(fs.statSync(q).isDirectory())walk(q);else{const s=fs.readFileSync(q,"latin1");if(pats.some(x=>s.includes(x))||jwt.test(s)||vals.some(v=>s.includes(v)))bad("secret-like content in "+q)}}};
+walk("dist");console.log("build checks passed: headers host set, no secret-like content in dist");
+'
+'''
+  publish = "dist"
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# No scheduled functions in 12A. The dispatcher (*/15, ADR-0015) is added in 12B.
+# Headers live in public/_headers (copied to dist/ by the build). Do not duplicate them here.
+# Deploy Previews cannot be disabled from this file: they are turned off in the UI (docs/deploy/README.md step 3).

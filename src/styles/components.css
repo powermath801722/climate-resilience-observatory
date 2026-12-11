@@ -1,0 +1,242 @@
+/* Components. Spec: design/visual-direction.md section 6 (VD 6.x) and design/visualization-standards.md (VS).
+   Rules: opaque surfaces; no heat colours or red on chrome; no text on a class fill (R-NTF); no component named "banner". */
+
+/* VD 6.1 Value card (single value; carries all five labels) */
+.value-card {
+  display: grid; gap: var(--space-2);
+  background: var(--surface); border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-card); padding: var(--space-4);
+}
+@media (min-width: 900px) { .value-card { padding: var(--space-5); } }
+.value-card__metric { font-size: var(--fs-label); line-height: var(--lh-label); font-weight: var(--fw-semibold); }
+.value-card__figure { font-size: var(--fs-figure); line-height: var(--lh-figure); font-weight: var(--fw-semibold); font-variant-numeric: tabular-nums; }
+.value-card__unit { font-size: var(--fs-figure-unit); line-height: var(--lh-figure-unit); font-weight: var(--fw-regular); white-space: nowrap; }
+/* Two uncertainty lines: same size class, never below 15 px */
+.value-card__unc { font-size: var(--fs-body-s); line-height: var(--lh-body-s); }
+.value-card__unc + .value-card__unc { margin-block-start: 0; }
+.value-card__scope { font-size: var(--fs-footnote); line-height: var(--lh-footnote); }
+.value-card__caution { font-size: var(--fs-body-s); line-height: var(--lh-body-s); font-weight: var(--fw-medium); }
+.value-card__source { font-size: var(--fs-footnote); line-height: var(--lh-footnote); color: var(--text-secondary); }
+
+/* VD 6.2 Five-label strip (definition list, not collapsible) */
+.five-label {
+  display: grid; grid-template-columns: minmax(6rem, max-content) minmax(0, 1fr); gap: var(--space-1) var(--space-3);
+  margin: 0; padding: var(--space-3) var(--space-4);
+  background: var(--surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-card);
+  font-size: var(--fs-footnote); line-height: var(--lh-footnote);
+}
+.five-label dt { color: var(--text-secondary); font-weight: var(--fw-semibold); }
+.five-label dd { margin: 0; color: var(--text-primary); }
+@media (max-width: 359px) { .five-label { grid-template-columns: minmax(0, 1fr); } }
+
+/* VD 6.3 Data-type chips (eight). Type = words + icon; border style is a redundant cue, never hue. */
+.chip {
+  display: inline-flex; align-items: center; gap: var(--space-1);
+  min-height: var(--target-min); padding: 2px var(--space-2);
+  background: var(--surface-chip); color: var(--text-primary);
+  border: 1px solid var(--border-strong); border-radius: var(--radius-chip);
+  font-size: var(--fs-footnote); line-height: var(--lh-footnote); font-weight: var(--fw-medium);
+  text-decoration: none; white-space: normal;
+}
+a.chip, button.chip { cursor: pointer; }
+a.chip:hover { text-decoration: underline; }
+@media (pointer: coarse) { a.chip, button.chip { min-height: var(--target-touch); } }
+.chip__icon { inline-size: 16px; block-size: 16px; flex: none; }
+/* solid = measured or counted; dotted = model-derived past or present; dashed = forward-looking */
+.chip[data-type="station-observation"], .chip[data-type="satellite-retrieval"],
+.chip[data-type="survey-estimate"], .chip[data-type="official-statistic"] { border-style: solid; }
+.chip[data-type="reanalysis"], .chip[data-type="model-estimate"] { border-style: dotted; border-width: 2px; }
+.chip[data-type="forecast"], .chip[data-type="projection"] { border-style: dashed; border-width: 2px; }
+
+/* VD 6.3 Measured / Modelled tag: square corners, no icon, separate axis from the chip */
+.tag {
+  display: inline-block; padding: 2px var(--space-2);
+  background: var(--surface); color: var(--text-primary);
+  border: 1px solid var(--border-strong); border-radius: var(--radius-0);
+  font-size: var(--fs-footnote); line-height: var(--lh-footnote); font-weight: var(--fw-semibold);
+}
+
+/* VD 6.4 Certainty-of-evidence badge: text first, four-segment bar (filled = solid, empty = outline) */
+.certainty {
+  display: inline-flex; align-items: center; flex-wrap: wrap; gap: var(--space-2);
+  padding: var(--space-1) var(--space-2);
+  background: var(--surface-chip); color: var(--text-primary);
+  border: 1px solid var(--border-strong); border-radius: var(--radius-chip);
+  font-size: var(--fs-footnote); line-height: var(--lh-footnote); font-weight: var(--fw-medium);
+}
+.certainty__bar { display: inline-flex; gap: 2px; }
+.certainty__seg { inline-size: 14px; block-size: 8px; border: 1px solid var(--border-strong); background: transparent; }
+.certainty__seg[data-filled="true"] { background: var(--text-primary); border-color: var(--text-primary); }
+.certainty__framework { flex-basis: 100%; font-weight: var(--fw-regular); color: var(--text-secondary); }
+
+/* VD 6.5 Status badge (outlined text), data flag (icon, square), method-warning chip and scope badge (2 px, square) */
+.status-badge {
+  display: inline-block; padding: 2px var(--space-2);
+  background: transparent; color: var(--text-primary);
+  border: 1px solid var(--border-strong); border-radius: var(--radius-chip);
+  font-size: var(--fs-footnote); line-height: var(--lh-footnote);
+}
+.flag {
+  display: inline-flex; align-items: center; gap: var(--space-1); padding: 2px var(--space-2);
+  background: var(--surface); color: var(--text-primary);
+  border: 1px solid var(--border-strong); border-radius: var(--radius-0);
+  font-size: var(--fs-footnote); line-height: var(--lh-footnote);
+}
+.method-warning, .scope-badge {
+  display: inline-block; padding: 2px var(--space-2);
+  background: var(--surface); color: var(--text-primary);
+  border: 2px solid var(--text-primary); border-radius: var(--radius-0);
+  font-size: var(--fs-footnote); line-height: var(--lh-footnote); font-weight: var(--fw-semibold);
+}
+
+/* VD 6.6 Caveat strip: non-dismissible, info icon, left rule. role="note". No close control exists in this class. */
+.caveat-strip, .card-state {
+  display: flex; gap: var(--space-3); align-items: flex-start;
+  background: var(--surface-chip); color: var(--text-primary);
+  border-inline-start: 4px solid var(--text-primary);
+  padding: var(--space-3) var(--space-4);
+  font-size: var(--fs-body-s); line-height: var(--lh-body-s);
+}
+.caveat-strip__icon { inline-size: 20px; block-size: 20px; flex: none; margin-block-start: 1px; }
+/* VD 6.11 Unpublished and error cards share this footprint */
+.card-state { border-radius: 0 var(--radius-card) var(--radius-card) 0; flex-direction: column; gap: var(--space-2); }
+
+/* VD 6.6 Alert strip (official NWS): plain, no icon, no red, no left rule; rules above and below */
+.alert-strip {
+  background: var(--surface); color: var(--text-primary);
+  border-block: 1px solid var(--text-primary);
+  padding: var(--space-3) var(--space-4);
+  font-size: var(--fs-body-s); line-height: var(--lh-body-s);
+}
+
+/* VD 6.6 Notice (dismissible, non-critical, role="status") */
+.notice {
+  display: flex; align-items: flex-start; justify-content: space-between; gap: var(--space-3);
+  background: var(--surface-chip); color: var(--text-primary);
+  border: 1px solid var(--border-strong); border-radius: var(--radius-chip);
+  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
+  font-size: var(--fs-body-s); line-height: var(--lh-body-s);
+}
+.notice__close {
+  flex: none; inline-size: var(--target-touch); block-size: var(--target-touch);
+  display: inline-grid; place-items: center; padding: 0;
+  background: transparent; color: var(--text-primary); border: 0; border-radius: var(--radius-chip); cursor: pointer;
+}
+.notice[hidden] { display: none; }
+
+/* VD 6.11 Offline banner replaced by the notice; "Offline" text stays in the component if dismissed. */
+.offline-notice, .offline-label { font-weight: var(--fw-medium); }
+.offline-notice {
+  display: flex; align-items: flex-start; justify-content: space-between; gap: var(--space-3);
+  background: var(--surface-chip); color: var(--text-primary);
+  border: 1px solid var(--border-strong); border-radius: var(--radius-chip);
+  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
+}
+
+/* VD 6.7 and VS 7 Legend card: opaque, in flow above the map on phones, side column from 900 px */
+.legend-card {
+  background: var(--surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-card);
+  padding: var(--space-3) var(--space-4);
+}
+.legend-card__summary { display: grid; gap: var(--space-2); }
+.legend-card__toggle {
+  display: inline-flex; align-items: center; justify-content: space-between; gap: var(--space-2);
+  inline-size: 100%; min-height: var(--target-touch); padding: var(--space-2) var(--space-3);
+  background: var(--surface-chip); color: var(--text-primary);
+  border: 1px solid var(--border-strong); border-radius: var(--radius-chip); cursor: pointer;
+  font-weight: var(--fw-semibold);
+}
+.legend-card__toggle[aria-expanded="true"] .legend-card__chevron { transform: rotate(180deg); }
+.legend-card__chevron { transition: transform var(--dur-mid) var(--ease); }
+/* Collapsed state really hides the class list: no visually hidden duplicate */
+.legend-card__body[hidden] { display: none; }
+.legend-card__body { margin-block-start: var(--space-3); display: grid; gap: var(--space-2); }
+@media (min-width: 900px) {
+  .legend-card__toggle { display: none; }
+  .legend-card__body[hidden] { display: grid; } /* stays expanded in the side column */
+}
+.legend-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-2); }
+.legend-item { display: flex; align-items: center; gap: var(--space-3); font-size: var(--fs-footnote); line-height: var(--lh-footnote); }
+/* Swatch: 24x16, 1 px ink-outline frame in both themes */
+.swatch {
+  inline-size: 24px; block-size: 16px; flex: none;
+  border: 1px solid var(--ink-outline); background: var(--swatch, transparent);
+}
+.swatch[data-ramp="ember"][data-class="1"] { --swatch: var(--ember-1); }
+.swatch[data-ramp="ember"][data-class="2"] { --swatch: var(--ember-2); }
+.swatch[data-ramp="ember"][data-class="3"] { --swatch: var(--ember-3); }
+.swatch[data-ramp="ember"][data-class="4"] { --swatch: var(--ember-4); }
+.swatch[data-ramp="ember"][data-class="5"] { --swatch: var(--ember-5); }
+.swatch[data-ramp="plum"][data-class="1"] { --swatch: var(--plum-1); }
+.swatch[data-ramp="plum"][data-class="2"] { --swatch: var(--plum-2); }
+.swatch[data-ramp="plum"][data-class="3"] { --swatch: var(--plum-3); }
+.swatch[data-ramp="plum"][data-class="4"] { --swatch: var(--plum-4); }
+.swatch[data-ramp="plum"][data-class="5"] { --swatch: var(--plum-5); }
+.swatch[data-ramp="teal"][data-class="1"] { --swatch: var(--teal-1); }
+.swatch[data-ramp="teal"][data-class="2"] { --swatch: var(--teal-2); }
+.swatch[data-ramp="teal"][data-class="3"] { --swatch: var(--teal-3); }
+.swatch[data-ramp="teal"][data-class="4"] { --swatch: var(--teal-4); }
+.swatch[data-ramp="teal"][data-class="5"] { --swatch: var(--teal-5); }
+/* The in-view count line sits outside the disclosure (VS 5.2) */
+.count-line { font-size: var(--fs-footnote); line-height: var(--lh-footnote); color: var(--text-primary); }
+
+/* VD 6.11 Segmented control (Now / Past / Future): selection by border weight and bold, not colour */
+.segmented { display: flex; inline-size: 100%; }
+.segmented__item { flex: 1 1 0; position: relative; min-inline-size: 0; }
+.segmented__item input { position: absolute; inset: 0; opacity: 0; margin: 0; inline-size: 100%; block-size: 100%; cursor: pointer; }
+.segmented__item label {
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  min-block-size: var(--target-touch); padding: var(--space-2);
+  background: var(--surface-chip); color: var(--text-primary);
+  border: 1px solid var(--border-strong); margin-inline-start: -1px;
+}
+.segmented__item:first-child label { margin-inline-start: 0; border-start-start-radius: var(--radius-chip); border-end-start-radius: var(--radius-chip); }
+.segmented__item:last-child label { border-start-end-radius: var(--radius-chip); border-end-end-radius: var(--radius-chip); }
+.segmented__item input:checked + label {
+  background: var(--surface); border: 2px solid var(--text-primary); font-weight: var(--fw-semibold); z-index: 1;
+}
+.segmented__item input:focus-visible + label { outline: var(--focus-width) solid var(--focus-ring); outline-offset: var(--focus-offset); z-index: 2; }
+
+/* VD 6.9 Tables: first-class; sticky header; right-aligned tabular numerals; never tinted with a class fill (R-NTF) */
+.data-table { inline-size: 100%; font-size: var(--fs-body-s); line-height: var(--lh-body-s); background: var(--surface); }
+.data-table caption { text-align: start; padding: var(--space-2) 0; font-weight: var(--fw-semibold); }
+.data-table th, .data-table td { padding: var(--space-2) var(--space-3); border-block-end: 1px solid var(--border-subtle); text-align: start; vertical-align: top; }
+.data-table thead th {
+  position: sticky; inset-block-start: 0; z-index: 1;
+  background: var(--surface-chip); border-block-end: 1px solid var(--border-strong); font-weight: var(--fw-semibold);
+}
+.data-table td.num, .data-table th.num { text-align: end; font-variant-numeric: tabular-nums; }
+.data-table tbody th[scope="row"] { font-weight: var(--fw-medium); }
+@media (pointer: coarse) { .data-table tbody tr { min-block-size: var(--target-touch); } }
+.data-table th button { inline-size: 100%; display: inline-flex; justify-content: space-between; gap: var(--space-2); background: none; border: 0; padding: 0; font-weight: inherit; text-align: inherit; cursor: pointer; }
+
+/* VD 6.11 Source-disagreement block (C9): two cards, no average, no winner, no arrow */
+.disagreement {
+  background: var(--surface-chip); border: 1px solid var(--border-strong); border-radius: var(--radius-card);
+  padding: var(--space-4); display: grid; gap: var(--space-3);
+}
+.disagreement__title { font-size: var(--fs-label); line-height: var(--lh-label); font-weight: var(--fw-semibold); }
+.disagreement__cards { display: grid; gap: var(--space-3); grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 600px) { .disagreement__cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* VD 6.11 Rank band: five outlined cells, one marker in the occupied cell; neutral ink, no heat colours */
+.rank-band { display: grid; gap: var(--space-2); }
+.rank-band__cells { display: grid; grid-template-columns: repeat(5, 1fr); gap: 2px; max-inline-size: 16rem; }
+.rank-band__cell { block-size: 20px; border: 1px solid var(--border-strong); background: transparent; display: grid; place-items: center; }
+.rank-band__cell[data-occupied="true"]::after { content: ""; inline-size: 8px; block-size: 8px; border-radius: 50%; background: var(--text-primary); }
+
+/* VD 6.5 Method-warning chip: see .method-warning above (lead word "Caution:" is content). */
+
+@media (forced-colors: active) {
+  .chip, .tag, .status-badge, .flag, .certainty, .notice, .legend-card, .value-card, .five-label, .disagreement { border-color: ButtonBorder; }
+  .caveat-strip, .card-state { border-inline-start-color: CanvasText; }
+  .certainty__seg[data-filled="true"], .rank-band__cell[data-occupied="true"]::after { background: CanvasText; forced-color-adjust: none; }
+  .segmented__item input:checked + label { border-color: Highlight; }
+}
+
+/* Ordinary card (Sable F-5): not a caveat or state, so no left rule */
+.card { background: var(--surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-card); padding: var(--space-4); }
+
+/* Plot's own injected <style> is stripped (CSP style-src 'self'); these are its rules */
+[data-plot] svg { display: block; max-width: 100%; height: auto; }
+[data-plot] svg text { fill: currentColor; }

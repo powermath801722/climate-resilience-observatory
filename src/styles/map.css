@@ -1,0 +1,72 @@
+/* Map furniture. Spec: design/visualization-standards.md 5.2, 7; design/visual-direction.md 6.8, 6.11, 8.
+   Controls, labels and flag plates are opaque (R-NTF: no text on a class fill). The map canvas ignores forced colors:
+   the table and text summary are the alternative. MapLibre paint values come from scales.json, not from this file. */
+
+.map-region { position: relative; background: var(--canvas); border: 1px solid var(--border-subtle); border-radius: var(--radius-card); overflow: hidden; min-block-size: 20rem; }
+.map-canvas { inline-size: 100%; block-size: min(70vh, 40rem); min-block-size: 20rem; }
+.map-attribution {
+  font-size: var(--fs-caption); line-height: var(--lh-caption);
+  background: var(--surface); color: var(--text-secondary);
+  border-block-start: 1px solid var(--border-subtle); padding: var(--space-1) var(--space-2);
+}
+
+/* Control cluster on opaque plates: 44x44 targets, 8 px gaps, monochrome icons (VD 6.8). Pan/zoom buttons are mandatory (2.5.7). */
+.map-controls { position: absolute; inset-block-start: var(--space-3); inset-inline-end: var(--space-3); z-index: 2; display: grid; gap: var(--space-2); }
+.map-plate {
+  background: var(--surface); color: var(--text-primary);
+  border: 1px solid var(--border-strong); border-radius: var(--radius-card);
+  box-shadow: none;
+}
+.map-control {
+  display: inline-grid; place-items: center;
+  inline-size: var(--target-touch); block-size: var(--target-touch); padding: 0;
+  background: var(--surface); color: var(--text-primary);
+  border: 1px solid var(--border-strong); border-radius: var(--radius-card); cursor: pointer;
+}
+.map-control:hover { background: var(--surface-chip); }
+.map-control[aria-pressed="true"] { border-width: 2px; border-color: var(--text-primary); }
+.map-control svg { inline-size: 20px; block-size: 20px; }
+.map-sheet { background: var(--surface); border: 1px solid var(--border-strong); border-radius: var(--radius-sheet); box-shadow: var(--sheet-shadow); padding: var(--space-4); }
+
+/* Label chip on the map: opaque plate, never text on a fill */
+.map-label {
+  display: inline-block; padding: var(--space-1);
+  background: var(--surface); color: var(--text-primary);
+  border: 1px solid var(--border-strong);
+  font-size: var(--fs-footnote); line-height: var(--lh-footnote);
+}
+/* Flag icon on the map: 20 px opaque plate, 1 px ink-outline frame */
+.map-flag { display: inline-grid; place-items: center; inline-size: 20px; block-size: 20px; background: var(--surface); color: var(--text-primary); border: 1px solid var(--ink-outline); }
+
+/* Pattern swatches for legend entries (VS 5.2). Per-class ink: dark #1f1f1f above luminance ~0.209, else white.
+   Dots 3 px on an 8 px grid; hatch 1.5 px lines at 45 deg, 6 px spacing, #1f1f1f on grey. */
+.swatch--caution { --dots: var(--pattern-ink-dark); background-image: radial-gradient(circle at 4px 4px, var(--dots) 1.5px, transparent 1.6px); background-size: 8px 8px; }
+.swatch--caution:not([data-ramp]) { --dots: var(--ink-outline); }
+.swatch--caution[data-ink="light"] { --dots: var(--pattern-ink-light); }
+.swatch--suppressed {
+  background-color: var(--no-data);
+  background-image: repeating-linear-gradient(45deg, var(--pattern-ink-dark) 0 1.5px, transparent 1.5px 6px);
+}
+.swatch--no-data { background-color: var(--no-data); border-style: dashed; }
+/* Water: no fill, no legend entry */
+
+/* Caution dots take the per-class ink; ink choice is made per class. */
+.swatch[data-ramp="ember"][data-class="5"].swatch--caution,
+.swatch[data-ramp="plum"][data-class="4"].swatch--caution,
+.swatch[data-ramp="plum"][data-class="5"].swatch--caution,
+.swatch[data-ramp="teal"][data-class="5"].swatch--caution { --dots: var(--pattern-ink-light); }
+
+/* Increased contrast: pattern density doubles (VD 5.3) */
+@media (prefers-contrast: more) {
+  .swatch--caution { background-size: 4px 4px; background-image: radial-gradient(circle at 2px 2px, var(--dots) 0.75px, transparent 0.85px); }
+  .swatch--suppressed { background-image: repeating-linear-gradient(45deg, var(--pattern-ink-dark) 0 1.5px, transparent 1.5px 3px); }
+}
+
+/* Two-layer comparison (VD 6.12): small multiples, A then B in DOM order, stacked on phones */
+.map-compare { display: grid; gap: var(--space-4); grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 900px) { .map-compare { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+@media (forced-colors: active) {
+  .map-plate, .map-control, .map-label, .map-sheet { border-color: ButtonBorder; background: Canvas; color: CanvasText; }
+  .swatch { forced-color-adjust: none; }
+}
